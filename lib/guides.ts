@@ -22,6 +22,24 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "does-a-heat-pump-dryer-need-a-drain",
+    title: "Does a Heat Pump Dryer Need a Drain? Tank vs. Hose Explained",
+    description: "Can you use a heat-pump dryer without a permanent drain? Compare condensate tanks and drain hoses, and learn what to verify in the exact model manual.",
+    category: "Home",
+    href: "/guides/does-a-heat-pump-dryer-need-a-drain",
+    locale: "en",
+    tags: ["heat pump dryer drain", "heat pump dryer without drain", "heat pump dryer water tank", "ventless dryer drainage", "condensate tank versus hose"],
+    published: true,
+    clusters: ["home-energy"],
+    lastModified: "2026-11-30",
+    updated: "November 2026",
+    readingTime: "5 min",
+    recommendedFor: "People checking whether a particular heat-pump dryer can work in a laundry area without a permanent water drain.",
+    bottomLine: "Many standalone heat-pump dryers collect condensate in a removable tank, but not every model supports tank operation. Verify the exact manufacturer's manual before purchasing or changing drainage connections.",
+    tool: { type: "decision-check", name: "Drainage Compatibility Checklist" },
+  },
+
+  {
     slug: "usps-available-for-pickup-no-notice",
     title: "USPS Says Available for Pickup, but No Notice. What Now?",
     description: "USPS says Available for Pickup but you have no paper notice? Find the pickup location, check ID requirements, and see whether redelivery applies.",

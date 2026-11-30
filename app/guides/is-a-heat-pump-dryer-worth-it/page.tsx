@@ -441,6 +441,10 @@ export default function HeatPumpDryerGuide() {
                 </p>
 
                 <p>
+                    No permanent drain in your laundry space? Read our <a className="font-semibold text-[var(--accent)] underline" href="/guides/does-a-heat-pump-dryer-need-a-drain">heat-pump dryer tank-versus-hose guide</a> to verify the exact model&apos;s approved condensate arrangement.
+                </p>
+
+                <p>
                     If you are building or remodeling a laundry area, compare
                     the complete installation requirements of both dryer
                     types rather than focusing only on whether an exhaust
