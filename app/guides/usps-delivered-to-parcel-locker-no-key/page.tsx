@@ -376,6 +376,9 @@ export default function ParcelLockerGuide() {
 
       {/* Related guides */}
 
+      <div className="mx-auto max-w-4xl px-6 pb-4 text-sm leading-6">
+        If USPS tracking says <strong>Available for Pickup</strong> but you never received a paper notice, see our <a href="/guides/usps-available-for-pickup-no-notice" className="font-semibold text-[var(--accent)] underline">USPS pickup without a notice guide</a>. That status requires different steps from a missing parcel-locker key.
+      </div>
       <RelatedDecisions currentSlug={slug} />
     </GuideLayout>
   );

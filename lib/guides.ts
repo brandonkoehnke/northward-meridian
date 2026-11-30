@@ -22,6 +22,24 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "usps-available-for-pickup-no-notice",
+    title: "USPS Says Available for Pickup, but No Notice. What Now?",
+    description: "USPS says Available for Pickup but you have no paper notice? Find the pickup location, check ID requirements, and see whether redelivery applies.",
+    category: "Household",
+    href: "/guides/usps-available-for-pickup-no-notice",
+    locale: "en",
+    tags: ["USPS available for pickup no notice", "USPS pickup without 3849", "USPS package held at post office", "USPS pickup identification", "USPS notice left no slip"],
+    published: true,
+    clusters: ["delivery-and-returns"],
+    updated: "November 2026",
+    lastModified: "2026-11-30",
+    readingTime: "4 min",
+    recommendedFor: "Recipients whose USPS tracking shows Available for Pickup but who did not receive a paper notice or pickup instructions.",
+    bottomLine: "Check the exact tracking status and pickup location before traveling. USPS generally accepts valid photo ID and Form 3849 if available, but pickup eligibility and redelivery depend on the status and mail service.",
+    tool: { type: "decision-check", name: "USPS Pickup Readiness Checker" },
+  },
+
+  {
     slug: "usps-delivered-to-parcel-locker-no-key",
     title: "USPS Says Delivered to a Parcel Locker, but No Key. What Now?",
     description: "USPS says your package was delivered to a parcel locker, but no key or access code arrived? Check the mailbox, building, and official USPS next steps.",
