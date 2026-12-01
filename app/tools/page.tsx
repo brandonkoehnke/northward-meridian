@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary", title, description },
 };
 
-const fileSlugs = ["photo-date-checker", "compare-two-folders-backup-checker", "extract-multiple-google-takeout-zip-files"];
+const fileSlugs = ["find-duplicate-files-different-names", "verify-sha256-checksum", "photo-date-checker", "compare-two-folders-backup-checker", "extract-multiple-google-takeout-zip-files"];
 const available = guides.filter(g => g.published && g.locale === "en" && Object.prototype.hasOwnProperty.call(toolAnchors, g.slug));
 const groups = [
   { id: "file-photo", title: "File & photo tools", description: "Inspect selected files locally in your browser without uploading them.", tools: fileSlugs.flatMap(slug => available.filter(g => g.slug === slug)) },

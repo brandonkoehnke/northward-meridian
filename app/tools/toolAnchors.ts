@@ -1,4 +1,9 @@
 export const toolAnchors: Record<string, string> = {
+  "compare-commute-costs": "commute-cost-calculator",
+  "higher-wattage-usb-c-laptop-charger": "charger-compatibility-checker",
+  "usps-delivered-to-agent-no-package": "agent-delivery-checker",
+  "verify-sha256-checksum": "checksum-checker",
+  "find-duplicate-files-different-names": "duplicate-finder",
   "photo-date-checker": "photo-date-tool",
   "compare-two-folders-backup-checker": "folder-checker",
   "extract-multiple-google-takeout-zip-files": "archive-checker",
