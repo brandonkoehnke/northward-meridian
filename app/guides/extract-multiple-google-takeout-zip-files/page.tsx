@@ -11,10 +11,54 @@ import TakeoutArchiveChecker from "./TakeoutArchiveChecker";
 const slug = "extract-multiple-google-takeout-zip-files";
 const guide = (() => { const found = getGuideBySlug(slug); if (!found) throw new Error(`Guide not found: ${slug}`); return found; })();
 const canonicalUrl = `https://www.northwardmeridian.com${guide.href}`;
-const seoTitle = "Extract Multiple Google Takeout ZIP Files Without Overwriting Photos";
-export const metadata: Metadata = { title: seoTitle, description: guide.description, alternates: { canonical: canonicalUrl }, openGraph: { type: "article", title: seoTitle, description: guide.description, url: canonicalUrl, siteName: "Northward Meridian", publishedTime: "2026-12-01", modifiedTime: guide.lastModified }, twitter: { card: "summary", title: seoTitle, description: guide.description } };
-const structuredData = { "@context": "https://schema.org", "@type": "Article", headline: guide.title, description: guide.description, datePublished: "2026-12-01", dateModified: guide.lastModified, mainEntityOfPage: canonicalUrl, author: { "@type": "Organization", name: "Northward Meridian", url: "https://www.northwardmeridian.com/about" }, publisher: { "@type": "Organization", name: "Northward Meridian", url: "https://www.northwardmeridian.com" } };
-const sections = [{id:"quick-answer",label:"Quick answer"},{id:"archive-checker",label:"Archive checker"},{id:"extract",label:"Extract separately"},{id:"conflicts",label:"Resolve overlapping paths"},{id:"verify",label:"Verify your backup"},{id:"checklist",label:"Checklist"},{id:"takeaways",label:"Key takeaways"}] as const;
+const seoTitle =
+  "Extract Google Takeout ZIP Files + Free Archive Checker";
+
+const seoDescription =
+  "Extract multiple Google Takeout ZIP files without overwriting photos. Use our free, private checker to flag missing archive parts and potential conflicts.";
+
+export const metadata: Metadata = {
+  title: seoTitle,
+  description: seoDescription,
+  alternates: {
+    canonical: canonicalUrl,
+  },
+  openGraph: {
+    type: "article",
+    title: seoTitle,
+    description: seoDescription,
+    url: canonicalUrl,
+    siteName: "Northward Meridian",
+    publishedTime: "2026-12-01",
+    modifiedTime: guide.lastModified,
+  },
+  twitter: {
+    card: "summary",
+    title: seoTitle,
+    description: seoDescription,
+  },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: guide.title,
+  description: seoDescription,
+  datePublished: "2026-12-01",
+  dateModified: guide.lastModified,
+  mainEntityOfPage: canonicalUrl,
+  author: {
+    "@type": "Organization",
+    name: "Northward Meridian",
+    url: "https://www.northwardmeridian.com/about",
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "Northward Meridian",
+    url: "https://www.northwardmeridian.com",
+  },
+};
+const sections = [{ id: "quick-answer", label: "Quick answer" }, { id: "archive-checker", label: "Archive checker" }, { id: "extract", label: "Extract separately" }, { id: "conflicts", label: "Resolve overlapping paths" }, { id: "verify", label: "Verify your backup" }, { id: "checklist", label: "Checklist" }, { id: "takeaways", label: "Key takeaways" }] as const;
 export default function TakeoutExtractionGuide() {
   return <GuideLayout category={guide.category} title={guide.title} description={guide.description} updated={guide.updated} readingTime={guide.readingTime} recommendedFor={guide.recommendedFor} bottomLine={guide.bottomLine} sections={sections} structuredData={structuredData}>
     <GuideSection id="quick-answer" eyebrow="Quick Answer" title="Extract each archive into its own folder first.">
@@ -37,9 +81,9 @@ export default function TakeoutExtractionGuide() {
       <p>The checker reads directory metadata only. It does not decompress files, validate their contents, detect every Windows naming conflict, or verify that every original photo was exported. Unsupported archive formats and unusually large directories may require a desktop archive utility instead.</p>
       <p>If the extracted photos appear to have new dates, see our <Link className="underline text-[var(--accent)]" href="/guides/why-do-my-photos-show-todays-date">photo date troubleshooting guide</Link> before changing metadata.</p>
     </GuideSection>
-    <DecisionChecklist id="checklist" title="Before combining your Takeout archives" items={["Compare all downloads with the original export list.","Keep the original ZIP archives unchanged.","Extract each archive into a separate empty folder.","Investigate overlapping paths before merging.","Retain JSON metadata and verify sample media files.","Keep a separate verified backup before deleting originals."]} />
-    <KeyTakeaways id="takeaways" items={["Multiple ZIP archives can belong to one Google Takeout export.","Extract separately to avoid accidental overwrites.","A matching filename, size or CRC is not definitive proof of identical content.","An inventory scan cannot establish that your original library is complete."]} />
-    <Sources sources={[{title:"How to download your Google data",publisher:"Google Account Help",href:"https://support.google.com/accounts/answer/3024190?hl=en"},{title:"Zip and unzip files",publisher:"Microsoft Support",href:"https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5"}]} />
+    <DecisionChecklist id="checklist" title="Before combining your Takeout archives" items={["Compare all downloads with the original export list.", "Keep the original ZIP archives unchanged.", "Extract each archive into a separate empty folder.", "Investigate overlapping paths before merging.", "Retain JSON metadata and verify sample media files.", "Keep a separate verified backup before deleting originals."]} />
+    <KeyTakeaways id="takeaways" items={["Multiple ZIP archives can belong to one Google Takeout export.", "Extract separately to avoid accidental overwrites.", "A matching filename, size or CRC is not definitive proof of identical content.", "An inventory scan cannot establish that your original library is complete."]} />
+    <Sources sources={[{ title: "How to download your Google data", publisher: "Google Account Help", href: "https://support.google.com/accounts/answer/3024190?hl=en" }, { title: "Zip and unzip files", publisher: "Microsoft Support", href: "https://support.microsoft.com/en-us/windows/zip-and-unzip-files-8d28fa72-f2f9-712f-67df-f80cf89fd4e5" }]} />
     <RelatedDecisions currentSlug={slug} />
   </GuideLayout>;
 }
