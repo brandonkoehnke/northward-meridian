@@ -22,6 +22,24 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "compare-two-folders-backup-checker",
+    title: "How to Compare Two Folders and Check Your Backup Files",
+    description: "Compare an original folder and its backup for missing, extra or different files using a free local checker.",
+    category: "Technology",
+    href: "/guides/compare-two-folders-backup-checker",
+    locale: "en",
+    tags: ["compare two folders", "folder comparison", "backup verification", "SHA-256"],
+    published: true,
+    clusters: ["data-storage-backup"],
+    updated: "December 2026",
+    lastModified: "2026-12-01",
+    readingTime: "4 min",
+    recommendedFor: "People checking a copied folder or backup against its original.",
+    bottomLine: "Compare relative paths and sizes, then verify matching file contents. Matching selected files does not prove historical backup completeness.",
+    tool: { type: "decision-check", name: "Folder Backup Checker" },
+  },
+
+  {
     slug: "extract-multiple-google-takeout-zip-files",
     title: "How to Extract Multiple Google Takeout ZIP Files Without Overwriting Photos",
     description: "Check Google Takeout ZIP archives for missing numbered parts and overlapping file paths before extracting your photos.",
