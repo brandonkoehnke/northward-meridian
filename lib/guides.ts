@@ -22,6 +22,24 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "photo-date-checker",
+    title: "How to Find the Original Date a Photo Was Taken",
+    description: "Inspect JPEG capture dates and Google Takeout JSON timestamps with a free local photo date checker.",
+    category: "Technology",
+    href: "/guides/photo-date-checker",
+    locale: "en",
+    tags: ["photo date checker", "EXIF date taken", "Google Takeout JSON", "photo metadata"],
+    published: true,
+    clusters: ["data-storage-backup"],
+    updated: "December 2026",
+    lastModified: "2026-12-01",
+    readingTime: "4 min",
+    recommendedFor: "People checking dates in downloaded JPEG photos and associated Google Takeout metadata.",
+    bottomLine: "Compare embedded capture dates with file modification dates and any matching JSON sidecar. Metadata can be missing or edited and does not authenticate the original capture date.",
+    tool: { type: "decision-check", name: "Photo Date Checker" },
+  },
+
+  {
     slug: "compare-two-folders-backup-checker",
     title: "How to Compare Two Folders and Check Your Backup Files",
     description: "Compare an original folder and its backup for missing, extra or different files using a free local checker.",
