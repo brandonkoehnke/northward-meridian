@@ -46,17 +46,25 @@ export default function Home() {
           clarity.
         </p>
 
-        <Link
-          href="/guides"
-          className="mt-12 rounded-full bg-[var(--accent)] px-8 py-4 text-white transition hover:bg-[var(--accent-hover)]"
-        >
-          Explore Guides
-        </Link>
+        <div className="mt-12 flex flex-wrap justify-center gap-4">
+          <Link
+            href="/guides"
+            className="rounded-full bg-[var(--accent)] px-8 py-4 font-semibold text-white transition hover:bg-[var(--accent-hover)]"
+          >
+            Explore Guides
+          </Link>
+
+          <Link
+            href="/tools"
+            className="rounded-full bg-[var(--accent)] px-8 py-4 font-semibold text-white transition hover:bg-[var(--accent-hover)]"          >
+            Explore Tools
+          </Link>
+        </div>
       </section>
 
       {/* Feature Cards */}
       <section className="mx-auto grid max-w-6xl gap-8 px-6 pb-32 md:grid-cols-3">
-        <div className="rounded-2xl border border-[var(--border)] bg-white p-10">
+        <div className="flex flex-col rounded-2xl border border-[var(--border)] bg-white p-10">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-8 bg-[var(--accent)]"></span>
 
@@ -73,9 +81,18 @@ export default function Home() {
             Clear explanations built around the decision you are trying to
             make, without unnecessary jargon or filler.
           </p>
+
+          <div className="mt-auto pt-6">
+            <Link
+              href="/guides"
+              className="text-sm font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-hover)]"
+            >
+              Explore decision guides →
+            </Link>
+          </div>
         </div>
 
-        <div className="rounded-2xl border border-[var(--border)] bg-white p-10">
+        <div className="flex flex-col rounded-2xl border border-[var(--border)] bg-white p-10">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-8 bg-[var(--accent)]"></span>
 
@@ -92,9 +109,18 @@ export default function Home() {
             Carefully researched guidance focused on the facts, tradeoffs, and
             uncertainties that can change the decision.
           </p>
+
+          <div className="mt-auto pt-6">
+            <Link
+              href="/about"
+              className="text-sm font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-hover)]"
+            >
+              Learn about our approach →
+            </Link>
+          </div>
         </div>
 
-        <div className="rounded-2xl border border-[var(--border)] bg-white p-10">
+        <div className="flex flex-col rounded-2xl border border-[var(--border)] bg-white p-10">
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-8 bg-[var(--accent)]"></span>
 
@@ -112,6 +138,15 @@ export default function Home() {
             that help you test assumptions, solve problems, and apply the
             research to your own situation.
           </p>
+
+          <div className="mt-auto pt-6">
+            <Link
+              href="/tools"
+              className="text-sm font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-hover)]"
+            >
+              Browse free online tools →
+            </Link>
+          </div>
         </div>
       </section>
     </main>

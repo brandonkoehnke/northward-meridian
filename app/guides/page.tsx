@@ -1,8 +1,38 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import GuideAreaExplorer from "./GuideAreaExplorer";
 import GuideDirectory from "./GuideDirectory";
 import { getGuidesByLocale } from "@/lib/guides";
+
+const seoTitle =
+  "Research-Backed Decision Guides | Northward Meridian";
+
+const seoDescription =
+  "Explore practical decision guides covering technology, personal finance, careers, vehicles, travel, and home ownership, with free calculators and online tools.";
+
+const canonicalUrl =
+  "https://www.northwardmeridian.com/guides";
+
+export const metadata: Metadata = {
+  title: seoTitle,
+  description: seoDescription,
+  alternates: {
+    canonical: canonicalUrl,
+  },
+  openGraph: {
+    type: "website",
+    title: seoTitle,
+    description: seoDescription,
+    url: canonicalUrl,
+    siteName: "Northward Meridian",
+  },
+  twitter: {
+    card: "summary",
+    title: seoTitle,
+    description: seoDescription,
+  },
+};
 
 const publishedGuides = getGuidesByLocale("en");
 
@@ -57,32 +87,45 @@ export default function GuidesPage() {
         </h1>
 
         <p className="mt-8 max-w-2xl text-lg leading-8 text-[var(--muted)] md:text-xl md:leading-9">
-          Research-backed decision guides with interactive calculators
-          and decision checks that help you understand your options,
-          test your situation, and move forward with clarity.
+          Explore research-backed decision guides, free calculators,
+          diagnostic checkers, and practical online tools that help you
+          understand your options, solve problems, and move forward
+          with clarity.
         </p>
 
         <div className="mt-10 flex flex-wrap items-center gap-4">
           <span className="rounded-full border border-[var(--border)] bg-white px-4 py-2 text-sm font-semibold">
             {publishedGuides.length} decision guides
           </span>
+
           <span className="text-sm text-[var(--muted)]">
             {categories.length} areas
           </span>
+
+          <Link
+            href="/tools"
+            className="rounded-full border border-[var(--accent)] px-4 py-2 text-sm font-semibold text-[var(--accent)] transition hover:bg-white"
+          >
+            Browse Free Tools →
+          </Link>
         </div>
 
         <GuideAreaExplorer categories={categories} />
 
         {featuredGuides.length > 0 ? (
-          <section className="mt-20" aria-labelledby="featured-decisions">
+          <section
+            className="mt-20"
+            aria-labelledby="featured-decisions"
+          >
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
               Featured guides
             </p>
+
             <h2
               id="featured-decisions"
               className="mt-3 text-3xl font-semibold tracking-tight"
             >
-              Start with a few of the newest decision paths.
+              Explore a few of our featured decision guides.
             </h2>
 
             <div className="mt-8 grid gap-6 lg:grid-cols-3">

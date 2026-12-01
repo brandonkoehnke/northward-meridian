@@ -22,13 +22,19 @@ export default function Navigation() {
                     </span>
                 </Link>
 
-                <div className="ml-auto flex shrink-0 items-center gap-5 pl-4 text-sm font-medium sm:gap-8 sm:pl-6">
+                <div className="ml-auto flex shrink-0 items-center gap-3 pl-3 text-sm font-medium sm:gap-8 sm:pl-6">
                     <Link
                         href={spanish ? "/es" : "/guides"}
                         className="text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
                     >
                         {spanish ? "Guías" : "Guides"}
                     </Link>
+
+                    {!spanish && (
+                        <Link href="/tools" className="text-[var(--muted)] transition-colors hover:text-[var(--accent)]">
+                            Tools
+                        </Link>
+                    )}
 
                     <Link
                         href="/about"
