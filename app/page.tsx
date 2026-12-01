@@ -1,4 +1,31 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+const seoTitle =
+  "Free Calculators & Online Tools | Northward Meridian";
+
+const seoDescription =
+  "Explore free calculators, online tools, and research-backed guides for technology, money, careers, vehicles, and home ownership. Make better decisions.";
+
+export const metadata: Metadata = {
+  title: seoTitle,
+  description: seoDescription,
+  alternates: {
+    canonical: "https://www.northwardmeridian.com/",
+  },
+  openGraph: {
+    type: "website",
+    title: seoTitle,
+    description: seoDescription,
+    url: "https://www.northwardmeridian.com/",
+    siteName: "Northward Meridian",
+  },
+  twitter: {
+    card: "summary",
+    title: seoTitle,
+    description: seoDescription,
+  },
+};
 
 export default function Home() {
   return (
@@ -81,8 +108,9 @@ export default function Home() {
           </h2>
 
           <p className="leading-8 text-[var(--muted)]">
-            Calculators and decision checks built into each guide to help you
-            test assumptions and apply the research to your own situation.
+            Free calculators, diagnostic checkers, and practical online tools
+            that help you test assumptions, solve problems, and apply the
+            research to your own situation.
           </p>
         </div>
       </section>

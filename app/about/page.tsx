@@ -1,3 +1,31 @@
+import type { Metadata } from "next";
+
+const seoTitle =
+  "About Northward Meridian – Research & Methodology";
+
+const seoDescription =
+  "Learn how Northward Meridian develops research-backed guides, transparent calculators, and practical online tools to help you make informed decisions.";
+
+export const metadata: Metadata = {
+  title: seoTitle,
+  description: seoDescription,
+  alternates: {
+    canonical: "https://www.northwardmeridian.com/about",
+  },
+  openGraph: {
+    type: "website",
+    title: seoTitle,
+    description: seoDescription,
+    url: "https://www.northwardmeridian.com/about",
+    siteName: "Northward Meridian",
+  },
+  twitter: {
+    card: "summary",
+    title: seoTitle,
+    description: seoDescription,
+  },
+};
+
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
@@ -55,7 +83,7 @@ export default function AboutPage() {
             <ul className="mt-6 space-y-3">
               <li>• Decision guides for everyday and professional choices</li>
               <li>• Practical frameworks for evaluating tradeoffs</li>
-              <li>• Interactive calculators and decision checks</li>
+              <li>• Interactive calculators, diagnostic checkers, and file-processing tools</li>
               <li>• Transparent sourcing and original analysis</li>
             </ul>
           </div>

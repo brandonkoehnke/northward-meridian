@@ -17,9 +17,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.northwardmeridian.com"),
   title: "Northward Meridian",
   description:
-    "Research-backed decision guides and interactive tools that help people navigate complex decisions with clarity.",
+    "Free calculators, practical online tools, and research-backed decision guides that help you make informed decisions.",
 };
 
 export default function RootLayout({
