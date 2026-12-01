@@ -22,6 +22,24 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "extract-multiple-google-takeout-zip-files",
+    title: "How to Extract Multiple Google Takeout ZIP Files Without Overwriting Photos",
+    description: "Check Google Takeout ZIP archives for missing numbered parts and overlapping file paths before extracting your photos.",
+    category: "Technology",
+    href: "/guides/extract-multiple-google-takeout-zip-files",
+    locale: "en",
+    tags: ["Google Takeout ZIP files", "multiple Takeout archives", "photo extraction", "ZIP file conflicts"],
+    published: true,
+    clusters: ["data-storage-backup"],
+    updated: "December 2026",
+    lastModified: "2026-12-01",
+    readingTime: "5 min",
+    recommendedFor: "People combining multiple Google Takeout ZIP downloads without losing photos or metadata.",
+    bottomLine: "Keep the original archives, extract each into a separate folder, and inspect overlapping paths before merging. A directory scan can flag potential conflicts but cannot prove backup completeness.",
+    tool: { type: "decision-check", name: "Takeout Archive Checker" },
+  },
+
+  {
     slug: "does-a-heat-pump-dryer-need-a-drain",
     title: "Does a Heat Pump Dryer Need a Drain? Tank vs. Hose Explained",
     description: "Can you use a heat-pump dryer without a permanent drain? Compare condensate tanks and drain hoses, and learn what to verify in the exact model manual.",
