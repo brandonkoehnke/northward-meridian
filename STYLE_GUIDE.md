@@ -1282,3 +1282,8 @@ For troubleshooting guides, put the actionable diagnostic near the top; use acce
 When a tool offers **Copy Diagnostic Summary**, display the summary before copying, include selected observations and actionable next steps, and handle clipboard failures. Do not automatically transmit user answers or embed sensitive inputs in public links. Test all relevant branches, default/unknown states, safety warnings, keyboard access, and mobile width.
 
 Before publishing, run `npm run validate-guides`, `npm run lint`, `npm run build`, and `npm run check-guide-links -- --guide <slug>`. Investigate HTTP 404/410; manually inspect 403/timeouts; verify source-to-claim fit even when HTTP 200. Search page and tool files when repairing old URLs. Verify rendered layout, live deployment, and sitemap before IndexNow.
+
+
+## December 2026 QA infrastructure update
+
+See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.

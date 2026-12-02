@@ -143,7 +143,7 @@ export default function GuidesPage() {
                       <span className="rounded-full border border-[var(--border)] bg-[var(--background)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]">
                         {guide.tool.type === "calculator"
                           ? "Calculator"
-                          : "Decision Check"}
+                          : guide.tool.type === "utility" ? "File Tool" : "Decision Check"}
                       </span>
                     ) : null}
                   </div>

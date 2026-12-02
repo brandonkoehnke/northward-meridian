@@ -41,3 +41,8 @@
 ## Immediate next task
 
 If Guide #52 is not yet published, confirm browser diagnostic branches and Copy Diagnostic Summary, then commit/push the intended guide and registry files, verify production and sitemap, and submit its canonical URL via IndexNow. After that, verify the six handoff docs are committed. Guide #53 should be selected using competitive evidence and existing search performance, not automatically generated.
+
+
+## December 2026 QA infrastructure update
+
+See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.

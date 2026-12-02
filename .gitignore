@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Automated QA artifacts
+/qa-reports/
+/qa-batch*/
+/playwright-report/
+/test-results/
+/playwright/.cache/

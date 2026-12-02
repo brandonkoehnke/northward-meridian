@@ -1772,3 +1772,8 @@ Choose future guides by inspecting current search results, official documentatio
 Measure page-specific impressions, clicks, CTR, indexing, and meaningful client-side tool interactions before expanding a topic cluster. Avoid tracking salary, diagnostic inputs, or other personal values in GA4. At small traffic volumes, interpret changes cautiously and do not mistake IndexNow acceptance for search performance.
 
 Source validation is part of editorial QA: `npm run check-guide-links -- --guide <slug>` before publication; `npm run check-guide-links` periodically for all guides. 404/410 require investigation; 403/timeouts require manual verification; 200 is accessibility, not factual support. Preserve exact registry metadata and `lastModified` values.
+
+
+## December 2026 QA infrastructure update
+
+See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.

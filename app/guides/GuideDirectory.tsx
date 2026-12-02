@@ -236,7 +236,7 @@ export default function GuideDirectory({
                                         {guide.tool.type ===
                                             "calculator"
                                             ? "Calculator"
-                                            : "Decision Check"}
+                                            : guide.tool.type === "utility" ? "File Tool" : "Decision Check"}
                                     </span>
                                 ) : null}
                             </div>
