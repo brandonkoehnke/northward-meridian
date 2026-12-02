@@ -1729,9 +1729,9 @@ guide to the same subject.
 
 ---
 
-# October 28, 2026 strategic update — current guidance supersedes outdated future-tense language above
+# October 28, 2026 strategic update — historical evidence and continuing principles
 
-## Current stage and measured evidence
+## Stage and measured evidence as of October 28, 2026
 
 - **43 published guides: 40 English, 3 Spanish**, as of the last confirmed production deployment. Five recent Career guides and a DIY oil-change Automotive Maintenance guide expanded the portfolio.
 - Spanish is **no longer merely a planned phase**: `/es` and three `/es/guides/` automotive-financing pages are live. The statements above that localization architecture is undecided or that multilingual publication has not begun are historical, not current implementation guidance.
@@ -1754,9 +1754,9 @@ The site has a useful content library, but sustained organic acquisition is not 
 
 A provisional experimentation mix is **more narrow, high-intent decisions**, with occasional broad but differentiated calculators and selective new sectors/languages. Do not treat an illustrative 6/3/1 mix as a mandatory quota. Favor repeatable top-20 impressions and verified clicks over raw impressions alone, but do not infer trends from one or two observations.
 
-## Candidate for Guide #44 — research, not approved publication
+## Historical candidate for Guide #44 — now represented in the registry
 
-`Do You Have to Repay Tuition Reimbursement If You Leave Your Job?` is a promising specific job-change/education-finance decision. Potential variables: written repayment terms, prorating, service commitment, departure date, gross vs. after-tax cost, and the new job's incremental after-tax compensation. **Research actual SERPs, governing policies, and state-specific limitations first.** Avoid treating the candidate as selected, and do not present a calculator as legal advice. Other candidates included GAP coverage with a large down payment and vehicle battery registration; the former may overlap with the existing GAP guide.
+`Do You Have to Repay Tuition Reimbursement If You Leave Your Job?` is a promising specific job-change/education-finance decision. Potential variables: written repayment terms, prorating, service commitment, departure date, gross vs. after-tax cost, and the new job's incremental after-tax compensation. At the time, actual SERPs, governing policies and state-specific limitations required research. The current registry includes `/guides/leave-job-repay-tuition-reimbursement`; do not recreate it as a new guide. Do not present a calculator as legal advice. Other candidates included GAP coverage with a large down payment and vehicle battery registration; the former may overlap with the existing GAP guide.
 
 ## Multilingual implementation status
 
@@ -1765,7 +1765,7 @@ Keep English and Spanish guide routes, metadata, navigation, source language, an
 
 ## November 2026 — Guide selection and organic-engagement experiment
 
-NM has **52 registered guides in the latest local build**, including three Spanish guides. Guides #49–#52 explored practical technical troubleshooting: USB-C monitor video, external SSD speed, Ethernet negotiation at 100 Mbps, and portable power-station shutdowns. This is an **experiment**, not proof of organic demand or ranking success.
+At the November 19, 2026 local milestone, NM had **52 registered guides**, including three Spanish guides. Guides #49–#52 explored practical technical troubleshooting: USB-C monitor video, external SSD speed, Ethernet negotiation at 100 Mbps, and portable power-station shutdowns. This is an **experiment**, not proof of organic demand or ranking success.
 
 Choose future guides by inspecting current search results, official documentation, existing calculators/diagnostic tools, real repeated user problems, and available Search Console query/page data. Prefer narrow user tasks that can be completed with a concise, accurate checker or reference. Don't infer low competition from Reddit threads or invent keyword volumes. Reject near-duplicates and topics where official resources already meet the intent well.
 
@@ -1774,9 +1774,20 @@ Measure page-specific impressions, clicks, CTR, indexing, and meaningful client-
 Source validation is part of editorial QA: `npm run check-guide-links -- --guide <slug>` before publication; `npm run check-guide-links` periodically for all guides. 404/410 require investigation; 403/timeouts require manual verification; 200 is accessibility, not factual support. Preserve exact registry metadata and `lastModified` values.
 
 
-## December 2026 QA infrastructure update
+## December 2, 2026 — Post-QA growth phase
 
-See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
+QA-1 through QA-4 are merged. The dated verified inventory and QA baseline are in `HANDOFF.md`; the operational release gate is in `QA_SETUP.md`. All registered interactive tools have passing dedicated functional scenarios at this baseline. This reduces repetitive validation work; it does not prove exhaustive correctness, factual accuracy, indexing or demand. No QA-5 or broad refactor is planned without a concrete need.
 
-### QA-4 publishing standard
-Future guides ship in batches with their own meaningful functional browser scenarios, preserved registry metadata, and the full automated release gate. Retain the existing research and editorial process; a passing build or functional test is not evidence of search performance or factual sourcing. Use selective screenshots for visual review and submit indexing requests only after production publication.
+### Immediate priority: select Guide #66 using evidence
+
+- Review fresh GSC page/query reports, Bing search/indexing reports and GA4 acquisition/engagement. Record date ranges and separate developer/QA activity where possible. Do not treat October/November observations as current results. No new search data was supplied for this documentation refresh.
+- Research a short list of approximately five opportunities when practical: exact query and user task, evidence of repeated need, live competing resources and their gaps, overlap with the registry, authoritative sources, a differentiated tool or reference, maintenance burden and monetization fit. Distinguish measured data from qualitative signals; never invent keyword volumes or competition scores.
+- Prefer a specific underserved decision, diagnostic, compatibility reference or practical utility over generic content. Expand an existing page when it serves the same intent; create a separate page only for a distinct user task. Strengthen clusters where relevant, but do not publish simply to fill a singleton or assume that a larger cluster guarantees rankings.
+- Continue exploring technical information that is difficult to extract from long documentation (such as component compatibility), browser-local file utilities, consumer decisions and Spanish-language resources for underserved U.S. audiences. Verify technical limits, privacy claims and local terminology. Spanish expansion should solve real audience needs rather than translate every English page; retain the existing multilingual roadmap.
+- Evaluate success through organic clicks, relevant query impressions and positions, CTR, indexing and meaningful tool engagement over comparable windows. Use early signals to prioritize experiments, not to declare winners prematurely. Track monetization opportunities without compromising independent recommendations or adding premature complexity.
+
+### Publishing standard
+
+Follow the research and editorial principles above, the protected-branch publishing sequence in `README.md` and the full QA gate in `QA_SETUP.md`. New interactive tools require independently expected functional scenarios; static guides are valid when an interactive tool would not help. Use selective desktop/mobile and populated screenshots for human review. Submit IndexNow only for new or materially revised canonical URLs after production deployment.
+
+Return to content development after the documentation closeout. Guide #66 is not yet selected. Prefer useful, well-supported experiments per unit of effort; do not impose guide-count, sector or language quotas. Maintain existing infrastructure as part of normal publishing and reserve separate technical work for demonstrated problems.

@@ -72,7 +72,7 @@ lib/
 
 scripts/
 ├── validate-guides.mjs
-├── check-source-links.mjs   # if present in checkout
+├── check-guide-links.mjs
 └── submit-indexnow.mjs
 ```
 
@@ -150,6 +150,8 @@ Current guide metadata includes fields such as:
 -   `readingTime`
 -   `recommendedFor`
 -   `bottomLine`
+-   `locale`
+-   optional `tool` (`type`, `name`, `anchor`, optional `description`)
 
 Guide pages retrieve their metadata from the registry.
 
@@ -229,9 +231,7 @@ This is a useful default, not a rigid template.
 
 The structure should serve the decision.
 
-Every current published guide includes a purpose-built interactive tool.
-Use a Calculator when quantitative modeling is appropriate and a
-Decision Check when conditional assessment is more appropriate.
+Use a Calculator when quantitative modeling is appropriate, a Decision Check for conditional assessment, or a Utility for a practical user task. Register interactive tools in `lib/guides.ts`; the Tools directory is registry-driven. A static guide or checklist is valid when interaction would add no value; omit its tool metadata.
 
 A guide should not include an article section merely because another
 guide includes one.
@@ -408,49 +408,32 @@ require additional TypeScript execution dependencies.
 
 ## Required Checks
 
-Before committing guide or architecture changes, run:
+The mandatory release command is:
 
-``` bash
-npm run validate-guides
-npm run lint
-npm run build
+```powershell
+npm run qa
 ```
 
-All three should pass.
+It runs registry and source-anchor validation, unit tests, lint, production build and Chromium browser tests, and enforces complete passing structural and functional tool coverage plus site-wide checks. See `QA_SETUP.md` for setup, report locations, screenshot commands and limitations. Partial checks cannot replace full QA.
 
-For guides with calculators or other interactive tools, also test
-representative scenarios manually before publishing.
-
-For substantial new guides, visual review of the complete rendered page
-is part of the normal QA process.
+For new or substantively revised guides, also run `npm run check-guide-links -- --guide <slug>` and verify factual support. Review independently expected tool scenarios, relevant edge cases and desktop/mobile visuals. A passing automated suite is not editorial or visual approval.
 
 ------------------------------------------------------------------------
 
 ## New Guide Workflow
 
-The normal publishing workflow is:
+1. Synchronize `main`; research candidate decisions, search intent, competing resources, overlap, source quality and available search data.
+2. Select the strongest opportunity and create a development branch.
+3. Build the guide and optional tool; register metadata, meaningful clusters, locale and substantive `lastModified` in `lib/guides.ts`. Preserve existing entries and dates.
+4. Add independently expected functional browser tests for interactive tools, appropriate unit cases and a verified populated screenshot hook. Structural coverage is generated from the registry.
+5. Run the targeted source-link audit and verify claims, assumptions, wording and decision branches.
+6. Generate and inspect targeted desktop/mobile page and populated tool screenshots as applicable; check accessibility and copy behavior where relevant.
+7. Run full `npm run qa` after targeted runs. Inspect coverage and HTML reports.
+8. Review and stage only intended changes; commit, push the branch and open a PR to `main`. Wait for required `qa` CI and human review before merging. Do not bypass branch protection.
+9. Synchronize local `main`, remove the completed branch, and verify Vercel production page, tool, canonical URL and live sitemap.
+10. Submit only new or materially revised canonical URLs to IndexNow after deployment; monitor GSC, Bing and GA4.
 
-``` text
-1. Research candidate decisions
-2. Evaluate search intent and competition
-3. Select the decision
-4. Research authoritative sources
-5. Design the calculator or decision check
-6. Build and test the tool inside the guide directory
-7. Build the guide
-8. Register the guide in lib/guides.ts, including `clusters` and `lastModified`
-9. Run validate-guides
-10. Run lint
-11. Run build
-12. Perform visual QA
-13. Test calculator/check scenarios
-14. Commit and push
-15. Verify the production deployment
-16. Verify the live sitemap
-17. Allow search engines to discover/index the page
-```
-
-Do not sacrifice research or QA merely to increase guide count.
+Do not sacrifice research or QA merely to increase guide count. Documentation-only and QA-only PRs still require the CI gate, but do not require guide-specific visual review or IndexNow notification.
 
 ------------------------------------------------------------------------
 
@@ -534,9 +517,9 @@ same instructions.
 
 ---
 
-## Current implementation snapshot (October 28, 2026)
+## Implementation conventions
 
-The last confirmed production inventory is **43 guides: 40 English and 3 Spanish**. Guide #43 is **Is a Professional Certification Worth It?**; the next guide has not been selected. Do not treat this snapshot as a substitute for checking `lib/guides.ts` and the current validator output.
+For the dated inventory and next task, see `HANDOFF.md`. The current registry and validator output are authoritative.
 
 ### Language-aware guide routing
 
@@ -559,13 +542,13 @@ Recent additions include Career decision guides on job-change raises, freelance 
 
 ### Source-link checking
 
-A `scripts/check-source-links.mjs` utility was introduced during Guide #43 development. Confirm that the file exists in the local repository before using it. When present, run:
-
-```bash
-node scripts/check-source-links.mjs
+```powershell
+npm run check-guide-links -- --guide <slug>
+# Periodic site-wide audit:
+npm run check-guide-links
 ```
 
-Treat 403, rate limits, and timeouts as review items rather than proof of a dead link. Open external sources manually, particularly links that redirect or have moved. A broken IRS URL in the remote-work guide was corrected during development.
+The script scans literal external URLs in guide source files, including guide-specific client components. It follows redirects; investigate 404/410 and manually review 403, rate limits and timeouts. A 200 response does not prove factual support, and dynamically constructed URLs may escape detection. Verify the actual destination and cited claim. Search the repository for duplicate old URLs when repairing a source.
 
 ### IndexNow — operational, manual
 
@@ -585,15 +568,7 @@ npm run indexnow -- --url /guides/your-new-guide
 
 For a Spanish page, use `/es/guides/<slug>`. Avoid routine `--all` resubmission after every deployment. Keep the sitemap as the primary complete URL inventory.
 
-### Updated publishing checklist
-
-1. Research a specific decision query and compare actual search results; check overlap with existing pages.
-2. Build the guide, registry entry, and tool with credible sources and explicit assumptions.
-3. Run `npm run validate-guides`, `npm run lint`, and `npm run build`.
-4. Run source-link checks where available, manually inspect external links, and test calculator edge cases and rendered layout.
-5. Commit and push; verify the **live** Vercel deployment and sitemap.
-6. Submit the new or materially changed canonical URL through IndexNow **after** deployment.
-7. Monitor GSC, Bing Webmaster Tools, and GA4 without treating small samples as proof of traction.
+For the complete current release sequence, use **New Guide Workflow** above. The historical October 28 submission is not a current indexing or traffic measurement.
 
 ## Current Development Principle
 
@@ -619,31 +594,8 @@ architecture work to replace the core objective:
 > visibility, and expand intelligently from the evidence.
 
 
-## November 2026: Current publishing QA and handoff
+## Automated QA and protected main
 
-The latest **local** registry/route validation reports **52 guides (49 English, 3 Spanish)**. Guide #52 is `portable-power-station-shuts-off-with-battery-left`; Guide #51 is `ethernet-stuck-at-100-mbps`. Local build and source-link checks for #52 passed; **verify production deployment separately**. The `lib/guides.ts` file, not a historical guide count in documentation, is the source of truth. Preserve all entries, clusters, and substantive `lastModified` dates when adding guides. The idling and changing-jobs guides were substantively revised November 18, 2026.
+QA-1 through QA-4 are merged. `QA_SETUP.md` is the operational reference for Node/Playwright setup, mandatory full QA, targeted screenshot commands, coverage reporting and known limitations. `HANDOFF.md` records the dated verified baseline and current next task. `main` requires a pull request and passing GitHub Actions `qa` check, with up-to-date branches and no administrator bypass; independent approval is not required for solo development. Do not bypass protection.
 
-### External-source validation
-
-```powershell
-npm run validate-guides
-npm run lint
-npm run build
-npm run check-guide-links -- --guide your-guide-slug
-# Periodic sitewide audit:
-npm run check-guide-links
-```
-
-`check-guide-links` scans literal external URLs in guide source files, including guide-specific client components. It follows redirects; HTTP 404/410 are confirmed failures requiring investigation, while 403/timeouts and blocked requests are **manual-review warnings**. A 200 response does not prove a source supports the associated claim, and dynamically constructed URLs may escape detection. Check the actual destination and cited statement in a browser. Search the entire repository for an old URL before considering a replacement complete.
-
-### Release sequence
-
-Research search intent and competitors → implement guide and registry → test diagnostic/calculator branches and copy behavior → validate/lint/build → check source links and claims → full visual/mobile QA → commit/push → verify Vercel page and live sitemap → submit **only newly added or materially updated canonical URLs** through IndexNow after deployment → monitor GSC and GA4. `npm run indexnow -- --url /guides/your-guide-slug` returns acceptance, not indexing.
-
-
-## December 2026 QA infrastructure update
-
-See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
-
-### QA-4 release gate
-Run `npm run qa` before opening a pull request. Passing browser coverage for every registered tool and published guide is required. Use `npm run qa:screenshots -- <slug>` for desktop/mobile page screenshots and `npm run qa:populated -- <slug>` for verified populated tool screenshots; omit slugs for all. See QA_SETUP.md for limitations and report locations.
+Retrospective QA is complete; maintain tests as guides are added and address concrete defects or risks. Do not initiate another general infrastructure overhaul. Preserve all existing guide metadata and substantive revision dates.
