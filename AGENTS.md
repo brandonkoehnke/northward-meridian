@@ -24,3 +24,8 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 - As of the latest local validation: **52 registered guides (49 English, 3 Spanish)**. Verify the registry before each edit; do not overwrite `lib/guides.ts` from an old generated file or revert existing `lastModified` dates.
 - Before publishing run `npm run check-guide-links -- --guide <slug>` in addition to validation, lint, and build. HTTP 404/410 needs repair; HTTP 403/timeouts need manual review; HTTP 200 alone does not validate the claim. Periodically run `npm run check-guide-links` across all guides.
 - Inspect and test interactive diagnostic branches, copied summaries, and mobile layout; verify deployed page/sitemap before manual IndexNow submission.
+
+
+## December 2026 QA infrastructure update
+
+See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.

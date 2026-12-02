@@ -639,3 +639,8 @@ npm run check-guide-links
 ### Release sequence
 
 Research search intent and competitors → implement guide and registry → test diagnostic/calculator branches and copy behavior → validate/lint/build → check source links and claims → full visual/mobile QA → commit/push → verify Vercel page and live sitemap → submit **only newly added or materially updated canonical URLs** through IndexNow after deployment → monitor GSC and GA4. `npm run indexnow -- --url /guides/your-guide-slug` returns acceptance, not indexing.
+
+
+## December 2026 QA infrastructure update
+
+See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.

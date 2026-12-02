@@ -1,5 +1,7 @@
 export type GuideTool = {
-  type: "calculator" | "decision-check";
+  type: "calculator" | "decision-check" | "utility";
+  anchor: string;
+  description?: string;
   name: string;
 };
 export type GuideLocale = "en" | "es";
@@ -18,7 +20,7 @@ export type GuideSummary = {
   readingTime: string;
   recommendedFor: string;
   bottomLine: string;
-  tool: GuideTool;
+  tool?: GuideTool;
 };
 export const guides: GuideSummary[] = [
   {
@@ -36,7 +38,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "People comparing two driving routes or job locations with different distances, schedules and travel times.",
     bottomLine: "Compare the annual distance, fuel, tolls, parking, mileage allowance and hours of both commutes. Keep time separate and use a gross salary equivalent only as an estimate.",
-    tool: { type: "calculator", name: "Commute Cost Comparison Calculator" },
+    tool: { anchor: "commute-cost-calculator", type: "calculator", name: "Commute Cost Comparison Calculator" },
   },
 
   {
@@ -54,7 +56,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "Laptop owners comparing USB-C Power Delivery adapters and cables, including multiport travel chargers.",
     bottomLine: "A compatible higher-rated USB-C PD adapter can normally supply a lower-power laptop. Verify the supported charging protocol, voltage/current profiles, available port rating and cable before use.",
-    tool: { type: "decision-check", name: "USB-C Charger Compatibility Checker" },
+    tool: { anchor: "charger-compatibility-checker", type: "decision-check", name: "USB-C Charger Compatibility Checker" },
   },
 
   {
@@ -72,7 +74,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "Recipients with a delivered-to-agent tracking scan who have not received the package.",
     bottomLine: "Check the receiving party or mailroom and the full tracking details first. If the package remains missing, follow the official USPS delivered-package service-request process.",
-    tool: { type: "decision-check", name: "Agent Delivery Checker" },
+    tool: { anchor: "agent-delivery-checker", type: "decision-check", name: "Agent Delivery Checker" },
   },
 
   {
@@ -90,7 +92,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "People checking whether a downloaded file matches a publisher’s SHA-256 checksum.",
     bottomLine: "Compare the calculated digest with a trusted SHA-256 for the exact file. A mismatch requires investigation; a match alone does not establish safety or authenticity.",
-    tool: { type: "decision-check", name: "File Checksum Checker" },
+    tool: { anchor: "checksum-checker", type: "utility", name: "File Checksum Checker" },
   },
 
   {
@@ -108,7 +110,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "People reviewing renamed copies in downloaded files, photo exports, or backups.",
     bottomLine: "Compare equal-size files by SHA-256 before reviewing potential duplicates. Matching contents do not mean that deleting a copy is safe.",
-    tool: { type: "decision-check", name: "Duplicate File Finder" },
+    tool: { anchor: "duplicate-finder", type: "utility", name: "Duplicate File Finder" },
   },
 
   {
@@ -126,7 +128,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "People checking dates in downloaded JPEG photos and associated Google Takeout metadata.",
     bottomLine: "Compare embedded capture dates with file modification dates and any matching JSON sidecar. Metadata can be missing or edited and does not authenticate the original capture date.",
-    tool: { type: "decision-check", name: "Photo Date Checker" },
+    tool: { anchor: "photo-date-tool", description: "Find embedded JPEG capture dates and compare Google Takeout timestamps.", type: "utility", name: "Photo Date Checker" },
   },
 
   {
@@ -144,7 +146,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "People checking a copied folder or backup against its original.",
     bottomLine: "Compare relative paths and sizes, then verify matching file contents. Matching selected files does not prove historical backup completeness.",
-    tool: { type: "decision-check", name: "Folder Backup Checker" },
+    tool: { anchor: "folder-checker", description: "Find missing, extra or different files and verify matching contents with SHA-256.", type: "utility", name: "Folder Backup Checker" },
   },
 
   {
@@ -162,7 +164,7 @@ export const guides: GuideSummary[] = [
     readingTime: "5 min",
     recommendedFor: "People combining multiple Google Takeout ZIP downloads without losing photos or metadata.",
     bottomLine: "Keep the original archives, extract each into a separate folder, and inspect overlapping paths before merging. A directory scan can flag potential conflicts but cannot prove backup completeness.",
-    tool: { type: "decision-check", name: "Takeout Archive Checker" },
+    tool: { anchor: "archive-checker", description: "Check ZIP archives for missing numbered parts and potential overwrite conflicts.", type: "utility", name: "Takeout Archive Checker" },
   },
 
   {
@@ -180,7 +182,6 @@ export const guides: GuideSummary[] = [
     readingTime: "5 min",
     recommendedFor: "People checking whether a particular heat-pump dryer can work in a laundry area without a permanent water drain.",
     bottomLine: "Many standalone heat-pump dryers collect condensate in a removable tank, but not every model supports tank operation. Verify the exact manufacturer's manual before purchasing or changing drainage connections.",
-    tool: { type: "decision-check", name: "Drainage Compatibility Checklist" },
   },
 
   {
@@ -198,7 +199,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "Recipients whose USPS tracking shows Available for Pickup but who did not receive a paper notice or pickup instructions.",
     bottomLine: "Check the exact tracking status and pickup location before traveling. USPS generally accepts valid photo ID and Form 3849 if available, but pickup eligibility and redelivery depend on the status and mail service.",
-    tool: { type: "decision-check", name: "USPS Pickup Readiness Checker" },
+    tool: { anchor: "pickup-readiness-checker", type: "decision-check", name: "USPS Pickup Readiness Checker" },
   },
 
   {
@@ -216,7 +217,7 @@ export const guides: GuideSummary[] = [
     readingTime: "4 min",
     recommendedFor: "People whose USPS tracking says delivered to a parcel locker but who did not receive a usable key or access code.",
     bottomLine: "Check your regular mailbox and any managed mailroom first. If the package remains inaccessible, follow USPS's official delivered-package guidance and contact the delivering Post Office.",
-    tool: { type: "decision-check", name: "Parcel Locker Access Checker" },
+    tool: { anchor: "parcel-locker-checker", type: "decision-check", name: "Parcel Locker Access Checker" },
   },
   {
     slug: "which-google-takeout-files-can-i-delete",
@@ -233,7 +234,7 @@ export const guides: GuideSummary[] = [
     readingTime: "7 min",
     recommendedFor: "People reviewing Google Photos Takeout exports with repeated-looking media, album folders, edited versions, and JSON metadata files.",
     bottomLine: "Do not delete files solely because their names or folders look duplicated. Preserve the original export and metadata, compare actual file contents, and verify album context before changing a working copy.",
-    tool: { type: "decision-check", name: "Google Takeout File Decision Checker" },
+    tool: { anchor: "takeout-file-checker", type: "decision-check", name: "Google Takeout File Decision Checker" },
   },
   {
     slug: "why-do-my-photos-show-todays-date",
@@ -250,7 +251,7 @@ export const guides: GuideSummary[] = [
     readingTime: "8 min",
     recommendedFor: "People whose downloaded, transferred, or exported photos display the wrong dates in Windows, macOS, Apple Photos, or Google Photos.",
     bottomLine: "A new file creation date does not necessarily mean the original capture date was lost. Compare file timestamps, embedded capture metadata, and photo-library dates before making changes; preserve originals and JSON sidecars.",
-    tool: { type: "decision-check", name: "Photo Date Troubleshooter" },
+    tool: { anchor: "photo-date-checker", type: "decision-check", name: "Photo Date Troubleshooter" },
   },
   {
     slug: "portable-power-station-shuts-off-with-battery-left",
@@ -267,7 +268,7 @@ export const guides: GuideSummary[] = [
     readingTime: "8 min",
     recommendedFor: "Owners of portable power stations whose AC or DC output stops despite charge remaining on the battery display.",
     bottomLine: "A battery percentage does not prove that the AC or DC output should remain on. Check which part shut off, the warning indicators, the load pattern, and your exact model manual before changing settings or replacing hardware.",
-    tool: { type: "decision-check", name: "Portable Power Station Shutdown Checker" },
+    tool: { anchor: "shutdown-checker", type: "decision-check", name: "Portable Power Station Shutdown Checker" },
   },
 
   {
@@ -285,7 +286,7 @@ export const guides: GuideSummary[] = [
     readingTime: "7 min",
     recommendedFor: "People whose wired Ethernet connection negotiates at 100 Mbps instead of the gigabit speed their equipment should support.",
     bottomLine: "First distinguish the negotiated Ethernet link speed from an internet speed test. Then test a known-good direct connection and compare devices to isolate the limiting cable, port, adapter, or intermediate segment.",
-    tool: { type: "decision-check", name: "Ethernet Bottleneck Troubleshooter" },
+    tool: { anchor: "ethernet-checker", type: "decision-check", name: "Ethernet Bottleneck Troubleshooter" },
   },
   {
     slug: "why-is-my-external-ssd-so-slow",
@@ -302,7 +303,7 @@ export const guides: GuideSummary[] = [
     readingTime: "11 min",
     recommendedFor: "People troubleshooting an external SSD that transfers files much more slowly than its advertised speed.",
     bottomLine: "A slow external SSD may be limited by its USB connection, but file type, write cache, heat and the source drive can also matter. Verify the actual link and test one variable at a time before replacing hardware.",
-    tool: { type: "decision-check", name: "External SSD Speed & Bottleneck Checker" },
+    tool: { anchor: "ssd-checker", type: "decision-check", name: "External SSD Speed & Bottleneck Checker" },
   },
 
   {
@@ -320,7 +321,7 @@ export const guides: GuideSummary[] = [
     readingTime: "10 min",
     recommendedFor: "People troubleshooting a USB-C monitor, dock or adapter that charges or transfers data but does not show a picture.",
     bottomLine: "A USB-C connector does not guarantee video. Check the exact source port, cable or adapter, monitor input and power before buying replacements; USB graphics adapters are a separate case.",
-    tool: { type: "decision-check", name: "USB-C Video Connection Checker" },
+    tool: { anchor: "usb-c-video-checker", type: "decision-check", name: "USB-C Video Connection Checker" },
   },
   {
     slug: "keep-downsize-or-empty-storage-unit",
@@ -337,7 +338,7 @@ export const guides: GuideSummary[] = [
     readingTime: "9 min",
     recommendedFor: "People paying for a storage unit who are deciding whether to keep it, move to a smaller unit, or clear it out.",
     bottomLine: "Compare the future cost of all three options. Past rent and purchase prices are sunk costs; realistic moving expenses, resale proceeds, and future replacement needs matter more.",
-    tool: { type: "calculator", name: "Storage Unit Keep vs. Downsize vs. Empty Calculator" },
+    tool: { anchor: "storage-decision-calculator", type: "calculator", name: "Storage Unit Keep vs. Downsize vs. Empty Calculator" },
   },
   {
     slug: "what-happens-to-files-when-you-cancel-cloud-storage",
@@ -354,7 +355,7 @@ export const guides: GuideSummary[] = [
     readingTime: "9 min",
     recommendedFor: "People considering or recovering from a cloud storage downgrade who want to protect their photos, files and backups.",
     bottomLine: "Cancelling paid cloud storage may stop syncing and backups before any files are deleted. Check your post-downgrade quota, provider notices and independent backups before acting.",
-    tool: { type: "decision-check", name: "Cloud Storage Cancellation Checker" },
+    tool: { anchor: "cancellation-checker", type: "decision-check", name: "Cloud Storage Cancellation Checker" },
   },
   {
     slug: "can-i-use-ai-for-my-college-assignment",
@@ -371,7 +372,7 @@ export const guides: GuideSummary[] = [
     readingTime: "9 min",
     recommendedFor: "College students checking whether their intended or completed AI assistance follows assignment rules and how to acknowledge it.",
     bottomLine: "Your instructor and assignment policy determine permitted AI use. Disclosure does not make prohibited assistance permissible; describe AI contributions truthfully and ask when requirements are unclear.",
-    tool: { type: "decision-check", name: "AI Assignment Policy & Disclosure Checker" },
+    tool: { anchor: "ai-policy-checker", type: "decision-check", name: "AI Assignment Policy & Disclosure Checker" },
   },
   {
     slug: "leave-job-repay-tuition-reimbursement",
@@ -388,7 +389,7 @@ export const guides: GuideSummary[] = [
     readingTime: "10 min",
     recommendedFor: "Employees comparing a new job offer with a possible employer tuition-repayment obligation.",
     bottomLine: "Compare the actual terms of your repayment agreement with the compensation gained by leaving and the potential savings from waiting. Do not assume a repayment clause is enforceable without reviewing applicable law.",
-    tool: { type: "calculator", name: "Tuition Repayment Leave-Now vs. Wait Calculator" },
+    tool: { anchor: "leave-now-calculator", type: "calculator", name: "Tuition Repayment Leave-Now vs. Wait Calculator" },
   },
   {
     slug: "can-this-op-amp-work-with-my-supply-voltage",
@@ -405,7 +406,7 @@ export const guides: GuideSummary[] = [
     readingTime: "9 min",
     recommendedFor: "Students, technicians and engineers screening original TI op-amps against a proposed DC supply and signal range.",
     bottomLine: "An op-amp can satisfy its supply-voltage specification while still violating input common-mode or output-swing constraints. Check the exact variant and datasheet conditions; do not treat missing data as proof of compatibility.",
-    tool: { type: "decision-check", name: "Op-Amp Operating-Range Checker" },
+    tool: { anchor: "op-amp-checker", type: "decision-check", name: "Op-Amp Operating-Range Checker" },
   },
   {
     slug: "premium-credit-card-annual-fee",
@@ -431,7 +432,7 @@ export const guides: GuideSummary[] = [
       "People deciding whether a premium credit card's annual fee is justified by the value they realistically receive.",
     bottomLine:
       "A premium credit card is worth its annual fee only when the value you would realistically receive from usable credits, incremental rewards, and benefits exceeds the additional annual cost compared with your alternative. Advertised benefit values are not the same as realized value, and rewards should be compared against what you could earn with another card.",
-    tool: {
+    tool: { anchor: "premium-card-value-calculator",
       type: "calculator",
       name: "Premium Card Value Calculator",
     },
@@ -460,7 +461,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether to authorize a water-heater repair or obtain replacement quotes.",
     bottomLine:
       "Repair generally makes sense when the tank is sound, the failure is isolated and serviceable, the unit remains reliable, and the repair cost is modest compared with complete installed replacement. Replacement becomes more compelling when the tank itself has failed, safety is uncertain, repairs are recurring, the unit no longer meets household needs, or a major repair would preserve an aging and inefficient system.",
-    tool: {
+    tool: { anchor: "scorecard",
       type: "decision-check",
       name: "Water Heater Repair-or-Replace Check",
     },
@@ -489,7 +490,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether to add service-line coverage to a homeowners insurance policy or purchase a separate utility-line protection plan.",
     bottomLine:
       "Service-line coverage can make sense when an older or exposed utility line could create a meaningful financial burden and the policy provides useful protection at a reasonable cost. It is less compelling when your lines are newer, your exposure is limited, you already have equivalent coverage, or you could comfortably absorb the loss yourself. Read the actual coverage terms before buying.",
-    tool: {
+    tool: { anchor: "coverage-check",
       type: "decision-check",
       name: "Service Line Coverage Check",
     },
@@ -518,7 +519,7 @@ export const guides: GuideSummary[] = [
       "Travelers comparing a developer timeshare offer with a resale opportunity.",
     bottomLine:
       "A resale timeshare can have a much lower acquisition cost than a developer purchase, but the two should not be treated as equivalent until you verify the ownership rights, booking rules, transferable benefits, recurring fees, and all transfer requirements for the specific program. Compare the complete cost of ownership rather than the sales price alone.",
-    tool: {
+    tool: { anchor: "comparison",
       type: "calculator",
       name: "Timeshare Resale Cost Calculator",
     },
@@ -547,7 +548,7 @@ export const guides: GuideSummary[] = [
       "Homeowners preparing to sell a house with an aging, damaged, or recently inspected roof.",
     bottomLine:
       "Replacing a roof before selling can make sense when the roof has significant problems, buyers are likely to require concessions, or the replacement materially improves the home's marketability. Repairing and documenting a serviceable roof may make more sense when the problem is localized. In other cases, a seller may be better served by pricing for the condition or offering a credit. Get the roof condition and likely costs documented before deciding.",
-    tool: {
+    tool: { anchor: "roof-check",
       type: "decision-check",
       name: "Roof Sale Decision Check",
     },
@@ -576,7 +577,7 @@ export const guides: GuideSummary[] = [
       "Homeowners preparing to sell a property served by an individual septic system.",
     bottomLine:
       "A pre-sale septic inspection can be valuable when the system's condition is uncertain, maintenance records are incomplete, warning signs exist, or you want to identify a potentially expensive issue before a buyer does. A recent documented inspection and good maintenance history may reduce the value of repeating the work. Before scheduling anything, check whether your state, county, municipality, buyer's lender, or transaction already requires a particular inspection or certification.",
-    tool: {
+    tool: { anchor: "septic-check",
       type: "decision-check",
       name: "Septic Sale Decision Check",
     },
@@ -605,7 +606,7 @@ export const guides: GuideSummary[] = [
       "Homeowners preparing to sell an older house that still has some or all of its galvanized water-supply plumbing.",
     bottomLine:
       "Galvanized plumbing does not automatically need to be replaced simply because you are selling. A full repipe becomes more compelling when there are widespread condition problems such as poor flow, repeated leaks, visible corrosion, or other documented deficiencies. When the plumbing remains functional, repair, documentation, a buyer credit, or selling with the condition appropriately addressed may be more practical. Identify what piping remains and get its condition assessed before deciding.",
-    tool: {
+    tool: { anchor: "plumbing-check",
       type: "decision-check",
       name: "Galvanized Plumbing Sale Check",
     },
@@ -634,7 +635,7 @@ export const guides: GuideSummary[] = [
       "Homeowners preparing to sell an older property that may have an underground heating-oil tank.",
     bottomLine:
       "Do not excavate simply because someone suspects an old tank may be present. First establish whether a tank exists, whether it is active or abandoned, what documentation exists, and what state or local requirements apply. A known abandoned tank may warrant removal or another approved closure process, while evidence of leakage or contamination changes the problem into an environmental matter that should be evaluated separately.",
-    tool: {
+    tool: { anchor: "tank-check",
       type: "decision-check",
       name: "Underground Oil Tank Sale Check",
     },
@@ -663,7 +664,7 @@ export const guides: GuideSummary[] = [
       "Drivers wondering whether leaving a gasoline vehicle idling during short waits saves fuel compared with shutting the engine off and restarting it.",
     bottomLine:
       "For a warmed-up modern passenger vehicle that is safely parked and does not need to remain running for traffic, visibility, HVAC, or another operational reason, unnecessary idling generally uses more fuel than shutting the engine off and restarting it. DOE-supported testing found a fuel-use break-even point of roughly 10 seconds under the conditions tested. That is not a universal command to manually switch off your engine at every brief stop: traffic conditions, vehicle design, temperature, HVAC needs, battery and starter condition, and manufacturer guidance still matter.",
-    tool: {
+    tool: { anchor: "idle-calculator",
       type: "calculator",
       name: "Idle vs. Shutdown Fuel Calculator",
     },
@@ -692,7 +693,7 @@ export const guides: GuideSummary[] = [
       "Drivers deciding whether the fuel savings from removing an unused roof rack or crossbars are large enough to matter.",
     bottomLine:
       "Roof racks and crossbars can reduce fuel economy because they increase aerodynamic drag, but the effect varies substantially with the vehicle, rack design, speed, and cargo. The useful question is not simply whether a rack hurts MPG, but whether the additional fuel cost is large enough to justify removing it when you are not using it. Published testing has found effects ranging from relatively small losses to much larger highway penalties.",
-    tool: {
+    tool: { anchor: "roof-rack-calculator",
       type: "calculator",
       name: "Roof Rack Fuel Cost Calculator",
     },
@@ -721,7 +722,7 @@ export const guides: GuideSummary[] = [
       "Drivers wondering whether using a lower gear or transmission range for engine braking can damage an automatic transmission.",
     bottomLine:
       "Engine braking is a normal operating function of many automatic transmissions, and manufacturers explicitly describe using lower ranges or manual modes for downhill speed control. The important questions are whether the selected range is appropriate for the vehicle, whether engine speed remains within the manufacturer's limits, and whether road conditions make additional engine braking unsafe. Engine braking should complement the friction brakes rather than replace them.",
-    tool: {
+    tool: { anchor: "engine-braking-check",
       type: "decision-check",
       name: "Engine Braking Decision Check",
     },
@@ -750,7 +751,7 @@ export const guides: GuideSummary[] = [
       "Pickup owners deciding whether improved fuel economy is a meaningful reason to buy a tonneau cover.",
     bottomLine:
       "A tonneau cover can change airflow around a pickup bed and may reduce aerodynamic drag, but that does not mean every cover produces the same MPG improvement. Under modest fuel-economy assumptions, fuel-only payback can take many years. If you already want a cover for cargo security, weather protection, appearance, or bed usability, potential fuel savings can be a secondary benefit. Buying an expensive cover solely to save gasoline deserves a payback calculation first.",
-    tool: {
+    tool: { anchor: "tonneau-payback-calculator",
       type: "calculator",
       name: "Tonneau Cover Payback Calculator",
     },
@@ -779,7 +780,7 @@ export const guides: GuideSummary[] = [
       "Drivers wondering whether replacing a dirty engine air filter will improve gas mileage, acceleration, or both.",
     bottomLine:
       "On the modern fuel-injected gasoline vehicles evaluated in U.S. Department of Energy-supported testing, severely restricted engine air filters did not produce a significant fuel-economy change, although acceleration performance could suffer. The same testing found a fuel-economy effect on an older carbureted vehicle. A dirty or damaged filter can still need replacement; the point is that improved MPG should not automatically be expected on a modern electronically controlled engine.",
-    tool: {
+    tool: { anchor: "air-filter-reality-check",
       type: "decision-check",
       name: "Engine Air Filter Reality Check",
     },
@@ -808,7 +809,7 @@ export const guides: GuideSummary[] = [
       "Homeowners wondering whether closing supply vents in unused rooms can lower heating and cooling costs.",
     bottomLine:
       "For a central forced-air system, closing supply vents in unused rooms is not a reliable way to save energy. DOE guidance says this practice can reduce airflow through the air handler, create pressure imbalances, stress duct connections, and affect air quality when the air handler provides ventilation. Proper zoning uses system-level controls rather than simply closing room registers. Other HVAC systems, such as boilers and ductless heat pumps, work differently.",
-    tool: {
+    tool: { anchor: "vent-closing-reality-check",
       type: "decision-check",
       name: "Vent Closing Reality Check",
     },
@@ -837,7 +838,7 @@ export const guides: GuideSummary[] = [
       "Households considering a chest freezer primarily to save money on groceries through sale buying and stockpiling.",
     bottomLine:
       "A chest freezer can save money, but the freezer itself does not create the savings. The economics depend on how much freezer-friendly food you already buy, how consistently you can buy it at a lower price, how much electricity the freezer uses, and whether extra food goes to waste. A low-cost freezer used to stock up on meaningful discounts can pay for itself; a freezer that mostly encourages you to buy more food may not.",
-    tool: {
+    tool: { anchor: "chest-freezer-payback-calculator",
       type: "calculator",
       name: "Chest Freezer Payback Calculator",
     },
@@ -866,7 +867,7 @@ export const guides: GuideSummary[] = [
       "Households deciding whether hand-washing dishes or using a dishwasher is cheaper and more water efficient.",
     bottomLine:
       "For a reasonably full load, a modern efficient dishwasher can use substantially less water than hand-washing with a continuously running faucet. Whether it also costs less depends on the dishwasher, faucet flow, hand-washing technique, utility rates, detergent, and hot-water use. Efficient basin-style hand washing can narrow the gap considerably, which is why your actual faucet-running time matters more than a universal dishwasher-versus-hand-washing rule.",
-    tool: {
+    tool: { anchor: "dishwasher-vs-hand-washing-calculator",
       type: "calculator",
       name: "Dishwasher vs. Hand-Washing Cost Calculator",
     },
@@ -895,7 +896,7 @@ export const guides: GuideSummary[] = [
       "People deciding whether to pay cash for a purchase or use a genuine 0% financing offer.",
     bottomLine:
       "A 0% financing offer can be economically useful when it does not cost more than paying cash and you can reliably make the required payments while keeping the retained cash safe and available. The comparison changes when financing comes with fees, a higher purchase price, lost cash discounts, deferred-interest terms, or a risk of carrying a balance beyond the promotional period.",
-    tool: {
+    tool: { anchor: "cash-vs-zero-percent-calculator",
       type: "calculator",
       name: "0% Financing vs. Cash Calculator",
     },
@@ -925,7 +926,7 @@ export const guides: GuideSummary[] = [
       "People deciding whether to buy GAP insurance for a financed or leased vehicle and trying to understand the size and duration of their potential loan-value gap.",
     bottomLine:
       "GAP insurance can be useful when a vehicle could be worth substantially less than the amount owed after a total loss, but the decision depends on the size and duration of that exposure, the price of the GAP product, and its actual contract terms. Compare your current loan payoff with a realistic vehicle value, then check how the gap could change over time rather than assuming today's shortfall will last for the entire loan.",
-    tool: {
+    tool: { anchor: "gap-insurance-reality-check", description: "Estimate the gap between your vehicle value and remaining loan balance.",
       type: "calculator",
       name: "GAP Insurance Exposure Calculator",
     },
@@ -955,7 +956,7 @@ export const guides: GuideSummary[] = [
       "Drivers deciding whether to pay extra for tire road-hazard protection when buying new tires.",
     bottomLine:
       "Paid road-hazard protection can make sense when the premium is low relative to the potential benefit from covered repairs or tire replacements and the contract provides useful coverage. It is less compelling when the plan is expensive, reimbursement is limited, important service costs are excluded, or equivalent protection is already included. Compare the actual contract terms with the cost of a realistic covered event rather than assuming road-hazard protection is automatically worthwhile.",
-    tool: {
+    tool: { anchor: "tire-road-hazard-value-check",
       type: "calculator",
       name: "Tire Road-Hazard Value Calculator",
     },
@@ -985,7 +986,7 @@ export const guides: GuideSummary[] = [
       "People deciding whether to build a NAS or pay for cloud storage for personal files, photos, media, or backups.",
     bottomLine:
       "A NAS can cost less than a recurring cloud subscription over a long enough period, especially when you need substantial local capacity. But the comparison should include the enclosure, drives, electricity, maintenance, and an independent off-site backup if the NAS is part of your backup strategy. Cloud storage costs more predictably and requires less hardware management, so the better choice depends on your storage needs, time horizon, backup requirements, and tolerance for maintaining your own system.",
-    tool: {
+    tool: { anchor: "nas-vs-cloud-reality-check",
       type: "calculator",
       name: "NAS vs. Cloud Cost Calculator",
     },
@@ -1015,7 +1016,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether to install a water softener because of hard water, scale, cleaning problems, or water-treatment concerns.",
     bottomLine:
       "A water softener can make sense when measured hardness is high and the system addresses problems that have meaningful value to your household. The financial case depends on the installed price, salt and water use, maintenance, equipment efficiency, and realistic savings. Measure the water first and compare the complete cost rather than relying on a generic payback rule.",
-    tool: {
+    tool: { anchor: "water-softener-payback-check",
       type: "calculator",
       name: "Water Softener Payback Calculator",
     },
@@ -1045,7 +1046,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether professional energy diagnosis is worth paying for before making efficiency improvements or investigating high energy bills and comfort problems.",
     bottomLine:
       "A home energy audit can be worth paying for when better diagnosis could change an expensive home-improvement decision, identify the cause of persistent energy or comfort problems, or help you avoid spending money on the wrong fix. The audit itself does not save energy, so compare its net cost with the size of the decision it may influence and the amount of real financial value it would need to create.",
-    tool: {
+    tool: { anchor: "home-energy-audit-value-check",
       type: "calculator",
       name: "Home Energy Audit Value Calculator",
     },
@@ -1077,7 +1078,7 @@ export const guides: GuideSummary[] = [
       "People who already synchronize files through OneDrive, iCloud, Google Drive, or another cloud service and want to know whether they also need a separate backup.",
     bottomLine:
       "OneDrive, iCloud, and Google Drive can provide meaningful protection through synchronization, version history, deleted-file recovery, and other features. But those capabilities do not necessarily cover every failure mode. Check what you can recover, how long recovery remains available, whether an independent copy exists, and whether you have tested an actual restore before deciding whether another backup layer is necessary.",
-    tool: {
+    tool: { anchor: "backup-coverage-check",
       type: "decision-check",
       name: "Backup Coverage Check",
     },
@@ -1107,7 +1108,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether lowering the thermostat during sleep or unoccupied periods can meaningfully reduce heating and cooling costs.",
     bottomLine:
       "Lowering a thermostat during appropriate periods can reduce heating and cooling energy use, but the size of the savings depends on the setback, duration, climate, building, and HVAC system. DOE describes a 7 to 10 degree Fahrenheit setback for eight hours per day as a potentially meaningful strategy for conventional systems, while air-source heat pumps can require a different control approach. Use the calculator with a conservative savings assumption rather than treating a general benchmark as a guarantee.",
-    tool: {
+    tool: { anchor: "thermostat-setback-savings-calculator",
       type: "calculator",
       name: "Thermostat Setback Savings Calculator",
     },
@@ -1138,7 +1139,7 @@ export const guides: GuideSummary[] = [
       "People deciding whether to buy an optional extended warranty, protection plan, or service contract for a consumer product or appliance.",
     bottomLine:
       "An extended warranty is financially stronger when its price is low relative to the value and probability of a genuinely covered repair during the additional coverage period. Before comparing the math, verify what coverage you already have, when the plan begins, what failures are excluded, the deductible or service fee, and the coverage limit. A plan can have negative expected value while still providing risk-transfer benefits to someone who would have difficulty absorbing an unexpected repair.",
-    tool: {
+    tool: { anchor: "extended-warranty-value-calculator",
       type: "calculator",
       name: "Extended Warranty Value Calculator",
     },
@@ -1168,7 +1169,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether a pre-listing home inspection would provide useful information before selling a house.",
     bottomLine:
       "A pre-listing home inspection is most useful when you have meaningful uncertainty about the property's condition and would use the findings to repair, investigate, document, price, or otherwise prepare before listing. It can add less incremental value when you already have recent condition information and would be unlikely to change your plan. A general inspection also does not guarantee discovery of concealed defects, and known system-specific concerns may be better addressed by a qualified specialist. Check the disclosure rules that apply to your sale before ordering an inspection.",
-    tool: {
+    tool: { anchor: "pre-listing-inspection-decision-check",
       type: "decision-check",
       name: "Pre-Listing Inspection Decision Check",
     },
@@ -1199,7 +1200,7 @@ export const guides: GuideSummary[] = [
       "EV owners deciding whether to install a 240-volt Level 2 charger at home instead of relying on Level 1 charging or public charging.",
     bottomLine:
       "A Level 2 home charger is primarily a charging-speed and convenience upgrade, not an electricity-cost reduction compared with Level 1. It becomes financially more compelling when it replaces enough public charging to offset the installation cost. If Level 1 already restores enough range during your normal parking window, the economic case for upgrading depends mostly on how much you value faster charging and flexibility.",
-    tool: {
+    tool: { anchor: "level-2-home-charger-calculator",
       type: "calculator",
       name: "Level 2 Home Charger Cost & Charging Check",
     },
@@ -1230,7 +1231,7 @@ export const guides: GuideSummary[] = [
       "Travelers deciding whether to buy travel insurance for an upcoming trip, especially when the trip is expensive, nonrefundable, international, or difficult to replace.",
     bottomLine:
       "Travel insurance is most useful when a trip exposes you to losses or medical risks that you could not comfortably absorb or that your existing coverage does not address. Start by identifying the money you could actually lose, then check your existing card, health, and evacuation coverage before paying for another policy.",
-    tool: {
+    tool: { anchor: "travel-insurance-coverage-gap",
       type: "calculator",
       name: "Travel Insurance Coverage Gap Check",
     },
@@ -1261,7 +1262,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether to replace an existing water heater with a heat-pump model, especially when comparing an aging electric-resistance, gas, propane, or oil water heater.",
     bottomLine:
       "A heat-pump water heater can substantially reduce energy use, but the financial case depends on what you are replacing, your local energy prices, the installed cost, and available incentives. Electric-resistance replacements often have the clearest operating-cost calculation; fuel-fired replacements require more careful rate and installation comparisons.",
-    tool: {
+    tool: { anchor: "hpwh-payback-calculator",
       type: "calculator",
       name: "Heat-Pump Water Heater Payback Check",
     },
@@ -1292,7 +1293,7 @@ export const guides: GuideSummary[] = [
       "Homeowners considering a battery for outage backup, solar energy storage, time-of-use savings, or utility programs and trying to determine how much backup the system would actually provide.",
     bottomLine:
       "A home battery is easiest to evaluate by separating backup performance from financial payback. Start with the essential loads you need during an outage, determine whether the battery has enough energy and power to support them, and then evaluate solar recharging and bill savings separately. A battery can provide meaningful resilience even when bill savings alone do not produce a short payback.",
-    tool: {
+    tool: { anchor: "home-battery-coverage-check",
       type: "calculator",
       name: "Home Battery Backup Coverage Check",
     },
@@ -1323,7 +1324,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether a heat-pump dryer is worth its additional purchase cost and how laundry volume, energy prices, installation, and dryer type affect the decision.",
     bottomLine:
       "A heat-pump dryer can reduce electricity use substantially, but the financial case depends on your laundry volume, energy prices, purchase-price premium, and installation differences. Compare it with the conventional replacement you would otherwise buy, use model-specific energy data when available, and treat ventless installation and practical performance as separate parts of the decision.",
-    tool: {
+    tool: { anchor: "heat-pump-dryer-payback-check",
       type: "calculator",
       name: "Heat-Pump Dryer Payback Check",
     },
@@ -1354,7 +1355,7 @@ export const guides: GuideSummary[] = [
       "Homeowners deciding whether the cost of an automatic standby generator is justified by their outage frequency, fuel costs, maintenance, and desired backup capability.",
     bottomLine:
       "A whole-house generator can provide automatic backup during outages, but its value depends on installation cost, fuel consumption, maintenance, outage frequency, and the loads you expect it to support. Use manufacturer fuel-use data and your own outage history rather than treating generic ownership or outage-cost estimates as universal.",
-    tool: {
+    tool: { anchor: "whole-house-generator-cost-check",
       type: "calculator",
       name: "Whole-House Generator Ownership & Outage Cost Check",
     },
@@ -1386,7 +1387,7 @@ export const guides: GuideSummary[] = [
       "Drivers deciding whether the additional cost of all-wheel drive is justified by their driving conditions, winter needs, fuel use, maintenance, and expected ownership period.",
     bottomLine:
       "AWD can provide additional propulsion traction on slippery surfaces, but it does not replace appropriate tires or eliminate the effects of road conditions on braking and cornering. Compare the actual AWD purchase premium, fuel-economy difference, maintenance, ownership period, and expected resale value for the vehicle you are considering, then weigh those costs against how often additional traction is useful in your driving.",
-    tool: {
+    tool: { anchor: "awd-ownership-cost-check",
       type: "calculator",
       name: "AWD Ownership Cost & Use-Case Check",
     },
@@ -1418,7 +1419,7 @@ export const guides: GuideSummary[] = [
       "Households deciding whether upgrading to gigabit internet will materially improve streaming, downloads, uploads, remote work, gaming, or simultaneous usage enough to justify the recurring cost.",
     bottomLine:
       "Gigabit internet can materially improve large transfers and provide substantial shared bandwidth, but a faster ISP tier does not automatically improve Wi-Fi coverage, latency, device performance, or other bottlenecks. Compare your actual simultaneous demand, download and upload needs, equipment, and long-term price difference before upgrading.",
-    tool: {
+    tool: { anchor: "gigabit-internet-cost-check",
       type: "calculator",
       name: "Internet Speed & Upgrade Cost Check",
     },
@@ -1447,7 +1448,7 @@ export const guides: GuideSummary[] = [
       "Personas que deben dinero por su carro actual y están considerando entregarlo como parte de pago.",
     bottomLine:
       "Si debe más por su carro de lo que vale, la diferencia no desaparece al entregarlo. Puede tener que pagarla en efectivo, cubrirla con parte del pago inicial o incorporarla al nuevo préstamo.",
-    tool: {
+    tool: { anchor: "negative-equity-trade-in-check",
       type: "calculator",
       name: "Calculadora de valor neto negativo y canje",
     },
@@ -1478,7 +1479,7 @@ export const guides: GuideSummary[] = [
       "Personas que están comprando o financiando un carro y reciben ofertas de GAP, contratos de servicio, garantías extendidas, protección de llantas u otros productos adicionales.",
     bottomLine:
       "Muchos extras que se ofrecen al comprar o financiar un carro son opcionales. Antes de aceptar uno, confirme si realmente es obligatorio, pida su precio por separado, revise qué cubre y qué excluye, compare alternativas y calcule cuánto pagará si lo incorpora al préstamo.",
-    tool: {
+    tool: { anchor: "dealer-add-on-cost-calculator",
       type: "calculator",
       name: "Calculadora del costo de extras financiados",
     },
@@ -1509,7 +1510,7 @@ export const guides: GuideSummary[] = [
       "Personas que están financiando o considerando financiar un carro y quieren saber si GAP podría protegerlas frente a una deuda superior al valor del vehículo.",
     bottomLine:
       "GAP es un producto opcional que puede cubrir parte o toda la diferencia entre lo que todavía debe por el carro y lo que paga el seguro después de una pérdida cubierta, según los términos del contrato. Su valor depende de la exposición que tenga, el precio de la cobertura y las condiciones específicas del producto.",
-    tool: {
+    tool: { anchor: "gap-value-check",
       type: "calculator",
       name: "Calculadora de valor de GAP",
     },
@@ -1541,7 +1542,7 @@ export const guides: GuideSummary[] = [
       "People comparing a new job with their current role and trying to determine how much additional salary would offset measurable compensation, benefit, commuting, and switching-cost differences.",
     bottomLine:
       "The raise needed to make a job change financially break even is the amount required to offset recurring compensation and cost differences plus the annualized effect of one-time switching costs. That break-even salary is a useful financial reference point, but it does not determine whether changing jobs is worthwhile because commute time, flexibility, career growth, management, stability, workload, and other nonfinancial factors still matter.",
-    tool: {
+    tool: { anchor: "break-even-raise-calculator", description: "Calculate the raise needed to offset changes in benefits, commuting and switching costs.",
       type: "calculator",
       name: "Break-Even Raise Calculator",
     },
@@ -1573,7 +1574,7 @@ export const guides: GuideSummary[] = [
       "Employees considering freelancing or consulting who want to estimate the hourly billing rate required to replace salary, employer benefits, and business costs.",
     bottomLine:
       "A freelance hourly rate must cover more than employee salary. Add the employer benefits you need to replace and annual business costs, then divide by realistically billable hours. The result is a pre-tax revenue target, not a guaranteed take-home-pay equivalent or a market rate.",
-    tool: {
+    tool: { anchor: "freelance-rate-calculator",
       type: "calculator",
       name: "Freelance Salary-Equivalent Rate Calculator",
     },
@@ -1593,7 +1594,7 @@ export const guides: GuideSummary[] = [
     readingTime: "11 min",
     recommendedFor: "Employees comparing a job with unlimited paid time off against one offering a defined annual vacation allowance.",
     bottomLine: "Unlimited PTO is not automatically more valuable than a fixed allowance. Compare how many days people actually take, whether managers approve leave, the written policy, and what happens to unused accrued days. The better choice depends on usable time and the full job offer, not the label.",
-    tool: { type: "calculator", name: "PTO Decision Check" },
+    tool: { anchor: "pto-comparison-check", type: "calculator", name: "PTO Decision Check" },
   },
   {
     slug: "how-much-money-save-changing-your-own-oil",
@@ -1610,7 +1611,7 @@ export const guides: GuideSummary[] = [
     readingTime: "11 min",
     recommendedFor: "Drivers comparing professional oil changes with buying oil, filters, and equipment to maintain their own vehicles.",
     bottomLine: "Changing your own oil can save money, but compare equivalent services and include oil, filter, consumables, and any equipment you still need. Frequency and the value of your time determine whether DIY is worthwhile.",
-    tool: { type: "calculator", name: "DIY Oil Change Savings Calculator" },
+    tool: { anchor: "oil-change-savings-calculator", type: "calculator", name: "DIY Oil Change Savings Calculator" },
   },
   {
     slug: "how-much-is-working-from-home-worth",
@@ -1627,7 +1628,7 @@ export const guides: GuideSummary[] = [
     readingTime: "11 min",
     recommendedFor: "Employees comparing remote, hybrid, and office-based work or considering a remote offer with a lower salary.",
     bottomLine: "Working from home can reduce commuting and office expenses and recover valuable time, but new home costs, taxes, benefits, and career tradeoffs determine its overall value.",
-    tool: { type: "calculator", name: "Remote Work Value Calculator" },
+    tool: { anchor: "remote-work-value-calculator", description: "Estimate the money and time you save by working remotely.", type: "calculator", name: "Remote Work Value Calculator" },
   },
   {
     slug: "is-a-professional-certification-worth-it",
@@ -1644,7 +1645,7 @@ export const guides: GuideSummary[] = [
     readingTime: "11 min",
     recommendedFor: "Professionals considering a self-funded or employer-sponsored certification and comparing potential career benefits with costs.",
     bottomLine: "A certification is worth paying for when it credibly unlocks better work or compensation relative to its full cost. Model uncertain outcomes instead of assuming a credential guarantees a raise.",
-    tool: { type: "calculator", name: "Certification ROI Calculator" },
+    tool: { anchor: "certification-roi-calculator", type: "calculator", name: "Certification ROI Calculator" },
   },
 ]
 export function getGuideBySlug(slug: string) {

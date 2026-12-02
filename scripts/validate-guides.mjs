@@ -246,8 +246,8 @@ function validateMetadata(guide) {
     const tagsMatch = block.match(/(?:^|\n)\s*tags\s*:\s*\[([\s\S]*?)\]/m);
     if (!tagsMatch || !/"[^"\n]+"/.test(tagsMatch[1])) error(`${slug}: tags must contain at least one string.`);
     const toolMatch = block.match(/(?:^|\n)\s*tool\s*:\s*\{([\s\S]*?)\}/m);
-    if (!toolMatch || !/\btype\s*:\s*"(?:calculator|decision-check)"/.test(toolMatch[1]) || !/\bname\s*:\s*"[^"\n]+"/.test(toolMatch[1])) {
-        error(`${slug}: tool requires a valid type and nonempty name.`);
+    if (toolMatch && (!/\btype\s*:\s*"(?:calculator|decision-check|utility)"/.test(toolMatch[1]) || !/\bname\s*:\s*"[^"\n]+"/.test(toolMatch[1]) || !/\banchor\s*:\s*"[a-z0-9-]+"/.test(toolMatch[1]))) {
+        error(`${slug}: tool requires a valid type, name and anchor.`);
     }
 }
 

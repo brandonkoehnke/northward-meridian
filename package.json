@@ -10,7 +10,14 @@
     "lint": "eslint",
     "validate-guides": "node scripts/validate-guides.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
-    "check-guide-links": "node scripts/check-guide-links.mjs"
+    "check-guide-links": "node scripts/check-guide-links.mjs",
+    "test-guides": "node --experimental-strip-types tests/unit/batch1.mjs",
+    "qa": "node scripts/run-qa.mjs",
+    "qa:quick": "node scripts/run-qa.mjs quick",
+    "qa:browser": "playwright test",
+    "qa:screenshots": "node scripts/run-qa.mjs screenshots",
+    "qa:links": "node scripts/check-guide-links.mjs",
+    "validate-tools": "node --experimental-strip-types scripts/validate-tools.mjs"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
@@ -23,6 +30,7 @@
     "react-dom": "19.2.8"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.2",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

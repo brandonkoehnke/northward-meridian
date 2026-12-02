@@ -31,7 +31,10 @@ const spanishGuides = getGuidesByLocale("es");
 
 export default function SpanishHome() {
     return (
-        <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
+        <main
+            lang="es"
+            className="min-h-screen bg-[var(--background)] text-[var(--foreground)]"
+        >
             <section className="mx-auto max-w-5xl px-6 py-20 md:py-28">
                 <div className="max-w-4xl py-16">
                     <p className="text-sm font-semibold uppercase tracking-[0.25em] text-[var(--accent)]">
@@ -78,20 +81,26 @@ export default function SpanishHome() {
                                         {guide.category}
                                     </p>
 
-                                    <span className="rounded-full border border-[var(--border)] bg-[var(--background)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]">
-                                        {guide.tool.type === "calculator"
-                                            ? "Calculadora"
-                                            : "Guía de decisión"}
-                                    </span>
+                                    {guide.tool ? (
+                                        <span className="rounded-full border border-[var(--border)] bg-[var(--background)] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)]">
+                                            {guide.tool.type === "calculator"
+                                                ? "Calculadora"
+                                                : guide.tool.type === "utility"
+                                                    ? "Herramienta"
+                                                    : "Guía de decisión"}
+                                        </span>
+                                    ) : null}
                                 </div>
 
                                 <h3 className="mt-4 text-2xl font-semibold tracking-tight">
                                     {guide.title}
                                 </h3>
 
-                                <p className="mt-3 text-sm font-medium text-[var(--accent)]">
-                                    Incluye: {guide.tool.name}
-                                </p>
+                                {guide.tool ? (
+                                    <p className="mt-3 text-sm font-medium text-[var(--accent)]">
+                                        Incluye: {guide.tool.name}
+                                    </p>
+                                ) : null}
 
                                 <p className="mt-4 leading-7 text-[var(--muted)]">
                                     {guide.description}
