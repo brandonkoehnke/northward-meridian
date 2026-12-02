@@ -1,33 +1,42 @@
 # Northward Meridian — Chat Handoff
 
-**Snapshot: November 19, 2026 — Guide #52 local build and PDF review.** This replaces the outdated October 28 / Guide #43 handoff. The current checked-out repository and fresh validator results always take precedence over historical prose.
+**Snapshot: December 2, 2026 — QA-4 merged; post-QA baseline.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first
 
-1. `AGENTS.md` (preserve its Next.js-managed block), then `README.md`, `STYLE_GUIDE.md`, and `CONTENT_STRATEGY.md`.
+1. `AGENTS.md` (preserve its Next.js-managed block), then `README.md`, `STYLE_GUIDE.md`, `CONTENT_STRATEGY.md` and `QA_SETUP.md`.
 2. `CLAUDE.md` remains an `@AGENTS.md` pointer.
-3. Inspect `lib/guides.ts` and current routes before modifying or regenerating the registry. **Never replace it from an older snapshot.**
+3. Inspect `lib/guides.ts`, current routes and Git status before editing. Never replace the registry with an older snapshot.
 
 ## Current project state
 
-- **52 registered guides: 49 English, 3 Spanish.** Guide #52: `/guides/portable-power-station-shuts-off-with-battery-left`. Guide #51: `/guides/ethernet-stuck-at-100-mbps`.
-- Guide #52 is **locally validated and visually reviewed**; production publication, sitemap appearance, and IndexNow acceptance have **not been confirmed in this handoff**. Do not claim 52 are live until verified.
-- User ran `npm run validate-guides`, `npm run lint`, `npm run build`, and `npm run check-guide-links -- --guide portable-power-station-shuts-off-with-battery-left`: all passed. Three source URLs returned HTTP 200; guide route was included in static build. PDF reviewed (9 pages). Interactive branch and clipboard behavior still require browser confirmation before publishing.
-- Cluster memberships from latest validation: automotive-efficiency 6; career-compensation 6; home-energy 5; home-selling 5; purchase-financing 4; technology-connectivity 4; auto-buying-financing 3; data-storage-backup 3; home-backup 3; household-cost-decisions 2. Singleton warnings may occur; don't force unrelated guides together.
-- English routes: `app/guides/<slug>/page.tsx`. Spanish: `app/es/guides/<slug>/page.tsx`. Registry `lib/guides.ts` is authoritative for metadata, `clusters`, and `lastModified`; related guides are cluster-driven.
-- Next.js 16.3, React 19, TypeScript, Tailwind, Vercel; canonical host `https://www.northwardmeridian.com`; Cloudflare is DNS-only.
-- Keep substantive revision dates accurate. In particular, **idling** (`idle-or-turn-car-off-fuel-efficiency`) and **changing jobs** (`how-much-raise-changing-jobs-worth-it`) were revised November 18, 2026; don't revert their `lastModified` to earlier dates.
+- QA-4 merged in PR #4; `main` synchronized at merge commit `3aca72b`, with a clean working tree and completed QA branches removed at closeout.
+- Latest validated registry: **65 published entries (62 English, 3 Spanish), 64 interactive tools (61 English, 3 Spanish)**. This is the repository inventory, not an independently verified live deployment or indexing count. The heat-pump dryer drainage guide has a static checklist, not a registered interactive tool.
+- Latest registry entry: `/guides/compare-commute-costs` (Guide #65 baseline). Guide #66 is not selected. Recent work includes browser-local file utilities, USB-C charger compatibility and USPS troubleshooting.
+- Latest validator reported 15 named clusters: data-storage-backup (10), career-compensation (7), automotive-efficiency (6), home-energy (6), home-selling (5), technology-connectivity (5), purchase-financing (4), auto-buying-financing (3), delivery-and-returns (3), home-backup (3), household-cost-decisions (2), and four singletons (automotive-maintenance, home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition of all guides. Do not force unrelated guides together.
+- English routes: `app/guides/<slug>/page.tsx`; Spanish: `app/es/guides/<slug>/page.tsx`, with Spanish landing page `/es`. Registry `lib/guides.ts` is authoritative for metadata, clusters, tool registration and `lastModified`; related guides are cluster-driven.
+- Next.js 16 (16.4.6 in the QA-4 local build), React 19, TypeScript, Tailwind, Vercel; canonical host `https://www.northwardmeridian.com`; Cloudflare is DNS-only. QA uses Node 24 and Playwright Chromium.
+- Preserve substantive revision dates. In particular, idling and changing-jobs guides were revised November 18, 2026; do not revert those dates or unrelated metadata.
+
+## QA initiative closeout
+
+QA-1 through QA-4 are merged. Dedicated functional tool coverage progressed from 5/64 to 8/64 to 33/64 to 64/64. The final local `npm run qa` passed on December 2: 65/65 structural guides, 64/64 functional tools, two site-wide checks, 131 browser tests passed, 65 optional screenshot tests skipped, zero failures, and a passing mandatory release coverage gate in 100.0 seconds. Unit tests, lint and production build passed. This is scenario coverage, not exhaustive input, branch, browser, accessibility or factual coverage.
+
+The owner confirmed the merge and showed classic branch protection for `main`: PR required, GitHub Actions `qa` required, branch up to date required, no administrator bypass, no independent approval required, force pushes and deletions disallowed. The local run is directly evidenced; the individual GitHub-hosted run log and current Vercel deployment were not independently inspected for this snapshot.
+
+No QA-5 is planned. Maintain coverage as guides are added; improve QA in response to concrete defects or new risk. Do not weaken the gate or refactor working infrastructure without a clear need. See `QA_SETUP.md` for commands and limitations.
 
 ## Publishing / validation (required)
 
-1. Research actual search intent, existing SERPs/tools, overlap, authoritative evidence, maintenance burden, and a differentiated user task before creating a guide. Do not mistake Reddit interest for measured Google demand.
-2. Implement guide and optional client-side checker; preserve all registry entries and dates. Use meaningful existing clusters or introduce a new one only with a clear relationship.
-3. Test calculations/diagnostic branches, default/unknown states, warnings, critical scenarios, accessibility, clipboard behavior, and mobile layout; review a complete rendered page/PDF.
-4. Run `npm run validate-guides`, `npm run lint`, `npm run build`.
-5. Run `npm run check-guide-links -- --guide <slug>` before publication. Follow redirects; **404/410** are definite failures to investigate; **403/timeouts** require manual browser checks; **200 does not prove factual support**. Confirm source-to-claim fit. When repairing a URL, search all page and calculator files for duplicates. Run full `npm run check-guide-links` periodically, especially before handoffs.
-6. Review `git status`; stage only intended files, commit and push. Verify Vercel production page, tool functionality, canonical URL, and `/sitemap.xml` **after deployment**.
-7. Submit new or substantively revised canonical URLs to IndexNow **after deployment**: `npm run indexnow -- --url /guides/<slug>` (or Spanish equivalent). Use `--dry-run` first if needed. HTTP 200/202 means accepted, **not indexed**. Do not routinely resubmit the entire sitemap.
-8. Track Search Console page/query impressions, clicks, CTR, positions, indexing, and GA4 engagement. Small samples do not establish success; privacy-sensitive tool inputs should not be sent to analytics.
+1. Research actual search intent, competing results/tools, overlap, authoritative evidence, maintenance burden and a differentiated user task. Review available GSC/Bing/GA4 evidence; do not mistake Reddit interest for measured demand.
+2. Create a development branch from synchronized `main`. Implement the guide and optional client-side tool, preserve all registry entries and dates, and register meaningful clusters and tool metadata in `lib/guides.ts`. Static articles need no tool entry.
+3. Add meaningful `functional <slug>` browser tests for new interactive tools and update affected tests for legitimate changes. Derive expected outputs independently; add unit cases for model logic and relevant boundaries. Use `capturePopulated` for verified tool states. Structural tests are registry-driven.
+4. Run `npm run check-guide-links -- --guide <slug>` and verify source-to-claim fit. Investigate 404/410; manually review 403/timeouts. Search for duplicate URLs when repairing links. Run the full link audit periodically.
+5. Generate targeted page and populated tool screenshots (`npm run qa:screenshots -- <slug>` and, for interactive guides, `npm run qa:populated -- <slug>`). Review desktop/mobile layout, initial and populated states, critical branches, keyboard/accessibility and copy behavior where relevant. Screenshot capture is not visual approval.
+6. Run full `npm run qa` last; inspect `qa-reports/coverage.json` and the HTML report. Partial or screenshot runs cannot satisfy the release gate and may overwrite its report. Fix failures rather than weakening tests.
+7. Review `git status` and staged diff; commit only intended files, push branch, open PR to `main`, and merge only after required CI passes and human editorial/visual review is complete. Synchronize `main` and clean up the completed branch.
+8. Verify Vercel production page, tool functionality, canonical URL and `/sitemap.xml` after deployment. Submit new or substantively revised canonical URLs to IndexNow only after deployment: `npm run indexnow -- --url /guides/<slug>` (or `/es/guides/<slug>`). HTTP 200/202 means accepted, not indexed. No submission for QA/docs-only changes; do not routinely resubmit the whole sitemap.
+9. Track page/query impressions, clicks, CTR, position, indexing and meaningful tool engagement. Small samples do not establish success; do not send privacy-sensitive tool inputs to analytics.
 
 ## Lessons and preferences
 
@@ -38,14 +47,10 @@
 - `scripts/validate-guides.mjs` dynamically discovers clusters; **do not invent a cluster allowlist**. Singleton warnings are informational. Run the actual validator instead of estimating guide counts.
 - Historical IndexNow TLS issue on Windows Node 24 was addressed with `NODE_USE_SYSTEM_CA=1`; never disable TLS verification.
 
-## Immediate next task
+## Immediate next task — Guide #66
 
-If Guide #52 is not yet published, confirm browser diagnostic branches and Copy Diagnostic Summary, then commit/push the intended guide and registry files, verify production and sitemap, and submit its canonical URL via IndexNow. After that, verify the six handoff docs are committed. Guide #53 should be selected using competitive evidence and existing search performance, not automatically generated.
+Complete the documentation-only PR, then review current Google Search Console, Bing Webmaster Tools and GA4 data (with date windows and developer traffic caveats). Research a shortlist of specific underserved decisions or utilities, compare live competing results and authoritative sources, check overlap with the existing registry, and choose the strongest opportunity. No guide topic is pre-approved. Continue selective Spanish-language expansion and technical/browser-local utilities when evidence supports them; do not impose sector quotas or translate mechanically. Prioritize organic acquisition and user usefulness over guide count or infrastructure work. See `CONTENT_STRATEGY.md` for the long-term approach.
 
+## Future chat handoffs
 
-## December 2026 QA infrastructure update
-
-See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
-
-## QA-4 handoff
-The final retrospective release adds 31 named functional test scenarios, bringing the declared tool inventory to 64/64 at the 65-guide baseline. Full integrated QA must pass before counting the new tests as verified. `npm run qa` enforces the full coverage gate; partial runs report selection separately. Use git archive of the latest committed HEAD for handoffs. No guide content or production metadata is intentionally changed. See QA_SETUP.md for screenshot commands and current limits.
+Use a clean, synchronized checkout and `git archive --format=zip --output=NM-handoff.zip HEAD` (choose an output location outside the repository if practical). Include current QA output and relevant analytics exports separately when useful. Do not include `.env.local`, credentials, `node_modules`, `.next`, generated QA reports or Git internals in the source archive. Update this handoff at meaningful milestones; avoid duplicating fixed counts throughout the other docs.

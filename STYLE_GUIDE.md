@@ -1122,12 +1122,10 @@ A mathematically correct number with misleading language is still a bug.
 Before committing guide changes, run:
 
 ``` bash
-npm run validate-guides
-npm run lint
-npm run build
+npm run qa
 ```
 
-All three should pass.
+The full release gate must pass. It includes registry/source validation, unit tests, lint, build and Chromium; partial checks are not substitutes. See `QA_SETUP.md` for coverage limits and targeted screenshot commands.
 
 Do not treat warnings as automatically acceptable.
 
@@ -1281,7 +1279,7 @@ For troubleshooting guides, put the actionable diagnostic near the top; use acce
 
 When a tool offers **Copy Diagnostic Summary**, display the summary before copying, include selected observations and actionable next steps, and handle clipboard failures. Do not automatically transmit user answers or embed sensitive inputs in public links. Test all relevant branches, default/unknown states, safety warnings, keyboard access, and mobile width.
 
-Before publishing, run `npm run validate-guides`, `npm run lint`, `npm run build`, and `npm run check-guide-links -- --guide <slug>`. Investigate HTTP 404/410; manually inspect 403/timeouts; verify source-to-claim fit even when HTTP 200. Search page and tool files when repairing old URLs. Verify rendered layout, live deployment, and sitemap before IndexNow.
+Before publishing, run `npm run qa` and `npm run check-guide-links -- --guide <slug>`. Investigate HTTP 404/410; manually inspect 403/timeouts; verify source-to-claim fit even when HTTP 200. Search page and tool files when repairing old URLs. Verify rendered layout, live deployment, and sitemap before IndexNow.
 
 
 ## December 2026 QA infrastructure update

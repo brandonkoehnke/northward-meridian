@@ -10,25 +10,19 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Northward Meridian repository guidance (maintained)
 
-Before changing guide architecture or generating a new guide, read `README.md`, `STYLE_GUIDE.md`, `CONTENT_STRATEGY.md`, and the current `HANDOFF.md`. The existing Next.js-managed block above must remain intact; consult installed Next.js documentation as instructed there.
+Before changing guide architecture or generating a new guide, read `README.md`, `STYLE_GUIDE.md`, `CONTENT_STRATEGY.md`, `HANDOFF.md` and `QA_SETUP.md`. Preserve the Next.js-managed block above; consult installed Next.js documentation as instructed there.
 
-- `lib/guides.ts` is the guide metadata source of truth. English routes use `/guides/`; Spanish routes use `/es/guides/`. Respect locale-aware validation and meaningful cluster relationships.
-- Keep one-off calculators with their guide; use shared article components for common layout.
-- Avoid ref reads captured by field arrays during render (`react-hooks/refs`); keep input state editable and apply dependent caps on blur, not every keystroke.
-- Run `npm run validate-guides`, `npm run lint`, and `npm run build`; check external sources and test calculator scenarios and layout before committing.
-- Deployment is via Vercel. IndexNow notifications are manual **after** deployment, via `npm run indexnow -- --url /guides/<slug>` (or `/es/guides/<slug>`). Do not notify pre-deployment or resubmit all URLs routinely.
-- Do not infer search success from impressions or IndexNow HTTP 200 alone. Current strategy prioritizes researched, specific underserved decisions and avoids duplicating existing guides.
+- `lib/guides.ts` is the source of truth for guide metadata, locale, clusters, `lastModified` and optional tool metadata. Verify the current registry; never overwrite it from an old generated file. English routes use `/guides/`; Spanish routes use `/es/guides/`. Respect locale-aware validation and meaningful cluster relationships. Do not hardcode guide counts or invent a cluster allowlist.
+- Keep one-off calculators with their guide; use shared article components for common layout. Static guides need no tool registration; interactive tools register in `lib/guides.ts`, not a separate directory inventory.
+- Avoid unescaped apostrophes/quotes in JSX and ref reads captured by field arrays during render (`react-hooks/refs`); keep input state editable and apply dependent caps on blur, not every keystroke.
+- Research specific underserved decisions and compare actual competing results. Avoid near-duplicates, unnecessary refactors and unsupported claims. See `CONTENT_STRATEGY.md`.
 
-## Current release guardrails (November 2026)
+## Mandatory release workflow (post-QA-4)
 
-- As of the latest local validation: **52 registered guides (49 English, 3 Spanish)**. Verify the registry before each edit; do not overwrite `lib/guides.ts` from an old generated file or revert existing `lastModified` dates.
-- Before publishing run `npm run check-guide-links -- --guide <slug>` in addition to validation, lint, and build. HTTP 404/410 needs repair; HTTP 403/timeouts need manual review; HTTP 200 alone does not validate the claim. Periodically run `npm run check-guide-links` across all guides.
-- Inspect and test interactive diagnostic branches, copied summaries, and mobile layout; verify deployed page/sitemap before manual IndexNow submission.
-
-
-## December 2026 QA infrastructure update
-
-See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
-
-## Mandatory release QA (QA-4)
-For every new or modified interactive guide, implement meaningful browser assertions with independently derived numerical results or explicit decision conditions. Use `functional <slug>` test titles and capture a verified populated state through `capturePopulated` from `tests/support/populated.mjs`. Full `npm run qa` enforces complete passing structural and functional tool coverage, not exhaustive input coverage. Partial tests and screenshot-only runs never substitute for this gate. Preserve registry entries/dates and keep production changes on a development branch until passing CI and human visual/editorial approval. See QA_SETUP.md.
+- Work on a development branch from synchronized `main`. New or modified interactive guides require meaningful browser assertions with independently derived numerical results or explicit decision conditions. Use exact `functional <slug>` titles and capture a verified populated state through `capturePopulated` from `tests/support/populated.mjs`. Add relevant unit and boundary cases; never weaken tests to obtain a pass.
+- Run `npm run check-guide-links -- --guide <slug>` for new or substantively revised guides. Investigate 404/410; manually review 403/timeouts; 200 alone does not validate a claim. Periodically audit all guide links.
+- Review diagnostic branches, copied summaries, accessibility and mobile layout. Use `npm run qa:screenshots -- <slug>` and `npm run qa:populated -- <slug>` as applicable. Human editorial and visual approval is required; screenshots do not judge quality.
+- Run full `npm run qa` before opening a PR. It includes registry/source validation, unit tests, lint, build and Chromium, and enforces complete passing structural and functional tool coverage plus site-wide checks. Partial and screenshot-only runs do not substitute for this gate. Run full QA after targeted screenshots so the latest coverage report represents the full run. Coverage is not exhaustive input or code-path coverage.
+- Stage only intended files; push the development branch, open a PR and wait for the required GitHub Actions `qa` check. Do not bypass branch protection. Merge after passing CI and human review, then synchronize `main`.
+- Deployment is via Vercel. Verify the live page, canonical URL and sitemap before manual IndexNow notification via `npm run indexnow -- --url /guides/<slug>` (or `/es/guides/<slug>`). Notify only new or materially revised URLs; no notification for QA/docs-only changes. Acceptance is not indexing or search success.
+- QA-4 closed the retrospective coverage initiative. Maintain tests with future guides; do not initiate another broad QA or architecture project without a concrete need. `HANDOFF.md` records the dated baseline; `QA_SETUP.md` owns operational QA details.
