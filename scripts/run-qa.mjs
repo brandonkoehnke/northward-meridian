@@ -1,7 +1,9 @@
 import { spawnSync } from "node:child_process";
+import { rmSync, readFileSync, statSync } from "node:fs";
+import { guides } from "../lib/guides.ts";
 
 const mode = process.argv[2] ?? "full";
-const validModes = ["full", "quick", "screenshots"];
+const validModes = ["full", "quick", "screenshots", "populated"];
 
 if (!validModes.includes(mode)) {
     console.error(`Invalid QA mode: ${mode}`);
@@ -15,12 +17,30 @@ if (!npmCli) {
     process.exit(1);
 }
 
+const requestedSlugs = [...new Set(process.argv.slice(3))];
+if (requestedSlugs.length && !["screenshots", "populated"].includes(mode)) {
+    console.error("Guide slugs are only supported in screenshot modes.");
+    process.exit(1);
+}
+const eligible = guides.filter(g => g.published && (mode !== "populated" || g.tool));
+for (const slug of requestedSlugs) {
+    if (!eligible.some(g => g.slug === slug)) {
+        console.error(`Unknown or ineligible guide slug: ${slug}`);
+        process.exit(1);
+    }
+}
+const screenshotTargets = eligible.filter(g => !requestedSlugs.length || requestedSlugs.includes(g.slug));
+const screenshotMode = mode === "screenshots" || mode === "populated";
+const screenshotPaths = screenshotMode ? screenshotTargets.flatMap(g => ["desktop", "mobile"].map(size => `qa-reports/${mode}/${size}/${g.slug}.png`)) : [];
 const startTime = Date.now();
 
 const env = {
     ...process.env,
     NEXT_PUBLIC_GA_MEASUREMENT_ID: "",
     NM_SCREENSHOTS: mode === "screenshots" ? "1" : "0",
+    NM_POPULATED_SCREENSHOTS: mode === "populated" || (mode === "full" && process.env.NM_POPULATED_SCREENSHOTS === "1") ? "1" : "0",
+    NM_SCREENSHOT_SLUGS: requestedSlugs.join(","),
+    NM_REQUIRE_FULL_COVERAGE: mode === "full" ? "1" : "0",
 };
 
 function run(script, args = []) {
@@ -59,6 +79,9 @@ function run(script, args = []) {
 console.log("\nNORTHWARD MERIDIAN - AUTOMATED QA");
 console.log(`Mode: ${mode.toUpperCase()}`);
 
+// Never let a stale coverage report satisfy the release gate.
+if (mode !== "quick") rmSync("qa-reports/coverage.json", { force: true });
+for (const path of screenshotPaths) rmSync(path, { force: true });
 run("validate-guides");
 run("validate-tools");
 run("test-guides");
@@ -66,18 +89,35 @@ run("lint");
 run("build");
 
 if (mode !== "quick") {
-    run(
-        "qa:browser",
-        mode === "screenshots"
-            ? ["--", "screenshots.spec.mjs"]
-            : [],
-    );
+    const targets = mode === "screenshots" ? ["screenshots.spec.mjs"] : mode === "populated" ? ["--grep", requestedSlugs.length ? `functional (?:${requestedSlugs.join("|")})$` : "functional "] : [];
+    run("qa:browser", ["--", "--forbid-only", ...targets]);
+    if (screenshotMode) {
+        for (const path of screenshotPaths) {
+            try {
+                if (!statSync(path).isFile() || statSync(path).size === 0) throw new Error("Empty or non-file screenshot");
+            } catch (error) {
+                console.error(`Missing or invalid screenshot: ${path}`, error.message);
+                process.exit(1);
+            }
+        }
+        console.log(`SCREENSHOTS VERIFIED: ${screenshotPaths.length} nonempty files`);
+    }
+    if (mode === "full") {
+        try {
+            const report = JSON.parse(readFileSync("qa-reports/coverage.json", "utf8"));
+            const published = guides.filter(g => g.published);
+            if (report.releaseGate?.passed !== true || report.releaseGate?.required !== true || report.guides !== published.length || report.tools !== published.filter(g=>g.tool).length || report.structuralPassed !== report.guides || report.functionalPassed !== report.tools) throw new Error("Incomplete or invalid full-run coverage report");
+        } catch (error) {
+            console.error("RELEASE COVERAGE GATE FAILED:", error.message);
+            process.exit(1);
+        }
+    }
 }
 
 const totalElapsed = ((Date.now() - startTime) / 1000).toFixed(1);
 
 console.log(`\n${"=".repeat(60)}`);
-console.log("AUTOMATED QA PASSED");
+console.log(mode === "full" ? "AUTOMATED QA PASSED" : `${mode.toUpperCase()} CHECKS PASSED (not a full release gate)`);
 console.log(`Total execution time: ${totalElapsed}s`);
 console.log("Review test coverage and visual/editorial quality.");
 console.log("=".repeat(60));

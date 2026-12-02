@@ -644,3 +644,6 @@ Research search intent and competitors → implement guide and registry → test
 ## December 2026 QA infrastructure update
 
 See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
+
+### QA-4 release gate
+Run `npm run qa` before opening a pull request. Passing browser coverage for every registered tool and published guide is required. Use `npm run qa:screenshots -- <slug>` for desktop/mobile page screenshots and `npm run qa:populated -- <slug>` for verified populated tool screenshots; omit slugs for all. See QA_SETUP.md for limitations and report locations.

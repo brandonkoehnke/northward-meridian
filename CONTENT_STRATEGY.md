@@ -1777,3 +1777,6 @@ Source validation is part of editorial QA: `npm run check-guide-links -- --guide
 ## December 2026 QA infrastructure update
 
 See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
+
+### QA-4 publishing standard
+Future guides ship in batches with their own meaningful functional browser scenarios, preserved registry metadata, and the full automated release gate. Retain the existing research and editorial process; a passing build or functional test is not evidence of search performance or factual sourcing. Use selective screenshots for visual review and submit indexing requests only after production publication.

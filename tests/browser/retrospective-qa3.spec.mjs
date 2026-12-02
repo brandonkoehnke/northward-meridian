@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { guides } from '../../lib/guides.ts';
+import { capturePopulated } from '../support/populated.mjs';
 
 // Expected values are hand-calculated scenarios, not imported production formulas.
 const cases = [
@@ -41,7 +42,7 @@ for(const [slug,inputs,outputs,invalid] of cases) test(`functional ${slug}`,asyn
  const defaults=[];
  for(const [label,value] of inputs){const f=field(t,label); defaults.push([label,await f.inputValue()]); await f.fill(value); await f.press('Tab');}
  for(const [label,value] of outputs) await metric(t,label,value);
- if(process.env.NM_POPULATED_SCREENSHOTS==='1') await t.screenshot({path:`qa-reports/populated/${slug}.png`,animations:'disabled'});
+ await capturePopulated(page,t,slug);
  if(invalid){const [label,value,message,metricLabel]=invalid; await field(t,label).fill(value); if(metricLabel) await metric(t,metricLabel,message); else await expect(t.getByText(message)).toBeVisible();}
  await page.reload();
  for(const [label,value] of defaults) await expect(field(t,label)).toHaveValue(value);
@@ -52,12 +53,14 @@ test('functional is-unlimited-pto-better-than-fixed-pto',async({page})=>{
  const f=field(t,'Days you expect to use with unlimited PTO');
  await f.fill('20'); await expect(t.getByText('Same number of days',{exact:true})).toBeVisible();
  await f.fill('21'); await expect(t.getByText('1 day more with unlimited PTO',{exact:true})).toBeVisible();
+ await capturePopulated(page,t,'is-unlimited-pto-better-than-fixed-pto');
  await f.fill('366'); await expect(t.getByText('Enter valid day counts between 0 and 365.')).toBeVisible();
 });
 test('functional dirty-engine-air-filter-gas-mileage',async({page})=>{
  const t=await openTool(page,'dirty-engine-air-filter-gas-mileage');
  await t.getByRole('checkbox',{name:'A check-engine or other warning light is on'}).check();
  await expect(t.getByText('Do not assume the air filter explains the problem.',{exact:true})).toBeVisible();
+ await capturePopulated(page,t,'dirty-engine-air-filter-gas-mileage');
 });
 test('functional engine-braking-automatic-transmission',async({page})=>{
  const t=await openTool(page,'engine-braking-automatic-transmission');
@@ -65,9 +68,11 @@ test('functional engine-braking-automatic-transmission',async({page})=>{
  await expect(t.getByText('Traction is the bigger concern here.',{exact:true})).toBeVisible();
  await t.getByRole('checkbox',{name:'A transmission or powertrain warning light is on'}).check();
  await expect(t.getByText('Do not use this tool to diagnose a transmission problem',{exact:true})).toBeVisible();
+ await capturePopulated(page,t,'engine-braking-automatic-transmission');
 });
 test('functional closing-vents-unused-rooms-save-energy',async({page})=>{
  const t=await openTool(page,'closing-vents-unused-rooms-save-energy');
  await t.getByRole('combobox',{name:'Heating and cooling system'}).selectOption('boiler');
  await expect(t.getByText('This is a zoning question, not a supply-vent question.',{exact:true})).toBeVisible();
+ await capturePopulated(page,t,'closing-vents-unused-rooms-save-energy');
 });

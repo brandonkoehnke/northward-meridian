@@ -46,3 +46,6 @@ If Guide #52 is not yet published, confirm browser diagnostic branches and Copy 
 ## December 2026 QA infrastructure update
 
 See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
+
+## QA-4 handoff
+The final retrospective release adds 31 named functional test scenarios, bringing the declared tool inventory to 64/64 at the 65-guide baseline. Full integrated QA must pass before counting the new tests as verified. `npm run qa` enforces the full coverage gate; partial runs report selection separately. Use git archive of the latest committed HEAD for handoffs. No guide content or production metadata is intentionally changed. See QA_SETUP.md for screenshot commands and current limits.
