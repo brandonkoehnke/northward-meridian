@@ -29,3 +29,6 @@ GitHub Actions runs QA on pull requests and manual dispatch, using Node 24 and C
 
 ## Future guides
 Add tool metadata only in lib/guides.ts: type (calculator, decision-check, utility), name, anchor, optional description. Omit tool for static articles. Add independently expected unit and browser cases for each interactive tool. No directory-specific registration is needed. Preserve existing guide dates. Review the generated report and visuals before merging.
+
+## QA-2: retrospective file utilities
+`npm run test-guides` now also runs the archive, folder inventory and photo metadata unit cases. `npm run qa` discovers three additional browser tests automatically. Dedicated browser scenarios are now implemented for 8 of 64 registered tools; the new scenarios require a successful integrated run before counting them as passed. Fixtures are synthetic directory/header records (not full extractable ZIPs or decodable photographs) and temporary real folders, generated on demand. The new privacy checks observe browser-context requests after navigation and allow local static assets only; they are not proof of absolute privacy. Cancellation, clipboard, full ZIP64 entry extras, and broader malformed-input coverage remain outstanding. No production source or guide dates changed.
