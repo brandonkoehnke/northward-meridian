@@ -1287,3 +1287,6 @@ Before publishing, run `npm run validate-guides`, `npm run lint`, `npm run build
 ## December 2026 QA infrastructure update
 
 See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
+
+### QA-4 visual and functional review
+Interactive tools must include a dedicated functional scenario with independent expected outputs and a populated screenshot hook. Run `npm run qa` for the release gate and `npm run qa:populated -- <slug>` for verified desktop/mobile tool states. Screenshot generation does not replace human visual review, and a passing scenario does not establish exhaustive correctness.

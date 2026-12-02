@@ -29,3 +29,6 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 ## December 2026 QA infrastructure update
 
 See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA commands, coverage limits, and branch-based release workflow. New interactive tools require independently expected regression tests. Earlier guide counts and workflow notes are historical; validate the current registry before editing.
+
+## Mandatory release QA (QA-4)
+For every new or modified interactive guide, implement meaningful browser assertions with independently derived numerical results or explicit decision conditions. Use `functional <slug>` test titles and capture a verified populated state through `capturePopulated` from `tests/support/populated.mjs`. Full `npm run qa` enforces complete passing structural and functional tool coverage, not exhaustive input coverage. Partial tests and screenshot-only runs never substitute for this gate. Preserve registry entries/dates and keep production changes on a development branch until passing CI and human visual/editorial approval. See QA_SETUP.md.
