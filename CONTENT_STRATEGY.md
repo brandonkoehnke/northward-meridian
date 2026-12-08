@@ -1816,3 +1816,27 @@ Avoid generic job-offer, mortgage-point, voltage-drop and premium-gas calculator
 ### Batch delivery cadence
 
 Begin with three guides per development branch and release. Review each guide individually (intent, sources, independent math/decision logic, localization, visual states), then perform the full QA gate once per integrated batch after targeted screenshot generation. Use the last full coverage report, page and populated screenshots, and failure details if needed for release review. Do not expand to five until the first batches demonstrate manageable review and defect resolution. Keep documentation and tests aligned within normal guide releases; no separate retrospective QA-5 is planned.
+
+
+## December 8, 2026 — Second content batch selection (#69–71)
+
+PR #6 merged at `4d18120`; local full QA passed for 68 guides / 67 tools. No new analytics export since December 2. Do not interpret recent IndexNow acceptance as ranking or traffic evidence. Revalidation uses the earlier GSC page export and current search results, not measured keyword volume.
+
+| Rank in prior backlog | Decision | Rationale |
+|---|---|---|
+| 1 — Takeout JSON/photo match audit | Build #69 | Existing photo-date guide (250 impressions, 1 click, position 7.67) and Takeout deletion guide (32 impressions, no clicks, position 7.94) support adjacent discovery. Google documents separate metadata; Immich and immich-go issue reports document asymmetric duplicate indices and repeated paths across export series. Existing local repair tools already offer audits, so differentiate with read-only pairing across common media extensions and selected extracted parts, explicitly showing ambiguity and provenance. Not a guaranteed match or comprehensive repair. |
+| 2 — Relocation repayment | Defer | Closely overlaps newly published sign-on and tuition repayment models. Wait for evidence and research actual relocation-specific cost terms. |
+| 3 — Leave before RSUs vest | Build #70 | Changing-jobs guide (503 impressions/3 clicks) and tuition repayment (45/1) show related intent. Full offer/equity calculators exist; make a narrower calendar-day departure comparison with additional vest, one-time make-whole timing, signed cash difference, break-even and explicit price scenarios. No live quotes or tax prediction. |
+| 4 — Homeowners insurance claim vs. pay | Defer | Covered-loss estimate alone is insufficient to predict claims effects or future premiums. Policy/state variation raises research and maintenance burden. |
+| 5 — USB-C dock only one monitor | Build #71 | Existing single-monitor guide had only 18 impressions/no clicks (position 41.78), so this is an exploratory long-tail experiment, not an established winner. Official troubleshooting and vendor MST display tables cover pieces of the issue; scope the tool to two external screens, host display limits, output pair, architecture and extend/mirror. |
+| 6 — USPS Awaiting Delivery Scan | Defer | Wait for meaningful new data on #66 before another scan-specific guide. |
+| 7 — Takeout cross-ZIP sidecar checker | Fold into #69 | Add extracted selections from the same export and expose cross-selection candidates. Do not merge files or read archives directly; retain the separate ZIP inventory guide. |
+
+### Revalidation evidence and competitors
+
+- Google Photos export/metadata help: https://support.google.com/photos/answer/3024190?hl=en
+- Reported duplicate numbering: https://github.com/immich-app/immich/issues/30319; repeated relative paths across series: https://github.com/simulot/immich-go/issues/1473. These are observed cases, not an official naming contract. Competitors include browser-local audit/repair (https://handytoollab.com/tools/google-photos-metadata-fixer) and command-line repair (https://github.com/muhib-karim/google-takeout-metadata-fixer). Do not claim the market lacks local tools.
+- RSU plan and departure context: https://www.fidelity.com/stock-plan-services/restricted-stock-units and https://www.schwab.com/learn/story/what-happens-to-equity-compensation-if-i-leave. Competitors include broad offer modeling (https://summitward.com/tools/job-offer-calculator) and departure/vest timelines (https://comp.lbyte.app/). Narrow, transparent next-vest timing is the experiment, not unique functionality.
+- Monitor sources: https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshoot-external-monitor-connections-in-windows, https://support.apple.com/en-us/102501, and https://www.dell.com/support/kbdoc/en-cs/000124295/guide-to-dell-docking-stations. Plugable's model-specific MST knowledge base (https://kb.plugable.com/en_US/what-should-i-check-if-my-usbc-msth3-displays-are-not-working-correctly) illustrates macOS limitations. Synaptics' official software page verifies the DisplayLink distinction (https://www.synaptics.com/products/displaylink-graphics/downloads/macos).
+
+Recheck actual source availability with targeted link checks and verify the final rendered states before publication. Maintain three-guide cadence; continue measuring after deployment. This batch is three English guides in distinct existing clusters, not a change in the Spanish strategy.

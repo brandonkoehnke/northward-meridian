@@ -1288,3 +1288,10 @@ See `QA_SETUP.md` for the current registry-driven tool metadata, automated QA co
 
 ### QA-4 visual and functional review
 Interactive tools must include a dedicated functional scenario with independent expected outputs and a populated screenshot hook. Run `npm run qa` for the release gate and `npm run qa:populated -- <slug>` for verified desktop/mobile tool states. Screenshot generation does not replace human visual review, and a passing scenario does not establish exhaustive correctness.
+
+
+### Post-QA-4 responsive and locator lessons
+
+- Structural QA now checks initial guide page horizontal overflow at 390 px. Test populated mobile states as well; neither assertion establishes responsiveness at every width or text scale. Use explicit shrinkable grid tracks (`grid-cols-1`), `min-w-0` on grid/flex children and appropriate wrapping for filenames, result values and long labels. Avoid global overflow clipping as a substitute for fixing the cause. Keep shared mobile hero typography compact and preserve desktop sizes; inspect long titles.
+- Text can appear both in the main result and a copyable textarea. Scope Playwright assertions to the actual result heading, list item or stable metric-card attribute rather than unqualified text matching. Test the visible summary separately when relevant.
+- File audit candidates are not verified identities: retain provenance, distinguish ambiguous/conflicting/skipped entries from unmatched entries, report limits, and do not imply that an unmatched sidecar or media file should be deleted. Never include file names, paths, contents or other user-entered data in analytics events.
