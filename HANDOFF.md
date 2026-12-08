@@ -1,6 +1,6 @@
 # Northward Meridian — Chat Handoff
 
-**Snapshot: December 8, 2026 — PR #9 reported merged; Guides #82–91 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
+**Snapshot: December 8, 2026 — PR #10 merged and synchronized; Guides #92–111 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first
 
@@ -11,10 +11,11 @@
 ## Current project state
 
 - QA-4 merged in PR #4, DOCS-1 in PR #5, CONTENT-1 in PR #6, CONTENT-2 in PR #7 and CONTENT-3 in PR #8. Owner supplied merge output showing synchronized `main` at `acc4891` with completed branches removed. The sole outstanding local change was `QA_SETUP.md`, omitted from PR #8 staging; its supplied diff is preserved and integrated into the CONTENT-4 patch. IndexNow acceptance for #66–68 was confirmed; later production deployment and notification were not independently verified or reported in the available closeout.
-- Most recent owner-reported local full QA: **81 published entries (76 English, 5 Spanish), 80 interactive tools (75 English, 5 Spanish)**; 81/81 structural and 80/80 functional scenarios passed, 163 browser tests passed, 81 optional screenshots skipped, full gate passed in 79.1 seconds. The 20-image targeted visual bundle was accepted. The heat-pump dryer drainage guide is intentionally static.
+- Most recent owner-reported local full QA: **91 published entries (85 English, 6 Spanish), 90 tools (84 English, 6 Spanish)**; 91/91 structural and 90/90 functional scenarios, 183 required browser tests, 91 optional screenshot skips, zero failures, 94.2 seconds. All 42 targeted screenshots accepted after two ordinary event handlers were renamed to resolve React Hooks lint errors. The heat-pump dryer drainage guide remains intentionally static.
 - PR #8 hosted job succeeded in 10m 44s; browser/system dependency installation took 8m 46s and actual full QA took 1m 29s. Owner supplied the job timings. PR #9 hosted QA succeeded in 2m 14s: shell install 12s, readiness check 5s, full QA 1m 31s. The owner reported merge and remote branch deletion; the merged SHA and local synchronization were not supplied. Retain the optimized workflow.
-- Candidate patch #82–91 uses the `acc4891` archive plus the tested and merged #77–81 patch, because a fresh PR #9 archive was not supplied. Verify synchronized main and compare the staged changes. It preserves all 81 existing registry entries. Target: **91 guides (85 English, 6 Spanish), 90 tools (84 English, 6 Spanish)**; 183 required browser passes and 91 optional screenshot skips. Full browser QA, visual/editorial approval, CI, merge and deployment remain pending. Counts are not live deployment/indexing counts.
-- Candidate cluster memberships: data-storage-backup (16), career-compensation (12), automotive-efficiency (8), home-energy (8), technology-connectivity (7), delivery-and-returns (8), home-selling (5), purchase-financing (5), auto-buying-financing (3), home-backup (3), household-cost-decisions (4), automotive-maintenance (2), and three singletons (home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition.
+- CONTENT-5 merged in PR #10. Owner supplied a clean, synchronized `main` at `c7c5ac4` with local and remote development branches removed. The supplied `NM-Batch-92-111.zip` is the exact source baseline for this candidate. Production deployment and IndexNow submission for #82–91 were requested but not confirmed in the available closeout.
+- Candidate #92–111 preserves all 91 existing entries byte-for-byte and targets **111 guides (105 English, 6 Spanish), 110 tools (104 English, 6 Spanish)**, 223 required browser passes and 111 optional screenshot skips. Full local QA, visual/editorial review, remote CI, merge and deployment remain pending.
+- Candidate includes 16 clusters: four coherently related travel logistics guides form `travel-logistics`; independent experiments remain unclustered until a real related decision exists. No changes to prior cluster membership.
 - English routes: `app/guides/<slug>/page.tsx`; Spanish: `app/es/guides/<slug>/page.tsx`, with Spanish landing page `/es`. Registry `lib/guides.ts` is authoritative for metadata, clusters, tool registration and `lastModified`; related guides are cluster-driven.
 - Next.js 16 (16.4.6 in the QA-4 local build), React 19, TypeScript, Tailwind, Vercel; canonical host `https://www.northwardmeridian.com`; Cloudflare is DNS-only. QA uses Node 24 and Playwright Chromium.
 - Preserve substantive revision dates. In particular, idling and changing-jobs guides were revised November 18, 2026; do not revert those dates or unrelated metadata.
@@ -100,7 +101,7 @@ The CI candidate pins Ubuntu 24.04, installs headless Chromium shell and checks 
 
 Remaining backlog: relocation repayment and separate cross-ZIP pairing overlap with existing tools; do not publish without differentiated evidence. Refresh GSC/Bing/GA4 when available before selecting future guides. New pages have not had enough time to demonstrate performance.
 
-## Fifth development batch — Guides #82–91 (candidate)
+## Fifth development batch — Guides #82–91 (merged)
 
 First ten-guide experiment. No updated GSC export supplied. See CONTENT_STRATEGY.md for research, overlap and limits.
 
@@ -117,7 +118,36 @@ First ten-guide experiment. No updated GSC export supplied. See CONTENT_STRATEGY
 | #90 | `/guides/time-of-use-electricity-rate-plan-comparison` | Three-Period Electricity Rate Comparison |
 | #91 | `/guides/dash-cam-sd-card-recording-time` | Dash Cam Recording Retention Comparison |
 
-Ten independent model/component/page sets, new unit and browser suites, reciprocal language metadata on the existing English USPS agent page. No new dependencies, CI or gate changes. External runner checks all eleven affected pages and captures 42 PNGs (22 pages, 20 populated states). Full release gate and human review remain mandatory. Candidate local target 183 required tests / 91 optional screenshots. Do not infer traffic or indexing success from publication.
+Ten independent model/component/page sets, new unit and browser suites, reciprocal language metadata on the existing English USPS agent page. No new dependencies, CI or gate changes. External runner checks all eleven affected pages and captures 42 PNGs (22 pages, 20 populated states). Full release gate and human review remain mandatory. Verified local result: 183 required tests / 91 optional screenshots in 94.2 seconds; PR #10 merged at `c7c5ac4`. Do not infer traffic or indexing success from publication.
+
+## Sixth development batch — Guides #92–111 (candidate)
+
+First 20-guide experiment. Selected from the supplied December 8 Deep Research report and targeted follow-up research; no updated Search Console export. Replaced the overlapping proposed home battery runtime with an independent UPS watt/VA screen. Kept the 9 exploratory topics from the revised plan. No new Spanish guides or runtime dependencies. No changes to CI, coverage accounting, existing guides or sitemap generation. See CONTENT_STRATEGY.md for rationale and limitations.
+
+| Guide | Canonical path | Tool |
+|---|---|---|
+| 92 | `/guides/usps-shipping-partner-awaiting-item` | USPS Shipping Partner handoff |
+| 93 | `/guides/mortgage-escrow-shortage-payment-increase` | Escrow shortage payment breakdown |
+| 94 | `/guides/cloud-backup-upload-time-calculator` | Cloud backup upload planner |
+| 95 | `/guides/will-furniture-fit-through-doorway` | Furniture straight-opening clearance screen |
+| 96 | `/guides/dehumidifier-replacement-energy-payback` | Dehumidifier efficiency/payback |
+| 97 | `/guides/401k-direct-indirect-rollover-withholding` | Direct vs indirect rollover withholding |
+| 98 | `/guides/mortgage-discount-points-break-even` | Mortgage points quote comparison |
+| 99 | `/guides/extra-principal-to-remove-pmi` | Conventional PMI threshold |
+| 100 | `/guides/wallpaper-pattern-repeat-roll-calculator` | Straight-match wallpaper rolls |
+| 101 | `/guides/led-series-resistor-tolerance-check` | Low-voltage LED resistor tolerance |
+| 102 | `/guides/401k-loan-after-leaving-job-offset` | Administrator-confirmed plan loan offset |
+| 103 | `/guides/ups-watts-va-capacity-check` | UPS watts and VA capacity |
+| 104 | `/guides/timelapse-camera-storage-battery-planner` | Time-lapse recording planner |
+| 105 | `/guides/water-meter-leak-cost-calculator` | Water meter leak cost |
+| 106 | `/guides/credit-card-interest-after-paying-off-balance` | Trailing interest estimate |
+| 107 | `/guides/national-park-annual-pass-cost-comparison` | Annual park pass itinerary comparison |
+| 108 | `/guides/airline-24-hour-cancellation-rule-checker` | DOT airline cancellation screen |
+| 109 | `/guides/checked-baggage-vs-shipping-luggage` | Checked baggage vs shipping quotes |
+| 110 | `/guides/passport-arrival-before-trip-planner` | Passport arrival window planner |
+| 111 | `/guides/power-bank-wh-airplane-carry-on-checker` | Power bank Wh and carry-on screen |
+
+Local runner `NM-QA-92-111.ps1` checks all 20 guides, captures 40 page and 40 populated tool PNGs, runs the full gate last and packages coverage. Validate every tool, inspect both viewport sizes and review substantive source claims. The authoring environment independently ran the new model tests and registry validators, but full npm installation/build/browser QA is not available here. Required local target: 111/111 structural, 110/110 functional, 223 passes and 111 optional screenshot skips. Do not equate model tests or link reachability with release readiness.
 
 ## Future chat handoffs
 
