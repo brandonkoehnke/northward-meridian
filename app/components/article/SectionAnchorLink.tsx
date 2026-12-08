@@ -73,10 +73,10 @@ export default function SectionAnchorLink({
             <span
                 role="status"
                 aria-live="polite"
-                className={`pointer-events-none absolute left-1/2 top-full mt-2 -translate-x-1/2 whitespace-nowrap rounded-md bg-[var(--foreground)] px-2 py-1 text-xs font-medium text-white shadow-md transition ${copied
+                className={`pointer-events-none absolute right-0 top-full mt-2 whitespace-nowrap md:right-auto md:left-1/2 md:-translate-x-1/2 rounded-md bg-[var(--foreground)] px-2 py-1 text-xs font-medium text-white shadow-md transition ${copied
                     ? "translate-y-0 opacity-100"
                     : "-translate-y-1 opacity-0"
-                }`}
+                    }`}
             >
                 {locale === "es" ? "Enlace copiado" : "Link copied"}
             </span>

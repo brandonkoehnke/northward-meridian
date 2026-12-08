@@ -23,7 +23,7 @@ export default function ArticleHero({
                 {category}
             </p>
 
-            <h1 className="mt-6 text-5xl font-bold tracking-tight md:text-6xl">
+            <h1 className="mt-6 text-5xl font-bold tracking-tight [overflow-wrap:anywhere] md:text-6xl">
                 {title}
             </h1>
 

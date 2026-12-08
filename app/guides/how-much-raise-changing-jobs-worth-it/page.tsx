@@ -70,7 +70,7 @@ const guidedEntryScenarios = [
 export const metadata: Metadata = {
     title: seoTitle,
     description: seoDescription,
-    alternates: { canonical: canonicalUrl },
+    alternates: { canonical: canonicalUrl, languages: { en: canonicalUrl, es: `${siteUrl}/es/guides/cuanto-aumento-sueldo-cambiar-trabajo` } },
     openGraph: {
         type: "article",
         url: canonicalUrl,
@@ -109,6 +109,7 @@ export default function BreakEvenRaiseGuide() {
             sections={guideSections}
             guidedEntry={<GuidedEntry scenarios={guidedEntryScenarios} />}
         >
+            <div className="mx-auto max-w-4xl px-6 pt-6"><a lang="es" className="text-sm font-semibold text-[var(--accent)] underline" href="/es/guides/cuanto-aumento-sueldo-cambiar-trabajo">Leer la guía en español</a></div>
             <BreakEvenRaiseCalculator />
             <WhyThisMatters id="short-answer">
                 <p>A higher salary does not automatically mean a financially better job. A new role can change bonuses, retirement contributions, health premiums, commuting costs, and other recurring expenses. It can also create one-time costs such as relocation or compensation you forfeit by leaving.</p>
