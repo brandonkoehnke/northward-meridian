@@ -1,6 +1,6 @@
 # Northward Meridian — Chat Handoff
 
-**Snapshot: December 2, 2026 — QA-4 merged; post-QA baseline.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
+**Snapshot: December 2, 2026 — QA-4 and DOCS-1 merged; Guides #66–68 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first
 
@@ -10,10 +10,10 @@
 
 ## Current project state
 
-- QA-4 merged in PR #4; `main` synchronized at merge commit `3aca72b`, with a clean working tree and completed QA branches removed at closeout.
-- Latest validated registry: **65 published entries (62 English, 3 Spanish), 64 interactive tools (61 English, 3 Spanish)**. This is the repository inventory, not an independently verified live deployment or indexing count. The heat-pump dryer drainage guide has a static checklist, not a registered interactive tool.
-- Latest registry entry: `/guides/compare-commute-costs` (Guide #65 baseline). Guide #66 is not selected. Recent work includes browser-local file utilities, USB-C charger compatibility and USPS troubleshooting.
-- Latest validator reported 15 named clusters: data-storage-backup (10), career-compensation (7), automotive-efficiency (6), home-energy (6), home-selling (5), technology-connectivity (5), purchase-financing (4), auto-buying-financing (3), delivery-and-returns (3), home-backup (3), household-cost-decisions (2), and four singletons (automotive-maintenance, home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition of all guides. Do not force unrelated guides together.
+- QA-4 merged in PR #4 and DOCS-1 merged in PR #5; `main` synchronized at `f3e57cc`, with a clean working tree and completed branches removed at closeout before this batch.
+- QA-4 verified full-release baseline: **65 published entries (62 English, 3 Spanish), 64 interactive tools (61 English, 3 Spanish)**. This is the repository inventory, not an independently verified live deployment or indexing count. The heat-pump dryer drainage guide has a static checklist, not a registered interactive tool.
+- Last verified full-QA baseline: Guide #65, `/guides/compare-commute-costs`. The first post-QA batch (#66–68) is implemented in this patch; registry and source-anchor validation plus new model tests passed in the authoring environment. Full local QA, visual/editorial approval, CI, merge and deployment are pending. Do not treat 68 guides / 67 tools as a verified live inventory until release checks pass.
+- QA-4 validator reported 15 named clusters: data-storage-backup (10), career-compensation (7), automotive-efficiency (6), home-energy (6), home-selling (5), technology-connectivity (5), purchase-financing (4), auto-buying-financing (3), delivery-and-returns (3), home-backup (3), household-cost-decisions (2), and four singletons (automotive-maintenance, home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition of all guides. Do not force unrelated guides together.
 - English routes: `app/guides/<slug>/page.tsx`; Spanish: `app/es/guides/<slug>/page.tsx`, with Spanish landing page `/es`. Registry `lib/guides.ts` is authoritative for metadata, clusters, tool registration and `lastModified`; related guides are cluster-driven.
 - Next.js 16 (16.4.6 in the QA-4 local build), React 19, TypeScript, Tailwind, Vercel; canonical host `https://www.northwardmeridian.com`; Cloudflare is DNS-only. QA uses Node 24 and Playwright Chromium.
 - Preserve substantive revision dates. In particular, idling and changing-jobs guides were revised November 18, 2026; do not revert those dates or unrelated metadata.
@@ -47,9 +47,19 @@ No QA-5 is planned. Maintain coverage as guides are added; improve QA in respons
 - `scripts/validate-guides.mjs` dynamically discovers clusters; **do not invent a cluster allowlist**. Singleton warnings are informational. Run the actual validator instead of estimating guide counts.
 - Historical IndexNow TLS issue on Windows Node 24 was addressed with `NODE_USE_SYSTEM_CA=1`; never disable TLS verification.
 
-## Immediate next task — Guide #66
+## Current development batch — Guides #66–68
 
-Complete the documentation-only PR, then review current Google Search Console, Bing Webmaster Tools and GA4 data (with date windows and developer traffic caveats). Research a shortlist of specific underserved decisions or utilities, compare live competing results and authoritative sources, check overlap with the existing registry, and choose the strongest opportunity. No guide topic is pre-approved. Continue selective Spanish-language expansion and technical/browser-local utilities when evidence supports them; do not impose sector quotas or translate mechanically. Prioritize organic acquisition and user usefulness over guide count or infrastructure work. See `CONTENT_STRATEGY.md` for the long-term approach.
+Deep Research evaluated 25 candidates in December 2026, using the supplied analytics exports and available source/route inventory. Small samples and possible developer traffic limit the evidence. Google Search Console showed 2,253 impressions and 13 clicks over November 3–30 versus 1,278 impressions and 2 clicks in the preceding 28 days. The parcel-locker/no-key guide had 758 impressions and 6 clicks; the English changing-jobs guide had 503 impressions and 3 clicks. The research recommended three distinct experiments rather than overfitting a single search winner.
+
+| Guide | Canonical path | Scope |
+|---|---|---|
+| #66 | `/guides/usps-no-access-to-delivery-location` | Status-specific next-step checker: normal next-business-day retry, separate >24-hour service-request rule, access circumstances and urgency. |
+| #67 | `/guides/sign-on-bonus-repayment-calculator` | Contract-first gross repayment model: cliff, monthly proration and confirmed custom amounts; exit-date comparison and tax-timing notes without predicting tax recovery or enforceability. |
+| #68 | `/es/guides/cuanto-aumento-sueldo-cambiar-trabajo` | Spanish-language break-even raise / offer calculator with comparable gross or net inputs, currency labels, signed cost/benefit changes, horizon and optional time value. Reciprocal hreflang and language links to the existing English counterpart; existing substantive date unchanged. |
+
+The prepared registry contains 68 guides (64 English, 4 Spanish) and 67 tools (63 English, 4 Spanish). One new dedicated Playwright functional test per slug and separate model-level unit tests are included. Existing structural tests are registry-driven. Full-run targets: 68/68 structural and 67/67 functional; 137 passing required browser tests, 68 optional screenshot tests skipped, assuming all checks pass. Authoring ran with Node 22; dependencies and Node 24 were unavailable, so no full app build, browser execution, actual screenshot review or hosted CI verification was performed in that environment. Review source URLs and inspect the release artifacts on the owner's machine before merging.
+
+Next: finish the batch release gate, verify production and submit only the three new URLs to IndexNow. Review organic results over comparable windows, then choose the next 3-guide batch (expand to five only if quality and review remain manageable). The research backlog lives in `CONTENT_STRATEGY.md`. Do not launch QA-5. Investigate the five reported redirect-error URLs separately if evidence identifies an actual production defect; they do not block content development by themselves.
 
 ## Future chat handoffs
 

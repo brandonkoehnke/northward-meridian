@@ -62,7 +62,7 @@ function NumberField({
     onChange,
 }: NumberFieldProps) {
     return (
-        <label className="block text-sm font-medium">
+        <label className="block min-w-0 text-sm font-medium">
             {label}
 
             <div className="mt-2 flex items-center rounded-xl border border-[var(--border)] bg-white px-4 py-3 focus-within:border-[var(--accent)]">
@@ -81,7 +81,7 @@ function NumberField({
                     onChange={(event) =>
                         onChange(event.target.value)
                     }
-                    className="min-w-0 flex-1 border-0 bg-transparent px-1 text-base outline-none"
+                    className="w-0 min-w-0 flex-1 border-0 bg-transparent px-1 text-base outline-none"
                 />
 
                 {suffix ? (
@@ -343,7 +343,7 @@ export default function WaterSoftenerPaybackCheck() {
                 </p>
 
                 <div className="mt-10 rounded-2xl border border-[var(--border)] bg-white p-8">
-                    <div className="grid gap-5 md:grid-cols-2">
+                    <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
                         <NumberField
                             label="Water hardness"
                             value={waterHardness}

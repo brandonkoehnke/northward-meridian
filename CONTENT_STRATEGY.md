@@ -1790,4 +1790,29 @@ QA-1 through QA-4 are merged. The dated verified inventory and QA baseline are i
 
 Follow the research and editorial principles above, the protected-branch publishing sequence in `README.md` and the full QA gate in `QA_SETUP.md`. New interactive tools require independently expected functional scenarios; static guides are valid when an interactive tool would not help. Use selective desktop/mobile and populated screenshots for human review. Submit IndexNow only for new or materially revised canonical URLs after production deployment.
 
-Return to content development after the documentation closeout. Guide #66 is not yet selected. Prefer useful, well-supported experiments per unit of effort; do not impose guide-count, sector or language quotas. Maintain existing infrastructure as part of normal publishing and reserve separate technical work for demonstrated problems.
+Return to content development after the documentation closeout. Prefer useful, well-supported experiments per unit of effort; do not impose guide-count, sector or language quotas. Maintain existing infrastructure as part of normal publishing and reserve separate technical work for demonstrated problems.
+
+
+## December 2026 — Opportunity research and first post-QA batch
+
+The December 2 analytics exports supported a cautious exploit-plus-explore approach: 2,253 Google impressions and 13 clicks over November 3–30 versus 1,278 and 2 in the preceding 28 days. USPS parcel-locker/no-key (758 impressions, 6 clicks) and the English changing-jobs raise guide (503 impressions, 3 clicks) had the strongest relevant page-level signals. These are small samples, not validated keyword volumes or evidence of a repeatable growth engine. GA4 may include development traffic; its AI Assistant channel does not prove independent recommendations. The five reported redirect errors warrant targeted investigation if current evidence supports it, not a broad infrastructure release.
+
+Deep Research evaluated 25 opportunities using recurring demand (25%), competition (20%), tool usefulness (20%), AI resilience (10%), portfolio fit (10%), monetization (10%), and implementation/maintenance efficiency (5%). Scores are qualitative judgments, not forecasts. The selected batch is #66 USPS No Access (3.85/5), #67 sign-on bonus repayment (4.00/5), and #68 Spanish changing-jobs raise (3.80/5). The sign-on planner models entered contract terms rather than legal enforceability or tax recovery. The Spanish tool localizes the decision with comparable gross/net inputs and avoids country-specific tax schedules. Test three distinct acquisition hypotheses instead of creating multiple similar USPS guides at once.
+
+### Ranked research backlog (revalidate before building)
+
+| Rank | Opportunity | Scope / reason to defer |
+|---|---|---|
+| 1 | Google Takeout JSON/photo match audit | Diagnosis before modification; local pairing and transparent ambiguous/unmatched results. Privacy alone is no longer distinct from browser-local competitors. |
+| 2 | Relocation bonus repayment calculator | Model the separate agreement and covered expenses; learn from the sign-on planner first. |
+| 3 | Leave before RSUs vest? | Estimate the economic cost of timing using user-entered vesting terms and share-price assumptions; not investment or tax advice. |
+| 4 | Homeowners insurance claim versus pay out of pocket | Explore estimated covered loss minus deductible; never predict future premiums or establish coverage. State/policy variation requires careful review. |
+| 5 | USB-C dock only detects one monitor | Narrow the diagnostic around multi-display capability; check overlap with the existing USB-C monitor guide. |
+| 6 | USPS Awaiting Delivery Scan | Distinct scan with its own official escalation threshold; wait for evidence from #66 rather than overfitting the delivery cluster. |
+| 7 | Google Takeout cross-ZIP sidecar checker | Fold cross-ZIP matches into the broader audit (#1) unless research proves a distinct intent; not an automatic standalone guide. |
+
+Avoid generic job-offer, mortgage-point, voltage-drop and premium-gas calculators without a clear differentiator. Revisit the backlog against new SERPs, source quality, existing registry and current Search Console evidence. Do not publish merely because a topic appears on this list.
+
+### Batch delivery cadence
+
+Begin with three guides per development branch and release. Review each guide individually (intent, sources, independent math/decision logic, localization, visual states), then perform the full QA gate once per integrated batch after targeted screenshot generation. Use the last full coverage report, page and populated screenshots, and failure details if needed for release review. Do not expand to five until the first batches demonstrate manageable review and defect resolution. Keep documentation and tests aligned within normal guide releases; no separate retrospective QA-5 is planned.
