@@ -11,7 +11,7 @@
     "validate-guides": "node scripts/validate-guides.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
     "check-guide-links": "node scripts/check-guide-links.mjs",
-    "test-guides": "node --experimental-strip-types tests/unit/batch1.mjs && node --experimental-strip-types tests/unit/file-qa.mjs && node tests/unit/coverage.mjs && node --experimental-strip-types tests/unit/batch66-68.mjs && node --experimental-strip-types tests/unit/batch69-71.mjs",
+    "test-guides": "node --experimental-strip-types tests/unit/batch1.mjs && node --experimental-strip-types tests/unit/file-qa.mjs && node tests/unit/coverage.mjs && node --experimental-strip-types tests/unit/batch66-68.mjs && node --experimental-strip-types tests/unit/batch69-71.mjs && node --experimental-strip-types tests/unit/batch72-76.mjs",
     "qa": "node scripts/run-qa.mjs",
     "qa:quick": "node scripts/run-qa.mjs quick",
     "qa:browser": "playwright test",

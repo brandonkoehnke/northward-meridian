@@ -59,7 +59,6 @@ export default function GuidePage() {
     <KeyTakeaways id="takeaways" items={["Unvested RSUs are often forfeited on departure; the agreement controls.", "Compare the incremental vest, not the entire outstanding grant.", "A delayed departure has an opportunity cost when the new job pays more.", "The result is a gross compensation scenario, not investment, tax or legal advice."]} />
     <Sources id="sources" sources={[
       { title: "A guide to restricted stock units", publisher: "Fidelity Stock Plan Services", href: "https://www.fidelity.com/stock-plan-services/restricted-stock-units" },
-      { title: "Restricted stock units — vesting and distribution rules", publisher: "Fidelity stock plan help", href: "https://www.fidelity.com/webcontent/ap002390-mlo-content/18.09/help/learn_rsus.shtml" },
       { title: "What happens to my equity compensation if I leave the company?", publisher: "Charles Schwab", href: "https://www.schwab.com/learn/story/what-happens-to-equity-compensation-if-i-leave" },
     ]} />
     <RelatedDecisions currentSlug={slug} />

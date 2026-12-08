@@ -47,6 +47,10 @@ export const metadata: Metadata = {
 
   alternates: {
     canonical: canonicalUrl,
+    languages: {
+      en: canonicalUrl,
+      es: "https://www.northwardmeridian.com/es/guides/usps-paquete-casillero-sin-llave",
+    },
   },
 
   openGraph: {
@@ -184,6 +188,7 @@ export default function ParcelLockerGuide() {
     >
       {/* Interactive checker */}
 
+      <div className="mx-auto max-w-4xl px-6 pt-6"><a lang="es" className="text-sm font-semibold text-[var(--accent)] underline" href="/es/guides/usps-paquete-casillero-sin-llave">Leer la guía en español</a></div>
       <ParcelLockerChecker />
 
       {/* What the tracking status means */}
