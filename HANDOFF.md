@@ -1,6 +1,6 @@
 # Northward Meridian — Chat Handoff
 
-**Snapshot: December 8, 2026 — PR #7 merged; Guides #72–76 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
+**Snapshot: December 8, 2026 — PR #8 merged; Guides #77–81 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first
 
@@ -10,10 +10,11 @@
 
 ## Current project state
 
-- QA-4 merged in PR #4, DOCS-1 in PR #5, CONTENT-1 (Guides #66–68) in PR #6 and CONTENT-2 (Guides #69–71) in PR #7. Owner supplied Git output showing clean synchronized `main` at `0072dda` with completed branches removed. IndexNow acceptance for #66–68 was confirmed; #69–71 live deployment and notification were not independently verified or reported in the available closeout.
-- Most recent verified local full QA: **71 published entries (67 English, 4 Spanish), 70 interactive tools (66 English, 4 Spanish)**; 71/71 structural and 70/70 functional scenarios passed, full release gate passed in 72.7 seconds. Targeted screenshots (18 files) were generated and visually approved. The heat-pump dryer drainage guide is intentionally static.
-- Candidate patch #72–76 raises the registry to **76 guides (71 English, 5 Spanish) and 75 tools (70 English, 5 Spanish)**. The prior 71-entry archive baseline was reconstructed from the owner's pre-PR #7 archive plus the exact 20-file delivered patch, consistent with the merge output; a separate fresh `0072dda` archive was not supplied. Source/registry and independent model checks passed; full browser QA, human visual review, CI, merge and deployment remain pending. Counts are not live deployment/indexing counts.
-- Current candidate cluster memberships: data-storage-backup (12), career-compensation (10), automotive-efficiency (7), home-energy (7), technology-connectivity (6), home-selling (5), delivery-and-returns (5), purchase-financing (4), auto-buying-financing (3), home-backup (3), household-cost-decisions (3), and four singletons (automotive-maintenance, home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition of all guides.
+- QA-4 merged in PR #4, DOCS-1 in PR #5, CONTENT-1 in PR #6, CONTENT-2 in PR #7 and CONTENT-3 in PR #8. Owner supplied merge output showing synchronized `main` at `acc4891` with completed branches removed. The sole outstanding local change was `QA_SETUP.md`, omitted from PR #8 staging; its supplied diff is preserved and integrated into the CONTENT-4 patch. IndexNow acceptance for #66–68 was confirmed; later production deployment and notification were not independently verified or reported in the available closeout.
+- Most recent verified local full QA: **76 published entries (71 English, 5 Spanish), 75 interactive tools (70 English, 5 Spanish)**; 76/76 structural and 75/75 functional scenarios passed, 153 browser tests passed, 76 optional screenshots skipped, full gate passed in 79.4 seconds. The 24-image targeted visual bundle was accepted. The heat-pump dryer drainage guide is intentionally static.
+- PR #8 hosted job succeeded in 10m 44s; browser/system dependency installation took 8m 46s and actual full QA took 1m 29s. Owner supplied the job timings. Optimize setup only; preserve the mandatory gate.
+- Candidate patch #77–81 builds directly on the owner-supplied committed `acc4891` archive and preserves all 76 existing registry entries. Target: **81 guides (76 English, 5 Spanish), 80 tools (75 English, 5 Spanish)**; 163 required browser passes and 81 optional screenshot skips. Full browser QA, visual/editorial approval, CI, merge and deployment remain pending. Counts are not live deployment/indexing counts.
+- Candidate cluster memberships: data-storage-backup (14), career-compensation (11), automotive-efficiency (8), home-energy (7), technology-connectivity (6), delivery-and-returns (6), home-selling (5), purchase-financing (4), auto-buying-financing (3), home-backup (3), household-cost-decisions (3), and four singletons (automotive-maintenance, home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition.
 - English routes: `app/guides/<slug>/page.tsx`; Spanish: `app/es/guides/<slug>/page.tsx`, with Spanish landing page `/es`. Registry `lib/guides.ts` is authoritative for metadata, clusters, tool registration and `lastModified`; related guides are cluster-driven.
 - Next.js 16 (16.4.6 in the QA-4 local build), React 19, TypeScript, Tailwind, Vercel; canonical host `https://www.northwardmeridian.com`; Cloudflare is DNS-only. QA uses Node 24 and Playwright Chromium.
 - Preserve substantive revision dates. In particular, idling and changing-jobs guides were revised November 18, 2026; do not revert those dates or unrelated metadata.
@@ -67,7 +68,7 @@ Revalidated the prior seven-item research backlog against the December 2 GSC exp
 
 Each new tool has independent model-level tests and one exact `functional <slug>` browser test, including populated mobile checks and screenshots. Owner ran local QA; the full gate passed 71/71 structural and 70/70 functional in 72.7 seconds. Initial Chromium screenshot protocol failure resolved on retry; no code correction was needed. The automated PowerShell runner packaged 18 targeted screenshots and coverage.json. Visual review accepted the tools, smaller shared mobile H1 and navigation capture fix. The older Fidelity RSU help link returned HTTP 403 in automation and the owner's browser; the #72–76 patch removes that redundant source while preserving the accessible Fidelity and Schwab references. The owner supplied merged Git output for PR #7 (`0072dda`).
 
-## Current development batch — Guides #72–76 (candidate)
+## Third development batch — Guides #72–76 (merged)
 
 No newer analytics export was supplied; use the December 2 GSC baseline as historical evidence only. See `CONTENT_STRATEGY.md` for source links, actual competitors and rationale. Five guides in five existing clusters constitute the next cadence experiment, not a permanent quota.
 
@@ -79,9 +80,25 @@ No newer analytics export was supplied; use the December 2 GSC baseline as histo
 | #75 | `/guides/highway-speed-fuel-cost-time-savings` | Two safe permitted speeds and user-entered US MPG on the affected steady-speed segment; common other time, signed fuel cost, theoretical minutes and cost per hour saved. No prediction, route data or recommendation to speed. |
 | #76 | `/guides/heat-pump-auxiliary-heat-cost` | Two exclusive electric-strip power stages, actual runtime, marginal rate and hypothetical equal-heat COP comparison. No prediction of available compressor capacity or guidance to alter equipment settings. |
 
-New files include five isolated model modules, five tool components, five pages, a unit suite and browser spec. Existing English parcel-locker guide has a reciprocal Spanish link and hreflang; its editorial date is unchanged. The only RSU change is removal of the inaccessible legacy Fidelity source. Spanish sitemap landing date is updated to December 8; the English tools landing already has that date. No shared architecture, dependencies or test gate changes. Each tool has one independent browser scenario, a populated 390 px overflow check and screenshot hook. Browser tests cover actual small selected file sizes, exact large-file boundary via manual bytes, clipboard success/failure and reciprocal language metadata. Local authoring environment does not have project dependencies; run the full release gate on the owner's Node 24 machine. Target: 76/76 structural, 75/75 functional, 153 required browser passes and 76 intentionally skipped optional screenshots. The external QA runner targets five new pages/tools plus the two touched existing pages (24 PNGs total), checks source links and packages coverage last. No automatic commit, push, merge or IndexNow.
+PR #8 included the five models, tools and pages, independent unit and browser tests, reciprocal English/Spanish links, sitemap update and removal of the inaccessible legacy Fidelity link. Owner supplied passing local and hosted QA and merge output. The outstanding `QA_SETUP.md` update was not staged with that release; it is incorporated into CONTENT-4. No other outstanding documentation edits were reported.
 
-Remaining backlog: relocation repayment and USPS Awaiting Delivery Scan stay deferred until fresh evidence; Takeout cross-ZIP pairing remains partly addressed by #69, no standalone ZIP pairing without evidence. Review fresh search and engagement reports before selecting the next group. No QA-5 or separate infrastructure release is planned.
+## Fourth development batch — Guides #77–81 (candidate)
+
+The owner explicitly requested another batch before a new GSC export was available. Use December 2 data only as historical evidence. Research current results and primary sources; direct competitors exist, so do not label these verified low-competition keywords. See `CONTENT_STRATEGY.md` for the opportunity assessment.
+
+| Guide | Canonical path | Scope |
+|---|---|---|
+| #77 | `/guides/usps-awaiting-delivery-scan` | Distinguish two USPS statuses, actual receipt and more than one full postal business day; copyable next steps. No personal data, live tracking or delivery guarantee. |
+| #78 | `/guides/401k-employer-match-vesting-leaving-job` | Separate fully vested and two employer source balances with confirmed percentages at two departure dates; fixed balances, cents and potential unvested balance. No vesting schedule, investment, tax or legal advice. |
+| #79 | `/guides/size-on-disk-larger-than-file-size` | Compare exact per-file whole-cluster allocation for two allocation units using selected local size metadata or manual bytes. No contents, names, drive inspection or formatting. |
+| #80 | `/guides/windows-zip-destination-path-too-long` | Compare two ordinary drive-letter destinations using ZIP/ZIP64 central-directory paths or manual text. Legacy 259 visible UTF-16 units, component screening and unsupported paths; no extraction or claim of safety. |
+| #81 | `/guides/ev-charging-per-minute-vs-kwh` | Compare equal billed energy at separate rates and fees using average billable power; break-even time and power, no live prices or charging curve prediction. |
+
+Five new isolated models, tools and pages, dedicated browser tests and an independent unit suite. The ZIP path checker reuses the existing read-only archive parser without changing it. No dependencies added; no existing guide content or dates changed. The dynamic sitemap already uses registry entries and its landing dates are unchanged (same publication day). Source-level verification is not a full release gate. The supplied external QA runner checks the five guides, captures 20 targeted PNGs, runs full QA last and packages coverage. Human review and CI remain mandatory.
+
+The CI candidate pins Ubuntu 24.04, installs headless Chromium shell and checks launch/render/screenshot; falls back to installing official system dependencies if needed, then requires a passing smoke check. No change to required `qa` job name or `npm run qa` command. Benchmark the actual hosted run; do not claim a speedup before measuring. See `QA_SETUP.md` for rollback and validation. No separate QA-5 is planned.
+
+Remaining backlog: relocation repayment and separate cross-ZIP pairing overlap with existing tools; do not publish without differentiated evidence. Refresh GSC/Bing/GA4 when available before selecting future guides. New pages have not had enough time to demonstrate performance.
 
 ## Future chat handoffs
 

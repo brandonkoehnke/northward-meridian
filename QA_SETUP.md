@@ -1,6 +1,6 @@
 # Northward Meridian — Automated QA
 
-Current operating instructions after QA-4 (December 2, 2026). For the dated inventory and project status, see `HANDOFF.md`; use the registry and fresh QA reports for current counts.
+Current operating instructions after CONTENT-3 (December 8, 2026), including the proposed CONTENT-4 CI optimization. For the dated inventory and project status, see `HANDOFF.md`; use the registry and fresh QA reports for current counts.
 
 ## Setup on a fresh checkout
 
@@ -12,7 +12,7 @@ npx playwright install chromium
 npm run qa
 ```
 
-On Linux CI, Playwright installs Chromium with `--with-deps`. The runner disables the GA measurement ID for its local build; `.env.local` is not required for QA. Keep credentials and generated reports out of Git. The existing `.gitignore` covers `qa-reports/`, `qa-batch*/`, Playwright outputs and environment files. Test fixtures are generated on demand. Do not commit generated screenshots or reports by default.
+The CONTENT-4 Linux CI candidate pins `ubuntu-24.04`, installs only Chromium headless shell, and runs a browser launch/render/screenshot smoke check. If that fails, it installs official Playwright system dependencies and requires the smoke check to pass. Local installation remains unchanged. The runner disables the GA measurement ID for its local build; `.env.local` is not required for QA. Keep credentials and generated reports out of Git. The existing `.gitignore` covers `qa-reports/`, `qa-batch*/`, Playwright outputs and environment files. Test fixtures are generated on demand. Do not commit generated screenshots or reports by default.
 
 ## Commands
 
@@ -38,10 +38,12 @@ Use actual slugs in commands. The QA runner starts the local production server t
 | QA-3 | 33/64 | 25 additional tools, machine-readable coverage and populated screenshots |
 | QA-4 | 64/64 | Remaining 31 tools, coverage accounting tests and mandatory release gate |
 | CONTENT-1 (PR #6) | 67/67 | Three guides, permanent 390 px initial-state mobile overflow regression and four layout corrections |
+| CONTENT-2 (PR #7) | 70/70 | Three guides, mobile H1 typography and populated capture refinements; automated targeted QA bundle |
+| CONTENT-3 (PR #8) | 75/75 | Five-guide batch; full local and hosted QA passed |
 
 All four PRs merged. The QA-4 local full run on December 2, 2026 passed 65/65 structural tests, 64/64 functional tool tests and two site-wide checks (131 browser tests passed; 65 optional screenshot tests skipped; zero failures). Unit tests, lint, production build and release gate passed in 100.0 seconds. QA-4 did not change production guide content or publication dates. This is a dated baseline, not a substitute for a fresh run. The static dryer drainage checklist is intentionally not registered as an interactive tool.
 
-PR #6 local full release gate on December 8 passed 68/68 structural, 67/67 functional, 137 required browser tests, 68 optional screenshot tests skipped, and zero failures in 68.6 seconds. Owner supplied merged and synchronized `main` at `4d18120`. The next candidate batch targets 71/71 structural and 70/70 functional; that is an acceptance target, not a verified full run.
+PR #6 local full release gate on December 8 passed 68/68 structural, 67/67 functional, 137 required browser tests, 68 optional screenshot tests skipped, and zero failures in 68.6 seconds. Owner supplied merged and synchronized `main` at `4d18120`. PR #7 local full gate passed 71/71 structural and 70/70 functional in 72.7 seconds; owner supplied merge output at `0072dda`. Initial screenshot protocol failure resolved on retry. PR #8 passed 76/76 structural, 75/75 functional, 153 required browser tests and 76 optional screenshot skips in 79.4 seconds locally; owner supplied merge output at `acc4891`. The hosted QA job succeeded in 10m 44s: Playwright installation with system dependencies took 8m 46s, actual full QA 1m 29s. CONTENT-4 targets 81/81 structural, 80/80 functional, 163 required browser passes and 81 optional screenshot skips. These are acceptance targets, not verified full-run results.
 
 ## Coverage and limits
 
@@ -62,11 +64,19 @@ npm run qa:populated -- photo-date-checker compare-two-folders-backup-checker
 ```
 Both commands validate, build and capture desktop (1440 px) and mobile (390 px) images for the specified guide slugs. Omit the slugs to capture all applicable guides/tools. Page captures live in `qa-reports/screenshots/{desktop,mobile}/`; verified populated tool states in `qa-reports/populated/{desktop,mobile}/`. Populated captures are generated during functional tests before reset and, where applicable, before intentionally invalid input. Test data is synthetic. Screenshot commands verify the expected nonempty files exist and cannot substitute for the full QA release gate. They do not judge visual quality. Inspect images before approving production changes. The populated screenshot helper applies temporary screenshot-only CSS to the top-level sticky navigation (`body > div > nav.sticky`) and restores the original viewport. The page layout and production navigation are not changed by this helper. Verify the resulting images, particularly after changing shared styles. Set `NM_POPULATED_SCREENSHOTS=1` for an optional full-run capture; clear it when not needed.
 
+### Optional batch QA runner
+
+A batch-specific external PowerShell script may be supplied with a patch. It uses the existing npm commands, checks the expected registry counts and full gate, then bundles only the selected desktop/mobile pages and populated tools plus coverage.json. Review it before running from the repo root. It must not change security policy, commit, push, merge or submit IndexNow. If a downloaded script is blocked under RemoteSigned, follow organizational IT policy; after reviewing the script, unblocking that specific file may be appropriate if permitted. Alternatively run the existing npm commands manually. For #72–76 the bundle contained 24 PNGs (five new pages, two modified pages, and five populated tools). For #77–81 the bundle targets 20 PNGs (five new pages and five populated tools, desktop and mobile). Investigate any link warning manually; retry a transient screenshot protocol failure once, but never ignore persistent failures. Run the full release gate last and preserve human visual/editorial review.
+
 ## Future guides and release workflow
 
 Add tool metadata only in `lib/guides.ts`: `type` (`calculator`, `decision-check`, `utility`), `name`, `anchor`, optional `description`. Omit tool for static articles. No directory-specific registration is needed. Add independently expected browser cases and appropriate unit tests for new interactive tools; update affected tests for legitimate behavior changes. Use exact functional test titles and `capturePopulated(page, tool, slug)` from `tests/support/populated.mjs` after verifying the populated result. Preserve existing guide dates and unrelated registry entries.
 
 GitHub Actions (`.github/workflows/qa.yml`) runs on pull requests targeting `main` and manual dispatch, using Node 24 and Chromium. The job is `qa`; reports are uploaded even on failure and retained for seven days. It does not deploy, merge or submit URLs. The workflow avoids duplicate push/PR runs; checkout credentials are not persisted.
+
+### CONTENT-4 CI performance experiment
+
+The prior job spent 81.7% of its 644 seconds in `npx playwright install --with-deps chromium`, with an apt download retry observed. The actual QA command was only 89 seconds. The candidate changes environment setup, not test selection, job name or required branch protection. All current browser tests use default headless Chromium (no channel). See https://playwright.dev/docs/browsers#chromium-headless-shell and https://playwright.dev/docs/ci. Compare the new hosted installation + smoke/fallback times and total job duration against PR #8. Under four minutes is a target, not a measured result; if dependencies are missing or the package mirror is slow, fallback may still take longer. If browser-specific failures persist, restore the full Chromium and dependency install (`npx playwright install --with-deps chromium`) on the pinned runner and re-run the full required check. Do not skip required tests. If a later suite needs headed Chromium or a browser channel, update installation accordingly.
 
 Classic protection for `main` was confirmed in the owner's settings screenshots at QA-4 closeout: pull requests and GitHub Actions `qa` required, branch up to date required, no bypass, no independent approvals required, force pushes and deletions disallowed. Keep these protections. The owner confirmed QA-4 merged; the individual hosted CI log was not independently inspected in this documentation review.
 
