@@ -1,0 +1,18 @@
+"use client";
+import { useState } from "react";
+import { trackEvent } from "@/lib/analytics";
+import { evaluate, defaults, type Inputs } from "./model";
+const fields: {key:keyof Inputs;label:string;options:[string,string][]}[] = [{"key": "status", "label": "Latest USPS status", "options": [["address", "Insufficient Address / No Such Number"], ["forwarded", "Forwarded / Forward Processed"], ["other", "Another status"]]}, {"key": "role", "label": "Your role", "options": [["recipient", "Recipient"], ["sender", "Sender"]]}, {"key": "returned", "label": "Has the sender confirmed the return arrived?", "options": [["no", "No"], ["yes", "Yes"], ["unknown", "Not confirmed"]]}];
+export default function AddressReturnChecker(){
+  const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false),[copied,setCopied]=useState("");
+  const r=evaluate(input); const summary=[r.title,...r.steps,r.message].join("\n");
+  function activate(){if(!active)trackEvent("guide_tool_started",{tool:"address-return-checker"});setActive(true);setCopied("");}
+  async function copy(){try{await navigator.clipboard.writeText(summary);setCopied("Copied to clipboard.");}catch{setCopied("Copy failed. Select the text and copy manually.");}}
+  return <section id="address-return-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
+    <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">USPS Address Return Checker</p><h2 className="mt-3 text-2xl font-semibold">Choose your next diagnostic step.</h2><p className="mt-3 leading-7 text-[var(--muted)]">Use the latest scan, your role and whether the sender has confirmed receiving the return.</p>
+    <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">{fields.map(f=><label key={f.key} className="block min-w-0 text-sm font-semibold">{f.label}<select aria-label={f.label} value={input[f.key]} onChange={e=>{const value=e.currentTarget.value;setInput(old=>({...old,[f.key]:value}));activate();}} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal">{f.options.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>)}</div>
+    <div className="mt-5 flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Check next steps</button><button type="button" onClick={()=>{setInput(defaults);setActive(false);setCopied("");}} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
+    {active&&<div className="mt-7 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-4 sm:p-5" aria-live="polite"><h3 className="text-xl font-semibold">{r.title}</h3><ol className="mt-4 list-decimal space-y-3 pl-5 leading-7">{r.steps.map(s=><li key={s}>{s}</li>)}</ol><label className="mt-5 block text-sm font-semibold">Next steps to copy<textarea aria-label="Next steps to copy" readOnly value={summary} rows={5} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-sm font-normal"/></label><button type="button" onClick={copy} className="mt-3 rounded-xl border border-[var(--border)] bg-white px-4 py-3 font-semibold">Copy next steps</button><p role="status" className="mt-2 text-sm text-[var(--muted)]">{copied||"No personal information is requested."}</p></div>}
+    <p className="mt-4 text-sm leading-6 text-[var(--muted)]">This does not edit an address, request interception, file a claim or perform a live lookup.</p>
+  </div></section>;
+}

@@ -1,6 +1,6 @@
 # Northward Meridian — Chat Handoff
 
-**Snapshot: December 8, 2026 — PR #8 merged; Guides #77–81 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
+**Snapshot: December 8, 2026 — PR #9 reported merged; Guides #82–91 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first
 
@@ -11,10 +11,10 @@
 ## Current project state
 
 - QA-4 merged in PR #4, DOCS-1 in PR #5, CONTENT-1 in PR #6, CONTENT-2 in PR #7 and CONTENT-3 in PR #8. Owner supplied merge output showing synchronized `main` at `acc4891` with completed branches removed. The sole outstanding local change was `QA_SETUP.md`, omitted from PR #8 staging; its supplied diff is preserved and integrated into the CONTENT-4 patch. IndexNow acceptance for #66–68 was confirmed; later production deployment and notification were not independently verified or reported in the available closeout.
-- Most recent verified local full QA: **76 published entries (71 English, 5 Spanish), 75 interactive tools (70 English, 5 Spanish)**; 76/76 structural and 75/75 functional scenarios passed, 153 browser tests passed, 76 optional screenshots skipped, full gate passed in 79.4 seconds. The 24-image targeted visual bundle was accepted. The heat-pump dryer drainage guide is intentionally static.
-- PR #8 hosted job succeeded in 10m 44s; browser/system dependency installation took 8m 46s and actual full QA took 1m 29s. Owner supplied the job timings. Optimize setup only; preserve the mandatory gate.
-- Candidate patch #77–81 builds directly on the owner-supplied committed `acc4891` archive and preserves all 76 existing registry entries. Target: **81 guides (76 English, 5 Spanish), 80 tools (75 English, 5 Spanish)**; 163 required browser passes and 81 optional screenshot skips. Full browser QA, visual/editorial approval, CI, merge and deployment remain pending. Counts are not live deployment/indexing counts.
-- Candidate cluster memberships: data-storage-backup (14), career-compensation (11), automotive-efficiency (8), home-energy (7), technology-connectivity (6), delivery-and-returns (6), home-selling (5), purchase-financing (4), auto-buying-financing (3), home-backup (3), household-cost-decisions (3), and four singletons (automotive-maintenance, home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition.
+- Most recent owner-reported local full QA: **81 published entries (76 English, 5 Spanish), 80 interactive tools (75 English, 5 Spanish)**; 81/81 structural and 80/80 functional scenarios passed, 163 browser tests passed, 81 optional screenshots skipped, full gate passed in 79.1 seconds. The 20-image targeted visual bundle was accepted. The heat-pump dryer drainage guide is intentionally static.
+- PR #8 hosted job succeeded in 10m 44s; browser/system dependency installation took 8m 46s and actual full QA took 1m 29s. Owner supplied the job timings. PR #9 hosted QA succeeded in 2m 14s: shell install 12s, readiness check 5s, full QA 1m 31s. The owner reported merge and remote branch deletion; the merged SHA and local synchronization were not supplied. Retain the optimized workflow.
+- Candidate patch #82–91 uses the `acc4891` archive plus the tested and merged #77–81 patch, because a fresh PR #9 archive was not supplied. Verify synchronized main and compare the staged changes. It preserves all 81 existing registry entries. Target: **91 guides (85 English, 6 Spanish), 90 tools (84 English, 6 Spanish)**; 183 required browser passes and 91 optional screenshot skips. Full browser QA, visual/editorial approval, CI, merge and deployment remain pending. Counts are not live deployment/indexing counts.
+- Candidate cluster memberships: data-storage-backup (16), career-compensation (12), automotive-efficiency (8), home-energy (8), technology-connectivity (7), delivery-and-returns (8), home-selling (5), purchase-financing (5), auto-buying-financing (3), home-backup (3), household-cost-decisions (4), automotive-maintenance (2), and three singletons (home-connectivity, home-ev-charging, travel-protection). These are membership counts, not a partition.
 - English routes: `app/guides/<slug>/page.tsx`; Spanish: `app/es/guides/<slug>/page.tsx`, with Spanish landing page `/es`. Registry `lib/guides.ts` is authoritative for metadata, clusters, tool registration and `lastModified`; related guides are cluster-driven.
 - Next.js 16 (16.4.6 in the QA-4 local build), React 19, TypeScript, Tailwind, Vercel; canonical host `https://www.northwardmeridian.com`; Cloudflare is DNS-only. QA uses Node 24 and Playwright Chromium.
 - Preserve substantive revision dates. In particular, idling and changing-jobs guides were revised November 18, 2026; do not revert those dates or unrelated metadata.
@@ -82,7 +82,7 @@ No newer analytics export was supplied; use the December 2 GSC baseline as histo
 
 PR #8 included the five models, tools and pages, independent unit and browser tests, reciprocal English/Spanish links, sitemap update and removal of the inaccessible legacy Fidelity link. Owner supplied passing local and hosted QA and merge output. The outstanding `QA_SETUP.md` update was not staged with that release; it is incorporated into CONTENT-4. No other outstanding documentation edits were reported.
 
-## Fourth development batch — Guides #77–81 (candidate)
+## Fourth development batch — Guides #77–81 (PR #9)
 
 The owner explicitly requested another batch before a new GSC export was available. Use December 2 data only as historical evidence. Research current results and primary sources; direct competitors exist, so do not label these verified low-competition keywords. See `CONTENT_STRATEGY.md` for the opportunity assessment.
 
@@ -96,9 +96,28 @@ The owner explicitly requested another batch before a new GSC export was availab
 
 Five new isolated models, tools and pages, dedicated browser tests and an independent unit suite. The ZIP path checker reuses the existing read-only archive parser without changing it. No dependencies added; no existing guide content or dates changed. The dynamic sitemap already uses registry entries and its landing dates are unchanged (same publication day). Source-level verification is not a full release gate. The supplied external QA runner checks the five guides, captures 20 targeted PNGs, runs full QA last and packages coverage. Human review and CI remain mandatory.
 
-The CI candidate pins Ubuntu 24.04, installs headless Chromium shell and checks launch/render/screenshot; falls back to installing official system dependencies if needed, then requires a passing smoke check. No change to required `qa` job name or `npm run qa` command. Benchmark the actual hosted run; do not claim a speedup before measuring. See `QA_SETUP.md` for rollback and validation. No separate QA-5 is planned.
+The CI candidate pins Ubuntu 24.04, installs headless Chromium shell and checks launch/render/screenshot; falls back to installing official system dependencies if needed, then requires a passing smoke check. No change to required `qa` job name or `npm run qa` command. The actual hosted run passed in 2m 14s compared with 10m 44s in PR #8; environment setup was 17s including readiness. Retain the configuration; expanded fallback log was not supplied. See `QA_SETUP.md` for rollback and validation. No separate QA-5 is planned.
 
 Remaining backlog: relocation repayment and separate cross-ZIP pairing overlap with existing tools; do not publish without differentiated evidence. Refresh GSC/Bing/GA4 when available before selecting future guides. New pages have not had enough time to demonstrate performance.
+
+## Fifth development batch — Guides #82–91 (candidate)
+
+First ten-guide experiment. No updated GSC export supplied. See CONTENT_STRATEGY.md for research, overlap and limits.
+
+| Guide | Canonical path | Interactive tool |
+|---|---|---|
+| #82 | `/guides/usps-insufficient-address-no-such-number` | USPS Address Return Checker |
+| #83 | `/es/guides/usps-entregado-a-agente-no-recibi-paquete` | Lista de pasos para una entrega a agente |
+| #84 | `/guides/401k-max-out-early-miss-employer-match` | 401(k) Match Timing Comparison |
+| #85 | `/guides/auto-loan-refinance-longer-term-cost` | Auto Refinance Remaining Cost Comparison |
+| #86 | `/guides/car-insurance-pay-in-full-vs-monthly` | Insurance Premium Payment Comparison |
+| #87 | `/guides/zip-extraction-disk-space-needed` | ZIP Extraction Space Checker |
+| #88 | `/guides/email-attachment-smaller-than-message-size-limit` | Email Attachment Message Size Checker |
+| #89 | `/guides/android-phone-charges-but-no-usb-file-transfer` | Android USB File Transfer Checker |
+| #90 | `/guides/time-of-use-electricity-rate-plan-comparison` | Three-Period Electricity Rate Comparison |
+| #91 | `/guides/dash-cam-sd-card-recording-time` | Dash Cam Recording Retention Comparison |
+
+Ten independent model/component/page sets, new unit and browser suites, reciprocal language metadata on the existing English USPS agent page. No new dependencies, CI or gate changes. External runner checks all eleven affected pages and captures 42 PNGs (22 pages, 20 populated states). Full release gate and human review remain mandatory. Candidate local target 183 required tests / 91 optional screenshots. Do not infer traffic or indexing success from publication.
 
 ## Future chat handoffs
 
