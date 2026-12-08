@@ -29,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: `${baseUrl}/tools`,
-            lastModified: new Date("2026-12-02"),
+            lastModified: new Date("2026-12-08"),
             changeFrequency: "weekly",
             priority: 0.9,
         },

@@ -10,7 +10,7 @@ export async function capturePopulated(page, tool, slug) {
   const original = page.viewportSize();
 
   const screenshotStyle = `
-    header {
+    body > div > nav.sticky {
       visibility: hidden !important;
     }
   `;
