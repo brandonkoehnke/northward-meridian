@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   qa:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
 
     steps:
@@ -30,7 +30,25 @@ jobs:
 
       - run: npm ci
 
-      - run: npx playwright install --with-deps chromium
+      # All current browser tests use the default headless Chromium (no channel).
+      - name: Install Chromium headless shell
+        run: npx playwright install --only-shell chromium
+
+      # Avoid slow apt operations when the hosted image can already run Chromium.
+      # If the smoke test fails, install official system dependencies and require a pass.
+      - name: Verify Chromium; install system dependencies only if needed
+        shell: bash
+        run: |
+          smoke() {
+            node --input-type=module -e 'import { chromium } from "@playwright/test"; const browser = await chromium.launch({ headless: true, timeout: 30000 }); try { const page = await browser.newPage(); await page.setContent("<p>Chromium ready</p>"); if (await page.locator("p").textContent() !== "Chromium ready") throw new Error("Browser smoke check failed"); await page.screenshot({ timeout: 30000 }); } finally { await browser.close(); }'
+          }
+          if smoke; then
+            echo "Chromium smoke check passed; skipping apt dependency installation."
+          else
+            echo "Chromium smoke check failed; installing Playwright system dependencies."
+            npx playwright install-deps chromium
+            smoke
+          fi
 
       - run: npm run qa
 
