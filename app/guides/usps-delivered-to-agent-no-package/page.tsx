@@ -21,7 +21,7 @@ const seoDescription = "USPS says Delivered to Agent, but your package is missin
 export const metadata: Metadata = {
   title: seoTitle,
   description: seoDescription,
-  alternates: { canonical: canonicalUrl },
+  alternates: { canonical: canonicalUrl, languages: { en: canonicalUrl, es: "https://www.northwardmeridian.com/es/guides/usps-entregado-a-agente-no-recibi-paquete" } },
   openGraph: { type: "article", title: seoTitle, description: seoDescription, url: canonicalUrl, siteName: "Northward Meridian", publishedTime: "2026-12-01", modifiedTime: guide.lastModified },
   twitter: { card: "summary", title: seoTitle, description: seoDescription },
 };
@@ -36,6 +36,7 @@ const sections = [{"id": "quick-answer", "label": "Quick answer"}, {"id": "agent
 export default function GuidePage() {
   return (
     <GuideLayout category={guide.category} title={guide.title} description={guide.description} updated={guide.updated} readingTime={guide.readingTime} recommendedFor={guide.recommendedFor} bottomLine={guide.bottomLine} sections={sections} structuredData={structuredData}>
+      <div className="mx-auto max-w-4xl px-6 pt-6"><Link lang="es" className="text-sm font-semibold text-[var(--accent)] underline" href="/es/guides/usps-entregado-a-agente-no-recibi-paquete">Leer en español</Link></div>
       <GuideSection id="quick-answer" eyebrow="Quick Answer" title={"A delivered-to-agent scan does not tell you who has your parcel."}>
         <p>USPS tracking can record a delivery to an agent instead of a handoff to you personally. That may involve a receiving service, building mailroom or another person at the destination. The scan by itself does not prove who accepted the item or when you can collect it. Confirm the actual receiving arrangement before deciding who to contact.</p>
       </GuideSection>
