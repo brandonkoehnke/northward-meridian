@@ -1922,3 +1922,33 @@ CONTENT-5 merged at `c7c5ac4`; owner supplied 91/91 structural, 90/90 functional
 | 111 | Power bank Wh and carry-on screen | FAA PackSafe baseline; battery label rating, spare carry-on only, individual Wh thresholds, larger-spare quantity and condition; stricter carrier rules remain controlling. |
 
 Sources are linked on each new page. Follow-up competitor/reference checks included Pottery Barn and CB2 furniture measuring guides, wallpaper supplier pattern-repeat calculators, DigiKey LED tools, Nikon interval guidance and competing time-lapse tools, NPS pass policy and competing itinerary calculators, Eaton/Schneider UPS sizing, DOT baggage guidance and carrier quotes. Treat these as qualitative SERP and task-gap evidence, not observed ranking probability. The selection emphasizes user-entered measurements and verified quotes, browser-local file metadata, explicit unsupported cases and scoped regulatory checks. Review official sources for maintenance-sensitive travel, tax and mortgage topics before release and periodically thereafter. The original report's food safety proposal is intentionally deferred. No changes to prior guide content, publication dates, runtime dependencies or CI setup. All 20 new model sets have independent fixtures; actual build, lint, browser, visual and source-link QA remain mandatory. Reassess organic performance after this batch (111 guides), focusing on query/page impressions, clicks, position, indexing and age-adjusted experimental results rather than total page count.
+
+
+## CONTENT-7 candidate (#112–131) — December 8, 2026
+
+The owner approved the revised 20-guide lineup following Deep Research. The fresh GSC export remains unavailable; rankings and competitor checks are qualitative, not search volume or revenue projections. Retain the 20-guide integrated release and existing release gate. The current baseline is 111 guides and 110 tools; target 131 and 130.
+
+| # | Decision / tool | Distinction |
+|---|---|---|
+| 112 | USPS delayed transit | Latest physical scan, expected delivery, mail class and official investigation step. |
+| 113 | Trusted Traveler household comparison | Eight plans, 60-month common-household model, overlapping benefits, actual quote inputs, credit pools, age and expiry, and marginal time. |
+| 114 | USPS label created | Seller handling and promised delivery, separate from shipping partner handoff. |
+| 115 | Basic Economy vs Main Cabin | Actual comparable quotes and user-entered change exposure. |
+| 116 | Second set of winter tires | Calendar and tread consumption, seasonal service; economics only. |
+| 117 | Window vs portable AC | Actual watts and runtime; distinct cooling rating standards. |
+| 118 | Rental toll plan | User-entered agreement and expected toll days. |
+| 119 | Lease mileage | Contract-specific prepaid miles, overage, refund and buyout scope. |
+| 120 | Phone trade-in | Net resale proceeds, time and failed-sale scenario. |
+| 121 | I2C pull-up range | Rise-time and sink-current limits, tolerance and parallel resistors. |
+| 122 | College aid offers | Grants vs borrowing/work-study, four-year assumptions. |
+| 123 | UART clock tolerance | Two divider-derived rates, oscillator tolerance and receiver-defined timing limit. |
+| 124 | College meal plan | Realistic swipe usage and dining-dollar breakage. |
+| 125 | Camera rent vs buy | Actual quotes and resale net of fees, repeat-use crossover. |
+| 126 | RV shore power | Independent service-leg budgets; no installation or safety certification. |
+| 127 | Early invoice discount | Implied annualized cost, financing and liquidity scenario. |
+| 128 | USB capacity discrepancy | Decimal/binary, partition and filesystem accounting; no counterfeit determination or destructive operations. |
+| 129 | Camping energy planner | Daily usable Wh, cycling loads, inverter loss, recharge and reserve; noncritical loads only. |
+| 130 | Spanish USPS delay | Localized UI/metadata and shared logic with #112. |
+| 131 | Spanish Trusted Traveler | Localized UI/metadata and shared logic with #113. |
+
+Replaced airport parking vs rideshare, aid appeal, generic return/resale and campus parking with the I2C, UART, USB capacity and camping energy opportunities. Engineering calculators and storage explanations already exist (including TI/Microchip documentation, electronics.tools, UART calculators and Seagate/Microsoft support); no claim of uncontested demand. Camping energy tools also compete; distinguish a multi-day load-then-recharge model from existing backup runtime and power-station troubleshooting. Preserve confirmed limits and actual quote inputs, avoid high-liability determinations and maintained card/airline/product price databases. Trusted Traveler is a flagship: dated editable example fees, explicit user-confirmed eligibility, common household travel and membership assumptions, nonduplicated screening events, shared reimbursement caps, no approval or actual queue-time prediction. Review current official program rules and examples periodically. Spanish is selective U.S. localization; do not create artificial clusters. Track cohort performance after publishing; the next selection should use fresh query/page and indexing data rather than merely filling a quota.
