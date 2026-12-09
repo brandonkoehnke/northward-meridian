@@ -1,0 +1,86 @@
+[
+  {
+    "delimiter": ",",
+    "source": "name,note,amount\r\nJos\u00e9,\"line one\nline two\",12.50\r\nAna,\"\"\"quoted\"\", text\",00042\r\n",
+    "rows": [
+      [
+        "name",
+        "note",
+        "amount"
+      ],
+      [
+        "Jos\u00e9",
+        "line one\nline two",
+        "12.50"
+      ],
+      [
+        "Ana",
+        "\"quoted\", text",
+        "00042"
+      ]
+    ]
+  },
+  {
+    "delimiter": ";",
+    "source": "name;note;amount\r\nJos\u00e9;\"line one\nline two\";12.50\r\nAna;\"\"\"quoted\"\", text\";00042\r\n",
+    "rows": [
+      [
+        "name",
+        "note",
+        "amount"
+      ],
+      [
+        "Jos\u00e9",
+        "line one\nline two",
+        "12.50"
+      ],
+      [
+        "Ana",
+        "\"quoted\", text",
+        "00042"
+      ]
+    ]
+  },
+  {
+    "delimiter": "\t",
+    "source": "name\tnote\tamount\r\nJos\u00e9\t\"line one\nline two\"\t12.50\r\nAna\t\"\"\"quoted\"\", text\"\t00042\r\n",
+    "rows": [
+      [
+        "name",
+        "note",
+        "amount"
+      ],
+      [
+        "Jos\u00e9",
+        "line one\nline two",
+        "12.50"
+      ],
+      [
+        "Ana",
+        "\"quoted\", text",
+        "00042"
+      ]
+    ]
+  },
+  {
+    "delimiter": "|",
+    "source": "name|note|amount\r\nJos\u00e9|\"line one\nline two\"|12.50\r\nAna|\"\"\"quoted\"\", text\"|00042\r\n",
+    "rows": [
+      [
+        "name",
+        "note",
+        "amount"
+      ],
+      [
+        "Jos\u00e9",
+        "line one\nline two",
+        "12.50"
+      ],
+      [
+        "Ana",
+        "\"quoted\", text",
+        "00042"
+      ]
+    ]
+  }
+]

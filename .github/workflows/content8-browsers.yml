@@ -1,0 +1,55 @@
+name: CONTENT-8 focused browsers
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'lib/utilities/**'
+      - 'app/components/utilities/**'
+      - 'app/components/article/GuideLayout.tsx'
+      - 'tests/browser/content8.spec.mjs'
+      - 'tests/fixtures/content8/**'
+      - 'playwright.content8.config.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'next.config.ts'
+      - 'tsconfig.json'
+      - 'app/guides/csv-import-preflight-checker/**'
+      - 'app/guides/text-encoding-line-ending-checker/**'
+      - 'app/guides/cross-platform-file-name-path-compatibility-checker/**'
+      - 'app/guides/exif-gps-privacy-checker/**'
+      - 'app/guides/photo-print-resolution-crop-planner/**'
+      - 'app/guides/srt-webvtt-subtitle-preflight-checker/**'
+      - 'app/guides/shipping-box-fit-dim-optimizer/**'
+      - 'app/guides/3d-printing-filament-inventory-job-planner/**'
+      - 'app/es/guides/revisar-metadatos-exif-gps-fotos/**'
+      - 'app/es/guides/revisar-csv-delimitador-codificacion-filas/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: content8-browsers-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  content8-browsers:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      NEXT_PUBLIC_GA_MEASUREMENT_ID: ''
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps firefox webkit
+      - run: npm run build
+      - run: npm run qa:content8:browsers
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: content8-cross-browser
+          path: qa-reports/content8-cross-browser/
+          retention-days: 7

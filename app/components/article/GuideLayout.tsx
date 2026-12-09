@@ -19,6 +19,8 @@ type GuideLayoutProps = {
     sections?: readonly GuideNavigationItem[];
     structuredData?: Record<string, unknown>;
     guidedEntry?: ReactNode;
+    /** Optional tool-first workspace; existing article layouts are unchanged. */
+    leadTool?: ReactNode;
     children: ReactNode;
 };
 
@@ -34,6 +36,7 @@ export default function GuideLayout({
     sections = [],
     structuredData,
     guidedEntry,
+    leadTool,
     children,
 }: GuideLayoutProps) {
     return (
@@ -55,6 +58,8 @@ export default function GuideLayout({
                 updated={updated}
                 readingTime={readingTime}
             />
+
+            {leadTool ?? null}
 
             <DecisionSnapshot
                 locale={locale}
