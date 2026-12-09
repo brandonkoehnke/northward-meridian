@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import DecisionChecklist from "@/app/components/article/DecisionChecklist";
 import EngineBrakingCheck from "./EngineBrakingCheck";
 import GuideLayout from "@/app/components/article/GuideLayout";
+import GuideMethodNote from "@/app/components/article/GuideMethodNote";
 import GuideSection from "@/app/components/article/GuideSection";
 import GuidedEntry from "@/app/components/article/GuidedEntry";
 import {
@@ -166,7 +167,7 @@ export const metadata: Metadata = {
         title: guide.title,
         description: guide.description,
         publishedTime: "2026-09-22",
-        modifiedTime: "2026-09-22",
+        modifiedTime: guide.lastModified,
     },
     twitter: {
         card: "summary",
@@ -181,7 +182,7 @@ const articleJsonLd = {
     headline: guide.title,
     description: guide.description,
     datePublished: "2026-09-22",
-    dateModified: "2026-09-22",
+    dateModified: guide.lastModified,
     mainEntityOfPage: canonicalUrl,
     author: {
         "@type": "Organization",
@@ -210,6 +211,7 @@ export default function EngineBrakingAutomaticTransmissionGuide() {
             guidedEntry={<GuidedEntry scenarios={guidedEntryScenarios} />}
         >
             <EngineBrakingCheck />
+            <GuideMethodNote method={"The decision logic considers transmission type, control method, descent, towing, traction and reported warning symptoms. It is a conservative scenario guide, not a transmission diagnosis or RPM limit. Your vehicle’s manual and current conditions control."} related={["idle-or-turn-car-off-fuel-efficiency", "highway-speed-fuel-cost-time-savings"]} />
 
             <WhyThisMatters id="short-answer">
                 <p>

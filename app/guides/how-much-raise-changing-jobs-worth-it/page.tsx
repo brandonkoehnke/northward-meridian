@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import DecisionChecklist from "@/app/components/article/DecisionChecklist";
 import GuideLayout from "@/app/components/article/GuideLayout";
+import GuideMethodNote from "@/app/components/article/GuideMethodNote";
 import GuideSection from "@/app/components/article/GuideSection";
 import GuidedEntry from "@/app/components/article/GuidedEntry";
 import { InformationCard } from "@/app/components/article/GuidePrimitives";
@@ -20,8 +21,8 @@ const guide = (() => {
 
 const siteUrl = "https://www.northwardmeridian.com";
 const canonicalUrl = `${siteUrl}${guide.href}`;
-const seoTitle = "How Much of a Raise Is Worth Switching Jobs? Calculator";
-const seoDescription = "Use our free job change calculator to find your break-even raise. Compare salary, benefits, retirement contributions, commuting costs, and switching expenses.";
+const seoTitle = guide.title;
+const seoDescription = guide.description;
 
 const guideSections = [
     { id: "break-even-raise-calculator", label: "Break-even raise calculator" },
@@ -111,6 +112,7 @@ export default function BreakEvenRaiseGuide() {
         >
             <div className="mx-auto max-w-4xl px-6 pt-6"><a lang="es" className="text-sm font-semibold text-[var(--accent)] underline" href="/es/guides/cuanto-aumento-sueldo-cambiar-trabajo">Leer la guía en español</a></div>
             <BreakEvenRaiseCalculator />
+            <GuideMethodNote method={"The model compares gross annual compensation and recurring expenses, then divides entered one-time costs by the years you expect to stay. It separates extra commute time from dollar cost. Enter confirmed repayment and forfeiture estimates once; avoid counting the same lost benefits twice."} related={["compare-commute-costs", "sign-on-bonus-repayment-calculator", "leave-job-repay-tuition-reimbursement", "leave-job-before-rsus-vest", "401k-employer-match-vesting-leaving-job"]} />
             <WhyThisMatters id="short-answer">
                 <p>A higher salary does not automatically mean a financially better job. A new role can change bonuses, retirement contributions, health premiums, commuting costs, and other recurring expenses. It can also create one-time costs such as relocation or compensation you forfeit by leaving.</p>
                 <p>A useful starting point is therefore the <strong>break-even salary</strong>: the new salary that offsets the measurable financial disadvantages of switching jobs over the period you expect to stay.</p>

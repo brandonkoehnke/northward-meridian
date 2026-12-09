@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { trackEvent } from "@/lib/analytics";
+import { trackEvent, trackToolAction } from "@/lib/analytics";
 import { calculate,defaults,feeExamples,type Inputs,type Plan } from "./model";
 
 type Lang='en'|'es';
@@ -85,8 +85,8 @@ export default function TravelerTool({locale,anchor}:{locale:Lang;anchor:string}
      {f.options?<><select id={id} aria-label={label.trim()} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal">{f.options.map(([value,en,spanish])=><option key={value} value={value}>{es?spanish:en}</option>)}</select><span className="mt-1 block text-xs font-normal [overflow-wrap:anywhere]">{f.options.find(o=>o[0]===input[f.key])?.[es?2:1]}</span></>:<input id={id} aria-label={label.trim()} type="text" inputMode={f.text?'text':'decimal'} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal"/>}
      {f.hint?<span className="mt-1 block text-xs font-normal leading-5 text-[var(--muted)]">{f.hint[es?1:0]}</span>:null}</label>;})}</div>
   </details>)}
-  <div className="mt-5 flex flex-wrap gap-3"><button type="button" onClick={evaluate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">{L.evaluate}</button><button type="button" onClick={()=>{setInput(defaults);setActive(false);}} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">{L.reset}</button></div>
-  <div className="mt-6" aria-live="polite">{!active?<p>{L.start}</p>:!outcome?.result?<p role="alert" className="font-semibold">{outcome?.error==='range'?L.range:outcome?.error==='option'?L.option:L.number}</p>:<>
+  <div className="mt-5 flex flex-wrap gap-3"><button type="button" onClick={evaluate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">{L.evaluate}</button><button type="button" data-nm-action="reset" onClick={()=>{if(active)trackToolAction("tool_reset", anchor);setInput(defaults);setActive(false);}} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">{L.reset}</button></div>
+  <div className="mt-6" aria-live="polite" data-nm-result-scope data-nm-result={outcome?.result ? "ready" : undefined}>{!active?<p>{L.start}</p>:!outcome?.result?<p role="alert" className="font-semibold">{outcome?.error==='range'?L.range:outcome?.error==='option'?L.option:L.number}</p>:<>
    <h3 className="text-xl font-semibold">{L.result}</h3>
    <p className="mt-2 text-sm leading-6 text-[var(--muted)]">{es?'El plan base incluye únicamente los beneficios restantes de las membresías ya pagadas. No suma dos veces un mismo control de seguridad.':'The baseline includes only remaining benefits of existing paid memberships. The same security screening is not counted twice.'}</p>
    <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-2">{outcome.result.plans.map(p=><article key={p.id} data-plan={p.id} className="min-w-0 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-4">

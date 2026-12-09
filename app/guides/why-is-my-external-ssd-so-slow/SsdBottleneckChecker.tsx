@@ -82,7 +82,7 @@ export default function SsdBottleneckChecker() {
       <SelectField label="Workload" value={workload} set={setWorkload} options={[{value:"large",label:"One large file"},{value:"small",label:"Many small files"},{value:"benchmark",label:"Sequential benchmark"}]} />
       <SelectField label="Speed pattern" value={pattern} set={setPattern} options={[{value:"steady",label:"Consistently slow"},{value:"drops",label:"Starts fast, then drops"},{value:"variable",label:"Varies unpredictably"}]} />
     </div>
-    <div className="mt-8 rounded-2xl border-2 border-[var(--accent)] bg-white p-6" aria-live="polite">
+    <div data-nm-result-scope data-nm-result={result.kind !== "invalid" ? "ready" : undefined} className="mt-8 rounded-2xl border-2 border-[var(--accent)] bg-white p-6" aria-live="polite">
       <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">Diagnostic result · {result.kind === "known-limit" ? "Interface ceiling" : result.kind === "invalid" ? "Invalid input" : result.kind === "plausible" ? "No obvious limit" : "Investigation needed"}</p>
       <h3 className="mt-3 text-xl font-semibold">{result.title}</h3><p className="mt-3 text-sm leading-7 text-[var(--muted)]">{result.summary}</p>
       {result.kind !== "invalid" && <p className="mt-3 text-sm">Observed speed is <strong>{(Number(observed) / Number(advertised) * 100).toFixed(0)}%</strong> of the advertised figure. This percentage is not a pass/fail score.</p>}

@@ -1,7 +1,12 @@
 import assert from 'node:assert/strict';
 import { buildCoverage } from '../support/coverage-core.mjs';
 const guides=[{slug:'a',published:true,tool:{}},{slug:'b',published:true,tool:{}},{slug:'static',published:true},{slug:'draft',published:false,tool:{}}];
-const inventory=['functional a','functional b','structure a','structure b','structure static','directory inventory and filtering','sitemap and unique guide metadata'].map(title=>({title}));
+const inventory=['functional a','functional b','structure a','structure b','structure static','directory inventory and filtering','sitemap and unique guide metadata',
+  'growth analytics: first interaction, result, clipboard success and related navigation',
+  'growth analytics: invalid inputs and reset do not create result events',
+  'growth analytics: local file inputs send only registered public metadata',
+  'growth analytics: Spanish shared model uses the Spanish registry identity',
+  'growth navigation: USPS status links, editorial method notes and locale coverage'].map(title=>({title}));
 const selected=inventory.map(t=>({...t,status:'passed'}));
 const report=(overrides={})=>buildCoverage({guides,inventory,selected,runStatus:'passed',requireFull:true,...overrides});
 assert.equal(report().releaseGate.passed,true);

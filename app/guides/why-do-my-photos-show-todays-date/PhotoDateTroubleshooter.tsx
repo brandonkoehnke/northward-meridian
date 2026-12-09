@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolAction } from "@/lib/analytics";
 
 type Source = "unknown" | "icloud" | "google" | "takeout" | "phone" | "drive" | "message";
 type Destination = "unknown" | "windows" | "mac" | "apple" | "google" | "other";
@@ -64,7 +65,7 @@ export default function PhotoDateTroubleshooter() {
   const [copyStatus, setCopyStatus] = useState("");
   const diagnosis = diagnosePhotoDates({ source, destination, field, scope, embedded, sidecar });
   const summary = ["Northward Meridian — Photo date troubleshooting", `Source: ${source}`, `Where dates look wrong: ${destination}`, `Date field: ${field}`, `Affected files: ${scope}`, `Embedded capture date: ${embedded}`, `JSON sidecar: ${sidecar}`, `Assessment: ${diagnosis.title}`, diagnosis.explanation, ...diagnosis.steps.map((s, i) => `${i + 1}. ${s}`), "https://www.northwardmeridian.com/guides/why-do-my-photos-show-todays-date"].join("\n");
-  async function copySummary() { try { await navigator.clipboard.writeText(summary); setCopyStatus("Diagnostic summary copied."); } catch { setCopyStatus("Clipboard unavailable. Select the summary text and copy it manually."); } }
+  async function copySummary() { try { await navigator.clipboard.writeText(summary); setCopyStatus("Diagnostic summary copied."); trackToolAction("tool_export", "photo-date-checker"); } catch { setCopyStatus("Clipboard unavailable. Select the summary text and copy it manually."); } }
   return <section id="photo-date-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-12"><div className="rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 md:p-9">
     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">Guided diagnostic</p>
     <h2 className="mt-3 text-3xl font-semibold">Find out which photo date changed</h2>
@@ -77,7 +78,7 @@ export default function PhotoDateTroubleshooter() {
       <Select label="Have you checked the embedded capture date?" value={embedded} onChange={setEmbedded} options={[{value:"unknown",label:"No / not sure"},{value:"correct",label:"Yes, it shows the original date"},{value:"missing",label:"Yes, the capture field is missing"},{value:"wrong",label:"Yes, the capture field is wrong"}]}/>
       <Select label="Does the export include JSON sidecar files?" value={sidecar} onChange={setSidecar} options={[{value:"unknown",label:"Not sure"},{value:"yes",label:"Yes"},{value:"no",label:"No"}]}/>
     </div>
-    <div className="mt-8 rounded-2xl border-2 border-[var(--accent)] bg-white p-6" aria-live="polite"><p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">Diagnostic result · {diagnosis.kind === "metadata-present" ? "Capture date found" : diagnosis.kind === "likely-display" ? "Likely timestamp difference" : "Investigation needed"}</p><h3 className="mt-3 text-xl font-semibold">{diagnosis.title}</h3><p className="mt-3 leading-7 text-[var(--muted)]">{diagnosis.explanation}</p><h4 className="mt-5 font-semibold">What to check next</h4><ol className="mt-3 list-decimal space-y-2 pl-5 leading-7">{diagnosis.steps.map(s => <li key={s}>{s}</li>)}</ol></div>
+    <div data-nm-result-scope data-nm-result="ready" className="mt-8 rounded-2xl border-2 border-[var(--accent)] bg-white p-6" aria-live="polite"><p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">Diagnostic result · {diagnosis.kind === "metadata-present" ? "Capture date found" : diagnosis.kind === "likely-display" ? "Likely timestamp difference" : "Investigation needed"}</p><h3 className="mt-3 text-xl font-semibold">{diagnosis.title}</h3><p className="mt-3 leading-7 text-[var(--muted)]">{diagnosis.explanation}</p><h4 className="mt-5 font-semibold">What to check next</h4><ol className="mt-3 list-decimal space-y-2 pl-5 leading-7">{diagnosis.steps.map(s => <li key={s}>{s}</li>)}</ol></div>
     <div className="mt-6"><label htmlFor="photo-date-summary" className="block text-sm font-semibold">Diagnostic summary to copy</label><p className="mt-1 text-xs text-[var(--muted)]">Review the summary before copying. It contains only your selected answers and the suggested next steps.</p><textarea id="photo-date-summary" readOnly rows={8} value={summary} className="mt-3 w-full resize-y rounded-xl border border-[var(--border)] bg-white p-3 text-xs leading-5"/><button type="button" onClick={copySummary} className="mt-3 rounded-xl bg-[var(--foreground)] px-5 py-3 text-sm font-semibold text-white hover:bg-[var(--accent)]">Copy diagnostic summary</button><p role="status" className="mt-2 text-sm">{copyStatus}</p></div>
     <p className="mt-5 text-xs leading-6 text-[var(--muted)]">Do not overwrite original photos, discard JSON sidecars, or run bulk metadata repairs before making a verified backup. The tool does not access your files or send your answers to a server.</p>
   </div></section>;

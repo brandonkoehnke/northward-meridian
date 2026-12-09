@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 
 import GuideLayout from "@/app/components/article/GuideLayout";
+import GuideMethodNote from "@/app/components/article/GuideMethodNote";
 import GuideSection from "@/app/components/article/GuideSection";
 import GuidedEntry from "@/app/components/article/GuidedEntry";
 import { InformationCard } from "@/app/components/article/GuidePrimitives";
@@ -35,11 +36,9 @@ const guide = (() => {
 
 const canonicalUrl = `https://www.northwardmeridian.com${guide.href}`;
 
-const seoTitle =
-  "USPS Says Delivered to Parcel Locker, but No Key?";
+const seoTitle = guide.title;
 
-const seoDescription =
-  "USPS says your package was delivered to a parcel locker, but you have no key or code? Follow a quick checklist for mailbox, management, and USPS next steps.";
+const seoDescription = guide.description;
 
 export const metadata: Metadata = {
   title: seoTitle,
@@ -186,10 +185,12 @@ export default function ParcelLockerGuide() {
       structuredData={structuredData}
       guidedEntry={<GuidedEntry scenarios={scenarios} />}
     >
+      <div className="mx-auto max-w-4xl px-6 pt-6"><div className="rounded-xl border border-[var(--border)] bg-white p-5 text-sm leading-6"><p className="font-semibold">No key? No code?</p><p className="mt-2">For a keyed cluster mailbox, check your regular mailbox first for a tagged locker key. For an electronic or building-managed locker, check the delivery message and ask management who operates it. If the key does not fit, do not force the lock. If access remains unresolved, follow the official USPS guidance below.</p></div></div>
       {/* Interactive checker */}
 
       <div className="mx-auto max-w-4xl px-6 pt-6"><a lang="es" className="text-sm font-semibold text-[var(--accent)] underline" href="/es/guides/usps-paquete-casillero-sin-llave">Leer la guía en español</a></div>
       <ParcelLockerChecker />
+            <GuideMethodNote method={"The checker uses USPS tracking-status guidance and cluster-box access information to choose next steps from your reported access issue, building type and elapsed time. It cannot locate a package or verify a locker assignment."} related={["usps-delivered-to-agent-no-package", "usps-awaiting-delivery-scan"]} />
 
       {/* What the tracking status means */}
 

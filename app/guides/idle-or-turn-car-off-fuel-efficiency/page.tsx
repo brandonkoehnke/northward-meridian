@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import DecisionChecklist from "@/app/components/article/DecisionChecklist";
 import GuideLayout from "@/app/components/article/GuideLayout";
+import GuideMethodNote from "@/app/components/article/GuideMethodNote";
 import GuideSection from "@/app/components/article/GuideSection";
 import GuidedEntry from "@/app/components/article/GuidedEntry";
 import {
@@ -32,8 +33,8 @@ const guide = (() => {
 
 const siteUrl = "https://www.northwardmeridian.com";
 const canonicalUrl = `${siteUrl}${guide.href}`;
-const seoTitle = "Idle vs. Restart Fuel Calculator: Which Saves More Gas?";
-const seoDescription = "Should you idle or turn off your engine? Use our free calculator to estimate fuel costs and savings based on your vehicle, gas price, and idling time.";
+const seoTitle = guide.title;
+const seoDescription = guide.description;
 
 const guideSections = [
     {
@@ -210,10 +211,11 @@ export default function IdleOrTurnCarOffGuide() {
             <div className="mb-6 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
                 <p className="font-semibold">Quick answer: turning off a safely parked, warmed-up gasoline car generally saves fuel during longer waits.</p>
                 <p className="mt-2 text-sm leading-6 text-[var(--muted)]">
-                    U.S. Department of Energy-supported testing found a fuel-use break-even point of roughly 10 seconds under the conditions tested. This is not advice to manually shut off your engine in traffic or when running it is necessary for safety, visibility, or HVAC. Use the calculator below to estimate your own fuel-cost difference.
+                    U.S. Department of Energy-supported testing found a fuel-use break-even point of roughly 10 seconds under the conditions tested. This is not advice to manually shut off your engine in traffic or when running it is necessary for safety, visibility, or HVAC. Use the calculator below to estimate gross idle fuel and its cost; it does not subtract restart fuel.
                 </p>
             </div>
             <IdleVsShutdownCalculator />
+            <GuideMethodNote method={"Gross idle gallons = entered gallons per hour × minutes ÷ 60. Annual cost multiplies that result by stops, days and fuel price. This does not subtract restart fuel, estimate starter wear or decide when it is safe to stop an engine. The roughly 10-second finding is from the cited tests, not a universal vehicle specification."} related={["highway-speed-fuel-cost-time-savings", "engine-braking-automatic-transmission"]} />
 
             <WhyThisMatters id="short-answer">
                 <p>

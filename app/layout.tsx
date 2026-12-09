@@ -5,6 +5,14 @@ import Script from "next/script";
 import "./globals.css";
 import Footer from "./components/Footer";
 import Navigation from "./components/Navigation";
+import GuideAnalytics from "./components/GuideAnalytics";
+import { guides } from "@/lib/guides";
+import { PRODUCTION_ORIGIN, type GuideAnalyticsContext } from "@/lib/analytics";
+
+const analyticsInventory: GuideAnalyticsContext[] = guides.filter(g => g.published).map(g => ({
+  slug: g.slug, href: g.href, locale: g.locale,
+  ...(g.tool ? { tool: { anchor: g.tool.anchor, type: g.tool.type } } : {}),
+}));
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -42,22 +50,25 @@ export default function RootLayout({
           <Footer />
         </div>
 
-        {gaMeasurementId ? (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
-              strategy="afterInteractive"
-            />
-
-            <Script id="google-analytics" strategy="afterInteractive">
-              {`
+        <GuideAnalytics inventory={analyticsInventory} />
+        {gaMeasurementId && /^G-[A-Z0-9]+$/.test(gaMeasurementId) ? (
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              if (window.location.origin === ${JSON.stringify(PRODUCTION_ORIGIN)}) {
                 window.dataLayer = window.dataLayer || [];
-                function gtag(){window.dataLayer.push(arguments);}
-                gtag('js', new Date());
-                gtag('config', '${gaMeasurementId}');
-              `}
-            </Script>
-          </>
+                window.gtag = function(){window.dataLayer.push(arguments);};
+                window.gtag('js', new Date());
+                window.gtag('config', ${JSON.stringify(gaMeasurementId)}, {
+                  allow_google_signals: false,
+                  allow_ad_personalization_signals: false
+                });
+                const tag = document.createElement('script');
+                tag.async = true;
+                tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ${JSON.stringify(gaMeasurementId)};
+                document.head.appendChild(tag);
+              }
+            `}
+          </Script>
         ) : null}
       </body>
     </html>
