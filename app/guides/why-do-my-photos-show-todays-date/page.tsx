@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import GuideLayout from "@/app/components/article/GuideLayout";
+import GuideMethodNote from "@/app/components/article/GuideMethodNote";
 import GuidedEntry from "@/app/components/article/GuidedEntry";
 import GuideSection from "@/app/components/article/GuideSection";
 import WhyThisMatters from "@/app/components/article/WhyThisMatters";
@@ -42,7 +43,9 @@ const scenarios = [
 
 export default function PhotoDateGuide() {
   return <GuideLayout category={guide.category} title={guide.title} description={guide.description} updated={guide.updated} readingTime={guide.readingTime} recommendedFor={guide.recommendedFor} bottomLine={guide.bottomLine} sections={sections} structuredData={structuredData} guidedEntry={<GuidedEntry scenarios={scenarios} />}>
+    <div className="mx-auto max-w-4xl px-6 pt-6"><div className="rounded-xl border border-[var(--border)] bg-white p-5 text-sm leading-6"><p className="font-semibold">Check Date taken, not just Date created.</p><p className="mt-2">On Windows, right-click a sample photo, open Properties, then Details and look for Date taken if available. In Apple Photos, open the Info panel. If the capture date is correct, try sorting by it rather than rewriting metadata. If it is missing, preserve the source library and any JSON sidecars before investigating recovery.</p></div></div>
     <PhotoDateTroubleshooter />
+            <GuideMethodNote method={"The diagnosis compares the date field you see with the original photo metadata and any Google Takeout sidecar you report. It does not inspect files itself, rewrite timestamps or promise recovery. Use the linked local metadata inspector to examine an actual file."} related={["photo-date-checker", "google-takeout-json-files-not-matching-photos", "which-google-takeout-files-can-i-delete"]} />
     <WhyThisMatters id="why-it-matters"><p>Downloading, copying, or importing a photo can create a new file timestamp. That does not automatically erase the date the camera recorded when the picture was taken. A photo library may also display its own edited or imported date, which can differ from the metadata in the downloaded file.</p><p>Before running a bulk repair, check a small sample. You may only need to change how the files are sorted. In other cases, the original file, library, or export sidecar may be needed to investigate the date.</p></WhyThisMatters>
     <GuideSection id="date-types" eyebrow="Date Types" title="Four different dates can describe one photo."><div className="grid gap-4 md:grid-cols-2">
       <InformationCard title="File created"><p>The operating system may assign this when the file is saved, downloaded, or copied to a new location. It is not necessarily the capture date.</p></InformationCard>

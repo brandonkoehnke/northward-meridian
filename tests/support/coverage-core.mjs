@@ -17,7 +17,12 @@ export function buildCoverage({guides,inventory,selected,runStatus,requireFull})
   const toolsDetail=tools.map(g=>row(g.slug,'functional'));
   const count=(rows,key)=>rows.filter(r=>r[key]).length;
   const structuralPassed=count(guidesDetail,'passed'), functionalPassed=count(toolsDetail,'passed');
-  const requiredSiteTests=['directory inventory and filtering','sitemap and unique guide metadata'];
+  const requiredSiteTests=['directory inventory and filtering','sitemap and unique guide metadata',
+    'growth analytics: first interaction, result, clipboard success and related navigation',
+    'growth analytics: invalid inputs and reset do not create result events',
+    'growth analytics: local file inputs send only registered public metadata',
+    'growth analytics: Spanish shared model uses the Spanish registry identity',
+    'growth navigation: USPS status links, editorial method notes and locale coverage'];
   const siteChecks=requiredSiteTests.map(title=>({title,passed:selected.some(t=>t.title===title)&&selected.filter(t=>t.title===title).every(t=>t.status==='passed')}));
   const unregistered=inventory.filter(t=>t.title.startsWith('functional ')&&!tools.some(g=>t.title===`functional ${g.slug}`));
   const reasons=[];

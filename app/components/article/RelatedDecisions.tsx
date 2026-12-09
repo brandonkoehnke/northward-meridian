@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-import { getRelatedGuides } from "@/lib/guides";
+import { getRelatedGuides, getUspsStatusGuides } from "@/lib/guides";
 
 import type { GuideLocale } from "./GuideLocale";
 
@@ -14,6 +14,19 @@ export default function RelatedDecisions({
     currentSlug,
 }: RelatedDecisionsProps) {
     const relatedGuides = getRelatedGuides(currentSlug);
+    const uspsGuides = getUspsStatusGuides(currentSlug);
+    if (uspsGuides.length) return (
+        <section className="mx-auto max-w-4xl px-6 py-16" data-nm-status-navigation>
+            <div className="border-t border-[var(--border)] pt-12">
+                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">USPS</p>
+                <h2 className="mt-3 text-2xl font-semibold tracking-tight">{locale === "es" ? "¿Cambió el estado de rastreo?" : "Did your USPS tracking status change?"}</h2>
+                <p className="mt-3 leading-7 text-[var(--muted)]">{locale === "es" ? "Elija la guía que corresponde al aviso más reciente. Un registro electrónico no siempre demuestra la entrega física." : "Use the guide that matches the latest tracking message. The next step depends on whether USPS has the package, is still delivering it, or recorded a delivery."}</p>
+                <ul className="mt-6 grid min-w-0 gap-3 sm:grid-cols-2">
+                    {uspsGuides.map(g => <li key={g.slug} className="min-w-0"><Link href={g.href} className="block rounded-xl border border-[var(--border)] bg-white p-4 font-semibold leading-6 [overflow-wrap:anywhere] hover:border-[var(--accent)]">{g.title} <span aria-hidden="true">→</span></Link></li>)}
+                </ul>
+            </div>
+        </section>
+    );
     const labels =
         locale === "es"
             ? {

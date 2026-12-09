@@ -104,7 +104,7 @@ export default function IdleVsShutdownCalculator() {
       id="idle-calculator"
       className="scroll-mt-24 mx-auto max-w-4xl px-6 py-16"
     >
-      <div className="border-t border-[var(--border)] pt-12">
+      <div data-nm-result-scope className="border-t border-[var(--border)] pt-12">
         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
           Idle Fuel Calculator
         </p>
@@ -192,6 +192,7 @@ export default function IdleVsShutdownCalculator() {
 
         {hasInteracted ? (
           <div
+            data-nm-result={[idleFuelRate, stopMinutes, stopsPerDay, daysPerYear, fuelPrice].every(v => v.trim() !== "" && Number.isFinite(Number(v)) && Number(v) >= 0) ? "ready" : undefined}
             className="mt-8 rounded-2xl border border-[var(--accent)] bg-white p-8"
             aria-live="polite"
           >

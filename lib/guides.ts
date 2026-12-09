@@ -1327,19 +1327,19 @@ export const guides: GuideSummary[] = [
 
   {
     slug: "usps-delivered-to-parcel-locker-no-key",
-    title: "USPS Says Delivered to a Parcel Locker, but No Key. What Now?",
-    description: "USPS says your package was delivered to a parcel locker, but no key or access code arrived? Check the mailbox, building, and official USPS next steps.",
+    title: "USPS Delivered to a Parcel Locker but No Key or Code? What to Do",
+    description: "USPS tracking says delivered to a parcel locker but you have no key or code? Check your mailbox or building locker, then find the right USPS follow-up step.",
     category: "Household",
     href: "/guides/usps-delivered-to-parcel-locker-no-key",
     locale: "en",
     tags: ["USPS parcel locker no key", "USPS delivered no locker key", "parcel locker missing key", "USPS package says delivered", "cluster mailbox package key"],
     published: true,
     clusters: ["delivery-and-returns"],
-    updated: "November 2026",
-    lastModified: "2026-11-20",
+    updated: "December 2026",
+    lastModified: "2026-12-08",
     readingTime: "4 min",
     recommendedFor: "People whose USPS tracking says delivered to a parcel locker but who did not receive a usable key or access code.",
-    bottomLine: "Check your regular mailbox and any managed mailroom first. If the package remains inaccessible, follow USPS's official delivered-package guidance and contact the delivering Post Office.",
+    bottomLine: "First look in your regular mailbox for a parcel-locker key or delivery notice. For an electronic locker, check the access message and ask building management who controls the locker. If it is still inaccessible, contact the delivering Post Office; use the official missing-delivered-package process when eligible.",
     tool: { anchor: "parcel-locker-checker", type: "decision-check", name: "Parcel Locker Access Checker" },
   },
   {
@@ -1361,19 +1361,19 @@ export const guides: GuideSummary[] = [
   },
   {
     slug: "why-do-my-photos-show-todays-date",
-    title: "Why Do My Photos Show Today’s Date After Downloading Them?",
-    description: "Find out why downloaded photos show the wrong date. Check file timestamps, EXIF capture dates, iCloud, Google Photos, and Google Takeout metadata.",
+    title: "Why Do My Photos Show Today’s Date After Downloading?",
+    description: "Downloaded or transferred photos showing today’s date? Compare Date created, Date taken, EXIF and Google Takeout JSON before changing your original photos.",
     category: "Technology",
     href: "/guides/why-do-my-photos-show-todays-date",
     locale: "en",
     tags: ["photos wrong date after download", "photo date created today", "Google Takeout JSON metadata", "iCloud photo date changed", "EXIF date taken", "photo metadata troubleshooting"],
     published: true,
     clusters: ["data-storage-backup"],
-    updated: "November 2026",
-    lastModified: "2026-11-19",
+    updated: "December 2026",
+    lastModified: "2026-12-08",
     readingTime: "8 min",
     recommendedFor: "People whose downloaded, transferred, or exported photos display the wrong dates in Windows, macOS, Apple Photos, or Google Photos.",
-    bottomLine: "A new file creation date does not necessarily mean the original capture date was lost. Compare file timestamps, embedded capture metadata, and photo-library dates before making changes; preserve originals and JSON sidecars.",
+    bottomLine: "A download or copy can give a file today’s creation date even if the original capture date is still embedded. Check Date taken or DateTimeOriginal and your photo library before changing anything. Keep the original photos and matching Takeout JSON files.",
     tool: { anchor: "photo-date-checker", type: "decision-check", name: "Photo Date Troubleshooter" },
   },
   {
@@ -1414,18 +1414,18 @@ export const guides: GuideSummary[] = [
   {
     slug: "why-is-my-external-ssd-so-slow",
     title: "Why Is My External SSD So Slow? Find the USB Bottleneck",
-    description: "Find why an external SSD transfers slowly with a free checker for USB ports, cables, enclosures, docks, read/write tests and sustained speed.",
+    description: "External SSD stuck near 40 or 450 MB/s, or slowing after a fast start? Compare USB link limits, cable/dock ratings, read vs. write speed and sustained transfers.",
     category: "Technology",
     href: "/guides/why-is-my-external-ssd-so-slow",
     locale: "en",
     tags: ["external SSD slow", "USB-C SSD speed", "USB transfer speed", "SSD bottleneck", "SSD cable speed", "external drive troubleshooting"],
     published: true,
     clusters: ["technology-connectivity"],
-    updated: "November 2026",
-    lastModified: "2026-11-18",
+    updated: "December 2026",
+    lastModified: "2026-12-08",
     readingTime: "11 min",
     recommendedFor: "People troubleshooting an external SSD that transfers files much more slowly than its advertised speed.",
-    bottomLine: "A slow external SSD may be limited by its USB connection, but file type, write cache, heat and the source drive can also matter. Verify the actual link and test one variable at a time before replacing hardware.",
+    bottomLine: "First compare the same read/write workload and verify the negotiated USB link. A USB 2.0 fallback or slower port, cable, hub or enclosure may cap speed; small files, source-drive speed, write cache and heat may also explain slowdowns. Change one variable at a time before buying hardware.",
     tool: { anchor: "ssd-checker", type: "decision-check", name: "External SSD Speed & Bottleneck Checker" },
   },
 
@@ -1765,9 +1765,8 @@ export const guides: GuideSummary[] = [
   },
   {
     slug: "idle-or-turn-car-off-fuel-efficiency",
-    title: "Is It More Fuel Efficient to Idle or Turn Your Car Off?",
-    description:
-      "Understand when idling versus shutting off a vehicle changes fuel use, and why vehicle design, conditions, HVAC needs, and operating requirements matter. Then use the free calculator to estimate the fuel-cost difference for your situation.",
+    title: "Idle or Turn Your Car Off? Does Restarting Use More Gas?",
+    description: "Does idling or restarting use more gas? Learn the roughly 10-second fuel-use finding for a parked, warmed-up car and estimate the fuel used by your own idle time.",
     category: "Automotive",
     href: "/guides/idle-or-turn-car-off-fuel-efficiency",
     locale: "en",
@@ -1780,13 +1779,12 @@ export const guides: GuideSummary[] = [
     ],
     published: true,
     clusters: ["automotive-efficiency"],
-    lastModified: "2026-11-18",
-    updated: "November 2026",
+    lastModified: "2026-12-08",
+    updated: "December 2026",
     readingTime: "9 min",
     recommendedFor:
       "Drivers wondering whether leaving a gasoline vehicle idling during short waits saves fuel compared with shutting the engine off and restarting it.",
-    bottomLine:
-      "For a warmed-up modern passenger vehicle that is safely parked and does not need to remain running for traffic, visibility, HVAC, or another operational reason, unnecessary idling generally uses more fuel than shutting the engine off and restarting it. DOE-supported testing found a fuel-use break-even point of roughly 10 seconds under the conditions tested. That is not a universal command to manually switch off your engine at every brief stop: traffic conditions, vehicle design, temperature, HVAC needs, battery and starter condition, and manufacturer guidance still matter.",
+    bottomLine: "For a safely parked, warmed-up gasoline vehicle, shutting off the engine generally avoids unnecessary idle fuel. DOE-supported testing found a fuel-use crossover around 10 seconds under the conditions tested. Do not manually shut off in traffic or when the engine is needed for safety, visibility or other operational reasons. The calculator estimates gross idle fuel, not exact net restart savings.",
     tool: { anchor: "idle-calculator",
       type: "calculator",
       name: "Idle vs. Shutdown Fuel Calculator",
@@ -1824,8 +1822,7 @@ export const guides: GuideSummary[] = [
   {
     slug: "engine-braking-automatic-transmission",
     title: "Is Engine Braking Bad for an Automatic Transmission?",
-    description:
-      "Understand how engine braking works in automatic transmissions and what gear selection, engine speed, road conditions, and manufacturer guidance have to do with safe use. Then use the free decision check to work through your situation.",
+    description: "Does engine braking hurt an automatic transmission or CVT? Learn when downhill downshifting is normal, when high RPM or slippery roads need caution, and what to check in your manual.",
     category: "Automotive",
     href: "/guides/engine-braking-automatic-transmission",
     locale: "en",
@@ -1838,13 +1835,12 @@ export const guides: GuideSummary[] = [
     ],
     published: true,
     clusters: ["automotive-efficiency"],
-    lastModified: "2026-09-24",
-    updated: "September 2026",
+    lastModified: "2026-12-08",
+    updated: "December 2026",
     readingTime: "9 min",
     recommendedFor:
       "Drivers wondering whether using a lower gear or transmission range for engine braking can damage an automatic transmission.",
-    bottomLine:
-      "Engine braking is a normal operating function of many automatic transmissions, and manufacturers explicitly describe using lower ranges or manual modes for downhill speed control. The important questions are whether the selected range is appropriate for the vehicle, whether engine speed remains within the manufacturer's limits, and whether road conditions make additional engine braking unsafe. Engine braking should complement the friction brakes rather than replace them.",
+    bottomLine: "Engine braking is a normal function of many automatic transmissions. Use only the ranges and methods your owner’s manual permits, stay within the vehicle’s engine-speed limits and adapt to road traction. Use your friction brakes as needed; stop investigating and seek appropriate service for warning lights or unusual behavior.",
     tool: { anchor: "engine-braking-check",
       type: "decision-check",
       name: "Engine Braking Decision Check",
@@ -2641,8 +2637,7 @@ export const guides: GuideSummary[] = [
   {
     slug: "how-much-raise-changing-jobs-worth-it",
     title: "How Much of a Raise Makes Changing Jobs Worth It?",
-    description:
-      "Estimate the salary increase needed to offset differences in bonuses, retirement contributions, health costs, commuting, and one-time switching costs, then consider the career factors that do not fit neatly into a calculator.",
+    description: "Calculate your minimum break-even salary increase when switching jobs. Include bonuses, retirement match, health costs, commuting and one-time repayment costs.",
     category: "Career",
     href: "/guides/how-much-raise-changing-jobs-worth-it",
     locale: "en",
@@ -2658,13 +2653,12 @@ export const guides: GuideSummary[] = [
     ],
     published: true,
     clusters: ["career-compensation"],
-    lastModified: "2026-11-18",
-    updated: "November 2026",
+    lastModified: "2026-12-08",
+    updated: "December 2026",
     readingTime: "14 min",
     recommendedFor:
       "People comparing a new job with their current role and trying to determine how much additional salary would offset measurable compensation, benefit, commuting, and switching-cost differences.",
-    bottomLine:
-      "The raise needed to make a job change financially break even is the amount required to offset recurring compensation and cost differences plus the annualized effect of one-time switching costs. That break-even salary is a useful financial reference point, but it does not determine whether changing jobs is worthwhile because commute time, flexibility, career growth, management, stability, workload, and other nonfinancial factors still matter.",
+    bottomLine: "Calculate a personal break-even raise, not a universal percentage: annual recurring financial disadvantage plus one-time switching costs divided by the expected years at the new job. Compare your actual offer against that gross-dollar threshold, then weigh time, taxes and nonfinancial tradeoffs separately.",
     tool: { anchor: "break-even-raise-calculator", description: "Calculate the raise needed to offset changes in benefits, commuting and switching costs.",
       type: "calculator",
       name: "Break-Even Raise Calculator",
@@ -2779,23 +2773,39 @@ export function getGuidesByLocale(locale: GuideLocale) {
     (guide) => guide.published && guide.locale === locale,
   );
 }
-export function getRelatedGuides(
-  slug: string,
-  limit = 6,
-) {
-  const currentGuide = getGuideBySlug(slug);
-  if (!currentGuide) {
-    return [];
-  }
-  return guides
-    .filter(
-      (guide) =>
-        guide.published &&
-        guide.locale === currentGuide.locale &&
-        guide.slug !== slug &&
-        guide.clusters.some((cluster) =>
-          currentGuide.clusters.includes(cluster),
-        ),
-    )
-    .slice(0, limit);
+/** Closely related workflows first; fill remaining slots from existing clusters. */
+const priorityRelated: Readonly<Record<string, readonly string[]>> = {
+  "why-do-my-photos-show-todays-date": ["photo-date-checker", "google-takeout-json-files-not-matching-photos", "which-google-takeout-files-can-i-delete", "extract-multiple-google-takeout-zip-files"],
+  "photo-date-checker": ["why-do-my-photos-show-todays-date", "google-takeout-json-files-not-matching-photos", "which-google-takeout-files-can-i-delete"],
+  "google-takeout-json-files-not-matching-photos": ["why-do-my-photos-show-todays-date", "photo-date-checker", "which-google-takeout-files-can-i-delete"],
+  "which-google-takeout-files-can-i-delete": ["google-takeout-json-files-not-matching-photos", "photo-date-checker", "why-do-my-photos-show-todays-date"],
+  "how-much-raise-changing-jobs-worth-it": ["compare-commute-costs", "leave-job-repay-tuition-reimbursement", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest", "401k-employer-match-vesting-leaving-job", "401k-loan-after-leaving-job-offset"],
+  "compare-commute-costs": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement"],
+  "leave-job-repay-tuition-reimbursement": ["how-much-raise-changing-jobs-worth-it", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest"],
+  "sign-on-bonus-repayment-calculator": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "leave-job-before-rsus-vest"],
+  "leave-job-before-rsus-vest": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "sign-on-bonus-repayment-calculator"],
+  "401k-employer-match-vesting-leaving-job": ["how-much-raise-changing-jobs-worth-it", "401k-loan-after-leaving-job-offset", "leave-job-before-rsus-vest"],
+  "401k-loan-after-leaving-job-offset": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "401k-direct-indirect-rollover-withholding"],
+  "idle-or-turn-car-off-fuel-efficiency": ["engine-braking-automatic-transmission", "highway-speed-fuel-cost-time-savings", "compare-commute-costs"],
+  "engine-braking-automatic-transmission": ["idle-or-turn-car-off-fuel-efficiency", "highway-speed-fuel-cost-time-savings"],
+  "why-is-my-external-ssd-so-slow": ["usb-drive-smaller-than-advertised-capacity-checker", "android-phone-charges-but-no-usb-file-transfer", "usb-c-dock-only-one-monitor", "usb-c-monitor-not-working", "ethernet-stuck-at-100-mbps", "file-too-large-for-fat32"],
+  "usb-c-dock-only-one-monitor": ["usb-c-monitor-not-working", "why-is-my-external-ssd-so-slow"],
+  "usb-c-monitor-not-working": ["usb-c-dock-only-one-monitor", "why-is-my-external-ssd-so-slow"],
+  "usb-drive-smaller-than-advertised-capacity-checker": ["why-is-my-external-ssd-so-slow", "size-on-disk-larger-than-file-size"],
+};
+export function getRelatedGuides(slug: string, limit = 6) {
+  const current = getGuideBySlug(slug);
+  if (!current || limit <= 0) return [];
+  const eligible = (g: GuideSummary | undefined): g is GuideSummary => !!g && g.published && g.locale === current.locale && g.slug !== slug;
+  const preferred = Object.hasOwn(priorityRelated, slug) ? priorityRelated[slug] : [];
+  const first = preferred.map(getGuideBySlug).filter(eligible);
+  const cluster = guides.filter(g => eligible(g) && g.clusters.some(c => current.clusters.includes(c)));
+  return [...new Map([...first, ...cluster].map(g => [g.slug, g])).values()].slice(0, limit);
+}
+
+/** Complete same-language USPS status navigation, not a new indexable landing page. */
+export function getUspsStatusGuides(slug: string) {
+  const current = getGuideBySlug(slug);
+  if (!current?.slug.startsWith("usps-") || !current.clusters.includes("delivery-and-returns")) return [];
+  return guides.filter(g => g.published && g.locale === current.locale && g.slug !== slug && g.slug.startsWith("usps-") && g.clusters.includes("delivery-and-returns"));
 }

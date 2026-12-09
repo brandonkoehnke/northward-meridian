@@ -199,7 +199,7 @@ export default function EngineBrakingCheck() {
             id="engine-braking-check"
             className="scroll-mt-24 mx-auto max-w-4xl px-6 py-16"
         >
-            <div className="border-t border-[var(--border)] pt-12">
+            <div data-nm-result-scope className="border-t border-[var(--border)] pt-12">
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
                     Engine Braking Check
                 </p>
@@ -361,6 +361,7 @@ export default function EngineBrakingCheck() {
 
                 {hasInteracted ? (
                     <div
+                        data-nm-result="ready"
                         className="mt-8 rounded-2xl border border-[var(--accent)] bg-white p-8"
                         aria-live="polite"
                     >

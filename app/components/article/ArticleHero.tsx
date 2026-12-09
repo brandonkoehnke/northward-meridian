@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { GuideLocale } from "./GuideLocale";
 
 type ArticleHeroProps = {
@@ -36,6 +37,14 @@ export default function ArticleHero({
                     {readingTime} {locale === "es" ? " de lectura" : "read"}
                 </span>
             </div>
+
+            <p className="mt-3 text-sm text-[var(--muted)]">
+                {locale === "es" ? "Publicado por " : "Published by "}Northward Meridian
+                <span aria-hidden="true"> · </span>
+                <Link href="/about#founder" className="underline underline-offset-2">{locale === "es" ? "Fundador" : "Founder"}</Link>
+                <span aria-hidden="true"> · </span>
+                <Link href="/about#methodology" className="underline underline-offset-2">{locale === "es" ? "Metodología (en inglés)" : "Methodology"}</Link>
+            </p>
 
             <p className="mt-8 max-w-3xl text-xl leading-9 text-[var(--muted)]">
                 {description}

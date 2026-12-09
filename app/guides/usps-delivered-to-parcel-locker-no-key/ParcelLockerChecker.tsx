@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolAction } from "@/lib/analytics";
 
 const options = [
   { value: "none", label: "No key or access code" },
@@ -24,7 +25,7 @@ export default function ParcelLockerChecker() {
   ];
   const summary = `Northward Meridian - USPS parcel locker access\nIssue: ${options.find((x) => x.value === access)?.label}\nManaged building: ${building}\nMore than one postal business day since Delivered: ${elapsed}\nNext steps:\n${steps.map((s, i) => `${i + 1}. ${s}`).join("\n")}\nhttps://www.northwardmeridian.com/guides/usps-delivered-to-parcel-locker-no-key`;
   async function copy() {
-    try { await navigator.clipboard.writeText(summary); setCopied(true); }
+    try { await navigator.clipboard.writeText(summary); setCopied(true); trackToolAction("tool_export", "parcel-locker-checker"); }
     catch { setCopied(false); }
   }
   return <section id="parcel-locker-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-12">
@@ -43,7 +44,7 @@ export default function ParcelLockerChecker() {
           <select className="mt-2 w-full rounded-xl border border-[var(--border)] bg-white p-3 font-normal" value={elapsed} onChange={(e) => { setElapsed(e.target.value); setCopied(false); }}><option value="unknown">Not sure</option><option value="more">Yes</option><option value="less">No</option></select>
         </label>
       </div>
-      <div className="mt-8 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-5">
+      <div data-nm-result-scope data-nm-result="ready" className="mt-8 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-5">
         <h3 className="font-semibold">Your next steps</h3><ol className="mt-4 list-decimal space-y-3 pl-5 text-sm leading-6">{steps.map((step) => <li key={step}>{step}</li>)}</ol>
       </div>
       <label htmlFor="parcel-summary" className="mt-7 block text-sm font-semibold">Summary to copy</label>

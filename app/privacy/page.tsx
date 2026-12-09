@@ -21,13 +21,27 @@ export default function PrivacyPage() {
             <h2 className="text-2xl font-semibold">Information We Collect</h2>
 
             <p className="mt-4 leading-8 text-[var(--muted)]">
-              Northward Meridian may collect anonymous usage information such as page
+              Northward Meridian may collect usage information such as page
               views, browser type, device information, and general geographic
-              region through analytics tools. This information helps improve the
-              website and understand which guides are most useful.
+              region through Google Analytics. Analytics can use cookies or other identifiers;
+              this information is not necessarily anonymous. We use it to understand which
+              guides and tools are useful.
             </p>
           </section>
 
+          <section>
+            <h2 className="text-2xl font-semibold">Interactive Tools and Analytics</h2>
+            <p className="mt-4 leading-8 text-[var(--muted)]">
+              Our custom guide events report fixed actions (for example, starting a tool,
+              displaying a result, successfully copying or exporting a result, resetting,
+              or following a related guide) and the public guide identifier, language and tool type.
+              They do not include entered financial figures, selected answers, calculated results,
+              file names, paths, file contents or clipboard contents. The local file tools process
+              selected files in the browser. Analytics does not need those files to measure use.
+              A guide visit or displayed result does not prove a problem was solved.
+            </p>
+            <p className="mt-4 leading-8 text-[var(--muted)]">Google Analytics also processes ordinary web usage data according to its own privacy policies. You can use browser privacy controls or the <a className="font-semibold text-[var(--accent)] underline" href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">Google Analytics opt-out add-on</a> to limit collection. Preview and local deployments do not load the production analytics tag.</p>
+          </section>
           <section>
             <h2 className="text-2xl font-semibold">Cookies</h2>
 

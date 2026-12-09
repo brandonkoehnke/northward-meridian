@@ -326,7 +326,7 @@ export default function BreakEvenRaiseCalculator() {
 
                     </CalculatorSection>
 
-                    <div className="mt-10 border-t border-[var(--border)] pt-10">
+                    <div data-nm-result-scope data-nm-result={hasInteracted && salary > 0 && years > 0 ? "ready" : undefined} className="mt-10 border-t border-[var(--border)] pt-10">
 
                         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--accent)]">Your results</p>
 

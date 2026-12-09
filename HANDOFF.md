@@ -1,6 +1,6 @@
 # Northward Meridian — Chat Handoff
 
-**Snapshot: December 8, 2026 — PR #11 owner-reported merged; Guides #112–131 prepared for validation.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
+**Snapshot: December 8, 2026 — CONTENT-7 merged in PR #12; GROWTH-1 candidate prepared from exact archive of c292384.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first
 
@@ -152,3 +152,13 @@ Local runner `NM-QA-92-111.ps1` checks all 20 guides, captures 40 page and 40 po
 ## Future chat handoffs
 
 Use a clean, synchronized checkout and `git archive --format=zip --output=NM-handoff.zip HEAD` (choose an output location outside the repository if practical). Include current QA output and relevant analytics exports separately when useful. Do not include `.env.local`, credentials, `node_modules`, `.next`, generated QA reports or Git internals in the source archive. Update this handoff at meaningful milestones; avoid duplicating fixed counts throughout the other docs.
+
+## GROWTH-1 handoff (current candidate)
+
+- Fresh owner-provided `NM-GROWTH-1.zip` Git archive identifies merged PR #12 commit `c292384ceecf4404846be9362f728d72db8daa5a`. Owner reported CONTENT-7 full local pass: 131/131 structure, 130/130 functional, 263 passes, 131 optional screenshot skips, 131.1 s; hosted QA 2m45s. Production verification and IndexNow receipts not independently confirmed. This supersedes the older candidate and baseline notes above.
+- No new guides, tools, dependencies or clusters. Six revised guides (parcel locker, photo dates, idle/shutdown, break-even raise, engine braking, external SSD) retain canonical URLs and receive December 8 substantive revision dates. Added same-language USPS status navigation, prioritized workflow links, method notes and About methodology.
+- `npm run verify:production` is read-only (optional `-- --all` checks all guides). Run after deployed merge; reconcile 123 English guides, 122 English tools, 8 Spanish guides and 131 sitemap guide URLs. This is not an indexing report. The prior crawler's 105/104 values match the CONTENT-6 English inventory and do not establish a failed deploy.
+- Custom GA4 schema is restricted to public guide metadata and fixed actions. First interaction across 130 tools; result markers on 46 routes, reset on 40 and successful copy pilot on 2. Existing per-tool changed/started telemetry retired, including value/scenario parameters. Do not compare old event counts directly with new ones. See README for required GA4 settings and scope; GA4 settings not changed here. Full gate and visual QA still required for this candidate.
+- GSC-1 remains separate and pending Google authentication. CONTENT-8 should focus on 8–12 differentiated tools and reuse validated local parsers, not on guide-count growth.
+
+GROWTH-1 founder revision: About includes Brandon Koehnke, mechanical and electrical engineering bachelor’s degrees from Messiah University and an MBA in Organizational Leadership from Eastern University, linked Person/Organization identity, and methodology without development-tool branding. Founder wording approved by the owner; no employer affiliation or endorsement language. General professional-advice limitations remain in methodology and Terms of Use. Shared ArticleHero identifies the publisher in both locales; this is not a claim of personal authorship or expert review. Verify founder details and shared layout before release.
