@@ -1295,3 +1295,15 @@ Interactive tools must include a dedicated functional scenario with independent 
 - Structural QA now checks initial guide page horizontal overflow at 390 px. Test populated mobile states as well; neither assertion establishes responsiveness at every width or text scale. Use explicit shrinkable grid tracks (`grid-cols-1`), `min-w-0` on grid/flex children and appropriate wrapping for filenames, result values and long labels. Avoid global overflow clipping as a substitute for fixing the cause. Keep shared mobile hero typography compact and preserve desktop sizes; inspect long titles.
 - Text can appear both in the main result and a copyable textarea. Scope Playwright assertions to the actual result heading, list item or stable metric-card attribute rather than unqualified text matching. Test the visible summary separately when relevant.
 - File audit candidates are not verified identities: retain provenance, distinguish ambiguous/conflicting/skipped entries from unmatched entries, report limits, and do not imply that an unmatched sidecar or media file should be deleted. Never include file names, paths, contents or other user-entered data in analytics events.
+
+
+# CONTENT-8 TOOL-FIRST WORKSPACES
+
+Use the optional `GuideLayout.leadTool` only for genuine task-first utilities. Keep the existing hero, colors, typography, decision snapshot, methodology, sources, limitations and related workflows. Existing article layouts remain unchanged. Place a plain privacy statement, native selector, explicit limits and meaningful run/cancel controls before extended explanatory text.
+
+Distinguish complete scans from partial results; errors, warnings and notes are not interchangeable. Retain stable diagnostic codes and local evidence; explain limitations instead of claiming universal compatibility, anonymity, print quality or subtitle compliance. Paginate lengthy findings and wrap all untrusted text on 390 px screens. Never render file content as HTML or send image blobs to an optimizer. Reports should be explicitly downloaded, redacted by default and clearly labeled when private evidence is included.
+
+Share EN/ES engines. Localize instructions, controls, errors and examples; retain machine-readable schema keys/codes. Spanish CSV must exercise semicolon/decimal-comma and accented examples. Do not add internal release labels or unnecessary AI references to public copy. Inputs, file properties, findings and calculated outputs are forbidden analytics payloads; public tool identifiers and fixed engagement actions only.
+
+
+For explicit-load inventory workspaces, prevent native form restoration from silently displaying stale inputs after reload; preserve explicit user consent and loading semantics. Verify live input values across browsers.

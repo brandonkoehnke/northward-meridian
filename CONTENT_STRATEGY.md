@@ -1,5 +1,15 @@
 # Northward Meridian Content Strategy
 
+## Approved CONTENT-8 execution, December 9, 2026
+
+Product selection and architecture planning are complete. Build #132-141 as one integrated batch, with technical checkpoints rather than separate publishing releases: CSV, encoding/newlines, cross-platform filenames, EXIF/GPS, photo print/crop, SRT/WebVTT, shipping fit/DIM, filament inventory/jobs, Spanish EXIF and Spanish CSV. New candidate inventory is 141 guides / 140 tools; this is not a production or traffic claim.
+
+Prioritize local user-supplied workflows, transparent bounded checks, useful diagnostics, exportable reports and shared EN/ES engines. Preserve GROWTH-1 navigation/editorial wording and old registry dates. Utility workspaces may precede article context using the optional tool-first layout. Never send user file data, names, sizes, findings, coordinates, inputs or results to analytics; fixed public registry metadata only. Do not add public-facing internal-release or unnecessary AI references.
+
+The integrated candidate and deferred extensions are detailed in `CONTENT8_IMPLEMENTATION.md`. Local functional qualification and contact-sheet visual review passed; production release remains pending. See `CONTENT8_VALIDATION.md`. This approved scope supersedes earlier numbered CONTENT-8 idea lists or staged-release recommendations, not the wider editorial principles below.
+
+Future non-blocking refinements: collapsible shipping box and filament spool/job groups, loaded-image crop screenshots, compact mobile diagnostic summaries and stronger plain-language diagnostic hierarchy. Prioritize using observed engagement; do not expand CONTENT-8 during closeout.
+
 This document defines how Northward Meridian chooses what to publish,
 how it evaluates opportunities, how topic clusters should develop, and
 how search data should influence future expansion.

@@ -1,5 +1,15 @@
 # Northward Meridian — Chat Handoff
 
+## Current candidate - CONTENT-8, December 9, 2026
+
+The supplied Git archive identifies exact baseline `683d2f95ca961ada98f8512c9e299293550636f3`; both upload copies were identical. The owner confirms GROWTH-1 merged/deployed/production-verified, with 131 published guides, 130 tools and 268 required browser passes. This candidate adds the approved integrated batch #132-141: **141 guides / 140 tools**. Old registry entries, dates, canonical routes, founder wording and GROWTH-1 behavior are preserved.
+
+Owner-local qualification, December 9, 2026: full `npm run qa` passed in 147.2 s (295 required Chromium tests, 141 optional screenshot skips, 141/141 structural and 140/140 dedicated functional coverage). Focused Firefox/WebKit passed 34/34 in 31.3 s after the filament form-restoration correction (three isolated Firefox repeats passed). Populated QA passed 140/140 with 280 nonempty screenshots; all 40 new initial/populated desktop/mobile captures were reviewed at contact-sheet scale with no obvious blocking layout defect. The initial Spanish CSV full-page capture failed, but both device images were present in the final archive. Twelve byte-sensitive fixtures match staged raw Git blobs; all 48 CONTENT-8 engine/integration groups and 3,000 seeded properties passed after fixture protection. These are scenario results, not exhaustive certification. Hosted CI, merge, deployment, production verification and IndexNow remain pending. Advisory output, bundle comparison, external link warning disposition and detailed accessibility review have not been supplied for final review.
+
+Read `CONTENT8_IMPLEMENTATION.md`, `CONTENT8_DEPENDENCIES.md`, `CONTENT8_VALIDATION.md`, and `CONTENT8_INSTALLATION.md`. Feature scope is frozen. Review outstanding evidence, run the full QA gate last, inspect staged changes and obtain owner approval before release. Do not reapply the original installer or use `-QaOnly` on the deliberately modified candidate. `lib/guides.ts` and fresh QA reports remain authoritative.
+
+### Earlier snapshots below (historical; superseded for current status)
+
 **Snapshot: December 8, 2026 — CONTENT-7 merged in PR #12; GROWTH-1 candidate prepared from exact archive of c292384.** The current checkout, registry and fresh validation results take precedence over historical prose. This is a documentation snapshot, not a live production or search audit.
 
 ## Read first

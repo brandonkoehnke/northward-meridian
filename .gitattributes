@@ -1,0 +1,10 @@
+# CONTENT-8 byte-sensitive regression fixtures
+tests/fixtures/content8/**/*.csv -text
+tests/fixtures/content8/**/*.txt -text
+tests/fixtures/content8/**/*.srt -text
+tests/fixtures/content8/**/*.vtt -text
+tests/fixtures/content8/**/*.jpg -text
+tests/fixtures/content8/**/*.png -text
+tests/fixtures/content8/**/*.tiff -text
+tests/fixtures/content8/**/*.webp -text
+tests/fixtures/content8/invalid-utf8.txt -diff

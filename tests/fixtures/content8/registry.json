@@ -1,0 +1,92 @@
+[
+  {
+    "number": 132,
+    "slug": "csv-import-preflight-checker",
+    "href": "/guides/csv-import-preflight-checker",
+    "locale": "en",
+    "anchor": "nm-csv-import-preflight-checker",
+    "kind": "csv",
+    "pair": "revisar-csv-delimitador-codificacion-filas"
+  },
+  {
+    "number": 133,
+    "slug": "text-encoding-line-ending-checker",
+    "href": "/guides/text-encoding-line-ending-checker",
+    "locale": "en",
+    "anchor": "nm-text-encoding-line-ending-checker",
+    "kind": "text",
+    "pair": null
+  },
+  {
+    "number": 134,
+    "slug": "cross-platform-file-name-path-compatibility-checker",
+    "href": "/guides/cross-platform-file-name-path-compatibility-checker",
+    "locale": "en",
+    "anchor": "nm-cross-platform-file-name-path-compatibility-checker",
+    "kind": "filenames",
+    "pair": null
+  },
+  {
+    "number": 135,
+    "slug": "exif-gps-privacy-checker",
+    "href": "/guides/exif-gps-privacy-checker",
+    "locale": "en",
+    "anchor": "nm-exif-gps-privacy-checker",
+    "kind": "metadata",
+    "pair": "revisar-metadatos-exif-gps-fotos"
+  },
+  {
+    "number": 136,
+    "slug": "photo-print-resolution-crop-planner",
+    "href": "/guides/photo-print-resolution-crop-planner",
+    "locale": "en",
+    "anchor": "nm-photo-print-resolution-crop-planner",
+    "kind": "photo",
+    "pair": null
+  },
+  {
+    "number": 137,
+    "slug": "srt-webvtt-subtitle-preflight-checker",
+    "href": "/guides/srt-webvtt-subtitle-preflight-checker",
+    "locale": "en",
+    "anchor": "nm-srt-webvtt-subtitle-preflight-checker",
+    "kind": "subtitles",
+    "pair": null
+  },
+  {
+    "number": 138,
+    "slug": "shipping-box-fit-dim-optimizer",
+    "href": "/guides/shipping-box-fit-dim-optimizer",
+    "locale": "en",
+    "anchor": "nm-shipping-box-fit-dim-optimizer",
+    "kind": "shipping",
+    "pair": null
+  },
+  {
+    "number": 139,
+    "slug": "3d-printing-filament-inventory-job-planner",
+    "href": "/guides/3d-printing-filament-inventory-job-planner",
+    "locale": "en",
+    "anchor": "nm-3d-printing-filament-inventory-job-planner",
+    "kind": "filament",
+    "pair": null
+  },
+  {
+    "number": 140,
+    "slug": "revisar-metadatos-exif-gps-fotos",
+    "href": "/es/guides/revisar-metadatos-exif-gps-fotos",
+    "locale": "es",
+    "anchor": "nm-revisar-metadatos-exif-gps-fotos",
+    "kind": "metadata",
+    "pair": "exif-gps-privacy-checker"
+  },
+  {
+    "number": 141,
+    "slug": "revisar-csv-delimitador-codificacion-filas",
+    "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
+    "locale": "es",
+    "anchor": "nm-revisar-csv-delimitador-codificacion-filas",
+    "kind": "csv",
+    "pair": "csv-import-preflight-checker"
+  }
+]
