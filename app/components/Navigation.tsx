@@ -11,7 +11,7 @@ export default function Navigation() {
 
     return (
         <nav className="sticky top-0 z-50 border-b border-[var(--border)] bg-[var(--background)]/95 backdrop-blur">
-            <div className="mx-auto flex max-w-6xl items-center px-5 py-4 sm:px-6 sm:py-5">
+            <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-5 py-3 sm:flex-nowrap sm:px-6 sm:py-5">
                 <Link
                     href={spanish ? "/es" : "/"}
                     className="flex min-w-0 items-center gap-3 text-[var(--foreground)] transition-colors hover:text-[var(--accent)]"
@@ -22,7 +22,7 @@ export default function Navigation() {
                     </span>
                 </Link>
 
-                <div className="ml-auto flex shrink-0 items-center gap-3 pl-3 text-sm font-medium sm:gap-8 sm:pl-6">
+                <div className="flex w-full flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium sm:ml-auto sm:w-auto sm:shrink-0 sm:gap-5 sm:pl-3">
                     <Link
                         href={spanish ? "/es" : "/guides"}
                         className="text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
@@ -44,12 +44,14 @@ export default function Navigation() {
                     </Link>
                     {spanish ? (
                         <Link
-                            href="/guides"
+                            href="/guides" lang="en"
                             className="text-[var(--muted)] transition-colors hover:text-[var(--accent)]"
                         >
                             English
                         </Link>
-                    ) : null}
+                    ) : (
+                        <Link href="/es" prefetch={false} lang="es" className="text-[var(--muted)] transition-colors hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]">Español</Link>
+                    )}
                 </div>
             </div>
         </nav>

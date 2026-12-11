@@ -1,5 +1,9 @@
 # Northward Meridian
 
+## GROWTH-2 finalization candidate — December 11, 2026
+
+The production baseline is CONTENT-8 merge `41a194c`, with 141 guides / 140 tools. This candidate adds no public routes or runtime dependencies. For current install/QA and strategy, read `GROWTH2_FINALIZATION.md`, `GROWTH2_INSTALLATION.md`, `GROWTH2_IMPLEMENTATION.md`, `GROWTH2_VALIDATION.md`, `GROWTH2_MEASUREMENT.md` and `DISTRIBUTION1_PILOT.md` before older instructions. GROWTH-2 adds six homepage shortcuts, optional task filters, Spanish anchor navigation, exact directory membership checks and risk-based maintenance reporting (`npm run maintenance:report`). All existing guide dates and engine behavior are preserved. **The analytics activation instructions here supersede the earlier GROWTH-1 GA tag setup:** production collection is off unless affirmative versioned browser-local analytics consent is present, the canonical origin and safe route match, and both the existing measurement ID and `NEXT_PUBLIC_NM_ANALYTICS_READY=1` are set at build time after owner GA stream and actual-tag privacy clearance. Advertising consent stays denied. Decline/withdrawal do not restrict any tool. The owner-qualified core 312-test gate is historical; final amended candidate requires 314 required Chromium tests and 50 targeted Firefox/WebKit invocations. Keep local analytics off; the QA mock is not proof of real collection. See runbook before deploying. Candidate requires full local QA, focused cross-browser and visual review, then owner-approved CI/deployment. Do not claim new release or performance results before verification.
+
 Northward Meridian is a decision-guide website designed to help people
 make practical real-world decisions using research, evidence, math, and
 useful decision tools.

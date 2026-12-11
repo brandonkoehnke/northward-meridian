@@ -1,0 +1,1139 @@
+{
+  "schemaVersion": 1,
+  "intervalsDays": {
+    "critical": 60,
+    "high": 90,
+    "moderate": 180,
+    "evergreen": 365
+  },
+  "guides": [
+    {
+      "slug": "3d-printing-filament-inventory-job-planner",
+      "href": "/guides/3d-printing-filament-inventory-job-planner",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "401k-direct-indirect-rollover-withholding",
+      "href": "/guides/401k-direct-indirect-rollover-withholding",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "401k-employer-match-vesting-leaving-job",
+      "href": "/guides/401k-employer-match-vesting-leaving-job",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "401k-loan-after-leaving-job-offset",
+      "href": "/guides/401k-loan-after-leaving-job-offset",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "401k-max-out-early-miss-employer-match",
+      "href": "/guides/401k-max-out-early-miss-employer-match",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "airline-24-hour-cancellation-rule-checker",
+      "href": "/guides/airline-24-hour-cancellation-rule-checker",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "android-phone-charges-but-no-usb-file-transfer",
+      "href": "/guides/android-phone-charges-but-no-usb-file-transfer",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "auto-loan-refinance-longer-term-cost",
+      "href": "/guides/auto-loan-refinance-longer-term-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "basic-economy-vs-main-cabin-real-cost",
+      "href": "/guides/basic-economy-vs-main-cabin-real-cost",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "camping-power-station-daily-energy-planner",
+      "href": "/guides/camping-power-station-daily-energy-planner",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "can-chest-freezer-save-money",
+      "href": "/guides/can-chest-freezer-save-money",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "can-i-use-ai-for-my-college-assignment",
+      "href": "/guides/can-i-use-ai-for-my-college-assignment",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "can-this-op-amp-work-with-my-supply-voltage",
+      "href": "/guides/can-this-op-amp-work-with-my-supply-voltage",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "car-insurance-pay-in-full-vs-monthly",
+      "href": "/guides/car-insurance-pay-in-full-vs-monthly",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "checked-baggage-vs-shipping-luggage",
+      "href": "/guides/checked-baggage-vs-shipping-luggage",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "closing-vents-unused-rooms-save-energy",
+      "href": "/guides/closing-vents-unused-rooms-save-energy",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "cloud-backup-upload-time-calculator",
+      "href": "/guides/cloud-backup-upload-time-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "college-meal-plan-cost-per-meal",
+      "href": "/guides/college-meal-plan-cost-per-meal",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "compare-college-financial-aid-offers",
+      "href": "/guides/compare-college-financial-aid-offers",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "compare-commute-costs",
+      "href": "/guides/compare-commute-costs",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "compare-two-folders-backup-checker",
+      "href": "/guides/compare-two-folders-backup-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "credit-card-interest-after-paying-off-balance",
+      "href": "/guides/credit-card-interest-after-paying-off-balance",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "cross-platform-file-name-path-compatibility-checker",
+      "href": "/guides/cross-platform-file-name-path-compatibility-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "csv-import-preflight-checker",
+      "href": "/guides/csv-import-preflight-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "cuanto-aumento-sueldo-cambiar-trabajo",
+      "href": "/es/guides/cuanto-aumento-sueldo-cambiar-trabajo",
+      "locale": "es",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "dash-cam-sd-card-recording-time",
+      "href": "/guides/dash-cam-sd-card-recording-time",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "dehumidifier-replacement-energy-payback",
+      "href": "/guides/dehumidifier-replacement-energy-payback",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "dirty-engine-air-filter-gas-mileage",
+      "href": "/guides/dirty-engine-air-filter-gas-mileage",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "dishwasher-vs-hand-washing-cost",
+      "href": "/guides/dishwasher-vs-hand-washing-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "href": "/guides/do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "does-a-heat-pump-dryer-need-a-drain",
+      "href": "/guides/does-a-heat-pump-dryer-need-a-drain",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "does-turning-the-thermostat-down-at-night-save-money",
+      "href": "/guides/does-turning-the-thermostat-down-at-night-save-money",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "early-payment-discount-vs-keep-cash",
+      "href": "/guides/early-payment-discount-vs-keep-cash",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "email-attachment-smaller-than-message-size-limit",
+      "href": "/guides/email-attachment-smaller-than-message-size-limit",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "engine-braking-automatic-transmission",
+      "href": "/guides/engine-braking-automatic-transmission",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "ethernet-stuck-at-100-mbps",
+      "href": "/guides/ethernet-stuck-at-100-mbps",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "ev-charging-per-minute-vs-kwh",
+      "href": "/guides/ev-charging-per-minute-vs-kwh",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "exif-gps-privacy-checker",
+      "href": "/guides/exif-gps-privacy-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "extra-principal-to-remove-pmi",
+      "href": "/guides/extra-principal-to-remove-pmi",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "extract-multiple-google-takeout-zip-files",
+      "href": "/guides/extract-multiple-google-takeout-zip-files",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "file-too-large-for-fat32",
+      "href": "/guides/file-too-large-for-fat32",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "find-duplicate-files-different-names",
+      "href": "/guides/find-duplicate-files-different-names",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "google-takeout-json-files-not-matching-photos",
+      "href": "/guides/google-takeout-json-files-not-matching-photos",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "heat-pump-auxiliary-heat-cost",
+      "href": "/guides/heat-pump-auxiliary-heat-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "higher-wattage-usb-c-laptop-charger",
+      "href": "/guides/higher-wattage-usb-c-laptop-charger",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "highway-speed-fuel-cost-time-savings",
+      "href": "/guides/highway-speed-fuel-cost-time-savings",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "home-inspection-before-selling-house",
+      "href": "/guides/home-inspection-before-selling-house",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "home-insurance-claim-or-pay-out-of-pocket",
+      "href": "/guides/home-insurance-claim-or-pay-out-of-pocket",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "how-much-is-working-from-home-worth",
+      "href": "/guides/how-much-is-working-from-home-worth",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "how-much-money-save-changing-your-own-oil",
+      "href": "/guides/how-much-money-save-changing-your-own-oil",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "how-much-raise-changing-jobs-worth-it",
+      "href": "/guides/how-much-raise-changing-jobs-worth-it",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "i2c-pull-up-resistor-range-checker",
+      "href": "/guides/i2c-pull-up-resistor-range-checker",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "idle-or-turn-car-off-fuel-efficiency",
+      "href": "/guides/idle-or-turn-car-off-fuel-efficiency",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-heat-pump-dryer-worth-it",
+      "href": "/guides/is-a-heat-pump-dryer-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-heat-pump-water-heater-worth-it",
+      "href": "/guides/is-a-heat-pump-water-heater-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-home-battery-backup-worth-it",
+      "href": "/guides/is-a-home-battery-backup-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-home-energy-audit-worth-it",
+      "href": "/guides/is-a-home-energy-audit-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-level-2-home-ev-charger-worth-it",
+      "href": "/guides/is-a-level-2-home-ev-charger-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-professional-certification-worth-it",
+      "href": "/guides/is-a-professional-certification-worth-it",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-water-softener-worth-it",
+      "href": "/guides/is-a-water-softener-worth-it",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "is-a-whole-house-generator-worth-it",
+      "href": "/guides/is-a-whole-house-generator-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-all-wheel-drive-worth-it",
+      "href": "/guides/is-all-wheel-drive-worth-it",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "is-an-extended-warranty-worth-it",
+      "href": "/guides/is-an-extended-warranty-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-gap-insurance-worth-it",
+      "href": "/guides/is-gap-insurance-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-gigabit-internet-worth-it",
+      "href": "/guides/is-gigabit-internet-worth-it",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "is-service-line-coverage-worth-it",
+      "href": "/guides/is-service-line-coverage-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-tire-road-hazard-protection-worth-it",
+      "href": "/guides/is-tire-road-hazard-protection-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-travel-insurance-worth-it",
+      "href": "/guides/is-travel-insurance-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "is-unlimited-pto-better-than-fixed-pto",
+      "href": "/guides/is-unlimited-pto-better-than-fixed-pto",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "keep-downsize-or-empty-storage-unit",
+      "href": "/guides/keep-downsize-or-empty-storage-unit",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "leave-job-before-rsus-vest",
+      "href": "/guides/leave-job-before-rsus-vest",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "leave-job-repay-tuition-reimbursement",
+      "href": "/guides/leave-job-repay-tuition-reimbursement",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "led-series-resistor-tolerance-check",
+      "href": "/guides/led-series-resistor-tolerance-check",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "mortgage-discount-points-break-even",
+      "href": "/guides/mortgage-discount-points-break-even",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "mortgage-escrow-shortage-payment-increase",
+      "href": "/guides/mortgage-escrow-shortage-payment-increase",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "national-park-annual-pass-cost-comparison",
+      "href": "/guides/national-park-annual-pass-cost-comparison",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "passport-arrival-before-trip-planner",
+      "href": "/guides/passport-arrival-before-trip-planner",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "phone-trade-in-vs-private-sale",
+      "href": "/guides/phone-trade-in-vs-private-sale",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "photo-date-checker",
+      "href": "/guides/photo-date-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "photo-print-resolution-crop-planner",
+      "href": "/guides/photo-print-resolution-crop-planner",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "portable-power-station-shuts-off-with-battery-left",
+      "href": "/guides/portable-power-station-shuts-off-with-battery-left",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "power-bank-wh-airplane-carry-on-checker",
+      "href": "/guides/power-bank-wh-airplane-carry-on-checker",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "precheck-global-entry-nexus-clear-comparacion",
+      "href": "/es/guides/precheck-global-entry-nexus-clear-comparacion",
+      "locale": "es",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "precheck-global-entry-nexus-clear-comparison",
+      "href": "/guides/precheck-global-entry-nexus-clear-comparison",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "premium-credit-card-annual-fee",
+      "href": "/guides/premium-credit-card-annual-fee",
+      "locale": "en",
+      "tier": "critical",
+      "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "prepay-lease-miles-vs-overage",
+      "href": "/guides/prepay-lease-miles-vs-overage",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
+      "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
+      "locale": "es",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "remove-underground-oil-tank-before-selling-house",
+      "href": "/guides/remove-underground-oil-tank-before-selling-house",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "rent-vs-buy-camera-gear",
+      "href": "/guides/rent-vs-buy-camera-gear",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "rental-car-toll-plan-worth-it",
+      "href": "/guides/rental-car-toll-plan-worth-it",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "repair-or-replace-water-heater",
+      "href": "/guides/repair-or-replace-water-heater",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "replace-galvanized-plumbing-before-selling-house",
+      "href": "/guides/replace-galvanized-plumbing-before-selling-house",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "replace-roof-before-selling-house",
+      "href": "/guides/replace-roof-before-selling-house",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "revisar-csv-delimitador-codificacion-filas",
+      "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
+      "locale": "es",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "revisar-metadatos-exif-gps-fotos",
+      "href": "/es/guides/revisar-metadatos-exif-gps-fotos",
+      "locale": "es",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "roof-rack-gas-mileage-cost",
+      "href": "/guides/roof-rack-gas-mileage-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "rv-shore-power-load-checker",
+      "href": "/guides/rv-shore-power-load-checker",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "septic-inspection-before-selling-house",
+      "href": "/guides/septic-inspection-before-selling-house",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "shipping-box-fit-dim-optimizer",
+      "href": "/guides/shipping-box-fit-dim-optimizer",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "should-i-buy-a-nas-or-use-cloud-storage",
+      "href": "/guides/should-i-buy-a-nas-or-use-cloud-storage",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "should-i-buy-a-timeshare-resale",
+      "href": "/guides/should-i-buy-a-timeshare-resale",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "sign-on-bonus-repayment-calculator",
+      "href": "/guides/sign-on-bonus-repayment-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "size-on-disk-larger-than-file-size",
+      "href": "/guides/size-on-disk-larger-than-file-size",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "srt-webvtt-subtitle-preflight-checker",
+      "href": "/guides/srt-webvtt-subtitle-preflight-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "tengo-que-comprar-extras-concesionario",
+      "href": "/es/guides/tengo-que-comprar-extras-concesionario",
+      "locale": "es",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "text-encoding-line-ending-checker",
+      "href": "/guides/text-encoding-line-ending-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "time-of-use-electricity-rate-plan-comparison",
+      "href": "/guides/time-of-use-electricity-rate-plan-comparison",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "timelapse-camera-storage-battery-planner",
+      "href": "/guides/timelapse-camera-storage-battery-planner",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "tonneau-cover-gas-savings-payback",
+      "href": "/guides/tonneau-cover-gas-savings-payback",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "uart-baud-rate-clock-tolerance-checker",
+      "href": "/guides/uart-baud-rate-clock-tolerance-checker",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "ups-watts-va-capacity-check",
+      "href": "/guides/ups-watts-va-capacity-check",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "usb-c-dock-only-one-monitor",
+      "href": "/guides/usb-c-dock-only-one-monitor",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "usb-c-monitor-not-working",
+      "href": "/guides/usb-c-monitor-not-working",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "usb-drive-smaller-than-advertised-capacity-checker",
+      "href": "/guides/usb-drive-smaller-than-advertised-capacity-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-available-for-pickup-no-notice",
+      "href": "/guides/usps-available-for-pickup-no-notice",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-awaiting-delivery-scan",
+      "href": "/guides/usps-awaiting-delivery-scan",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-delivered-to-agent-no-package",
+      "href": "/guides/usps-delivered-to-agent-no-package",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-delivered-to-parcel-locker-no-key",
+      "href": "/guides/usps-delivered-to-parcel-locker-no-key",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-en-transito-llegando-tarde",
+      "href": "/es/guides/usps-en-transito-llegando-tarde",
+      "locale": "es",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-entregado-a-agente-no-recibi-paquete",
+      "href": "/es/guides/usps-entregado-a-agente-no-recibi-paquete",
+      "locale": "es",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-in-transit-next-facility-arriving-late",
+      "href": "/guides/usps-in-transit-next-facility-arriving-late",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-insufficient-address-no-such-number",
+      "href": "/guides/usps-insufficient-address-no-such-number",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-no-access-to-delivery-location",
+      "href": "/guides/usps-no-access-to-delivery-location",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-paquete-casillero-sin-llave",
+      "href": "/es/guides/usps-paquete-casillero-sin-llave",
+      "locale": "es",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-shipping-label-created-awaiting-item",
+      "href": "/guides/usps-shipping-label-created-awaiting-item",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "usps-shipping-partner-awaiting-item",
+      "href": "/guides/usps-shipping-partner-awaiting-item",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "vale-la-pena-comprar-gap-para-mi-carro",
+      "href": "/es/guides/vale-la-pena-comprar-gap-para-mi-carro",
+      "locale": "es",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "verify-sha256-checksum",
+      "href": "/guides/verify-sha256-checksum",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "wallpaper-pattern-repeat-roll-calculator",
+      "href": "/guides/wallpaper-pattern-repeat-roll-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "water-meter-leak-cost-calculator",
+      "href": "/guides/water-meter-leak-cost-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "what-freelance-hourly-rate-equals-my-salary",
+      "href": "/guides/what-freelance-hourly-rate-equals-my-salary",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "what-happens-to-files-when-you-cancel-cloud-storage",
+      "href": "/guides/what-happens-to-files-when-you-cancel-cloud-storage",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "which-google-takeout-files-can-i-delete",
+      "href": "/guides/which-google-takeout-files-can-i-delete",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "why-do-my-photos-show-todays-date",
+      "href": "/guides/why-do-my-photos-show-todays-date",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "why-is-my-external-ssd-so-slow",
+      "href": "/guides/why-is-my-external-ssd-so-slow",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "will-furniture-fit-through-doorway",
+      "href": "/guides/will-furniture-fit-through-doorway",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "window-ac-vs-portable-ac-running-cost",
+      "href": "/guides/window-ac-vs-portable-ac-running-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "windows-zip-destination-path-too-long",
+      "href": "/guides/windows-zip-destination-path-too-long",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "winter-tires-second-set-cost-comparison",
+      "href": "/guides/winter-tires-second-set-cost-comparison",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "zero-percent-financing-vs-cash",
+      "href": "/guides/zero-percent-financing-vs-cash",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "zip-extraction-disk-space-needed",
+      "href": "/guides/zip-extraction-disk-space-needed",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    }
+  ]
+}

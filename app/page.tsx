@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { guides } from "@/lib/guides";
+import { homepageToolSlugs } from "@/lib/tool-discovery";
 
 const seoTitle =
   "Free Calculators & Online Tools | Northward Meridian";
@@ -59,6 +61,20 @@ export default function Home() {
             className="rounded-full bg-[var(--accent)] px-8 py-4 font-semibold text-white transition hover:bg-[var(--accent-hover)]"          >
             Explore Tools
           </Link>
+        </div>
+      </section>
+
+      <section data-nm-home-tools className="mx-auto max-w-6xl px-6 pb-16" aria-labelledby="try-a-tool">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div><h2 id="try-a-tool" className="text-3xl font-semibold tracking-tight">Try a tool.</h2><p className="mt-3 text-[var(--muted)]">Check a file, photo, or technical detail directly in your browser.</p></div>
+          <Link href="/tools" className="font-semibold text-[var(--accent)] underline focus-visible:outline-2">Browse all tools</Link>
+        </div>
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {homepageToolSlugs.map(slug => {
+            const guide = guides.find(g => g.slug === slug && g.published && g.locale === "en");
+            if (!guide?.tool) return null;
+            return <Link key={slug} data-nm-home-tool prefetch={false} href={`${guide.href}#${guide.tool.anchor}`} className="min-w-0 rounded-2xl border border-[var(--border)] bg-white p-5 hover:border-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]"><h3 className="font-semibold [overflow-wrap:anywhere]">{guide.tool.name}</h3><p className="mt-2 text-sm leading-6 text-[var(--muted)]">{guide.tool.description ?? guide.description}</p><span className="mt-3 inline-block text-sm font-semibold text-[var(--accent)]">Open tool →</span></Link>;
+          })}
         </div>
       </section>
 

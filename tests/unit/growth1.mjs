@@ -47,8 +47,11 @@ assert(pageCheck(html.replace(sample.tool.anchor,'wrong-anchor'),sample.href,{gu
 assert(pageCheck(html.replace('</head>','<meta name="robots" content="noindex"></head>'),sample.href).some(e=>e.includes('robots')));
 assert(pageCheck(html.replace(ORIGIN,'https://example.com'),sample.href).some(e=>e.includes('canonical')));
 const englishCount=published.filter(g=>g.locale==='en').length, englishTools=published.filter(g=>g.locale==='en'&&g.tool).length, spanishCount=published.filter(g=>g.locale==='es').length;
-assert.deepEqual(directoryCheck(`<span>${englishCount}<!-- --> decision guides</span>`,'/guides',guides),[]);
-assert.deepEqual(directoryCheck(`<p>Showing <!-- -->${englishTools}<!-- --> of <!-- -->${englishTools}<!-- --> tools</p>`,'/tools',guides),[]);
-assert.deepEqual(directoryCheck(`<p>${spanishCount}<!-- --> <!-- -->guías de decisión</p>`,'/es',guides),[]);
+const en=published.filter(g=>g.locale==='en'), es=published.filter(g=>g.locale==='es');
+const marked=(list,marker,tool=false)=>list.filter(g=>!tool||g.tool).map(g=>`<a data-nm-directory-entry="${marker}" href="${g.href}${tool?'#'+g.tool.anchor:''}">Link</a>`).join('');
+assert.deepEqual(directoryCheck(`<span>${englishCount}<!-- --> decision guides</span><p>Showing ${englishCount} of ${englishCount} guides</p>`+marked(en,'guides-en'),'/guides',guides),[]);
+assert.deepEqual(directoryCheck(`<p>Showing <!-- -->${englishTools}<!-- --> of <!-- -->${englishTools}<!-- --> tools</p>`+marked(en,'tools-en',true),'/tools',guides),[]);
+assert.deepEqual(directoryCheck(`<p>${spanishCount}<!-- --> <!-- -->guías de decisión</p><p>${es.filter(g=>g.tool).length} herramientas</p>`+marked(es,'guides-es')+marked(es,'tools-es',true),'/es',guides),[]);
 assert(directoryCheck(`<span>${englishCount-1} decision guides</span>`,'/guides',guides).length);
+assert(directoryCheck(`<span>${englishCount} decision guides</span>`,'/guides',guides).length);
 console.log('PASS: growth analytics schema, legacy redaction, failure isolation, locale-safe linking, production sitemap and page checks.');

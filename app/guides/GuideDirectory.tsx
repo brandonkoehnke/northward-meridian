@@ -257,6 +257,7 @@ export default function GuideDirectory({
 
                             <Link
                                 href={guide.href}
+                                data-nm-directory-entry="guides-en"
                                 className="mt-6 inline-block text-sm font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-hover)]"
                             >
                                 Read guide →

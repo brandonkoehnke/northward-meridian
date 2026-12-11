@@ -30,7 +30,7 @@ export default function TakeoutArchiveChecker() {
       if (inventories.length) setResult(summarize(inventories));
     } finally { setBusy(false); }
   }
-  return <section id="archive-checker" className="rounded-2xl border border-[var(--border)] bg-white p-6 sm:p-8 space-y-5">
+  return <section id="archive-checker" data-nm-result-scope className="rounded-2xl border border-[var(--border)] bg-white p-6 sm:p-8 space-y-5">
     <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent)]">Takeout Archive Checker</p>
     <h2 className="text-2xl font-semibold">Check your ZIP inventories before combining them.</h2>
     <p>Select all ZIP files from the same Google Takeout export. Check for potentially missing archive parts and files that could overwrite one another. Your files stay on your device.</p>
@@ -43,7 +43,7 @@ export default function TakeoutArchiveChecker() {
       {busy && <p>Reading archive directories…</p>}
       {errors.length > 0 && <div><strong>Incomplete scan — do not treat results as clearance to merge.</strong><ul className="list-disc pl-5 break-all">{errors.map((error,i) => <li key={i}>{error}</li>)}</ul></div>}
       {duplicates.length > 0 && <p className="break-all">Repeated archive names (not proof of identical files): {duplicates.join(", ")}</p>}
-      {result && <div className="rounded-xl border border-[var(--border)] p-4 space-y-3">
+      {result && <div data-nm-result={!busy&&errors.length===0&&selected.length>0&&scanned===selected.length?"ready":undefined} className="rounded-xl border border-[var(--border)] p-4 space-y-3">
         <h3 className="font-semibold">Scan results</h3>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           {[["Archives scanned", scanned], ["File entries", result.total], ["Recognized media", result.media], ["JSON entries", result.json], ["Shared paths", result.overlaps], ["Potential conflicts", result.conflicts]].map(([label, value]) => <div key={label} className="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3"><p className="text-sm text-[var(--muted)]">{label}</p><p className="text-2xl font-semibold">{value.toLocaleString()}</p></div>)}

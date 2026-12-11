@@ -1,0 +1,104 @@
+/** Ordered, bounded workflows; deliberately do not fill these with generic cluster entries. */
+export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
+  "why-do-my-photos-show-todays-date": [
+    "photo-date-checker",
+    "google-takeout-json-files-not-matching-photos",
+    "which-google-takeout-files-can-i-delete",
+    "extract-multiple-google-takeout-zip-files",
+    "exif-gps-privacy-checker"
+  ],
+  "photo-date-checker": [
+    "why-do-my-photos-show-todays-date",
+    "google-takeout-json-files-not-matching-photos",
+    "which-google-takeout-files-can-i-delete",
+    "exif-gps-privacy-checker",
+    "extract-multiple-google-takeout-zip-files"
+  ],
+  "google-takeout-json-files-not-matching-photos": [
+    "why-do-my-photos-show-todays-date",
+    "photo-date-checker",
+    "which-google-takeout-files-can-i-delete",
+    "extract-multiple-google-takeout-zip-files",
+    "compare-two-folders-backup-checker"
+  ],
+  "which-google-takeout-files-can-i-delete": [
+    "google-takeout-json-files-not-matching-photos",
+    "photo-date-checker",
+    "why-do-my-photos-show-todays-date",
+    "verify-sha256-checksum",
+    "find-duplicate-files-different-names",
+    "compare-two-folders-backup-checker"
+  ],
+  "extract-multiple-google-takeout-zip-files": [
+    "google-takeout-json-files-not-matching-photos",
+    "zip-extraction-disk-space-needed",
+    "windows-zip-destination-path-too-long",
+    "compare-two-folders-backup-checker",
+    "which-google-takeout-files-can-i-delete"
+  ],
+  "compare-two-folders-backup-checker": [
+    "find-duplicate-files-different-names",
+    "verify-sha256-checksum",
+    "extract-multiple-google-takeout-zip-files",
+    "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+    "cross-platform-file-name-path-compatibility-checker"
+  ],
+  "find-duplicate-files-different-names": [
+    "compare-two-folders-backup-checker",
+    "verify-sha256-checksum",
+    "which-google-takeout-files-can-i-delete",
+    "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive"
+  ],
+  "verify-sha256-checksum": [
+    "compare-two-folders-backup-checker",
+    "find-duplicate-files-different-names",
+    "which-google-takeout-files-can-i-delete"
+  ],
+  "exif-gps-privacy-checker": [
+    "photo-date-checker",
+    "why-do-my-photos-show-todays-date",
+    "photo-print-resolution-crop-planner",
+    "cross-platform-file-name-path-compatibility-checker"
+  ],
+  "photo-print-resolution-crop-planner": [
+    "exif-gps-privacy-checker",
+    "photo-date-checker",
+    "why-do-my-photos-show-todays-date"
+  ],
+  "csv-import-preflight-checker": [
+    "text-encoding-line-ending-checker",
+    "cross-platform-file-name-path-compatibility-checker"
+  ],
+  "cross-platform-file-name-path-compatibility-checker": [
+    "windows-zip-destination-path-too-long",
+    "compare-two-folders-backup-checker",
+    "csv-import-preflight-checker",
+    "extract-multiple-google-takeout-zip-files",
+    "exif-gps-privacy-checker"
+  ],
+  "text-encoding-line-ending-checker": [
+    "csv-import-preflight-checker",
+    "srt-webvtt-subtitle-preflight-checker"
+  ],
+  "srt-webvtt-subtitle-preflight-checker": [
+    "text-encoding-line-ending-checker"
+  ],
+  "zip-extraction-disk-space-needed": [
+    "extract-multiple-google-takeout-zip-files",
+    "windows-zip-destination-path-too-long",
+    "file-too-large-for-fat32",
+    "size-on-disk-larger-than-file-size"
+  ],
+  "windows-zip-destination-path-too-long": [
+    "cross-platform-file-name-path-compatibility-checker",
+    "extract-multiple-google-takeout-zip-files",
+    "zip-extraction-disk-space-needed",
+    "file-too-large-for-fat32"
+  ],
+  "revisar-csv-delimitador-codificacion-filas": [
+    "revisar-metadatos-exif-gps-fotos"
+  ],
+  "revisar-metadatos-exif-gps-fotos": [
+    "revisar-csv-delimitador-codificacion-filas"
+  ]
+};

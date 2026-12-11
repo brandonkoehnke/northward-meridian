@@ -24,7 +24,7 @@ export default function GuideAnalytics({ inventory }: { inventory: readonly Guid
       frame = 0;
       if (!started || resultCounted) return;
       const root = toolRoot();
-      if (root?.querySelector('[data-nm-result="ready"]') && sendGuideAction("tool_result", guide)) {
+      if ((root?.matches('[data-nm-result="ready"]') || root?.querySelector('[data-nm-result="ready"]')) && sendGuideAction("tool_result", guide)) {
         resultCounted = true;
         observer?.disconnect();
       }
@@ -34,7 +34,7 @@ export default function GuideAnalytics({ inventory }: { inventory: readonly Guid
     };
     const start = (root: HTMLElement) => {
       if (!started) started = sendGuideAction("tool_start", guide);
-      if (!started || resultCounted || !root.querySelector("[data-nm-result-scope]")) return;
+      if (!started || resultCounted || !(root.matches("[data-nm-result-scope]") || root.querySelector("[data-nm-result-scope]"))) return;
       if (!observer) {
         observer = new MutationObserver(scheduleResultCheck);
         observer.observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ["data-nm-result"] });
@@ -60,7 +60,7 @@ export default function GuideAnalytics({ inventory }: { inventory: readonly Guid
       if (event.type === "click") {
         const button = target.closest<HTMLButtonElement>("button");
         // Reset is not a new start, and file inputs count when a selection changes.
-        if (!button || button.disabled || button.dataset.nmAction === "reset") return;
+        if (!button || button.disabled || ["reset", "cancel"].includes(button.dataset.nmAction ?? "")) return;
       } else {
         if (!(target instanceof HTMLInputElement || target instanceof HTMLSelectElement || target instanceof HTMLTextAreaElement) || target.disabled) return;
         if ((target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement) && target.readOnly) return;

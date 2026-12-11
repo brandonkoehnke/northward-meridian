@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { trackToolAction } from "@/lib/analytics";
+
 
 type FileKind = "unknown" | "media" | "json" | "edited" | "other";
 type Location = "unknown" | "year" | "album" | "multiple" | "archive";
@@ -35,8 +37,8 @@ export default function TakeoutFileChecker() {
   const result = diagnoseTakeoutFile({ kind, location, match, backup, context });
   const facts = [["File type", kind], ["Folder location", location], ["Comparison", match], ["Separate backup", backup], ["Album/metadata context", context]].filter(([, value]) => value !== "unknown");
   const summary = ["Northward Meridian — Google Takeout file review", ...facts.map(([key, value]) => `${key}: ${value}`), `Assessment: ${result.title}`, result.explanation, "Recommended next steps:", ...result.steps.map((s, i) => `${i + 1}. ${s}`), "https://www.northwardmeridian.com/guides/which-google-takeout-files-can-i-delete"].join("\n");
-  async function copy() { try { await navigator.clipboard.writeText(summary); setCopyStatus("Summary copied."); } catch { setCopyStatus("Clipboard unavailable. Select the summary text and copy manually."); } }
-  return <section id="takeout-file-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-12"><div className="rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 md:p-9">
+  async function copy() { try { await navigator.clipboard.writeText(summary); setCopyStatus("Summary copied."); trackToolAction("tool_export", "takeout-file-checker"); } catch { setCopyStatus("Clipboard unavailable. Select the summary text and copy manually."); } }
+  return <section id="takeout-file-checker" data-nm-result-scope className="mx-auto max-w-4xl scroll-mt-24 px-6 py-12"><div className="rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 md:p-9">
     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">File decision checker</p>
     <h2 className="mt-3 text-3xl font-semibold">What should you keep from Google Takeout?</h2>
     <p className="mt-3 leading-7 text-[var(--muted)]">Describe one file or pair of files. The checker does not access, upload, alter, or delete your files. It never certifies that a file is safe to delete.</p>
@@ -47,7 +49,7 @@ export default function TakeoutFileChecker() {
       <Field label="Do you have a verified separate backup of the complete export?" value={backup} set={setBackup} options={[{value:"unknown",label:"Not sure"},{value:"no",label:"No"},{value:"yes",label:"Yes, complete and recoverable"}]}/>
       <Field label="Have you preserved album paths and related metadata?" value={context} set={setContext} options={[{value:"unknown",label:"Not sure"},{value:"not-checked",label:"Not checked yet"},{value:"needed",label:"Some album/metadata information is still needed"},{value:"preserved",label:"Recorded and checked on a working copy"}]}/>
     </div>
-    <div className="mt-8 rounded-2xl border-2 border-[var(--accent)] bg-white p-6" aria-live="polite"><p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">Assessment · {result.status === "preserve" ? "Preserve" : result.status === "review" ? "Further verification" : "Do not delete yet"}</p><h3 className="mt-3 text-xl font-semibold">{result.title}</h3><p className="mt-3 leading-7 text-[var(--muted)]">{result.explanation}</p><h4 className="mt-5 font-semibold">What to do next</h4><ol className="mt-3 list-decimal space-y-2 pl-5 leading-7">{result.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>
+    <div data-nm-result="ready" className="mt-8 rounded-2xl border-2 border-[var(--accent)] bg-white p-6" aria-live="polite"><p className="text-xs font-semibold uppercase tracking-wider text-[var(--accent)]">Assessment · {result.status === "preserve" ? "Preserve" : result.status === "review" ? "Further verification" : "Do not delete yet"}</p><h3 className="mt-3 text-xl font-semibold">{result.title}</h3><p className="mt-3 leading-7 text-[var(--muted)]">{result.explanation}</p><h4 className="mt-5 font-semibold">What to do next</h4><ol className="mt-3 list-decimal space-y-2 pl-5 leading-7">{result.steps.map((s) => <li key={s}>{s}</li>)}</ol></div>
     <div className="mt-6"><label htmlFor="takeout-summary" className="block text-sm font-semibold">Diagnostic summary to copy</label><p className="mt-1 text-xs text-[var(--muted)]">Only answered fields are listed. The preview is identical to the copied text.</p><textarea id="takeout-summary" readOnly rows={8} value={summary} className="mt-3 w-full resize-y rounded-xl border border-[var(--border)] bg-white p-3 text-xs leading-5"/><button type="button" onClick={copy} className="mt-3 rounded-xl bg-[var(--foreground)] px-5 py-3 text-sm font-semibold text-white hover:bg-[var(--accent)]">Copy diagnostic summary</button><p role="status" className="mt-2 text-sm">{copyStatus}</p></div>
     <p className="mt-5 text-xs leading-6 text-[var(--muted)]">Never delete the only copy. Matching hashes compare file bytes, not album context. Preserve all original ZIP files and JSON sidecars; experiment only on separate copies.</p>
   </div></section>;

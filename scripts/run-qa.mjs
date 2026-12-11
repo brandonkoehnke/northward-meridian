@@ -37,6 +37,7 @@ const startTime = Date.now();
 const env = {
     ...process.env,
     NEXT_PUBLIC_GA_MEASUREMENT_ID: "",
+    NEXT_PUBLIC_NM_ANALYTICS_READY: "0",
     NM_SCREENSHOTS: mode === "screenshots" ? "1" : "0",
     NM_POPULATED_SCREENSHOTS: mode === "populated" || (mode === "full" && process.env.NM_POPULATED_SCREENSHOTS === "1") ? "1" : "0",
     NM_SCREENSHOT_SLUGS: requestedSlugs.join(","),

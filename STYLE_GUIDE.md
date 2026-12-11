@@ -1,5 +1,13 @@
 # Northward Meridian Style Guide
 
+## Planned TOOL-UX-1 standards (approved backlog, not yet implemented)
+
+For applicable tools, expose verifiable methodology immediately below the interactive result in an accessible expandable section. Equations must match the engine, define variables and units, document defaults, rounding/edge handling and limitations, and include independently tested worked examples. Decision tools use actual rules, diagnostic tools detection methodology, not invented math. Prefer one-click named synthetic presets and reusable sample fixtures that exercise the real engine. Label examples; never assume they are personal recommendations or popular scenarios. Provide public preset links only after versioned schema, safe parsing, canonical and analytics validation. Arbitrary scenario sharing is deferred until a bounded privacy-reviewed pilot; no private financial/technical values by default, no filenames, uploaded files, diagnostic details or results in URLs. Test mobile, keyboard, reset, malformed states and locale. Full standards become mandatory for applicable new products after the architecture is validated; existing tools retrofit selectively.
+
+## GROWTH-2 additions (preserve existing editorial rules)
+
+Use selected task-oriented discovery shortcuts and genuine workflow links; do not imply popularity without data. Preserve canonical routes, locale conventions and founder wording. Spanish guide/tool counts and anchors must reconcile independently of English. Analytics: fixed public registry event parameters only; ready marker denotes explicitly eligible rendered result after supported interaction, not task completion or accuracy. Never report private data or diagnostics; no automatic arbitrary query/file capture. Use localized synthetic examples (clearly labeled fictional; no real user data) and the normal engine, not fabricated output. Existing report redaction and bounded processing remain mandatory. Maintenance tiers and review histories are internal, do not invent dates or update public editorial timestamps for a link check. See `GROWTH2_MEASUREMENT.md` for activation/affirmative consent and withdrawal and `GROWTH2_IMPLEMENTATION.md` for workflow contracts. Verify 390 px mobile layouts and keyboard/accessibility behavior with real browser tests and human review; a contact sheet is not certification.
+
 This document defines how Northward Meridian decision guides should be
 researched, written, structured, and presented.
 

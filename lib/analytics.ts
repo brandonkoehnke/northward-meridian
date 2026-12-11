@@ -15,7 +15,13 @@ export const PRODUCTION_ORIGIN = "https://www.northwardmeridian.com";
 declare global {
   interface Window {
     dataLayer: unknown[];
-    gtag?: (command: string, eventName: string, params?: AnalyticsEventParams) => void;
+    gtag?: {
+      (command: "event" | "config", eventName: string, params?: AnalyticsEventParams): void;
+      (command: "set", params: AnalyticsEventParams): void;
+      (command: "consent", action: "default" | "update", params: AnalyticsEventParams): void;
+      (command: "js", date: Date): void;
+    };
+    __nmAnalyticsGate?: () => boolean;
   }
 }
 
@@ -37,6 +43,8 @@ export function sendGuideAction(action: GuideAction, guide: GuideAnalyticsContex
   const params = guideEventParams(action, guide, destination);
   if (!params || typeof window === "undefined" || typeof window.gtag !== "function") return false;
   try {
+    if (window.location?.origin === PRODUCTION_ORIGIN &&
+        (!window.__nmAnalyticsGate?.() || window.location.pathname !== guide.href)) return false;
     window.gtag("event", action, params);
     return true;
   } catch {

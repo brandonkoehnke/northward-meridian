@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   description: seoDescription,
   alternates: {
     canonical: canonicalUrl,
+    languages: { en: canonicalUrl, es: "https://www.northwardmeridian.com/es" },
   },
   openGraph: {
     type: "website",
@@ -97,6 +98,7 @@ export default function GuidesPage() {
           <span className="rounded-full border border-[var(--border)] bg-white px-4 py-2 text-sm font-semibold">
             {publishedGuides.length} decision guides
           </span>
+          <span className="text-sm text-[var(--muted)]">In English · <Link href="/es" lang="es" className="font-semibold text-[var(--accent)] underline">Guías en español</Link></span>
 
           <span className="text-sm text-[var(--muted)]">
             {categories.length} areas
