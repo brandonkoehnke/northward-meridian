@@ -75,6 +75,7 @@ export default function RelatedDecisions({
                             {relatedGuides.map((guide) => (
                                 <Link
                                     key={guide.slug}
+                                    data-nm-related-guide
                                     href={guide.href}
                                     className="group w-[85%] shrink-0 snap-start rounded-2xl border border-[var(--border)] bg-white p-7 transition hover:-translate-y-0.5 hover:border-[var(--accent)] hover:shadow-sm sm:w-[60%] lg:w-[calc((100%-1.25rem)/2)]"
                                 >

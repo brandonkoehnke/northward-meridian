@@ -1,5 +1,5 @@
 import { guides } from '../lib/guides.ts';
-import { ORIGIN, sitemapCheck, pageCheck, directoryCheck } from './production-check-core.mjs';
+import { ORIGIN, sitemapCheck, pageCheck, directoryInventory } from './production-check-core.mjs';
 
 const args = process.argv.slice(2);
 if (args.some(arg => !['--all', '--help'].includes(arg))) {
@@ -28,8 +28,13 @@ async function run(path, check) {
 }
 await run('/sitemap.xml', xml => { const result = sitemapCheck(xml, guides); console.log(`Sitemap: ${result.guideCount}/${published.length} guide URLs, ${result.count} unique total URLs`); return result.errors; });
 await run('/robots.txt', text => /^\s*Sitemap:\s*https:\/\/www\.northwardmeridian\.com\/sitemap\.xml\s*$/im.test(text) && !/^\s*Disallow:\s*\/\s*$/im.test(text) ? [] : ['robots.txt: sitemap reference missing or blanket disallow']);
-for (const path of ['/guides', '/tools', '/es']) await run(path, html => [...pageCheck(html, path), ...directoryCheck(html, path, guides)]);
+const labels = {'guides-en':'English guides','tools-en':'English tools','guides-es':'Spanish guides','tools-es':'Spanish tools'};
+for (const path of ['/guides', '/tools', '/es']) await run(path, html => {
+  const result = directoryInventory(html,path,guides);
+  for (const row of result.inventories) console.log(`${labels[row.marker]}: ${row.matched}/${row.expected} (${row.observed} marked entries)`);
+  return [...pageCheck(html,path), ...result.errors];
+});
 const samples = published.filter(g => args.includes('--all') || growth.has(g.slug) || ['precheck-global-entry-nexus-clear-comparison','precheck-global-entry-nexus-clear-comparacion'].includes(g.slug));
 for (let i = 0; i < samples.length; i += 4) await Promise.all(samples.slice(i, i + 4).map(g => run(g.href, html => pageCheck(html, g.href, { guide: g, strictDescription: growth.has(g.slug) }))));
 if (errors.length) { console.error(`\nPRODUCTION CHECK FAILED (${errors.length}):\n${errors.join('\n')}`); process.exitCode = 1; }
-else console.log(`\nPRODUCTION CHECK PASSED: sitemap inventory, robots, 3 directories and ${samples.length} guide(s). This checks deployment/discoverability, not Google indexing or ranking.`);
+else console.log(`\nPRODUCTION INVENTORY PARITY PASSED: sitemap inventory, robots, 3 directories and ${samples.length} guide(s). This checks deployment/discoverability, not Google indexing or ranking.`);

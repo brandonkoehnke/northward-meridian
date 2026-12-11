@@ -54,10 +54,54 @@ export function pageCheck(html, path, { guide, strictDescription = false } = {})
   if (robots) errors.push(`${path}: robots meta prevents indexing`);
   return errors;
 }
-export function directoryCheck(html, path, guides) {
-  const published = guides.filter(g => g.published);
-  // Next's server HTML inserts React comment separators between dynamic text nodes.
-  const text = decode(html.replace(/<!--[^]*?-->/g, '').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
-  const expected = path === '/guides' ? `${published.filter(g => g.locale === 'en').length} decision guides` : path === '/tools' ? `Showing ${published.filter(g => g.locale === 'en' && g.tool).length} of ${published.filter(g => g.locale === 'en' && g.tool).length} tools` : `${published.filter(g => g.locale === 'es').length} guías de decisión`;
-  return text.includes(expected) ? [] : [`${path}: expected inventory label ${JSON.stringify(expected)}`];
+/** Narrow parser for our server-rendered marked anchor contract. Not a general HTML parser.
+ * Exclude non-rendered/serialized blocks; respect quoted > characters and decode entities.
+ */
+function visibleMarkup(html) {
+  return html.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|template|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, ' ');
 }
+export function directoryInventory(html, path, guides) {
+  const published = guides.filter(g => g.published);
+  const expectedByMarker = new Map();
+  const en = published.filter(g => g.locale === 'en'), es = published.filter(g => g.locale === 'es');
+  if (path === '/guides') expectedByMarker.set('guides-en', en.map(g => g.href));
+  else if (path === '/tools') expectedByMarker.set('tools-en', en.filter(g=>g.tool).map(g=>g.href+'#'+g.tool.anchor));
+  else if (path === '/es') {
+    expectedByMarker.set('guides-es', es.map(g=>g.href));
+    expectedByMarker.set('tools-es', es.filter(g=>g.tool).map(g=>g.href+'#'+g.tool.anchor));
+  } else return { inventories: [], errors: [`Unsupported directory: ${path}`] };
+  // React splits text with comments. Remove comments with no separator so numbers are retained.
+  const markup = visibleMarkup(html.replace(/<!--[\s\S]*?-->/g, ''));
+  const text = decode(markup.replace(/<[^>]+>/g, ' ')).replace(/\s+/g,' ');
+  const enToolCount = en.filter(g=>g.tool).length, esToolCount = es.filter(g=>g.tool).length;
+  const labels = path === '/guides' ? [`${en.length} decision guides`,`Showing ${en.length} of ${en.length} guides`] : path === '/tools' ? [`Showing ${enToolCount} of ${enToolCount} tools`] : [`${es.length} guías de decisión`,`${esToolCount} herramientas`];
+  const errors = [];
+  for (const label of labels) if (!new RegExp(`(?:^|\\s)${label}(?:\\s|[.!]|$)`).test(text)) errors.push(`${path}: expected inventory label ${JSON.stringify(label)}`);
+  const observed = new Map([...expectedByMarker].map(([marker])=>[marker,[]]));
+  // Consume complete tags, not anchor-like strings inside a different tag's quoted attributes.
+  for (const [tag,name] of markup.matchAll(/<([a-z][\w:-]*)(?:\s+(?:"[^"]*"|'[^']*'|[^'">])*)?\s*\/?>/gi)) {
+    const a = attrs(tag), marker = a['data-nm-directory-entry'];
+    if (!marker) continue;
+    if (name.toLowerCase() !== 'a' || !expectedByMarker.has(marker)) { errors.push(`${path}: unexpected marked element ${marker}`); continue; }
+    const href = a.href ?? '';
+    const canonical = href.startsWith(ORIGIN + '/') ? href.slice(ORIGIN.length) : href;
+    if (!/^\/(?!\/)[a-z0-9/-]+(?:#[a-zA-Z0-9_-]+)?$/.test(canonical) || canonical.includes('//') || canonical.split('#')[0].endsWith('/')) {
+      errors.push(`${path}: invalid marked href ${JSON.stringify(href)}`); continue;
+    }
+    if ('hidden' in a || a['aria-hidden'] === 'true' || /\s(?:hidden|inert)(?:\s|=|>)/i.test(tag)) errors.push(`${path}: hidden marked link ${canonical}`);
+    observed.get(marker).push(canonical);
+  }
+  const inventories = [];
+  for (const [marker,urls] of expectedByMarker) {
+    const expected = new Set(urls), entries = observed.get(marker), unique = new Set(entries);
+    const missing = urls.filter(url=>!unique.has(url));
+    const unexpected = [...unique].filter(url=>!expected.has(url));
+    const duplicates = [...unique].filter(url=>entries.filter(value=>value===url).length>1);
+    for (const url of missing) errors.push(`${path} ${marker}: missing ${url}`);
+    for (const url of unexpected) errors.push(`${path} ${marker}: unexpected ${url}`);
+    for (const url of duplicates) errors.push(`${path} ${marker}: duplicate ${url}`);
+    inventories.push({marker,expected:urls.length,observed:entries.length,matched:urls.length-missing.length,missing,unexpected,duplicates});
+  }
+  return { inventories, errors };
+}
+export function directoryCheck(html, path, guides) { return directoryInventory(html,path,guides).errors; }

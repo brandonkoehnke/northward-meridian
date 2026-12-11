@@ -1,0 +1,109 @@
+/** Optional curated task lenses. The guide registry owns the full inventory. */
+export const homepageToolSlugs: readonly string[] = [
+  "csv-import-preflight-checker",
+  "exif-gps-privacy-checker",
+  "cross-platform-file-name-path-compatibility-checker",
+  "text-encoding-line-ending-checker",
+  "srt-webvtt-subtitle-preflight-checker",
+  "photo-date-checker"
+];
+export const taskFilters: readonly {id:string;label:string;slugs:readonly string[]}[] = [
+  {
+    "id": "file-preflight",
+    "label": "Check files before importing or moving them",
+    "slugs": [
+      "csv-import-preflight-checker",
+      "text-encoding-line-ending-checker",
+      "cross-platform-file-name-path-compatibility-checker",
+      "verify-sha256-checksum",
+      "file-too-large-for-fat32",
+      "windows-zip-destination-path-too-long",
+      "email-attachment-smaller-than-message-size-limit",
+      "usb-drive-smaller-than-advertised-capacity-checker",
+      "size-on-disk-larger-than-file-size"
+    ]
+  },
+  {
+    "id": "photo-media",
+    "label": "Check photos and media",
+    "slugs": [
+      "exif-gps-privacy-checker",
+      "photo-date-checker",
+      "why-do-my-photos-show-todays-date",
+      "photo-print-resolution-crop-planner",
+      "srt-webvtt-subtitle-preflight-checker",
+      "timelapse-camera-storage-battery-planner",
+      "google-takeout-json-files-not-matching-photos"
+    ]
+  },
+  {
+    "id": "backup-migration",
+    "label": "Check backups or exports",
+    "slugs": [
+      "compare-two-folders-backup-checker",
+      "find-duplicate-files-different-names",
+      "verify-sha256-checksum",
+      "extract-multiple-google-takeout-zip-files",
+      "google-takeout-json-files-not-matching-photos",
+      "which-google-takeout-files-can-i-delete",
+      "photo-date-checker",
+      "zip-extraction-disk-space-needed",
+      "windows-zip-destination-path-too-long",
+      "cloud-backup-upload-time-calculator",
+      "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "what-happens-to-files-when-you-cancel-cloud-storage",
+      "should-i-buy-a-nas-or-use-cloud-storage"
+    ]
+  },
+  {
+    "id": "connectivity",
+    "label": "Troubleshoot connections and storage",
+    "slugs": [
+      "why-is-my-external-ssd-so-slow",
+      "usb-c-dock-only-one-monitor",
+      "usb-c-monitor-not-working",
+      "ethernet-stuck-at-100-mbps",
+      "android-phone-charges-but-no-usb-file-transfer",
+      "higher-wattage-usb-c-laptop-charger",
+      "is-gigabit-internet-worth-it",
+      "usb-drive-smaller-than-advertised-capacity-checker"
+    ]
+  },
+  {
+    "id": "delivery",
+    "label": "Understand a delivery status",
+    "slugs": [
+      "usps-shipping-label-created-awaiting-item",
+      "usps-in-transit-next-facility-arriving-late",
+      "usps-shipping-partner-awaiting-item",
+      "usps-insufficient-address-no-such-number",
+      "usps-awaiting-delivery-scan",
+      "usps-no-access-to-delivery-location",
+      "usps-delivered-to-agent-no-package",
+      "usps-available-for-pickup-no-notice",
+      "usps-delivered-to-parcel-locker-no-key"
+    ]
+  },
+  {
+    "id": "job-change",
+    "label": "Compare jobs and compensation",
+    "slugs": [
+      "how-much-raise-changing-jobs-worth-it",
+      "compare-commute-costs",
+      "how-much-is-working-from-home-worth",
+      "leave-job-repay-tuition-reimbursement",
+      "sign-on-bonus-repayment-calculator",
+      "leave-job-before-rsus-vest",
+      "401k-employer-match-vesting-leaving-job",
+      "401k-loan-after-leaving-job-offset",
+      "401k-direct-indirect-rollover-withholding",
+      "401k-max-out-early-miss-employer-match",
+      "is-unlimited-pto-better-than-fixed-pto",
+      "what-freelance-hourly-rate-equals-my-salary",
+      "is-a-professional-certification-worth-it"
+    ]
+  }
+];
+export function tasksForSlug(slug: string): string[] {
+  return taskFilters.filter(task=>task.slugs.includes(slug)).map(task=>task.id);
+}

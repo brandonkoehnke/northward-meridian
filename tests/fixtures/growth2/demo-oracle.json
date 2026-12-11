@@ -1,0 +1,12 @@
+{
+  "sha256": "e830394a35aae6a2d6927c9ee7d5cb155115896b9d8fc0abdc333204fd3cbed4",
+  "bytes": 4517,
+  "width": 300,
+  "height": 200,
+  "make": "Example Camera",
+  "artist": "Example Artist",
+  "serial": "DEMO-SERIAL",
+  "capture": "2024:01:02 03:04:05",
+  "latitude": 12.5,
+  "longitude": -34.5
+}

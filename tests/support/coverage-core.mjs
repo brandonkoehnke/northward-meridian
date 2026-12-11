@@ -22,8 +22,27 @@ export function buildCoverage({guides,inventory,selected,runStatus,requireFull})
     'growth analytics: invalid inputs and reset do not create result events',
     'growth analytics: local file inputs send only registered public metadata',
     'growth analytics: Spanish shared model uses the Spanish registry identity',
-    'growth navigation: USPS status links, editorial method notes and locale coverage'];
-  const siteChecks=requiredSiteTests.map(title=>({title,passed:selected.some(t=>t.title===title)&&selected.filter(t=>t.title===title).every(t=>t.status==='passed')}));
+    'growth navigation: USPS status links, editorial method notes and locale coverage',
+    'growth2: photo date measurement and stale results',
+    'growth2: archive inventory measurement and partial scans',
+    'growth2: Takeout matching measurement and safe export event',
+    'growth2: Takeout deletion guidance and clipboard outcome',
+    'growth2 cross: folder comparison measurement and cancellation',
+    'growth2 cross: duplicate scan measurement and download',
+    'growth2 cross: checksum measurement and clipboard outcome',
+    'growth2: USPS pickup measurement and fixed payload',
+    'growth2 cross: analytics transport privacy and route lifecycle',
+    'growth2: opt-out and provider failure isolation',
+    'growth2: homepage shortcuts and language navigation',
+    'growth2 cross: task filters compose and clear at mobile width',
+    'growth2: English guide and tool directory exact membership',
+    'growth2: Spanish guide and tool directory exact membership',
+    'growth2 cross: EXIF synthetic example English and Spanish',
+    'growth2: distribution samples and canonical tool links',
+    'growth2: curated related workflows preserve priority links',
+    'growth2 cross: consent choice UI persistence and language',
+    'growth2 cross: consent gate no tag before acceptance and withdrawal'];
+  const siteChecks=requiredSiteTests.map(title=>{const all=inventory.filter(t=>t.title===title), run=selected.filter(t=>t.title===title);return {title,implemented:all.length===1,selected:run.length===1,passed:all.length===1&&run.length===1&&run[0].status==='passed'};});
   const unregistered=inventory.filter(t=>t.title.startsWith('functional ')&&!tools.some(g=>t.title===`functional ${g.slug}`));
   const reasons=[];
   if(structuralPassed!==published.length) reasons.push(`${published.length-structuralPassed} guide(s) lack complete passing structural tests`);

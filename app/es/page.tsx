@@ -58,6 +58,7 @@ export default function SpanishHome() {
                                 ? "guía de decisión"
                                 : "guías de decisión"}
                         </span>
+                        <span className="text-sm font-semibold">{spanishGuides.filter(g => g.tool).length} herramientas</span>
                     </div>
                 </div>
 
@@ -108,10 +109,12 @@ export default function SpanishHome() {
 
                                 <Link
                                     href={guide.href}
+                                    data-nm-directory-entry="guides-es"
                                     className="mt-6 inline-block font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-hover)]"
                                 >
                                     Leer la guía →
                                 </Link>
+                                {guide.tool ? <Link href={`${guide.href}#${guide.tool.anchor}`} data-nm-directory-entry="tools-es" className="ml-4 mt-6 inline-block font-semibold text-[var(--accent)] underline focus-visible:outline-2">Abrir herramienta →</Link> : null}
                             </article>
                         ))}
                     </div>

@@ -1,4 +1,6 @@
 "use client";
+import { trackToolAction } from "@/lib/analytics";
+
 
 import { useState } from "react";
 
@@ -37,12 +39,12 @@ export default function PickupReadinessChecker() {
   const steps = getPickupSteps(status, tracking, location, collector, ready);
   const summary = `Northward Meridian — USPS pickup readiness\nStatus: ${status}\nTracking number available: ${tracking}\nPickup location confirmed: ${location}\nCollector: ${collector}\nReady for pickup: ${ready}\nNext steps:\n${steps.map((step, i) => `${i + 1}. ${step}`).join("\n")}\n${url}`;
   async function copySummary() {
-    try { await navigator.clipboard.writeText(summary); setCopied(true); setCopyError(false); }
+    try { await navigator.clipboard.writeText(summary); setCopied(true); setCopyError(false); trackToolAction("tool_export", "pickup-readiness-checker"); }
     catch { setCopied(false); setCopyError(true); }
   }
   const change = () => { setCopied(false); setCopyError(false); };
   return (
-    <section id="pickup-readiness-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10">
+    <section id="pickup-readiness-checker" data-nm-result-scope className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10">
       <div className="rounded-3xl border border-[var(--border)] bg-white p-6 shadow-sm md:p-9">
         <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">Pickup readiness checker</p>
         <h2 className="mt-3 text-2xl font-semibold">What should you do next?</h2>
@@ -66,7 +68,7 @@ export default function PickupReadinessChecker() {
             <select className="mt-2 w-full rounded-xl border border-[var(--border)] bg-white p-3 font-normal" value={ready} onChange={e=>{setReady(e.target.value as Choice);change();}}><option value="unknown">Not sure</option><option value="yes">Yes</option><option value="no">No</option></select>
           </label>
         </div>
-        <div className="mt-8 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-5">
+        <div data-nm-result="ready" className="mt-8 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-5">
           <h3 className="font-semibold">Your next steps</h3>
           <ol className="mt-4 list-decimal space-y-3 pl-5 text-sm leading-6">{steps.map((step,i)=><li key={i}>{step}</li>)}</ol>
         </div>

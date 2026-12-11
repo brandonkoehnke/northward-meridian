@@ -154,7 +154,7 @@ for (const g of published) {
 test('directory inventory and filtering', async ({ page }) => {
   await page.goto('/tools');
 
-  await expect(page.getByRole('status'))
+  await expect(page.getByRole('status').filter({ hasText: /^Showing / }))
     .toHaveText(`Showing ${tools.length} of ${tools.length} tools`);
 
   // Verify every registered English tool is listed.
@@ -183,7 +183,7 @@ test('directory inventory and filtering', async ({ page }) => {
     g => g.category === 'Career'
   ).length;
 
-  await expect(page.getByRole('status'))
+  await expect(page.getByRole('status').filter({ hasText: /^Showing / }))
     .toHaveText(`Showing ${count} of ${tools.length} tools`);
 
   // Verify filter reset.
@@ -191,7 +191,7 @@ test('directory inventory and filtering', async ({ page }) => {
     name: 'Clear filters',
   }).click();
 
-  await expect(page.getByRole('status'))
+  await expect(page.getByRole('status').filter({ hasText: /^Showing / }))
     .toHaveText(`Showing ${tools.length} of ${tools.length} tools`);
 });
 

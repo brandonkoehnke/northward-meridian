@@ -3,6 +3,7 @@ import { useState } from "react";
 import { trackToolAction } from "@/lib/analytics";
 import { useUtilityJob } from "@/lib/utilities/useUtilityJob";
 import { LIMITS } from "@/lib/utilities/limits";
+import { exifDemoFile } from "@/lib/utilities/exif-demo";
 import { CSV_DEFAULTS, type CsvOptions } from "@/lib/utilities/csv";
 import { SUBTITLE_DEFAULTS, type SubtitleOptions } from "@/lib/utilities/subtitles";
 import { choose } from "@/lib/utilities/messages";
@@ -43,13 +44,14 @@ export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;a
  function reset(){job.reset();setFile(null);setInputKey(n=>n+1);setSampleReady(false);setCsv(defaults);setEncoding("auto");setFormat("auto");setThresholds({maxCps:"20",maxWpm:"180",maxLine:"42",minSeconds:"1",maxSeconds:"7"});trackToolAction("tool_reset",anchor);}
  function sample(){
   const text=kind==="csv"?(es?'nombre;importe\r\nJos\u00e9;12,50\r\nAna;8,25\r\n':'id,amount\r\n001,12.50\r\n002,8.25\r\n'):kind==="text"?'first\r\nsecond\nthird\r':'1\n00:00:00,000 --> 00:00:02,000\nHello world!\n\n2\n00:00:02,000 --> 00:00:04,000\nGoodbye\n';
-  job.reset();setInputKey(n=>n+1);setFile(new File([text],"example.txt",{type:"text/plain"}));setSampleReady(true);
+  job.reset();setInputKey(n=>n+1);setFile(kind==="metadata"?exifDemoFile():new File([text],"example.txt",{type:"text/plain"}));setSampleReady(true);
  }
  const csvDetails=kind==="csv"&&job.result?.details?job.result.details as {headers:string[];preview:string[][]}:null;
  return <ToolCard locale={locale} title={titles[kind][es?1:0]} description={descriptions[kind][es?1:0]} limits={limits[kind][es?1:0]}>
   <fieldset disabled={job.busy} className="min-w-0 space-y-5">
    <FileSelect label={choose(locale,"Choose a local file","Seleccione un archivo local")} accept={kind==="metadata"?".jpg,.jpeg,.png,.webp,.tif,.tiff":kind==="csv"?".csv,.tsv,.txt":kind==="subtitles"?".srt,.vtt,.txt":undefined} inputKey={inputKey} onFile={selectFile}/>
    {sampleReady?<p className="text-sm" role="status">{choose(locale,"Example loaded in memory. Run the analysis below.","Ejemplo cargado en memoria. Ejecute el an\u00e1lisis a continuaci\u00f3n.")}</p>:null}
+   {kind==="metadata"?<p className="text-sm text-[var(--muted)]">{choose(locale,"The example is a synthetic image, not a real photograph. Its location, date and identity fields are illustrative.","El ejemplo es una imagen sintética, no una fotografía real. Sus campos de ubicación, fecha e identidad son ilustrativos.")}</p>:null}
    {kind==="csv"?<>
     <div className="grid min-w-0 gap-4 sm:grid-cols-2">
      <SelectField label={choose(locale,"Delimiter","Delimitador")} value={csv.delimiter} onChange={value=>{job.reset();setCsv(v=>({...v,delimiter:value as CsvOptions["delimiter"]}));}} options={[["auto",choose(locale,"Auto","Autom\u00e1tico")],[",",choose(locale,"Comma (,)","Coma (,)")],[";",choose(locale,"Semicolon (;)","Punto y coma (;)" )],["\t",choose(locale,"Tab","Tabulaci\u00f3n")],["|",choose(locale,"Pipe (|)","Barra vertical (|)")]]}/>
@@ -60,7 +62,7 @@ export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;a
    </>:null}
    {kind==="text"?<SelectField label="Text encoding" value={encoding} options={encodings} onChange={value=>{job.reset();setEncoding(value as Encoding);}}/>:null}
    {kind==="subtitles"?<div className="grid gap-4 sm:grid-cols-2"><SelectField label="Subtitle format" value={format} options={[["auto","Auto"],["srt","SRT"],["vtt","WebVTT (UTF-8)"]]} onChange={value=>{job.reset();setFormat(value as SubtitleOptions["format"]);}}/>{([['maxCps','Maximum characters per second'],['maxWpm','Maximum words per minute'],['maxLine','Maximum characters per line'],['minSeconds','Minimum cue duration (seconds)'],['maxSeconds','Maximum cue duration (seconds)']] as const).map(([key,caption])=><TextField key={key} label={caption} numeric value={thresholds[key]} onChange={value=>{job.reset();setThresholds(v=>({...v,[key]:value}));}}/>)}</div>:null}
-   <div className="flex flex-wrap gap-3"><button type="button" className={primaryClass} onClick={run}>{choose(locale,"Analyze file","Analizar archivo")}</button>{kind!=="metadata"?<button type="button" className={buttonClass} onClick={sample}>{choose(locale,"Load example","Cargar ejemplo")}</button>:null}<button type="button" className={buttonClass} data-nm-action="reset" onClick={reset}>{choose(locale,"Reset","Restablecer")}</button></div>
+   <div className="flex flex-wrap gap-3"><button type="button" className={primaryClass} onClick={run}>{choose(locale,"Analyze file","Analizar archivo")}</button><button type="button" className={buttonClass} onClick={sample}>{choose(locale,"Load example","Cargar ejemplo")}</button><button type="button" className={buttonClass} data-nm-action="reset" onClick={reset}>{choose(locale,"Reset","Restablecer")}</button></div>
   </fieldset>
   <JobStatus {...job} locale={locale}/>
   {job.result?<AnalysisResult result={job.result} anchor={anchor} locale={locale}>

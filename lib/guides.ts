@@ -1,3 +1,5 @@
+import { curatedRelated } from "./guide-workflows.ts";
+
 export type GuideTool = {
   type: "calculator" | "decision-check" | "utility";
   anchor: string;
@@ -2967,6 +2969,10 @@ export function getRelatedGuides(slug: string, limit = 6) {
   const current = getGuideBySlug(slug);
   if (!current || limit <= 0) return [];
   const eligible = (g: GuideSummary | undefined): g is GuideSummary => !!g && g.published && g.locale === current.locale && g.slug !== slug;
+  if (Object.hasOwn(curatedRelated, slug)) {
+    const curated = curatedRelated[slug].map(getGuideBySlug).filter(eligible);
+    return [...new Map(curated.map(g => [g.slug, g])).values()].slice(0, limit);
+  }
   const preferred = Object.hasOwn(priorityRelated, slug) ? priorityRelated[slug] : [];
   const first = preferred.map(getGuideBySlug).filter(eligible);
   const cluster = guides.filter(g => eligible(g) && g.clusters.some(c => current.clusters.includes(c)));

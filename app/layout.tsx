@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
+import { Suspense } from "react";
+import AnalyticsTransport from "./components/AnalyticsTransport";
+import AnalyticsPreference from "./components/AnalyticsPreference";
 
 import "./globals.css";
 import Footer from "./components/Footer";
 import Navigation from "./components/Navigation";
 import GuideAnalytics from "./components/GuideAnalytics";
 import { guides } from "@/lib/guides";
-import { PRODUCTION_ORIGIN, type GuideAnalyticsContext } from "@/lib/analytics";
+import { type GuideAnalyticsContext } from "@/lib/analytics";
 
 const analyticsInventory: GuideAnalyticsContext[] = guides.filter(g => g.published).map(g => ({
   slug: g.slug, href: g.href, locale: g.locale,
   ...(g.tool ? { tool: { anchor: g.tool.anchor, type: g.tool.type } } : {}),
 }));
+
+const publicAnalyticsRoutes = guides.filter(g => g.published).map(g => ({ href: g.href, title: g.title, locale: g.locale, category: g.category }));
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -44,6 +48,7 @@ export default function RootLayout({
       >
         <div className="flex min-h-screen flex-col">
           <Navigation />
+          <AnalyticsPreference notice />
 
           <div className="flex-1">{children}</div>
 
@@ -51,25 +56,9 @@ export default function RootLayout({
         </div>
 
         <GuideAnalytics inventory={analyticsInventory} />
-        {gaMeasurementId && /^G-[A-Z0-9]+$/.test(gaMeasurementId) ? (
-          <Script id="google-analytics" strategy="afterInteractive">
-            {`
-              if (window.location.origin === ${JSON.stringify(PRODUCTION_ORIGIN)}) {
-                window.dataLayer = window.dataLayer || [];
-                window.gtag = function(){window.dataLayer.push(arguments);};
-                window.gtag('js', new Date());
-                window.gtag('config', ${JSON.stringify(gaMeasurementId)}, {
-                  allow_google_signals: false,
-                  allow_ad_personalization_signals: false
-                });
-                const tag = document.createElement('script');
-                tag.async = true;
-                tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + ${JSON.stringify(gaMeasurementId)};
-                document.head.appendChild(tag);
-              }
-            `}
-          </Script>
-        ) : null}
+        <Suspense fallback={null}>
+          <AnalyticsTransport inventory={publicAnalyticsRoutes} id={gaMeasurementId} approved={process.env.NEXT_PUBLIC_NM_ANALYTICS_READY === "1"} />
+        </Suspense>
       </body>
     </html>
   );
