@@ -11,7 +11,7 @@
     "validate-guides": "node scripts/validate-guides.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
     "check-guide-links": "node scripts/check-guide-links.mjs",
-    "test-guides": "node --experimental-strip-types tests/unit/batch1.mjs && node --experimental-strip-types tests/unit/file-qa.mjs && node tests/unit/coverage.mjs && node --experimental-strip-types tests/unit/batch66-68.mjs && node --experimental-strip-types tests/unit/batch69-71.mjs && node --experimental-strip-types tests/unit/batch72-76.mjs && node --experimental-strip-types tests/unit/batch77-81.mjs && node --experimental-strip-types tests/unit/batch82-91.mjs && node --experimental-strip-types tests/unit/batch92-111.mjs && node --experimental-strip-types tests/unit/batch112-131.mjs && node --experimental-strip-types tests/unit/growth1.mjs && npm run test:content8 && npm run test:growth2",
+    "test-guides": "node --experimental-strip-types tests/unit/batch1.mjs && node --experimental-strip-types tests/unit/file-qa.mjs && node tests/unit/coverage.mjs && node --experimental-strip-types tests/unit/batch66-68.mjs && node --experimental-strip-types tests/unit/batch69-71.mjs && node --experimental-strip-types tests/unit/batch72-76.mjs && node --experimental-strip-types tests/unit/batch77-81.mjs && node --experimental-strip-types tests/unit/batch82-91.mjs && node --experimental-strip-types tests/unit/batch92-111.mjs && node --experimental-strip-types tests/unit/batch112-131.mjs && node --experimental-strip-types tests/unit/growth1.mjs && npm run test:content8 && npm run test:growth2 && npm run test:gsc",
     "qa": "node scripts/run-qa.mjs",
     "qa:quick": "node scripts/run-qa.mjs quick",
     "qa:browser": "playwright test",
@@ -25,7 +25,12 @@
     "test:growth2": "node --experimental-strip-types tests/unit/growth2.mjs",
     "qa:growth2:browsers": "playwright test --config=playwright.growth2.config.mjs",
     "qa:growth2:visual": "playwright test --config=playwright.growth2-visual.config.mjs",
-    "maintenance:report": "node --experimental-strip-types scripts/maintenance-report.mjs"
+    "maintenance:report": "node --experimental-strip-types scripts/maintenance-report.mjs",
+    "test:gsc": "node --experimental-strip-types --test tests/unit/gsc1-auth.mjs tests/unit/gsc1-report.mjs",
+    "gsc:fetch": "node --experimental-strip-types scripts/gsc-report.mjs fetch",
+    "gsc:inspect": "node --experimental-strip-types scripts/gsc-report.mjs inspect",
+    "gsc:report": "node --experimental-strip-types scripts/gsc-report.mjs report",
+    "gsc:weekly": "node --experimental-strip-types scripts/gsc-report.mjs weekly"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
