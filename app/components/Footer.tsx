@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { localeForPath } from "@/lib/locales";
 
 const englishFooterLinks = [
     { label: "About", href: "/about" },
@@ -11,21 +12,21 @@ const englishFooterLinks = [
 ];
 
 const spanishFooterLinks = [
-    { label: "Acerca de", href: "/about" },
-    { label: "Contacto", href: "/contact" },
-    { label: "Privacidad", href: "/privacy" },
-    { label: "Términos", href: "/terms" },
+    { label: "Acerca de", href: "/es/acerca-de" },
+    { label: "Contacto", href: "/es/contacto" },
+    { label: "Privacidad", href: "/es/privacidad" },
+    { label: "Términos", href: "/es/terminos" },
 ];
 
 export default function Footer() {
     const pathname = usePathname();
-    const spanish = pathname === "/es" || pathname.startsWith("/es/");
+    const spanish = localeForPath(pathname) === "es";
     const footerLinks = spanish
         ? spanishFooterLinks
         : englishFooterLinks;
 
     return (
-        <footer className="border-t border-[var(--border)] bg-[var(--background)] py-16">
+        <footer lang={spanish ? "es" : "en"} className="border-t border-[var(--border)] bg-[var(--background)] py-16">
             <div className="mx-auto max-w-6xl px-6">
                 <div className="grid gap-10 md:grid-cols-[1fr_auto] md:items-start">
                     <div>

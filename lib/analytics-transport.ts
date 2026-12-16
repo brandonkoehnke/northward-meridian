@@ -9,6 +9,12 @@ export const STATIC_ROUTES: readonly PublicRoute[] = [
   { href: "/tools", title: "Online tools" }, { href: "/es", title: "Northward Meridian en Español" },
   { href: "/about", title: "About Northward Meridian" }, { href: "/contact", title: "Contact" },
   { href: "/privacy", title: "Privacy policy" }, { href: "/terms", title: "Terms" },
+  { href: "/es/guias", title: "Guías en español", locale: "es" },
+  { href: "/es/herramientas", title: "Herramientas en español", locale: "es" },
+  { href: "/es/acerca-de", title: "Acerca de Northward Meridian", locale: "es" },
+  { href: "/es/contacto", title: "Contacto", locale: "es" },
+  { href: "/es/privacidad", title: "Política de privacidad", locale: "es" },
+  { href: "/es/terminos", title: "Términos de uso", locale: "es" },
 ];
 export type PageContext = { page_location: string; page_title: string; page_referrer: string };
 function publicRoute(path: string, routes: readonly PublicRoute[]) {

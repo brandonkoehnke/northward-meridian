@@ -178,6 +178,7 @@ export const metadata: Metadata = {
     description: guide.description,
     alternates: {
         canonical: canonicalUrl,
+        languages: { en: `${siteUrl}/guides/is-gap-insurance-worth-it`, es: `${siteUrl}/es/guides/vale-la-pena-comprar-gap-para-mi-carro` },
     },
     openGraph: {
         type: "article",

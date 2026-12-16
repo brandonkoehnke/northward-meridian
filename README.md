@@ -1,5 +1,9 @@
 # Northward Meridian
 
+## LOCALE-1 candidate — December 16, 2026
+
+Six new Spanish supporting routes; existing guide URLs remain `/guides/<slug>` and `/es/guides/<slug>`. Locale pairs and fallback destinations are explicit in `lib/locales.ts`; all 141 registry entries and tool engines preserved. English and Spanish privacy controls use the same browser-local preference, each in its own language. `npm run test:locale` is part of `npm run qa`; `npm run verify:production -- --all` also checks localized static pages, directories, document language and reciprocal alternates. See `LOCALE1_IMPLEMENTATION.md` for release qualification and post-deploy targeted IndexNow. Candidate not yet qualified in a production build. Current strategy: LOCALE-1, TOOL-UX-1, FOUNDATIONS-1, CONTENT-9, then DISTRIBUTION-1; see CONTENT_STRATEGY.md.
+
 ## Owner-local Google Search Console reporting
 
 GSC-1 is a read-only, Windows-local reporting workflow. See `GSC1_CHECKPOINT_C.md` for setup, qualification, inspection cache semantics and OAuth recovery; `GSC1_CHECKPOINT_A.md` and `GSC1_CHECKPOINT_B.md` retain historical implementation evidence. Run `npm run gsc:weekly` for the normal weekly report; `npm run gsc:weekly -- --full` forces a full scan, `npm run gsc:inspect` resumes, and `npm run gsc:report` regenerates offline. Data stays under ignored `analytics/gsc/`; OAuth credentials and DPAPI tokens remain outside Git and Vercel. No indexing submissions or scheduled tasks.

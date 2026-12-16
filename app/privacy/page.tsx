@@ -1,4 +1,8 @@
+import { localizedMetadata } from "@/lib/locale-metadata";
+import Link from "next/link";
 import AnalyticsPreference from "../components/AnalyticsPreference";
+
+export const metadata = localizedMetadata("/privacy", "Privacy Policy | Northward Meridian", "Learn how Northward Meridian handles optional analytics, browser-local data, and privacy preferences.");
 
 export default function PrivacyPage() {
   return (
@@ -17,6 +21,7 @@ export default function PrivacyPage() {
           about the information we collect.
         </p>
 
+        <p className="mt-4 text-sm text-[var(--muted)]">Last updated: December 16, 2026.</p>
         <div className="mt-16 space-y-12">
 
           <section>
@@ -42,10 +47,10 @@ export default function PrivacyPage() {
               selected files in the browser. Analytics does not need those files to measure use.
               A guide visit or displayed result does not prove a problem was solved.
             </p>
-            <p className="mt-4 leading-8 text-[var(--muted)]">Google Analytics also processes ordinary web usage data according to its own privacy policies. You can use browser privacy controls or the <a className="font-semibold text-[var(--accent)] underline" href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">Google Analytics opt-out add-on</a> to limit collection. Preview and local deployments do not load the production analytics tag. Site-controlled pageviews use known public paths without query strings or fragments; the provider has its own processing and settings.</p>
+            <p className="mt-4 leading-8 text-[var(--muted)]">Google Analytics also processes ordinary web usage data according to <a className="font-semibold text-[var(--accent)] underline" href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google&apos;s Privacy Policy</a>. You can use browser privacy controls or the <a className="font-semibold text-[var(--accent)] underline" href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">Google Analytics opt-out add-on</a> to limit collection. Preview and local deployments do not load the production analytics tag. Site-controlled pageviews use known public paths without query strings or fragments; the provider has its own processing and settings.</p>
             <p className="mt-4 leading-8 text-[var(--muted)]">Optional analytics is off by default. The Google tag is not loaded until you accept analytics in this browser and site configuration permits it. Advertising storage, advertising user data and advertising personalization consent remain denied. You may decline without losing access to any guide or tool. Preferences use browser-local storage and are not an account or a consent record on our server.</p>
             <div id="analytics-preferences" className="scroll-mt-28"><AnalyticsPreference language="en" /></div>
-            <div id="analytics-preferences-es" className="scroll-mt-28" lang="es"><p className="mt-6 leading-8 text-[var(--muted)]">La analítica opcional está desactivada de forma predeterminada. La etiqueta de Google no se carga hasta que acepte y la configuración del sitio lo permita. El consentimiento publicitario permanece denegado. Puede usar todas las herramientas sin aceptar. La preferencia se guarda solo en este navegador.</p><AnalyticsPreference language="es" /></div>
+            <p id="analytics-preferences-es" className="mt-4 scroll-mt-28"><Link href="/es/privacidad#analytics-preferences" lang="es" className="font-semibold text-[var(--accent)] underline">Política de privacidad en español</Link></p>
           </section>
           <section>
             <h2 className="text-2xl font-semibold">Cookies</h2>
@@ -92,6 +97,7 @@ export default function PrivacyPage() {
               This Privacy Policy may be updated periodically. Changes will be
               reflected on this page.
             </p>
+            <p className="mt-4 leading-8 text-[var(--muted)]">For questions about this policy, <Link href="/contact" className="font-semibold text-[var(--accent)] underline">contact us</Link>.</p>
           </section>
 
         </div>

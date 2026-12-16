@@ -1,6 +1,7 @@
 "use client";
 import { useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
+import { localeForPath } from "@/lib/locales";
 import { CONSENT_CHANGE, readAnalyticsPreference, saveAnalyticsPreference, type AnalyticsPreference as Preference } from "@/lib/analytics-consent";
 
 type Snapshot = Preference | "loading";
@@ -41,7 +42,7 @@ const buttonClass = "rounded-lg border border-[var(--border)] bg-white px-4 py-2
 
 export default function AnalyticsPreference({ notice = false, language }: { notice?: boolean; language?: "en" | "es" }) {
   const pathname = usePathname();
-  const lang = language ?? (pathname === "/es" || pathname.startsWith("/es/") ? "es" : "en");
+  const lang = language ?? localeForPath(pathname);
   const text = copy[lang];
   const preference = useSyncExternalStore(subscribe, snapshot, serverSnapshot);
   const [message, setMessage] = useState("");
@@ -52,12 +53,12 @@ export default function AnalyticsPreference({ notice = false, language }: { noti
     setMessage(saved ? text.saved : text.failed);
     window.dispatchEvent(new Event(CONSENT_CHANGE));
   }
-  if (preference === "loading" || (notice && (pathname === "/privacy" || preference === "accepted" || preference === "declined"))) return null;
+  if (preference === "loading" || (notice && ((pathname === "/privacy" || pathname === "/es/privacidad") || preference === "accepted" || preference === "declined"))) return null;
   return <section lang={lang} data-nm-consent={notice ? "notice" : lang} aria-label={text.heading} className={notice ? "border-b border-[var(--border)] bg-[var(--surface)] px-6 py-4" : "mt-5 rounded-xl border border-[var(--border)] p-4"}>
     <div className="mx-auto max-w-6xl space-y-3">
       <h2 className="text-base font-semibold">{text.heading}</h2>
       <p className="text-sm leading-6 text-[var(--muted)]">{text.notice}</p>
-      {notice ? <a href={lang === "es" ? "/privacy#analytics-preferences-es" : "/privacy#analytics-preferences"} className="text-sm font-semibold text-[var(--accent)] underline">{text.privacy}</a> : <p className="text-sm leading-6 text-[var(--muted)]">{text.reload}</p>}
+      {notice ? <a href={lang === "es" ? "/es/privacidad#analytics-preferences" : "/privacy#analytics-preferences"} className="text-sm font-semibold text-[var(--accent)] underline">{text.privacy}</a> : <p className="text-sm leading-6 text-[var(--muted)]">{text.reload}</p>}
       <p data-nm-consent-state={preference} className="text-sm">{text[preference]}</p>
       <div className="flex flex-wrap gap-3">
         <button type="button" onClick={() => choose("accepted")} className={buttonClass}>{text.accept}</button>

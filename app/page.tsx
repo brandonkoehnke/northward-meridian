@@ -1,3 +1,4 @@
+import { localeAlternates } from "@/lib/locales";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { guides } from "@/lib/guides";
@@ -12,15 +13,13 @@ const seoDescription =
 export const metadata: Metadata = {
   title: seoTitle,
   description: seoDescription,
-  alternates: {
-    canonical: "https://www.northwardmeridian.com/",
-  },
+  alternates: localeAlternates("/"),
   openGraph: {
     type: "website",
     title: seoTitle,
     description: seoDescription,
     url: "https://www.northwardmeridian.com/",
-    siteName: "Northward Meridian",
+    siteName: "Northward Meridian", locale: "en_US",
   },
   twitter: {
     card: "summary",

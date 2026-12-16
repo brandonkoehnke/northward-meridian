@@ -1,3 +1,4 @@
+import { localeAlternates } from "@/lib/locales";
 import Link from "next/link";
 import type { Metadata } from "next";
 
@@ -10,13 +11,7 @@ export const metadata: Metadata = {
     title: "Northward Meridian en Español",
     description:
         "Guías y herramientas independientes en español para ayudarle a tomar decisiones importantes en Estados Unidos.",
-    alternates: {
-        canonical: canonicalUrl,
-        languages: {
-            es: canonicalUrl,
-            en: `${siteUrl}/guides`,
-        },
-    },
+    alternates: localeAlternates("/es"),
     openGraph: {
         title: "Northward Meridian en Español",
         description:
@@ -59,6 +54,8 @@ export default function SpanishHome() {
                                 : "guías de decisión"}
                         </span>
                         <span className="text-sm font-semibold">{spanishGuides.filter(g => g.tool).length} herramientas</span>
+                        <Link href="/es/guias" className="font-semibold text-[var(--accent)] underline">Ver todas las guías</Link>
+                        <Link href="/es/herramientas" className="font-semibold text-[var(--accent)] underline">Explorar herramientas</Link>
                     </div>
                 </div>
 
@@ -109,12 +106,13 @@ export default function SpanishHome() {
 
                                 <Link
                                     href={guide.href}
+                                    prefetch={false}
                                     data-nm-directory-entry="guides-es"
                                     className="mt-6 inline-block font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-hover)]"
                                 >
                                     Leer la guía →
                                 </Link>
-                                {guide.tool ? <Link href={`${guide.href}#${guide.tool.anchor}`} data-nm-directory-entry="tools-es" className="ml-4 mt-6 inline-block font-semibold text-[var(--accent)] underline focus-visible:outline-2">Abrir herramienta →</Link> : null}
+                                {guide.tool ? <Link href={`${guide.href}#${guide.tool.anchor}`} prefetch={false} data-nm-directory-entry="tools-es" className="ml-4 mt-6 inline-block font-semibold text-[var(--accent)] underline focus-visible:outline-2">Abrir herramienta →</Link> : null}
                             </article>
                         ))}
                     </div>
@@ -126,8 +124,7 @@ export default function SpanishHome() {
                     </p>
 
                     <p className="mt-4 leading-8 text-[var(--muted)]">
-                        Esta sección está comenzando con un pequeño número de
-                        experimentos en español. El objetivo es ofrecer
+                        La biblioteca en español está en crecimiento. Nuestro objetivo es ofrecer
                         explicaciones claras, fuentes primarias y herramientas
                         que le permitan evaluar una decisión con sus propios
                         números.

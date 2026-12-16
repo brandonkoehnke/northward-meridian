@@ -30,7 +30,7 @@ for(const g of usps) assert.deepEqual(getUspsStatusGuides(g.slug).map(x=>x.slug)
 for(const g of published){const related=getRelatedGuides(g.slug);assert(related.length<=6);assert.equal(new Set(related.map(x=>x.slug)).size,related.length);assert(related.every(x=>x.locale===g.locale&&x.published&&x.slug!==g.slug));}
 for(const [a,b] of [['why-do-my-photos-show-todays-date','photo-date-checker'],['why-do-my-photos-show-todays-date','google-takeout-json-files-not-matching-photos'],['how-much-raise-changing-jobs-worth-it','leave-job-repay-tuition-reimbursement'],['how-much-raise-changing-jobs-worth-it','sign-on-bonus-repayment-calculator'],['why-is-my-external-ssd-so-slow','usb-c-dock-only-one-monitor']]){assert(getRelatedGuides(a).some(x=>x.slug===b));assert(getRelatedGuides(b).some(x=>x.slug===a));}
 // Test sitemap inventory, stale deployment, duplicate and foreign URL, dates, metadata and tool anchors.
-const fixed=['','/guides','/tools','/es','/about','/contact'];
+const fixed=['','/guides','/tools','/es','/about','/contact','/privacy','/terms','/es/guias','/es/herramientas','/es/acerca-de','/es/contacto','/es/privacidad','/es/terminos'];
 const entry=(u,d)=>`<url><loc>${u}</loc>${d?`<lastmod>${d}T00:00:00.000Z</lastmod>`:''}</url>`;
 const fixedXml=fixed.map(p=>entry(ORIGIN+p)).join('');
 const guideXml=published.map(g=>entry(ORIGIN+g.href,g.lastModified)).join('');
