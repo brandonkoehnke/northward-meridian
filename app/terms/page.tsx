@@ -1,3 +1,7 @@
+import { localizedMetadata } from "@/lib/locale-metadata";
+
+export const metadata = localizedMetadata("/terms", "Terms of Use & Disclaimer | Northward Meridian", "Educational information, limitations, external links and copyright terms for Northward Meridian.");
+
 export default function TermsPage() {
     return (
         <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
@@ -73,7 +77,7 @@ export default function TermsPage() {
 
                         <p className="mt-4 leading-8 text-[var(--muted)]">
                             Unless otherwise noted, all original content published by
-                            Northward Northward Meridian is protected by copyright. Permission is
+                            Northward Meridian is protected by copyright. Permission is
                             required before reproducing or republishing substantial portions
                             of the content.
                         </p>

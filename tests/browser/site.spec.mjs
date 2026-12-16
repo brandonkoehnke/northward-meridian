@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { guides } from '../../lib/guides.ts';
+import { SITE_PATHS } from '../../lib/locales.ts';
 
 const origin = 'https://www.northwardmeridian.com';
 
@@ -10,14 +11,7 @@ const tools = published.filter(
 );
 
 const routes = new Set([
-  '/',
-  '/guides',
-  '/tools',
-  '/es',
-  '/about',
-  '/contact',
-  '/privacy',
-  '/terms',
+  ...SITE_PATHS,
   ...published.map(g => g.href),
 ]);
 
@@ -219,12 +213,7 @@ test('sitemap and unique guide metadata', async ({
 
   // Verify all expected pages appear in the sitemap.
   for (const path of [
-    '/',
-    '/guides',
-    '/tools',
-    '/es',
-    '/about',
-    '/contact',
+    ...SITE_PATHS,
     ...published.map(g => g.href),
   ]) {
     expect(

@@ -54,7 +54,7 @@ async function language(page,c){
  if(!c.pair)return;
  const other=cases.find(r=>r.slug===c.pair);expect(other).toBeTruthy();
  for(const locale of ['en','es']){const target=c.locale===locale?c:other;await expect(page.locator(`link[rel="alternate"][hreflang="${locale}"]`)).toHaveAttribute('href','https://www.northwardmeridian.com'+target.href);}
- await expect(page.locator(`a[href="${other.href}"][lang="${other.locale}"]`)).toBeVisible();
+ await expect(page.locator(`a[data-nm-language-switch][href="${other.href}"][lang="${other.locale}"]`)).toBeVisible();
  if(c.locale==='es')expect(await page.locator('h1').evaluate(el=>Boolean(el.closest('[lang="es"]')))).toBe(true);
 }
 for(const c of cases)test(`functional ${c.slug}`,async({page})=>{

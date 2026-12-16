@@ -98,7 +98,7 @@ export default function RelatedDecisions({
                     </div>
                 ) : (
                     <Link
-                        href={locale === "es" ? "/es" : "/guides"}
+                        href={locale === "es" ? "/es/guias" : "/guides"}
                         className="group mt-8 block rounded-2xl border border-[var(--border)] bg-white p-8 transition hover:border-[var(--accent)]"
                     >
                         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">

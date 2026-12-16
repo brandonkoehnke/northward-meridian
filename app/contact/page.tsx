@@ -1,3 +1,7 @@
+import { localizedMetadata } from "@/lib/locale-metadata";
+
+export const metadata = localizedMetadata("/contact", "Contact Northward Meridian", "Send questions, corrections, suggestions or feedback to Northward Meridian.");
+
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
@@ -20,12 +24,12 @@ export default function ContactPage() {
           </h2>
 
           <p className="mt-4 text-lg">
-            hello@northwardmeridian.com
+            <a className="break-all text-[var(--accent)] underline" href="mailto:hello@northwardmeridian.com">hello@northwardmeridian.com</a>
           </p>
 
           <p className="mt-8 leading-8 text-[var(--muted)]">
             If you notice an error in one of our guides or have a suggestion
-            for a future topic, we’d appreciate hearing from you.
+            for a future topic, we’d appreciate hearing from you. Please do not send private files or personal account details.
           </p>
         </div>
       </section>

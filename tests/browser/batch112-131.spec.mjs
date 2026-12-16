@@ -16,7 +16,7 @@ async function checkLanguage(page,g,pair){
   const other=guides.find(x=>x.slug===pair);expect(other).toBeTruthy();
   if(g.locale==='es')expect(await page.locator('h1').evaluate(el=>Boolean(el.closest('[lang="es"]')))).toBe(true);
   for(const locale of ['en','es']){const expected=g.locale===locale?g:other;await expect(page.locator(`link[rel="alternate"][hreflang="${locale}"]`)).toHaveAttribute('href','https://www.northwardmeridian.com'+expected.href);}
-  await expect(page.locator(`a[href="${other.href}"][lang="${other.locale}"]`)).toBeVisible();
+  await expect(page.locator(`a[data-nm-language-switch][href="${other.href}"][lang="${other.locale}"]`)).toBeVisible();
 }
 for(const c of cases)test(`functional ${c.slug}`,async({page})=>{
   const g=guides.find(g=>g.slug===c.slug&&g.published&&g.tool);expect(g,c.slug).toBeTruthy();const errors=[];page.on('pageerror',e=>errors.push(e.message));const response=await page.goto(g.href);expect(response.status()).toBe(200);const t=page.locator(`[id="${g.tool.anchor}"]`);await expect(t).toBeVisible();

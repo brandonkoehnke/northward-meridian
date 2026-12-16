@@ -1,4 +1,5 @@
 // Dependency-free, read-only checks for the public canonical deployment.
+import { SITE_PATHS, localeForPath, translationPair } from '../lib/locales.ts';
 export const ORIGIN = 'https://www.northwardmeridian.com';
 const decode = (s) => s.replace(/&(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-f]+);/gi, entity => {
   const named = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&apos;': "'" };
@@ -25,7 +26,7 @@ export function sitemapCheck(xml, guides) {
   const published = guides.filter(g => g.published);
   const expected = new Set(published.map(g => ORIGIN + g.href));
   const guideUrls = [...entries.keys()].filter(u => /^https:\/\/www\.northwardmeridian\.com\/(?:es\/)?guides\//.test(u));
-  for (const path of ['/', '/guides', '/tools', '/es', '/about', '/contact']) {
+  for (const path of SITE_PATHS) {
     if (!entries.has(path === '/' ? ORIGIN : ORIGIN + path) && !(path === '/' && entries.has(ORIGIN + '/'))) errors.push(`Missing directory/static URL: ${path}`);
   }
   for (const guide of published) {
@@ -44,7 +45,7 @@ export function pageCheck(html, path, { guide, strictDescription = false } = {})
   const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? html;
   const links = [...head.matchAll(/<link\b[^>]*>/gi)].map(m => attrs(m[0]));
   const canonical = links.filter(a => a.rel?.split(/\s+/).includes('canonical'));
-  if (canonical.length !== 1 || canonical[0].href !== ORIGIN + path) errors.push(`${path}: canonical mismatch (expected ${ORIGIN + path})`);
+  if (canonical.length !== 1 || (canonical[0].href !== ORIGIN + path && !(path === "/" && canonical[0].href === ORIGIN))) errors.push(`${path}: canonical mismatch (expected ${ORIGIN + path})`);
   const title = decode(head.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.trim() ?? '');
   const description = [...head.matchAll(/<meta\b[^>]*>/gi)].map(m => attrs(m[0])).find(a => a.name === 'description')?.content;
   if (!title || !description?.trim()) errors.push(`${path}: missing title or description`);
@@ -69,12 +70,14 @@ export function directoryInventory(html, path, guides) {
   else if (path === '/es') {
     expectedByMarker.set('guides-es', es.map(g=>g.href));
     expectedByMarker.set('tools-es', es.filter(g=>g.tool).map(g=>g.href+'#'+g.tool.anchor));
-  } else return { inventories: [], errors: [`Unsupported directory: ${path}`] };
+  } else if (path === '/es/guias') expectedByMarker.set('guides-es', es.map(g => g.href));
+  else if (path === '/es/herramientas') expectedByMarker.set('tools-es', es.filter(g=>g.tool).map(g=>g.href+'#'+g.tool.anchor));
+  else return { inventories: [], errors: [`Unsupported directory: ${path}`] };
   // React splits text with comments. Remove comments with no separator so numbers are retained.
   const markup = visibleMarkup(html.replace(/<!--[\s\S]*?-->/g, ''));
   const text = decode(markup.replace(/<[^>]+>/g, ' ')).replace(/\s+/g,' ');
   const enToolCount = en.filter(g=>g.tool).length, esToolCount = es.filter(g=>g.tool).length;
-  const labels = path === '/guides' ? [`${en.length} decision guides`,`Showing ${en.length} of ${en.length} guides`] : path === '/tools' ? [`Showing ${enToolCount} of ${enToolCount} tools`] : [`${es.length} guías de decisión`,`${esToolCount} herramientas`];
+  const labels = path === '/guides' ? [`${en.length} decision guides`,`Showing ${en.length} of ${en.length} guides`] : path === '/tools' ? [`Showing ${enToolCount} of ${enToolCount} tools`] : path === '/es/guias' ? [`${es.length} guías de decisión`] : path === '/es/herramientas' ? [`${esToolCount} herramientas`] : [`${es.length} guías de decisión`,`${esToolCount} herramientas`];
   const errors = [];
   for (const label of labels) if (!new RegExp(`(?:^|\\s)${label}(?:\\s|[.!]|$)`).test(text)) errors.push(`${path}: expected inventory label ${JSON.stringify(label)}`);
   const observed = new Map([...expectedByMarker].map(([marker])=>[marker,[]]));
@@ -105,3 +108,18 @@ export function directoryInventory(html, path, guides) {
   return { inventories, errors };
 }
 export function directoryCheck(html, path, guides) { return directoryInventory(html,path,guides).errors; }
+
+/** Verify document language and reciprocal alternate links in the raw server HTML. */
+export function localePageCheck(html, path) {
+  const errors = [];
+  const root = attrs(html.match(/<html\b[^>]*>/i)?.[0] ?? '');
+  if (root.lang !== localeForPath(path)) errors.push(`${path}: incorrect document language`);
+  const pair = translationPair(path);
+  const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? html;
+  const alternatives = [...head.matchAll(/<link\b[^>]*>/gi)].map(m=>attrs(m[0])).filter(a=>a.rel === 'alternate' && a.hreflang);
+  for (const lang of ['en','es']) {
+    const matches = alternatives.filter(a=>a.hreflang === lang);
+    if (pair ? matches.length !== 1 || (matches[0].href !== ORIGIN + pair[lang === 'en' ? 0 : 1] && !(pair[lang === 'en' ? 0 : 1] === '/' && matches[0].href === ORIGIN)) : matches.length > 0) errors.push(`${path}: incorrect ${lang} alternate`);
+  }
+  return errors;
+}

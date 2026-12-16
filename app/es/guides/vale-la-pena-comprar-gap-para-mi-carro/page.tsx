@@ -71,6 +71,7 @@ export const metadata: Metadata = {
         "Entienda qué cubre GAP, estime su posible exposición si su carro queda en pérdida total y compare el costo de la cobertura con el riesgo que enfrenta.",
     alternates: {
         canonical: canonicalUrl,
+        languages: { en: `${siteUrl}/guides/is-gap-insurance-worth-it`, es: `${siteUrl}/es/guides/vale-la-pena-comprar-gap-para-mi-carro` },
     },
     openGraph: {
         type: "article",
