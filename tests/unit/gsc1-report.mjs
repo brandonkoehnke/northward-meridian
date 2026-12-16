@@ -2,9 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { guides } from '../../lib/guides.ts';
+import { GscError } from '../../scripts/gsc-auth.mjs';
 import { PROPERTY } from '../../scripts/gsc-connect.mjs';
-import { CANONICAL, SCHEMA, dateShift, windows, inventoryFrom, metric, combine, verifyProperty, fetchRows, fetchPerformance, inspectGuide, analyze, csvCell, reportFiles } from '../../scripts/gsc-report-core.mjs';
-import { parseArgs, runId, inspectRemaining } from '../../scripts/gsc-report.mjs';
+import { CANONICAL, SCHEMA, dateShift, windows, inventoryFrom, metric, combine, verifyProperty, fetchRows, fetchPerformance, inspectGuide, analyze, csvCell, reportFiles, thresholdsFrom } from '../../scripts/gsc-report-core.mjs';
+import { parseArgs, runId, inspectRemaining, planInspection } from '../../scripts/gsc-report.mjs';
 const NOW=new Date('2026-12-16T15:00:00Z');
 const response=(data,status=200)=>new Response(JSON.stringify(data),{status});
 const row=(keys,clicks,impressions,position)=>({keys,clicks,impressions,position});
@@ -78,9 +79,49 @@ test('CSV is formula-safe, Markdown escapes query text and missing rows are expl
   const s=await snapshot(),r=analyze(s),files=reportFiles(s,r);assert.ok(files['weekly.md'].includes('28/100'));assert.ok(files['weekly.md'].includes('Not collected'));assert.ok(files['queries.csv'].includes("'=sample"));assert.ok(files['indexing.csv'].includes('not-inspected'));assert.equal(Object.keys(files).length,10);
 });
 test('CLI accepts bounded flags and rejects traversal, duplicate or out-of-scope options',()=>{
-  const id=runId(NOW);assert.deepEqual(parseArgs(['inspect','--run',id,'--limit','5']),{command:'inspect',run:id,limit:5});assert.throws(()=>parseArgs(['report','--run','../secret']));assert.throws(()=>parseArgs(['weekly','--limit','201']));assert.throws(()=>parseArgs(['fetch','--limit','1']));assert.throws(()=>parseArgs(['inspect','--limit','1','--limit','2']));
+  const id=runId(NOW);assert.deepEqual(parseArgs(['inspect','--run',id,'--limit','5']),{command:'inspect',run:id,limit:5,full:false});assert.throws(()=>parseArgs(['report','--run','../secret']));assert.throws(()=>parseArgs(['weekly','--limit','201']));assert.throws(()=>parseArgs(['fetch','--limit','1']));assert.throws(()=>parseArgs(['inspect','--limit','1','--limit','2']));
 });
 
 test('saved snapshots reject duplicate, mismatched and corrupt metrics',async()=>{
   const s=await snapshot();const wrong=structuredClone(s);wrong.periods['28d-current'].pages.rows.push(wrong.periods['28d-current'].pages.rows[0]);assert.throws(()=>analyze(wrong),/Duplicate saved row/);const corrupt=structuredClone(s);corrupt.periods['28d-current'].total.rows[0].ctr=.99;assert.throws(()=>analyze(corrupt),/Invalid saved metric/);const range=structuredClone(s);range.periods['28d-current'].range.startDate='2026-01-01';assert.throws(()=>analyze(range),/Invalid saved performance window/);
+});
+
+
+test('incremental plan carries only fresh unchanged PASS observations; legacy full compatible',async()=>{
+  const old=await snapshot(), next=structuredClone(old);next.id='new';
+  const index={schema:SCHEMA,property:PROPERTY,performanceId:old.id,complete:true,rows:[indexRow(a),indexRow(b,'not-confirmed-indexed'),indexRow(c)]};
+  next.inventory[2].revised='2026-12-16';
+  const history=[{snapshot:old,index}];
+  const now=new Date('2026-12-23T15:00:00Z');
+  const plan=planInspection(next,history,false,now);
+  assert.equal(plan.mode,'incremental');assert.deepEqual(plan.carriedUrls,[a]);assert.equal(plan.rows[0].observedAt,NOW.toISOString());assert.equal(plan.complete,false);
+  const planned=await inspectRemaining(next,plan,1,'synthetic',{inspect:async(_t,g)=>({...indexRow(g.url),observedAt:now.toISOString()}),pause:async()=>{}});
+  assert.equal(planned.rows.length,2);assert.deepEqual(planned.carriedUrls,[a]);
+  const r=analyze(next,planned,{previousInspection:index});assert.equal(r.inspectionFresh,1);assert.equal(r.inspectionCarried,1);assert.equal(r.indexChanges.length,1);assert.equal(r.indexChanges[0].url,b);assert.equal(r.index.uninspected,1);
+});
+test('full scan required without complete baseline, at 30 days or by explicit override',async()=>{
+  const s=await snapshot();const index={schema:SCHEMA,property:PROPERTY,performanceId:s.id,complete:true,rows:[indexRow(a),indexRow(b),indexRow(c)]};
+  assert.equal(planInspection(s,[],false,NOW).mode,'full');
+  assert.equal(planInspection(s,[{snapshot:s,index:{...index,complete:false,rows:[indexRow(a)]}}],false,NOW).mode,'full');
+  assert.equal(planInspection(s,[{snapshot:s,index}],false,new Date('2027-01-15T15:00:00Z')).mode,'full');
+  assert.equal(planInspection(s,[{snapshot:s,index}],true,NOW).mode,'full');
+  assert.equal(parseArgs(['weekly','--full','--limit','5']).full,true);assert.throws(()=>parseArgs(['report','--full']));
+});
+test('incremental rejects stale and future observations and preserves old index status',async()=>{
+  const s=await snapshot();const index={schema:SCHEMA,property:PROPERTY,performanceId:s.id,complete:true,rows:[{...indexRow(a),observedAt:'2026-11-01T15:00:00Z'},{...indexRow(b),observedAt:'2026-12-30T15:00:00Z'},indexRow(c)]};
+  const plan=planInspection(s,[{snapshot:s,index}],false,NOW);assert.deepEqual(plan.carriedUrls,[c]);
+  assert.equal(analyze(s,plan,{previousInspection:index}).indexChanges.length,0);
+  assert.throws(()=>analyze(s,{...plan,carriedUrls:[a]}),/Invalid carried/);
+});
+test('progress, bounded transient retry and quota stop retain observations',async()=>{
+  const s=await snapshot(),logs=[],stored=[];let calls=0;
+  const result=await inspectRemaining(s,null,1,'synthetic',{inspect:async(_t,g)=>{if(++calls===1) throw new GscError('URL Inspection: HTTP 503. Review configuration.');return indexRow(g.url);},retryPause:async()=>{},pause:async()=>{},log:x=>logs.push(x),persist:async r=>stored.push(structuredClone(r))});
+  assert.equal(calls,2);assert.equal(result.rows.length,1);assert.ok(logs.some(x=>x.includes('retrying once')));assert.ok(logs.some(x=>x.includes('ETA')));
+  calls=0;await assert.rejects(inspectRemaining(s,result,2,'synthetic',{inspect:async()=>{calls++;throw new GscError('URL Inspection: HTTP 429. Quota or rate limit; retry later.');},retryPause:async()=>{assert.fail('quota must not retry');},persist:async r=>stored.push(structuredClone(r))}),/429/);assert.equal(calls,1);assert.equal(stored.at(-1).rows.length,1);
+});
+test('watchlist defaults distinct from established candidates, safe threshold config and links',async()=>{
+  const s=await snapshot();const p=s.periods['28d-current'];p.pages.rows.push({keys:[c],...metric(row([c],0,60,10))});p.queries.rows.push({keys:['early'],...metric(row(['early'],0,3,10))});s.pageQuery.rows.push({keys:[a,'early'],...metric(row([a,'early'],0,2,10))},{keys:[b,'early'],...metric(row([b,'early'],0,2,10))});
+  const r=analyze(s);assert.equal(r.guides.find(g=>g.url===c).watch,true);assert.equal(r.guides.find(g=>g.url===a).watch,false);assert.equal(r.queries.find(q=>q.query==='early').watch,true);assert.equal(r.queries.find(q=>q.query==='early').emerging,false);assert.equal(r.watchOverlap[0].query,'early');assert.ok(reportFiles(s,r)['weekly.md'].includes(`[C](${c})`));
+  assert.throws(()=>thresholdsFrom({foo:1}));assert.throws(()=>thresholdsFrom({maxCtr:2}));assert.throws(()=>thresholdsFrom({queryMin:2}));
+  const custom=analyze(s,null,{thresholds:{minImpressions:50,minAge:0}});assert.ok(custom.opportunities.some(g=>g.url===c));assert.equal(custom.guides.find(g=>g.url===c).watch,false);
 });

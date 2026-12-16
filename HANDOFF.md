@@ -1,5 +1,9 @@
 # Northward Meridian — Chat Handoff
 
+## GSC-1 candidate — December 16, 2026
+
+GROWTH-2 merged PR #15 at `82b3053` and owner reported deployment/inventory verification and live consent-gated GA4 test. GSC-1 A/B qualified on owner Windows: 28 applicable tests, 4/4 read-only endpoints and full 141-URL scan (133 PASS, eight other verdicts). Original Dec 16 trailing 28-day search data: 28 clicks / 3,936 impressions; previous 2 / 1,179. Checkpoint C adds incremental/30-day full inspection, provenance, watchlists, progress and report refinements; see `GSC1_CHECKPOINT_C.md` for owner-local release gates, manual reconciliation and optional Personal-mode OAuth migration. C is not yet locally qualified or released. No raw analytics data or credentials in Git. No guide/URL changes. Next: distribution, LOCALE-1, TOOL-UX-1, FLAGSHIP-1; 40/20/30/10 allocation remains provisional until Jan 10 review. Earlier GROWTH-2 status notes below are historical.
+
 ## Final owner-local qualification — December 11, 2026
 
 **Locally qualified; hosted CI, deployment and analytics activation remain pending.** This dated record supersedes earlier pending local-test statements below, which are retained as historical development evidence.
