@@ -41,8 +41,8 @@ export function ToolInputGroup({title, children, columns = 2, note}: {title: str
 }
 
 /** The live region is concise; large tables and calculations remain outside it. */
-export function ToolResult({ready, children}: {ready: boolean; children: ReactNode}) {
-  return <div data-nm-result-scope="true" data-nm-result={ready ? 'ready' : undefined} className="min-w-0 space-y-4">{children}</div>;
+export function ToolResult({ready, children, id}: {ready: boolean; children: ReactNode; id?: string}) {
+  return <div id={id} tabIndex={id ? -1 : undefined} data-nm-result-scope="true" data-nm-result={ready ? 'ready' : undefined} className="min-w-0 space-y-4 scroll-mt-24 focus-visible:outline-2 focus-visible:outline-[var(--accent)]">{children}</div>;
 }
 export function ToolNotice({children, tone = 'neutral', live = false}: {children: ReactNode; tone?: 'neutral' | 'warning'; live?: boolean}) {
   return <div role={live ? 'status' : undefined} className={`rounded-xl border p-4 text-sm leading-6 ${tone === 'warning' ? 'border-amber-400 bg-amber-50 text-amber-950' : 'border-[var(--border)] bg-[var(--background)]'}`}>{children}</div>;
@@ -103,4 +103,25 @@ export function ToolSummary({text, locale = 'en'}: {text: string; locale?: ToolL
 }
 export function ToolPrivacy({children, locale = 'en'}: {children: ReactNode; locale?: ToolLocale}) {
   return <div className="text-sm leading-6 text-[var(--muted)]"><p className="font-semibold text-[var(--foreground)]">{toolText[locale].privacy}</p>{children}</div>;
+}
+
+/** User-initiated navigation: no URL state or automatic focus changes. */
+export function ToolResultJump({target, preview, locale = 'en'}: {target: string; preview?: ReactNode; locale?: ToolLocale}) {
+  return <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[var(--border)] p-3 text-sm sm:hidden">
+    <div className="min-w-0 break-words">{preview}</div>
+    <button type="button" className={action} onClick={() => {
+      const result = document.getElementById(target);
+      if (result) { result.focus({preventScroll:true}); result.scrollIntoView({block:'start',behavior:'auto'}); }
+    }}>{locale === 'es' ? 'Ver resultados' : 'View results'}</button>
+  </div>;
+}
+/** Domain-specific decimal grammar remains caller-owned; keep drafts editable. */
+export function ToolDecimalField({label,value,onChange,note,error}: {label:string;value:string;onChange:(value:string)=>void;note?:string;error?:string}) {
+  const id=useId();
+  return <div className="min-w-0 space-y-1">
+    <label htmlFor={id} className="block text-sm font-semibold">{label}</label>
+    <input id={id} aria-label={label} aria-invalid={Boolean(error)} aria-describedby={[note ? `${id}-hint` : '',error ? `${id}-error` : ''].filter(Boolean).join(' ') || undefined} type="text" inputMode="decimal" value={value} onChange={e=>onChange(e.currentTarget.value)} className={`min-h-11 w-full min-w-0 rounded-lg border bg-white p-2 text-base ${error ? 'border-amber-700' : 'border-[var(--border)]'} ${focus}`} />
+    {note && <p id={`${id}-hint`} className="text-xs leading-5 text-[var(--muted)]">{note}</p>}
+    {error && <p id={`${id}-error`} className="text-sm text-amber-900">{error}</p>}
+  </div>;
 }

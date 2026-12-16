@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { ToolActions, ToolAssumptions, ToolCopy, ToolExample, ToolInputGroup, ToolMethodology, ToolMetric, ToolNotice, ToolNumberField, ToolPresets, ToolPrivacy, ToolReset, ToolResult, ToolSummary } from '@/app/components/tools/ToolUX';
+import { ToolActions, ToolAssumptions, ToolCopy, ToolExample, ToolInputGroup, ToolMethodology, ToolMetric, ToolNotice, ToolNumberField, ToolPresets, ToolPrivacy, ToolReset, ToolResult, ToolResultJump, ToolSummary } from '@/app/components/tools/ToolUX';
 import { describePresetChanges } from '@/lib/tool-ux';
 import { trackToolAction } from '@/lib/analytics';
 import { calculateRemoteWork, remoteDefaults, remoteFields, remoteFormula, remotePresets, type RemoteDraft } from './remoteWorkModel';
@@ -40,11 +40,12 @@ export default function RemoteWorkValueCalculator() {
       <h2 className="mt-5 text-3xl font-semibold tracking-tight">What does working from home save you?</h2>
       <p className="mt-6 text-lg leading-8 text-[var(--muted)]">Compare your current office schedule with a proposed remote or hybrid schedule. Enter incremental costs only: spending that changes because of where you work.</p>
       <div className="mt-10 space-y-6 rounded-2xl border border-[var(--border)] bg-white p-4 sm:p-7 md:p-9">
-        <ToolPresets presets={remotePresets} onLoad={load} notice={presetNotice} />
+        <ToolResultJump target={`${anchor}-results`} preview={result.ok ? `Net annual estimate: ${dollars(result.netAdvantage)}` : "Check the entered values."}/>
+ <ToolPresets presets={remotePresets} onLoad={load} notice={presetNotice} />
         <ToolInputGroup title="Work schedules" columns={3} note="Count weeks you would normally commute, excluding vacation and other weeks off. Hybrid schedules are supported.">{fields(['officeDays','remoteDays','weeks'])}</ToolInputGroup>
         <ToolInputGroup title="Cost per office day">{fields(['miles','mileCost','parking','tolls','otherOffice','minutes'])}</ToolInputGroup>
         <ToolInputGroup title="Remote-work expenses and salary">{fields(['homeExtra','taxRate','salaryDifference'])}</ToolInputGroup>
-        <ToolResult ready={result.ok}>
+        <ToolResult id={`${anchor}-results`} ready={result.ok}>
           <h3 className="font-semibold">Your results</h3>
           {!result.ok ? <ToolNotice tone="warning" live>{result.reason==='overflow'?'These values produce a result outside the supported numeric range. Reduce the inputs.':'Enter valid nonnegative values, a tax rate from 0% to 60%, and a proposed schedule with no more office days than your current schedule.'}</ToolNotice> : <>
             <ToolNotice live tone={result.netAdvantage<0?'warning':'neutral'}>
