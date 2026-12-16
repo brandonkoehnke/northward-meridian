@@ -135,4 +135,3 @@ Retain FLAGSHIP-1 as the planned differentiated product initiative.
 Review the 40/20/30/10 resource allocation on 2027-01-10.
 Use GSC-1 reports as evidence for acquisition and product decisions,
 not as automatic instructions to modify existing content.
-
