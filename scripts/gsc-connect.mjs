@@ -17,7 +17,7 @@ export function dateWindow(now = new Date()) {
   const iso = offset => new Date(day - offset*86400000).toISOString().slice(0,10);
   return {startDate: iso(30), endDate: iso(3)}; // 28 inclusive days; conservative lag, not proof of completeness.
 }
-async function request(label, url, token, body, fetcher) {
+export async function request(label, url, token, body, fetcher = fetch) {
   let res;
   try { res = await fetcher(url, {method: body ? 'POST' : 'GET', headers: {Authorization: `Bearer ${token}`, ...(body ? {'Content-Type':'application/json'} : {})}, ...(body ? {body: JSON.stringify(body)} : {}), redirect: 'error', signal: AbortSignal.timeout(30000)}); }
   catch { throw new GscError(`${label}: network request failed.`); }
@@ -45,7 +45,7 @@ export async function checkConnection(token, log = console.log, fetcher = fetch,
   log(`PASS URL Inspection: ${GUIDE}; verdict ${index.verdict}; coverage ${index.coverageState ?? 'not reported'}`);
   log('GSC-1 CONNECTIVITY PASSED (4/4 endpoints; read-only). Index verdict is not a live page test.');
 }
-async function credentialDirectory() {
+export async function credentialDirectory() {
   if (process.platform !== 'win32' || !process.env.LOCALAPPDATA) throw new GscError('This checkpoint requires Windows and LOCALAPPDATA.');
   const dir = await realpath(path.join(process.env.LOCALAPPDATA,'NorthwardMeridian','GSC')).catch(() => { throw new GscError('Local GSC credential directory not found.'); });
   const repo = await realpath(path.dirname(path.dirname(fileURLToPath(import.meta.url))));

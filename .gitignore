@@ -46,3 +46,6 @@ next-env.d.ts
 /playwright-report/
 /test-results/
 /playwright/.cache/
+
+# Owner-local Search Console snapshots and reports
+/analytics/gsc/
