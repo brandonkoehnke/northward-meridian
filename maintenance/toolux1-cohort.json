@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "52017214e81e5eee465006a05f7df970207801f0",
+  "note": "Approved expanded scope; 38 candidate routes. Feature allocations are engineering proposals, not claims of implementation or demand. Reconcile before changing the cohort; all paired locales shown here must be qualified together.",
+  "groups": [
+    {"family":"finance-career","checkpoint":"C","tools":[
+      {"slug":"how-much-raise-changing-jobs-worth-it","focus":"method, presets, substituted calculation, comparison and sensitivity; pair ES"},
+      {"slug":"how-much-is-working-from-home-worth","focus":"assumption provenance, presets, copy, result hierarchy"},
+      {"slug":"compare-commute-costs","focus":"preserve existing comparison; improve methodology and scenario controls"},
+      {"slug":"what-freelance-hourly-rate-equals-my-salary","focus":"formula, units, break-even example, reverse/goal feasibility"},
+      {"slug":"401k-employer-match-vesting-leaving-job","focus":"vested versus unvested assumptions, scenarios; no tax advice"},
+      {"slug":"mortgage-discount-points-break-even","focus":"break-even comparison and sensitivity; no loan recommendations"},
+      {"slug":"zero-percent-financing-vs-cash","focus":"comparison, cost and liquidity assumptions"},
+      {"slug":"credit-card-interest-after-paying-off-balance","focus":"date and interest assumptions, worked examples; no exact issuer prediction"}
+    ]},
+    {"family":"automotive","checkpoint":"C","tools":[
+      {"slug":"idle-or-turn-car-off-fuel-efficiency","focus":"formula substitution, strict input handling, scope and safety caveats"},
+      {"slug":"highway-speed-fuel-cost-time-savings","focus":"comparison, fuel/time separation, sensitivity with editable MPG"},
+      {"slug":"engine-braking-automatic-transmission","focus":"decision rules, warning states, no safe-speed or RPM certification"},
+      {"slug":"is-gap-insurance-worth-it","focus":"assumptions, examples, paired ES; preserve scope and terms caveats"},
+      {"slug":"auto-loan-refinance-longer-term-cost","focus":"comparison, amortization assumptions, cost versus payment"}
+    ]},
+    {"family":"home-energy","checkpoint":"C","tools":[
+      {"slug":"is-a-heat-pump-water-heater-worth-it","focus":"annual cost and payback, sensitivity, source/default provenance"},
+      {"slug":"is-a-heat-pump-dryer-worth-it","focus":"energy and cost assumptions, worked example, scenarios"},
+      {"slug":"dishwasher-vs-hand-washing-cost","focus":"units, water and energy assumptions, comparable scenarios"},
+      {"slug":"time-of-use-electricity-rate-plan-comparison","focus":"preserve period comparison; table/chart and editable rates"},
+      {"slug":"heat-pump-auxiliary-heat-cost","focus":"power, time and rate units, example and uncertainty"}
+    ]},
+    {"family":"engineering-technical","checkpoint":"D","tools":[
+      {"slug":"can-this-op-amp-work-with-my-supply-voltage","focus":"provenance and insufficient data; accessible range equivalent"},
+      {"slug":"i2c-pull-up-resistor-range-checker","focus":"equations, units, lower/upper bound and no feasible range"},
+      {"slug":"uart-baud-rate-clock-tolerance-checker","focus":"clock assumptions, tolerance examples, no guaranteed compatibility"},
+      {"slug":"led-series-resistor-tolerance-check","focus":"units, tolerance cases, power caveats; bounded reverse feasibility"},
+      {"slug":"ups-watts-va-capacity-check","focus":"W versus VA, constraints and unknown runtime; no safety certification"},
+      {"slug":"photo-print-resolution-crop-planner","focus":"unit conversion, ratio and resolution; reverse dimension candidate"}
+    ]},
+    {"family":"data-preservation","checkpoint":"E","tools":[
+      {"slug":"photo-date-checker","focus":"synthetic JPEG/JSON, comparison, date provenance, error/stale results"},
+      {"slug":"exif-gps-privacy-checker","focus":"retain existing synthetic demo; privacy, limits, redacted exports; pair ES"},
+      {"slug":"verify-sha256-checksum","focus":"deterministic sample and known digest, cancellation, copy, privacy"},
+      {"slug":"find-duplicate-files-different-names","focus":"synthetic file group, progress/cancel, exact-match limits and redaction"},
+      {"slug":"csv-import-preflight-checker","focus":"synthetic sample, delimiter/encoding and malformed input, exports; pair ES"},
+      {"slug":"cross-platform-file-name-path-compatibility-checker","focus":"synthetic paths, rule provenance, no private evidence by default"},
+      {"slug":"text-encoding-line-ending-checker","focus":"synthetic bytes, detection confidence, invalid encoding and limits"},
+      {"slug":"srt-webvtt-subtitle-preflight-checker","focus":"sample cues, thresholds, errors and preview/export safety"},
+      {"slug":"compare-two-folders-backup-checker","focus":"synthetic inventories, progress, comparison and no completeness guarantee"},
+      {"slug":"why-do-my-photos-show-todays-date","focus":"decision-rule worked example and related photo workflow; no file access assumed"}
+    ]},
+    {"family":"spanish-equivalents","checkpoint":"G","tools":[
+      {"slug":"cuanto-aumento-sueldo-cambiar-trabajo","focus":"parity with EN raise, localized fields/presets/examples"},
+      {"slug":"vale-la-pena-comprar-gap-para-mi-carro","focus":"parity with EN GAP, localized assumptions and limitations"},
+      {"slug":"revisar-metadatos-exif-gps-fotos","focus":"parity with EN EXIF and local report behavior"},
+      {"slug":"revisar-csv-delimitador-codificacion-filas","focus":"parity with EN CSV including decimal comma and semicolon example"}
+    ]}
+  ]
+}
