@@ -137,3 +137,44 @@ Expected candidate inventory: 141 structural pages, 140 dedicated functional too
 Required sequence: dependency install and advisory review; non-browser validation/lint/build; focused Firefox/WebKit; selected full-page and populated screenshots at desktop/390 px; source-link warning review; **full `npm run qa` last**. Never let a partial run's coverage report replace the final full-run report. The guarded PowerShell runner automates these steps and stores a baseline/candidate aggregate bundle comparison. `.github/workflows/content8-browsers.yml` adds a separate path-scoped advanced-browser CI job without changing the existing Chromium job. Branch protection changes are a separate owner decision; no external settings were modified.
 
 Privacy regression stubs capture only fixed analytics payloads and reject unexpected external/POST traffic or synthetic private markers. Test fixtures are synthetic. Passing static no-network assertions or Node thread tests does not substitute for live Next.js privacy/cancellation/download checks. A bounded preflight is not full format, safety, privacy or compliance certification. No manual test failure may be converted into a skip merely to pass.
+
+## DEV-1 local test scheduling (qualified)
+
+The standard Chromium suite selectively parallelizes `tests/browser/site.spec.mjs`: independent route structure tests and directory inventory/filtering use isolated page fixtures. The unchanged `sitemap and unique guide metadata` test lives in `tests/browser/00-sitemap-metadata.spec.mjs` and may run independently; file naming does not guarantee dispatch order. Exact test titles, all assertions, fixture bytes and coverage accounting remain unchanged. Other browser files retain their existing execution modes; focused cross-browser configurations are not modified.
+
+`NM_QA_WORKERS` sets the local standard Chromium worker count (integer 1–32; default 8). GitHub Actions retains two workers. The CLI `--workers` flag remains available for explicit diagnostic runs. Example on Windows PowerShell:
+
+```powershell
+$env:NM_QA_WORKERS = '8'
+try { npm run qa } finally { Remove-Item Env:NM_QA_WORKERS -ErrorAction SilentlyContinue }
+```
+
+Benchmark on a single analytics-disabled production build, with the same machine/power settings, no optional screenshots, no concurrent test runs and zero retries. Preserve the full coverage gate: direct benchmark runs must set `NM_REQUIRE_FULL_COVERAGE=1`; finish with `npm run qa` using the selected worker count. Compare repeated runs and record worker count, elapsed time, failures, and structural/functional coverage. Do not relax assertions, use retries to conceal races, or change the CI worker default on the basis of local timings. The initial reference is 408 required passes, 141 optional skips, 141/141 structural and 140/140 functional. Historical 2/4/8/12-worker browser runs took approximately 144/102/90/90 seconds respectively before scheduling changes. These counts and timings describe the December 17, 2026 baseline, not permanent inventory constraints.
+
+### DEV-1 measured qualification - December 17, 2026
+
+Owner workstation: Intel Core i7-13800H, 14 physical cores,
+20 logical processors and 61.7 GB RAM.
+
+| Workers | Run 1 (s) | Run 2 (s) | Mean (s) |
+|---:|---:|---:|---:|
+| 4 | 95.5 | 98.5 | 97.00 |
+| 8 | 82.6 | 85.9 | 84.25 |
+| 12 | 83.3 | 91.0 | 87.15 |
+
+All six benchmark runs passed without retries, retaining
+408 browser passes, 141 optional screenshot skips,
+141/141 structural and 140/140 functional coverage.
+
+Initial eight-worker full QA passed in 108.6 seconds,
+including 71.4 seconds of browser QA, compared with
+177.4 and 142.2 seconds respectively before DEV-1.
+
+Observed reductions: 38.8% overall and 49.8% browser QA.
+These comparisons include both scheduling and worker-count
+changes. They are workstation-specific measurements.
+
+Eight workers selected as the local default. CI remains
+at two workers. No production code, test assertions,
+dependencies or release coverage requirements changed.
+Rebenchmark if suite size or hardware changes materially.

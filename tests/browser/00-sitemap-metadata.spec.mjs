@@ -1,0 +1,61 @@
+import { test, expect } from '@playwright/test';
+import { guides } from '../../lib/guides.ts';
+import { SITE_PATHS } from '../../lib/locales.ts';
+
+const origin = 'https://www.northwardmeridian.com';
+const published = guides.filter(g => g.published);
+
+// ============================================================
+// SITEMAP AND UNIQUE METADATA VALIDATION
+// ============================================================
+
+test('sitemap and unique guide metadata', async ({
+  request,
+  page,
+}) => {
+  test.setTimeout(240000);
+
+  const res = await request.get('/sitemap.xml');
+
+  expect(res.ok()).toBeTruthy();
+
+  const xml = await res.text();
+
+  const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)]
+    .map(m => m[1]);
+
+  // Verify there are no duplicate sitemap URLs.
+  expect(new Set(urls).size).toBe(urls.length);
+
+  // Verify all expected pages appear in the sitemap.
+  for (const path of [
+    ...SITE_PATHS,
+    ...published.map(g => g.href),
+  ]) {
+    expect(
+      urls.map(u => u.replace(/\/$/, ''))
+    ).toContain(
+      (origin + path).replace(/\/$/, '')
+    );
+  }
+
+  // Verify unique titles and descriptions across all guides.
+  const titles = new Set();
+  const descriptions = new Set();
+
+  for (const g of published) {
+    await page.goto(g.href);
+
+    const title = await page.title();
+
+    const desc = await page
+      .locator('meta[name=description]')
+      .getAttribute('content');
+
+    expect(titles.has(title), g.slug).toBeFalsy();
+    expect(descriptions.has(desc), g.slug).toBeFalsy();
+
+    titles.add(title);
+    descriptions.add(desc);
+  }
+});
