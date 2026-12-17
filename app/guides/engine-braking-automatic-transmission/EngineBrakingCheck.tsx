@@ -1,43 +1,23 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import {trackToolAction} from '@/lib/analytics';
+import { useState } from "react";
+import {ToolActions,ToolAssumptions,ToolCopy,ToolExample,ToolMethodology,ToolNotice,ToolPresets,ToolPrivacy,ToolReset,ToolResultJump} from "@/app/components/tools/ToolUX";
+import {assessBraking,brakingDefaults,type BrakingInputs} from "./brakingModel";
 
-import { trackEvent } from "@/lib/analytics";
 
-type TransmissionType =
-    | "automatic"
-    | "cvt"
-    | "manual";
-
-type DrivingSituation =
-    | "steep-descent"
-    | "normal-driving"
-    | "towing"
-    | "slippery";
-
-type ControlMethod =
-    | "automatic"
-    | "manual-mode"
-    | "paddles"
-    | "lower-range";
-
-type Recommendation =
-    | "appropriate"
-    | "normal-operation"
-    | "towing-guidance"
-    | "traction-caution";
 
 export default function EngineBrakingCheck() {
     const [hasInteracted, setHasInteracted] = useState(false);
 
     const [transmission, setTransmission] =
-        useState<TransmissionType>("automatic");
+        useState<BrakingInputs["transmission"]>("automatic");
 
     const [situation, setSituation] =
-        useState<DrivingSituation>("steep-descent");
+        useState<BrakingInputs["situation"]>("steep-descent");
 
     const [controlMethod, setControlMethod] =
-        useState<ControlMethod>("automatic");
+        useState<BrakingInputs["controlMethod"]>("automatic");
 
     const [longDescent, setLongDescent] = useState(true);
     const [towing, setTowing] = useState(false);
@@ -48,152 +28,13 @@ export default function EngineBrakingCheck() {
     const [manualMentionsEngineBraking, setManualMentionsEngineBraking] =
         useState(false);
 
-    const hasStarted = useRef(false);
-
-    const markStarted = () => {
-        if (!hasStarted.current) {
-            hasStarted.current = true;
-
-            trackEvent("engine_braking_check_started", {
-                tool: "engine_braking_check",
-            });
-        }
-
-        setHasInteracted(true);
-    };
-
-    const result = useMemo(() => {
-        const factors: string[] = [];
-
-        if (transmission === "automatic") {
-            factors.push(
-                "You selected a conventional automatic transmission",
-            );
-        }
-
-        if (transmission === "cvt") {
-            factors.push(
-                "You selected a continuously variable transmission",
-            );
-        }
-
-        if (transmission === "manual") {
-            factors.push(
-                "You selected a manual transmission",
-            );
-        }
-
-        if (longDescent) {
-            factors.push(
-                "You indicated a long or sustained descent",
-            );
-        }
-
-        if (towing || situation === "towing") {
-            factors.push(
-                "Towing increases the importance of speed control and vehicle-specific guidance",
-            );
-        }
-
-        if (slipperyRoad || situation === "slippery") {
-            factors.push(
-                "The road may be slippery, so traction is a more important concern",
-            );
-        }
-
-        if (highRpmConcern) {
-            factors.push(
-                "You are concerned that the selected range may be producing unusually high engine speed",
-            );
-        }
-
-        if (warningLight) {
-            factors.push(
-                "A transmission or powertrain warning light is present",
-            );
-        }
-
-        if (unusualBehavior) {
-            factors.push(
-                "You reported unusual shifting, noise, vibration, or other behavior",
-            );
-        }
-
-        if (manualMentionsEngineBraking) {
-            factors.push(
-                "Your owner's manual specifically describes an engine-braking or lower-range procedure",
-            );
-        }
-
-        if (
-            controlMethod === "manual-mode" ||
-            controlMethod === "paddles" ||
-            controlMethod === "lower-range"
-        ) {
-            factors.push(
-                "You are using a driver-selectable transmission range or shift control",
-            );
-        }
-
-        let recommendation: Recommendation;
-        let heading: string;
-        let description: string;
-
-        if (slipperyRoad || situation === "slippery") {
-            recommendation = "traction-caution";
-            heading = "Traction is the bigger concern here.";
-            description =
-                "Engine braking can change the torque acting at the driven wheels. On snow, ice, or another low-traction surface, abrupt downshifting or strong engine braking can contribute to loss of grip. Use the vehicle's recommended slippery-road procedure rather than maximizing engine braking.";
-        } else if (towing || situation === "towing") {
-            recommendation = "towing-guidance";
-            heading = "Use the vehicle's towing and downhill guidance.";
-            description =
-                "Engine braking can be useful while towing on a descent because it can reduce continuous reliance on the friction brakes. The appropriate gear, range, tow mode, speed, and load limits are vehicle-specific, so the owner's manual should control the strategy.";
-        } else if (
-            situation === "steep-descent" ||
-            longDescent
-        ) {
-            recommendation = "appropriate";
-            heading = "This is a normal use case for engine braking.";
-            description =
-                "Manufacturers commonly provide lower ranges, manual modes, or other transmission controls for downhill speed management. The goal is to supplement the friction brakes and avoid excessive brake heating—not to force an inappropriate gear or excessive engine speed.";
-        } else {
-            recommendation = "normal-operation";
-            heading = "Normal automatic operation is usually enough.";
-            description =
-                "For ordinary driving, the transmission and friction brakes can generally manage routine deceleration without the driver deliberately selecting a lower range every time. Engine braking is a tool, not a requirement for every stop.";
-        }
-
-        return {
-            recommendation,
-            heading,
-            description,
-            factors,
-        };
-    }, [
-        controlMethod,
-        highRpmConcern,
-        longDescent,
-        manualMentionsEngineBraking,
-        situation,
-        slipperyRoad,
-        towing,
-        transmission,
-        unusualBehavior,
-        warningLight,
-    ]);
-
-    useEffect(() => {
-        if (!hasStarted.current) {
-            return;
-        }
-
-        trackEvent("engine_braking_check_result_changed", {
-            tool: "engine_braking_check",
-            recommendation: result.recommendation,
-        });
-    }, [result.recommendation]);
-
+    const [notice,setNotice]=useState('');
+    const markStarted=()=>{setHasInteracted(true);setNotice('');};
+    const result=assessBraking({transmission,situation,controlMethod,longDescent,towing,slipperyRoad,highRpmConcern,warningLight,unusualBehavior,manualMentionsEngineBraking });
+    const presets=[{id:'descent',label:'Long downhill example',description:'Conventional automatic, sustained descent.',draft:brakingDefaults},{id:'routine',label:'Routine dry-road driving',description:'No sustained descent, towing or reported warning.',draft:{...brakingDefaults,situation:'normal-driving' as const,longDescent:false}},{id:'traction',label:'Low-traction example',description:'Slippery road; traction takes priority.',draft:{...brakingDefaults,situation:'slippery' as const,slipperyRoad:true}}];
+    function apply(next:BrakingInputs){setTransmission(next.transmission);setSituation(next.situation);setControlMethod(next.controlMethod);setLongDescent(next.longDescent);setTowing(next.towing);setSlipperyRoad(next.slipperyRoad);setHighRpmConcern(next.highRpmConcern);setWarningLight(next.warningLight);setUnusualBehavior(next.unusualBehavior);setManualMentionsEngineBraking(next.manualMentionsEngineBraking);}
+    function load(id:string){const p=presets.find(p=>p.id===id);if(!p)return;apply(p.draft);setHasInteracted(true);setNotice('All vehicle, situation and warning selections replaced by the example.');}
+    const summary=[result.heading,result.description,...result.factors,result.diagnosticCaution?'Vehicle-specific diagnostic caution applies.':'','Not a vehicle-specific gear or RPM recommendation.'].filter(Boolean).join('\n');
     return (
         <section
             id="engine-braking-check"
@@ -214,7 +55,8 @@ export default function EngineBrakingCheck() {
                     highlight the factors that matter.
                 </p>
 
-                <div className="mt-10 space-y-10 rounded-2xl border border-[var(--border)] bg-white p-8">
+                <div className="mt-6 space-y-4"><ToolPresets presets={presets} onLoad={load} notice={notice}/><ToolResultJump target="engine-braking-check-results" preview={hasInteracted?(result.diagnosticCaution?'Vehicle-specific diagnostic caution':'Context: '+result.heading):'Review the scenario'}/></div>
+                <div className="mt-6 space-y-6 rounded-2xl border border-[var(--border)] bg-white p-4 sm:p-8">
                     <div>
                         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--accent)]">
                             Vehicle
@@ -226,7 +68,7 @@ export default function EngineBrakingCheck() {
                                 value={transmission}
                                 onChange={(value) => {
                                     markStarted();
-                                    setTransmission(value as TransmissionType);
+                                    setTransmission(value as BrakingInputs["transmission"]);
                                 }}
                                 options={[
                                     ["automatic", "Automatic"],
@@ -240,7 +82,7 @@ export default function EngineBrakingCheck() {
                                 value={controlMethod}
                                 onChange={(value) => {
                                     markStarted();
-                                    setControlMethod(value as ControlMethod);
+                                    setControlMethod(value as BrakingInputs["controlMethod"]);
                                 }}
                                 options={[
                                     ["automatic", "Letting the transmission shift itself"],
@@ -264,7 +106,7 @@ export default function EngineBrakingCheck() {
                                 onChange={(value) => {
                                     markStarted();
 
-                                    const nextSituation = value as DrivingSituation;
+                                    const nextSituation = value as BrakingInputs["situation"];
                                     setSituation(nextSituation);
 
                                     if (nextSituation === "towing") {
@@ -359,16 +201,18 @@ export default function EngineBrakingCheck() {
                     </div>
                 </div>
 
+                <div id="engine-braking-check-results" tabIndex={-1} className="scroll-mt-24 focus-visible:outline-2 focus-visible:outline-[var(--accent)]">
                 {hasInteracted ? (
                     <div
                         data-nm-result="ready"
-                        className="mt-8 rounded-2xl border border-[var(--accent)] bg-white p-8"
+                        className="mt-8 rounded-2xl border border-[var(--accent)] bg-white p-4 sm:p-8"
                         aria-live="polite"
                     >
                         <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
                             Engine Braking Check
                         </p>
 
+                        {result.diagnosticCaution&&<ToolNotice tone="warning"><p className="font-semibold">Do not use this tool to diagnose a transmission problem</p><p>Warning lights, unusual behavior or concern about engine speed require vehicle-specific guidance and, where needed, appropriate mechanical diagnosis. The scenario below is general context, not approval to continue.</p></ToolNotice>}
                         <h3 className="mt-3 text-2xl font-semibold tracking-tight">
                             {result.heading}
                         </h3>
@@ -384,7 +228,7 @@ export default function EngineBrakingCheck() {
                                 </p>
 
                                 <ul className="mt-4 space-y-3">
-                                    {result.factors.slice(0, 8).map((factor) => (
+                                    {result.factors.map((factor) => (
                                         <li
                                             key={factor}
                                             className="flex items-start gap-3 leading-7"
@@ -401,22 +245,7 @@ export default function EngineBrakingCheck() {
                             </div>
                         ) : null}
 
-                        {(warningLight ||
-                            unusualBehavior ||
-                            highRpmConcern) ? (
-                            <div className="mt-8 rounded-xl border border-[var(--border)] bg-[var(--background)] p-5">
-                                <p className="font-semibold">
-                                    Do not use this tool to diagnose a transmission problem
-                                </p>
 
-                                <p className="mt-3 text-sm leading-6 text-[var(--muted)]">
-                                    A warning light, abnormal behavior, or concern about excessive
-                                    engine speed calls for vehicle-specific information. Check
-                                    the owner&apos;s manual and obtain appropriate mechanical
-                                    diagnosis when needed.
-                                </p>
-                            </div>
-                        ) : null}
 
                         <div className="mt-8 rounded-xl border border-[var(--border)] bg-[var(--background)] p-5">
                             <p className="font-semibold">
@@ -433,7 +262,7 @@ export default function EngineBrakingCheck() {
                     </div>
                 ) : (
                     <div
-                        className="mt-8 rounded-2xl border border-[var(--border)] bg-white p-8"
+                        className="mt-8 rounded-2xl border border-[var(--border)] bg-white p-4 sm:p-8"
                         aria-live="polite"
                     >
                         <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
@@ -450,7 +279,11 @@ export default function EngineBrakingCheck() {
                             the result.
                         </p>
                     </div>
-                )}
+                )}</div>
+                <div className="mt-6 space-y-4"><ToolActions>{hasInteracted&&<ToolCopy text={summary} anchor="engine-braking-check"/>}<ToolReset onReset={()=>{if(hasInteracted)trackToolAction('tool_reset',"engine-braking-check");apply(brakingDefaults);setNotice('');setHasInteracted(false);}}/></ToolActions>
+                <ToolAssumptions>Educational decision rules only. This cannot evaluate actual road conditions, braking capacity, transmission limits or safe speed. Use your vehicle&apos;s manual, appropriate braking procedures and professional diagnosis where needed; never operate the tool while driving.</ToolAssumptions>
+                <ToolMethodology><p>Diagnostic flags produce a separate prominent caution. The driving-context rules then prioritize slippery conditions, towing, sustained descent, and ordinary operation, in that order. Transmission type, shift controls and manual guidance supply context, not a computed safe gear or RPM.</p></ToolMethodology>
+                <ToolExample>For a routine dry-road scenario without towing or a sustained descent, the checker returns normal operation. Switching to a slippery condition returns traction caution even if towing is also selected. A reported warning light adds a separate diagnostic caution.</ToolExample><ToolPrivacy><p>Selections remain in page memory; copy only if you want the summary on the clipboard.</p></ToolPrivacy></div>
             </div>
         </section>
     );
@@ -478,7 +311,7 @@ function SelectField({
             <select
                 value={value}
                 onChange={(event) => onChange(event.target.value)}
-                className="mt-3 w-full rounded-xl border border-[var(--border)] bg-[var(--background)] px-4 py-3 text-[var(--foreground)] outline-none transition focus:border-[var(--accent)]"
+                className="mt-3 w-full rounded-xl border border-[var(--border)] bg-[var(--background)] px-4 py-3 text-[var(--foreground)] transition focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
             >
                 {options.map(([optionValue, optionLabel]) => (
                     <option key={optionValue} value={optionValue}>
@@ -507,7 +340,7 @@ function CheckboxField({
                 type="checkbox"
                 checked={checked}
                 onChange={(event) => onChange(event.target.checked)}
-                className="mt-1 h-5 w-5 accent-[var(--accent)]"
+                className="mt-1 h-5 w-5 accent-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2"
             />
 
             <span>{label}</span>
