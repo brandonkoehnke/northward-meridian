@@ -22,6 +22,7 @@ declare global {
       (command: "js", date: Date): void;
     };
     __nmAnalyticsGate?: () => boolean;
+    __nmAnalyticsPageContext?: { page_location: string; page_title: string; page_referrer: string };
   }
 }
 
@@ -43,9 +44,12 @@ export function sendGuideAction(action: GuideAction, guide: GuideAnalyticsContex
   const params = guideEventParams(action, guide, destination);
   if (!params || typeof window === "undefined" || typeof window.gtag !== "function") return false;
   try {
-    if (window.location?.origin === PRODUCTION_ORIGIN &&
-        (!window.__nmAnalyticsGate?.() || window.location.pathname !== guide.href)) return false;
-    window.gtag("event", action, params);
+    if (window.location?.origin === PRODUCTION_ORIGIN) {
+      if (!window.__nmAnalyticsGate?.() || window.location.pathname !== guide.href) return false;
+      const context = window.__nmAnalyticsPageContext;
+      if (!context || context.page_location !== PRODUCTION_ORIGIN + guide.href) return false;
+      window.gtag("event", action, { ...params, ...context });
+    } else window.gtag("event", action, params);
     return true;
   } catch {
     return false;

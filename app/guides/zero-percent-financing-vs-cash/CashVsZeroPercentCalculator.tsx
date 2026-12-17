@@ -1,5 +1,6 @@
 'use client';
 
+import PublicPresetLinks from '@/app/components/tools/PublicPresetLinks';
 import {useState} from 'react';
 import {ToolActions,ToolAssumptions,ToolCopy,ToolExample,ToolInputGroup,ToolMethodology,ToolMetric,ToolNotice,ToolNumberField,ToolPresets,ToolPrivacy,ToolReset,ToolResult,ToolResultJump,ToolSummary} from '@/app/components/tools/ToolUX';
 import {describePresetChanges} from '@/lib/tool-ux';
@@ -25,6 +26,7 @@ export default function CashVsZeroPercentCalculator(){
  <div className="mt-10 min-w-0 space-y-6 rounded-2xl border border-[var(--border)] bg-white p-4 sm:p-7">
  <ToolResultJump target={`${anchor}-results`} preview={r?`${offer==='deferred-interest'?'Deferred interest not modeled. ':''}${r.cashShortfall>=0.005||r.initialBudgetShortfall>=0.005?'Additional cash required. ':''}Modeled financing advantage: ${money(r.netAdvantage)}`:'Check the entered values.'}/>
  <ToolPresets presets={financingPresets} onLoad={load} notice={notice}/>
+ <PublicPresetLinks path="/guides/zero-percent-financing-vs-cash" examples={financingPresets} onLoad={load}/>
  <ToolInputGroup title="Purchase and promotion">{fields(['cashPrice','financedPrice','financingFees','downPayment','promoMonths'])}</ToolInputGroup>
  <ToolInputGroup title="Retained cash" invalid={!r} advanced={{initiallyOpen:true,preview:`Assumed annual return: ${draft.annualReturn}%; tax rate: ${draft.taxRate}%.`}}>{fields(['annualReturn','taxRate'])}</ToolInputGroup>
  <fieldset className="min-w-0 space-y-3 rounded-xl border border-[var(--border)] p-4"><legend className="px-1 font-semibold">Offer type</legend>{(['true-zero-apr','deferred-interest'] as const).map(type=><label key={type} className="flex min-h-11 items-center gap-3 text-sm"><input type="radio" name="offer-type" checked={offer===type} onChange={()=>{setOffer(type);setInteracted(true);setNotice('');setRevision(n=>n+1);}}/>{type==='true-zero-apr'?'True 0% APR':'Deferred interest'}</label>)}{offer==='true-zero-apr'&&fields(['postPromoApr'])}</fieldset>

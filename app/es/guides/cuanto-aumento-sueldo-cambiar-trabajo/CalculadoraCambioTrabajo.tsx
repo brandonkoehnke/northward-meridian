@@ -1,8 +1,9 @@
 "use client";
 
+import PublicPresetLinks from "@/app/components/tools/PublicPresetLinks";
 import { useState } from "react";
 import { trackEvent } from "@/lib/analytics";
-import { calculateRaise, raiseDefaults, type RaiseInputs } from "./raiseModel";
+import { calculateRaise, raiseDefaults, publicRaiseExamples, type RaiseInputs } from "./raiseModel";
 
 const fields = [
   { key: "current", label: "Sueldo anual actual", min: 0.01, max: 1e12, step: "0.01" },
@@ -40,12 +41,14 @@ export default function CalculadoraCambioTrabajo() {
   const summary = r ? `Northward Meridian — Cambio de trabajo\nBase salarial: ${input.basis === "gross" ? "bruta (aproximación)" : "neta"}\n${metrics.map(([label, value]) => `${label}: ${value}`).join("\n")}\nNo calcula impuestos ni convierte monedas.\nhttps://www.northwardmeridian.com/es/guides/cuanto-aumento-sueldo-cambiar-trabajo` : hasInteracted ? "Ingrese datos válidos para generar el resumen." : "Ingrese sus cifras para ver la estimación.";
   function activate() { if (!hasInteracted) trackEvent("spanish_job_raise_calculator_started", { tool: "calculadora-aumento-sueldo" }); setHasInteracted(true); }
   function update<K extends keyof RaiseInputs>(key: K, value: RaiseInputs[K]) { activate(); setInput(old => ({ ...old, [key]: value })); setCopyState("idle"); }
+  function loadPublic(id:string) { const example=publicRaiseExamples.find(p=>p.id===id); if(!example)return; setInput({...example.draft}); setHasInteracted(true); setCopyState("idle"); }
   async function copy() { try { await navigator.clipboard.writeText(summary); setCopyState("ok"); } catch { setCopyState("error"); } }
   return <section lang="es" id="calculadora-aumento-sueldo" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10">
     <div className="rounded-3xl border border-[var(--border)] bg-white p-6 shadow-sm md:p-9">
       <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">Calculadora de cambio de trabajo</p>
       <h2 className="mt-3 text-2xl font-semibold">¿Qué sueldo compensaría el cambio?</h2>
       <p className="mt-3 leading-7 text-[var(--muted)]">Sustituya las cifras de ejemplo por las suyas. Use una sola moneda, sueldos anuales y la misma base (bruta o neta) para ambos empleos. No mezcle sueldos brutos y netos.</p>
+      <div className="mt-6"><PublicPresetLinks path="/es/guides/cuanto-aumento-sueldo-cambiar-trabajo" examples={publicRaiseExamples} onLoad={loadPublic} locale="es" loadButtons/></div>
       <div className="mt-6 grid gap-5 sm:grid-cols-2">
         <label className="block min-w-0 text-sm font-semibold">Moneda de todas las cifras
           <select value={input.currency} onChange={e => update("currency", e.target.value as RaiseInputs["currency"])} className="mt-2 w-full rounded-xl border border-[var(--border)] bg-white p-3 font-normal">{currencyNames.map(([value, name]) => <option key={value} value={value}>{name}</option>)}</select>

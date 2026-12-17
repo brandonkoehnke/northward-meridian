@@ -1,5 +1,6 @@
 'use client';
 
+import PublicPresetLinks from '@/app/components/tools/PublicPresetLinks';
 import {useState} from 'react';
 import {ToolActions,ToolAssumptions,ToolCopy,ToolExample,ToolInputGroup,ToolMethodology,ToolMetric,ToolNotice,ToolNumberField,ToolPresets,ToolPrivacy,ToolReset,ToolResult,ToolResultJump,ToolSummary} from '@/app/components/tools/ToolUX';
 import {describePresetChanges} from '@/lib/tool-ux';
@@ -28,6 +29,7 @@ export default function BreakEvenRaiseCalculator(){
  <div className="mt-10 min-w-0 space-y-6 rounded-2xl border border-[var(--border)] bg-white p-4 sm:p-7">
  <ToolResultJump target={`${anchor}-results`} preview={r?`Break-even estimate: ${money(r.salary)}`:'Check the entered values.'}/>
  <ToolPresets presets={raisePresets} onLoad={load} notice={notice}/>
+ <PublicPresetLinks path="/guides/how-much-raise-changing-jobs-worth-it" examples={raisePresets} onLoad={load}/>
  <ToolInputGroup title="Base salaries" note="Use comparable gross annual salaries.">{fields(['currentSalary','offerSalary'])}</ToolInputGroup>
  <ToolInputGroup title="Recurring compensation differences" invalid={!r} advanced={{preview:r?`Net annual compensation difference: ${signed(r.compensation)}. Review bonus and retirement inputs.`:"Review the entered values."}} note="New minus current. Positive means the new job provides more; negative means less.">{fields(['bonusDifference','retirementDifference'])}</ToolInputGroup>
  <ToolInputGroup title="Recurring cost differences" invalid={!r} advanced={{preview:r?`Net annual cost difference: ${signed(r.costs)}. Review health, commuting and other costs.`:"Review the entered values."}} note="New minus current. Positive means the new job costs more; negative means less.">{fields(['healthCostDifference','commuteCostDifference','otherRecurringCostDifference'])}</ToolInputGroup>

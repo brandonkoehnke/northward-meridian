@@ -1,0 +1,22 @@
+/** Public examples only. Neither arbitrary inputs nor user-provided URLs are accepted. */
+export const publicPresetOrigin = 'https://www.northwardmeridian.com';
+export const publicPresets = {
+  '/guides/how-much-raise-changing-jobs-worth-it': {anchor:'break-even-raise-calculator', ids:['higher-costs','lower-costs']},
+  '/es/guides/cuanto-aumento-sueldo-cambiar-trabajo': {anchor:'calculadora-aumento-sueldo', ids:['higher-costs','lower-costs']},
+  '/guides/zero-percent-financing-vs-cash': {anchor:'cash-vs-zero-percent-calculator', ids:['same-price','cash-discount','no-return']},
+} as const;
+export type PublicPresetPath = keyof typeof publicPresets;
+function entry(path:string) {
+  return Object.hasOwn(publicPresets,path) ? publicPresets[path as PublicPresetPath] : undefined;
+}
+export function publicPresetId(path:string, search:string):string|null {
+  const route=entry(path);
+  if(!route) return null;
+  // Match the exact public query string, including spelling and cardinality.
+  return route.ids.find(id=>search===`?preset=${id}`)??null;
+}
+export function publicPresetLink(path:string,id:string):string|null {
+  const route=entry(path);
+  if(!route || !publicPresetId(path,`?preset=${id}`)) return null;
+  return `${publicPresetOrigin}${path}?preset=${id}#${route.anchor}`;
+}

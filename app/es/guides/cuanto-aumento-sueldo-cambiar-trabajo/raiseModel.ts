@@ -18,6 +18,10 @@ export const raiseDefaults: RaiseInputs = {
   currency: "USD", basis: "gross", current: "60000", offer: "68000", benefits: "-1000",
   commute: "150", other: "50", once: "2000", years: "2", hours: "2", weeks: "48", hourValue: "0", premium: "5",
 };
+export const publicRaiseExamples: readonly {id:string;label:string;draft:RaiseInputs}[] = [
+  {id:'higher-costs',label:'Mayores gastos y menos beneficios',draft:raiseDefaults},
+  {id:'lower-costs',label:'Menores gastos y mejores beneficios',draft:{...raiseDefaults,offer:'63000',benefits:'1500',commute:'-100',other:'-50',once:'1000',hours:'-1'}},
+];
 const LIMIT = 1_000_000_000_000;
 function num(s: string) { return s.trim() === "" ? NaN : Number(s); }
 const bounded = (n: number, min: number, max: number) => Number.isFinite(n) && n >= min && n <= max;
