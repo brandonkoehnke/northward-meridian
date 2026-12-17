@@ -20,7 +20,7 @@ export default function FreelanceRateCalculator(){
  <ToolResultJump target={`${anchor}-results`} preview={r?.rate!=null?`Required rate: ${usd(r.rate,2)}/hr`:'Check the entered values and billable hours.'}/>
  <ToolPresets presets={freelancePresets} onLoad={load} notice={notice}/>
  <ToolInputGroup title="Employment compensation to replace" note="Count employer-funded benefits only. Do not count employee premiums twice.">{fields(['salary','retirement','benefits'])}</ToolInputGroup>
- <ToolInputGroup title="Annual independent-work costs" note="Include operating expenses not already counted in compensation.">{fields(['expenses','extraCosts'])}</ToolInputGroup>
+ <ToolInputGroup title="Annual independent-work costs" invalid={!r} advanced={{preview:`Business expenses: $${draft.expenses}/yr; additional costs: $${draft.extraCosts}/yr.`}} note="Include operating expenses not already counted in compensation.">{fields(['expenses','extraCosts'])}</ToolInputGroup>
  <ToolInputGroup title="Working time and billable utilization" columns={3}>{fields(['hours','weeks','utilization'])}</ToolInputGroup>
  <ToolResult id={`${anchor}-results`} ready={Boolean(r&&r.rate!==null)}><h3 className="font-semibold">Your results</h3>
  {!r?<ToolNotice tone="warning" live>Enter valid nonnegative amounts and working time within the stated limits. Extremely large inputs may not be supported.</ToolNotice>:<>

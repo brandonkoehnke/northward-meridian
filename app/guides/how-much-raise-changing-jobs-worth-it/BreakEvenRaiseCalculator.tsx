@@ -29,10 +29,10 @@ export default function BreakEvenRaiseCalculator(){
  <ToolResultJump target={`${anchor}-results`} preview={r?`Break-even estimate: ${money(r.salary)}`:'Check the entered values.'}/>
  <ToolPresets presets={raisePresets} onLoad={load} notice={notice}/>
  <ToolInputGroup title="Base salaries" note="Use comparable gross annual salaries.">{fields(['currentSalary','offerSalary'])}</ToolInputGroup>
- <ToolInputGroup title="Recurring compensation differences" note="New minus current. Positive means the new job provides more; negative means less.">{fields(['bonusDifference','retirementDifference'])}</ToolInputGroup>
- <ToolInputGroup title="Recurring cost differences" note="New minus current. Positive means the new job costs more; negative means less.">{fields(['healthCostDifference','commuteCostDifference','otherRecurringCostDifference'])}</ToolInputGroup>
+ <ToolInputGroup title="Recurring compensation differences" invalid={!r} advanced={{preview:r?`Net annual compensation difference: ${signed(r.compensation)}. Review bonus and retirement inputs.`:"Review the entered values."}} note="New minus current. Positive means the new job provides more; negative means less.">{fields(['bonusDifference','retirementDifference'])}</ToolInputGroup>
+ <ToolInputGroup title="Recurring cost differences" invalid={!r} advanced={{preview:r?`Net annual cost difference: ${signed(r.costs)}. Review health, commuting and other costs.`:"Review the entered values."}} note="New minus current. Positive means the new job costs more; negative means less.">{fields(['healthCostDifference','commuteCostDifference','otherRecurringCostDifference'])}</ToolInputGroup>
  <ToolInputGroup title="One-time switching costs and time horizon">{fields(['oneTimeSwitchingCosts','expectedYears'])}</ToolInputGroup>
- <ToolInputGroup title="Commute time" columns={3} note="Extra time is reported separately, without a dollar value.">{fields(['extraCommuteMinutesPerDay','commuteDaysPerWeek','workWeeksPerYear'])}</ToolInputGroup>
+ <ToolInputGroup title="Commute time" invalid={!r} advanced={{preview:r?`${number(r.hours)} additional hours per year; not priced in the financial result.`:"Review the entered values."}} columns={3} note="Extra time is reported separately, without a dollar value.">{fields(['extraCommuteMinutesPerDay','commuteDaysPerWeek','workWeeksPerYear'])}</ToolInputGroup>
  <ToolResult id={`${anchor}-results`} ready={interacted&&r!==null}>
  <h3 className="font-semibold">Your results</h3>
  {!interacted&&<ToolNotice>Illustrative example only. Replace the example assumptions with the differences between your actual jobs.</ToolNotice>}

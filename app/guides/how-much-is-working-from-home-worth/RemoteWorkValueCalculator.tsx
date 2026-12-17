@@ -44,7 +44,7 @@ export default function RemoteWorkValueCalculator() {
  <ToolPresets presets={remotePresets} onLoad={load} notice={presetNotice} />
         <ToolInputGroup title="Work schedules" columns={3} note="Count weeks you would normally commute, excluding vacation and other weeks off. Hybrid schedules are supported.">{fields(['officeDays','remoteDays','weeks'])}</ToolInputGroup>
         <ToolInputGroup title="Cost per office day">{fields(['miles','mileCost','parking','tolls','otherOffice','minutes'])}</ToolInputGroup>
-        <ToolInputGroup title="Remote-work expenses and salary">{fields(['homeExtra','taxRate','salaryDifference'])}</ToolInputGroup>
+        <ToolInputGroup title="Remote-work expenses and salary" invalid={!result.ok} advanced={{initiallyOpen:true,preview:`Home expenses: $${draft.homeExtra}/yr; marginal tax: ${draft.taxRate}%; pay reduction: $${draft.salaryDifference}/yr.`}}>{fields(['homeExtra','taxRate','salaryDifference'])}</ToolInputGroup>
         <ToolResult id={`${anchor}-results`} ready={result.ok}>
           <h3 className="font-semibold">Your results</h3>
           {!result.ok ? <ToolNotice tone="warning" live>{result.reason==='overflow'?'These values produce a result outside the supported numeric range. Reduce the inputs.':'Enter valid nonnegative values, a tax rate from 0% to 60%, and a proposed schedule with no more office days than your current schedule.'}</ToolNotice> : <>

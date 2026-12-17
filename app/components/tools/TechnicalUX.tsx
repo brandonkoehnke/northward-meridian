@@ -2,8 +2,18 @@
 import {ToolMetric,ToolMethodology,ToolExample,ToolAssumptions,ToolActions,ToolCopy,ToolSummary,ToolPrivacy} from './ToolUX';
 import type {ReactNode} from 'react';
 export const techNum=(n:number,digits=2)=>new Intl.NumberFormat('en-US',{maximumFractionDigits:digits}).format(n);
+const compactScreen: Record<string,string> = {
+ 'No feasible effective resistance interval':'No window',
+ 'At least one entered tolerance limit exceeds the modeled window':'Exceeds limit',
+ 'Entered tolerance interval within modeled limits':'Within limits',
+ 'Outside at least one entered receiver mismatch limit':'Outside limits',
+ 'Within entered receiver mismatch limits':'Within limits',
+ 'Entered current or power limit exceeded':'Limit exceeded',
+ 'Current may fall to zero at low supply':'May reach zero',
+ 'Within entered steady-state bounds only':'Within limits',
+};
 export function TechTable({title,headers,rows}: {title:string;headers:readonly string[];rows:readonly (readonly string[])[]}) {
- return <section className="min-w-0 space-y-2 rounded-xl border border-[var(--border)] p-3"><h3 className="font-semibold">{title}</h3><p className="text-xs text-[var(--muted)] sm:hidden">Scroll horizontally if needed.</p><div tabIndex={0} role="region" aria-label={title} className="overflow-x-auto focus-visible:outline-2 focus-visible:outline-[var(--accent)]"><table className="w-full text-left text-sm tabular-nums"><caption className="sr-only">{title}</caption><thead><tr>{headers.map(h=><th key={h} scope="col" className="p-2">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i} className="border-t border-[var(--border)]">{row.map((v,j)=>j===0?<th key={j} scope="row" className="p-2 font-normal">{v}</th>:<td key={j} className="p-2">{v}</td>)}</tr>)}</tbody></table></div></section>;
+ return <section className="min-w-0 space-y-2 rounded-xl border border-[var(--border)] p-3"><h3 className="font-semibold">{title}</h3><p className="text-xs text-[var(--muted)] sm:hidden">Scroll horizontally if needed. Short screen labels refer only to the entered model limits.</p><div tabIndex={0} role="region" aria-label={title} className="relative w-full min-w-0 max-w-full overflow-x-auto focus-visible:outline-2 focus-visible:outline-[var(--accent)]"><table className="w-full text-left text-sm tabular-nums"><caption className="sr-only">{title}</caption><thead><tr>{headers.map(h=><th key={h} scope="col" className="p-2">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i} className="border-t border-[var(--border)]">{row.map((v,j)=>j===0?<th key={j} scope="row" className="p-2 font-normal">{v}</th>:<td key={j} className="relative p-2 whitespace-nowrap">{compactScreen[v]?<><span aria-hidden="true" className="sm:hidden">{compactScreen[v]}</span><span className="sr-only sm:not-sr-only sm:whitespace-normal">{v}</span></>:v}</td>)}</tr>)}</tbody></table></div></section>;
 }
 export function RangeScreen({title,unit,allowed,actual}: {title:string;unit:string;allowed:[number,number];actual:[number,number]}) {
  const lo=Math.min(...allowed,...actual),hi=Math.max(...allowed,...actual),span=hi-lo||1;
@@ -15,4 +25,4 @@ export function TechUtilization({items}: {items:readonly {label:string;percent:n
 export function TechExplanation({formula,substitution,example,limits,summary,anchor,children}: {formula:string;substitution?:string;example:string;limits:string;summary:string;anchor:string;children?:ReactNode}) {
  return <div className="space-y-3"><ToolMethodology><p className="break-words font-mono">{formula}</p>{substitution&&<p className="break-words">{substitution}</p>}{children}</ToolMethodology><ToolExample>{example}</ToolExample><ToolAssumptions>{limits}</ToolAssumptions><ToolActions><ToolCopy text={summary} anchor={anchor}/><ToolCopy text={formula+(substitution?'\n'+substitution:'')} kind="formula"/></ToolActions><ToolSummary text={summary}/><ToolPrivacy>Calculations run locally. Copying is explicit; do not share sensitive values.</ToolPrivacy></div>;
 }
-export function TechMetric({label,value}: {label:string;value:string}){return <div data-metric={label}><ToolMetric label={label} value={value}/></div>;}
+export function TechMetric({label,value}: {label:string;value:string}){return <div data-metric={label} className="min-w-0"><ToolMetric label={label} value={value}/></div>;}

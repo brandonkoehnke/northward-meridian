@@ -30,3 +30,31 @@ body {
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
+
+/* Scoped result compression: preserve readable primary conclusions and warnings. */
+@media (max-width: 639px) {
+  [data-nm-metric="secondary"] { padding: 0.625rem 0.75rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; gap: 0.25rem 0.5rem; }
+  [data-nm-metric="secondary"] > p:nth-child(2) { margin: 0; font-size: 1rem; text-align: right; overflow-wrap: anywhere; }
+  [data-nm-metric="secondary"] > p:nth-child(n+3) { grid-column: 1 / -1; }
+  [data-nm-metric="secondary"] > p:first-child { letter-spacing: 0.03em; overflow-wrap: anywhere; }
+  [data-nm-metric="primary"] { padding: 1rem; }
+  [data-nm-result-scope] { scroll-margin-top: 6rem; }
+}
+@media (max-width: 359px) {
+  [data-nm-metric="secondary"] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  [data-nm-metric="secondary"] > p:nth-child(2) {
+    text-align: left;
+  }
+}
+.nm-print-heading { display: none; }
+@media print {
+  body:has([data-nm-print-active]) *:not(:has([data-nm-print-active])):not([data-nm-print-active]):not([data-nm-print-active] *) { display: none !important; }
+  body:has([data-nm-print-active]), body:has([data-nm-print-active]) *:has([data-nm-print-active]), [data-nm-print-active] {
+    display: block !important; position: static !important; width: auto !important; max-width: none !important; min-height: 0 !important; height: auto !important;
+    margin: 0 !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; overflow: visible !important; background: white !important; color: black !important;
+  }
+  [data-nm-print-active] .nm-print-heading { display: block; font-size: 14pt; margin-bottom: 0.75rem; }
+  [data-nm-print-active] p { font-size: 11pt; line-height: 1.5; overflow-wrap: anywhere; }
+}

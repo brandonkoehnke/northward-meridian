@@ -4,8 +4,8 @@ import { useId, useRef, useState, type ReactNode } from 'react';
 import { copyToolText, numberIssueText, readToolNumber, toolText, type NumberRules, type ToolLocale } from '@/lib/tool-ux';
 import { trackToolAction } from '@/lib/analytics';
 
-const box = 'rounded-xl border border-[var(--border)] bg-white p-4 sm:p-5';
-const disclosure = 'rounded-xl border border-[var(--border)] p-4';
+const box = 'min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 sm:p-5';
+const disclosure = 'rounded-xl border border-[var(--border)] p-3 sm:p-4';
 const action = 'min-h-11 rounded-lg border border-[var(--border)] bg-white px-4 py-2 text-sm font-semibold hover:border-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-50';
 const focus = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]';
 
@@ -31,13 +31,20 @@ export function ToolNumberField({label, value, onChange, rules = {}, unit, prefi
   </div>;
 }
 
-export function ToolInputGroup({title, children, columns = 2, note}: {title: string; children: ReactNode; columns?: 1 | 2 | 3; note?: ReactNode}) {
+export function ToolInputGroup({title, children, columns = 2, note, advanced, invalid = false}: {title: string; children: ReactNode; columns?: 1 | 2 | 3; note?: ReactNode; advanced?: {preview: string; locale?: ToolLocale; initiallyOpen?: boolean}; invalid?: boolean}) {
+  const [expanded, setExpanded] = useState(advanced?.initiallyOpen ?? false);
   const grid = columns === 3 ? 'sm:grid-cols-3' : columns === 2 ? 'sm:grid-cols-2' : '';
-  return <fieldset className="min-w-0 space-y-4 rounded-xl border border-[var(--border)] p-4">
-    <legend className="px-1 font-semibold">{title}</legend>
+  const content = <fieldset className={`min-w-0 space-y-3 ${advanced ? 'pt-3' : 'rounded-xl border border-[var(--border)] p-3 sm:p-4'}`}>
+    <legend className={advanced ? 'sr-only' : 'px-1 font-semibold'}>{title}</legend>
     <div className={`grid min-w-0 gap-4 ${grid}`}>{children}</div>
     {note && <p className="text-sm leading-6 text-[var(--muted)]">{note}</p>}
   </fieldset>;
+  if (!advanced) return content;
+  const es = advanced.locale === 'es';
+  return <details data-nm-advanced={title} className={disclosure} open={expanded || invalid} onToggle={e => {if (invalid && !e.currentTarget.open) e.currentTarget.open = true; else if (!invalid) setExpanded(e.currentTarget.open);}}>
+    <summary className={`cursor-pointer font-semibold ${focus}`}>{title}<span className="ml-2 text-xs font-normal text-[var(--muted)]">{es ? 'Ajustes' : 'Adjust'}</span><span className="mt-1 block break-words text-xs font-normal leading-5 text-[var(--muted)]">{advanced.preview}</span></summary>
+    {content}
+  </details>;
 }
 
 /** The live region is concise; large tables and calculations remain outside it. */
@@ -48,10 +55,10 @@ export function ToolNotice({children, tone = 'neutral', live = false}: {children
   return <div role={live ? 'status' : undefined} className={`rounded-xl border p-4 text-sm leading-6 ${tone === 'warning' ? 'border-amber-400 bg-amber-50 text-amber-950' : 'border-[var(--border)] bg-[var(--background)]'}`}>{children}</div>;
 }
 export function ToolMetric({label, value, description, primary = false}: {label: string; value: ReactNode; description?: ReactNode; primary?: boolean}) {
-  return <div className={`${box} ${primary ? 'border-[var(--accent)] bg-[var(--background)]' : ''}`}>
+  return <div data-nm-metric={primary ? "primary" : "secondary"} className={`${box} ${primary ? 'border-[var(--accent)] bg-[var(--background)]' : ''}`}>
     <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--muted)]">{label}</p>
-    <p className="mt-3 break-words text-2xl font-semibold tabular-nums">{value}</p>
-    {description && <p className="mt-2 text-sm leading-6 text-[var(--muted)]">{description}</p>}
+    <p className="mt-1 break-words text-xl font-semibold tabular-nums sm:mt-3 sm:text-2xl">{value}</p>
+    {description && <p className="mt-1 text-sm leading-5 text-[var(--muted)] sm:mt-2 sm:leading-6">{description}</p>}
   </div>;
 }
 
@@ -99,7 +106,20 @@ export function ToolCopy({text, kind = 'summary', anchor, locale = 'en'}: {text:
   </div>;
 }
 export function ToolSummary({text, locale = 'en'}: {text: string; locale?: ToolLocale}) {
-  return <details className={disclosure}><summary className={`cursor-pointer text-sm font-semibold ${focus}`}>{toolText[locale].summary}</summary><p className="mt-2 whitespace-pre-wrap break-words text-sm">{text}</p><p className="mt-2 text-xs leading-5 text-[var(--muted)]">{toolText[locale].copyPrivacy}</p></details>;
+  const sheet = useRef<HTMLDivElement>(null);
+  const [printFailed, setPrintFailed] = useState(false);
+  function printSummary() {
+    const node = sheet.current;
+    if (!node || !text) return;
+    setPrintFailed(false);
+    const clear = () => {node.removeAttribute('data-nm-print-active');window.removeEventListener('afterprint',clear);};
+    // Only the explicitly selected summary is printed; no network or stored data.
+    document.querySelectorAll('[data-nm-print-active]').forEach(el=>el.removeAttribute('data-nm-print-active'));
+    node.setAttribute('data-nm-print-active','');
+    window.addEventListener('afterprint',clear,{once:true});
+    try {window.print();} catch {clear();setPrintFailed(true);}
+  }
+  return <details className={disclosure}><summary className={`cursor-pointer text-sm font-semibold ${focus}`}>{toolText[locale].summary}</summary><div ref={sheet} data-nm-print-sheet><h3 className="nm-print-heading">Northward Meridian — {locale === 'es' ? 'Resumen de cálculo' : 'Calculation summary'}</h3><p className="mt-2 whitespace-pre-wrap break-words text-sm">{text}</p></div><p className="mt-2 text-xs leading-5 text-[var(--muted)]">{toolText[locale].copyPrivacy} {locale === 'es' ? 'La impresión puede incluir datos privados.' : 'Printing may include private values.'}</p><button type="button" disabled={!text} className={`${action} mt-2`} onClick={printSummary}>{locale === 'es' ? 'Imprimir resumen' : 'Print summary'}</button>{printFailed&&<p role="status" className="text-sm">{locale === 'es' ? 'No se pudo imprimir. Copie el resumen.' : 'Printing unavailable. Copy the summary instead.'}</p>}</details>;
 }
 export function ToolPrivacy({children, locale = 'en'}: {children: ReactNode; locale?: ToolLocale}) {
   return <div className="text-sm leading-6 text-[var(--muted)]"><p className="font-semibold text-[var(--foreground)]">{toolText[locale].privacy}</p>{children}</div>;
