@@ -1,0 +1,33 @@
+import {test,expect} from '@playwright/test';
+import {capturePopulated} from '../support/populated.mjs';
+import {mountTransport,transportQueue} from '../support/growth2-transport-harness.mjs';
+import {guides} from '../../lib/guides.ts';
+import {publicPresetLink,publicPresetOrigin as origin} from '../../lib/public-presets.ts';
+const en='/guides/how-much-raise-changing-jobs-worth-it',es='/es/guides/cuanto-aumento-sueldo-cambiar-trabajo',fin='/guides/zero-percent-financing-vs-cash';
+const root=(page,path)=>page.locator('#'+guides.find(g=>g.href===path).tool.anchor);
+const arrival=t=>t.locator('[data-nm-public-preset-arrival]');
+const metric=(t,label)=>t.locator('p').filter({hasText:new RegExp('^'+label+'$')}).locator('..').locator('p').nth(1);
+const button=(t,name)=>t.getByRole('button',{name,exact:true});
+async function canonical(page,path){await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href',origin+path);}
+async function clipboard(page){await page.addInitScript(()=>{window.__nmEvents=[];window.gtag=(...args)=>window.__nmEvents.push(args);window.__nmFail=false;Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async value=>{if(window.__nmFail)throw Error('blocked');window.__nmCopied=value;}}});});}
+test('toolux1 sharing: English fixed example, canonical and copied link ignores current salary',async({page})=>{
+ await clipboard(page);await page.goto(en+'?preset=lower-costs');const t=root(page,en);await expect(arrival(t)).toContainText('Lower costs and better benefits');await expect(metric(t,'Break-even new salary')).toHaveText('$86,533');await canonical(page,en);await capturePopulated(page,t,'toolux1-f3-raise');
+ await t.getByRole('spinbutton',{name:'Current base salary',exact:true}).fill('987654');await expect.poll(()=>page.evaluate(()=>window.__nmEvents.some(e=>e[1]==='tool_result'))).toBe(true);await page.evaluate(()=>{window.__nmEvents=[];});await button(t,'Copy link: Higher costs and lower benefits').click();await expect(t.getByText('Public link copied.',{exact:true})).toBeVisible();expect(await page.evaluate(()=>window.__nmCopied)).toBe(publicPresetLink(en,'higher-costs'));expect(await page.evaluate(()=>window.__nmEvents)).toEqual([]);expect(page.url()).not.toContain('987654');
+ await page.reload();await expect(metric(t,'Break-even new salary')).toHaveText('$86,533');
+});
+test('toolux1 sharing: Spanish localized example and copy link',async({page})=>{
+ await clipboard(page);await page.goto(es+'?preset=lower-costs');const t=root(page,es);await expect(arrival(t)).toContainText('Menores gastos y mejores beneficios');await expect(metric(t,'Sueldo anual de equilibrio')).toHaveText('57,200 USD');await canonical(page,es);await capturePopulated(page,t,'toolux1-f3-spanish');await button(t,'Copiar enlace: Mayores gastos y menos beneficios').click();await expect(t.getByText('Enlace público copiado.',{exact:true})).toBeVisible();expect(await page.evaluate(()=>window.__nmCopied)).toBe(publicPresetLink(es,'higher-costs'));await button(t,'Mayores gastos y menos beneficios').click();await expect(metric(t,'Sueldo anual de equilibrio')).toHaveText('64,400 USD');
+});
+test('toolux1 sharing: financing example and clipboard failure fallback',async({page})=>{
+ await clipboard(page);await page.goto(fin+'?preset=cash-discount');const t=root(page,fin);await expect(arrival(t)).toContainText('Cash discount and fees');await expect(metric(t,'Net financing advantage')).toHaveText('-$199.02');await canonical(page,fin);await capturePopulated(page,t,'toolux1-f3-financing');await page.evaluate(()=>{window.__nmFail=true;});await button(t,'Copy link: No earnings on cash').click();await expect(t.getByText(/Copy failed. Open the public link/)).toBeVisible();await expect(t.getByRole('link',{name:'Open public link',exact:true})).toHaveAttribute('href',publicPresetLink(fin,'no-return'));expect(await page.evaluate(()=>window.__nmCopied)).toBeUndefined();
+});
+test('toolux1 sharing: invalid queries never apply an example or reflect private input',async({page})=>{
+ for(const q of ['?preset=lower-costs&salary=PRIVATE-987654','?preset=lower-costs&preset=higher-costs','?preset=unknown-PRIVATE','?preset=lower%2Dcosts']){await page.goto(en+q);const t=root(page,en);await expect(arrival(t)).toHaveText('Unrecognized link. No public example applied.');await expect(t.getByRole('spinbutton',{name:'Current base salary',exact:true})).toHaveValue('90000');await expect(t.locator('[data-nm-result="ready"]')).toHaveCount(0);await expect(arrival(t)).not.toContainText('PRIVATE');await canonical(page,en);}
+});
+test('toolux1 sharing: history navigation reapplies public examples without persisting inputs',async({page})=>{
+ await page.goto(en+'?preset=higher-costs');const t=root(page,en);await expect(arrival(t)).toContainText('Higher costs and lower benefits');await expect(metric(t,'Break-even new salary')).toHaveText('$100,333');await page.evaluate(p=>history.pushState(null,'',p+'?preset=lower-costs'),en);await expect(metric(t,'Break-even new salary')).toHaveText('$86,533');await page.goBack();await expect(metric(t,'Break-even new salary')).toHaveText('$100,333');await page.setViewportSize({width:320,height:800});const s=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)}));expect(s.scroll).toBeLessThanOrEqual(s.client+1);
+});
+test('toolux1 sharing: mock production navigation emits canonical custom context and blocks private queries',async({page})=>{
+ const requests=await mountTransport(page,{start:'/'});const g=guides.find(g=>g.href===en);const meta={href:g.href,slug:g.slug,locale:g.locale,tool:g.tool};await page.evaluate(g=>{window.__nmNavigate(g.href+'?preset=lower-costs#PRIVATE');window.__nmSend('tool_export',g);},meta);let q=await transportQueue(page);expect(q.at(-1)).toEqual(['event','tool_export',{guide_slug:g.slug,guide_language:g.locale,tool_type:g.tool.type,page_location:origin+en,page_title:g.title,page_referrer:origin+'/'}]);
+ await page.evaluate(g=>{window.__nmNavigate(g.href+'?preset=higher-costs');window.__nmSend('tool_result',g);},meta);q=await transportQueue(page);expect(q.filter(x=>x[1]==='page_view')).toHaveLength(2);expect(q.at(-1)[2].page_referrer).toBe(origin+'/');expect(await page.evaluate(g=>{window.__nmNavigate(g.href+'?preset=lower-costs&salary=PRIVATE');return window.__nmSend('tool_start',g);},meta)).toBe(false);expect(await transportQueue(page)).toEqual(q);expect(JSON.stringify(q)).not.toMatch(/PRIVATE|preset=|salary=/);expect(requests.filter(r=>r.url.includes('googletagmanager.com')).map(r=>r.url)).toEqual(['https://www.googletagmanager.com/gtag/js?id=G-TESTONLY']);
+});

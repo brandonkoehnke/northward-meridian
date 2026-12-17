@@ -1,3 +1,5 @@
+import {readToolNumber} from "../../../../lib/tool-ux.ts";
+
 export type RaiseInputs = {
   currency: "USD" | "MXN" | "EUR" | "COP" | "ARS" | "CLP" | "PEN" | "OTHER";
   basis: "gross" | "net";
@@ -18,8 +20,12 @@ export const raiseDefaults: RaiseInputs = {
   currency: "USD", basis: "gross", current: "60000", offer: "68000", benefits: "-1000",
   commute: "150", other: "50", once: "2000", years: "2", hours: "2", weeks: "48", hourValue: "0", premium: "5",
 };
+export const publicRaiseExamples: readonly {id:string;label:string;draft:RaiseInputs}[] = [
+  {id:'higher-costs',label:'Mayores gastos y menos beneficios',draft:raiseDefaults},
+  {id:'lower-costs',label:'Menores gastos y mejores beneficios',draft:{...raiseDefaults,offer:'63000',benefits:'1500',commute:'-100',other:'-50',once:'1000',hours:'-1'}},
+];
 const LIMIT = 1_000_000_000_000;
-function num(s: string) { return s.trim() === "" ? NaN : Number(s); }
+function num(s: string) { return readToolNumber(s).value ?? NaN; }
 const bounded = (n: number, min: number, max: number) => Number.isFinite(n) && n >= min && n <= max;
 
 export function calculateRaise(input: RaiseInputs) {
@@ -45,4 +51,18 @@ export function calculateRaise(input: RaiseInputs) {
     raisePercent: (breakEven - current) / current * 100,
     paybackMonths: once === 0 ? 0 : annualDifference > 0 ? 12 * once / annualDifference : null,
   } } as const;
+}
+
+/** Compare only offers on the same currency, salary basis, current salary and horizon. */
+export function compareSpanishOffers(a: RaiseInputs, b: RaiseInputs) {
+  const first=calculateRaise(a).result, second=calculateRaise(b).result;
+  if(!first || !second || a.currency!==b.currency || a.basis!==b.basis || Number(a.current)!==Number(b.current) || Number(a.years)!==Number(b.years)) return null;
+  return {first,second,delta:second.horizonDifference-first.horizonDifference, timeDelta:second.annualTimeHours-first.annualTimeHours};
+}
+export function spanishRaiseSensitivity(input: RaiseInputs) {
+  if(!calculateRaise(input).result) return [];
+  return [...new Set([1,2,3,5,10,Number(input.years)])].sort((a,b)=>a-b).flatMap(years=>{
+    const result=calculateRaise({...input,years:String(years)}).result;
+    return result?[{years,breakEven:result.breakEven,target:result.target,horizonDifference:result.horizonDifference}]:[];
+  });
 }

@@ -21,7 +21,7 @@ export default function PrivacyPage() {
           about the information we collect.
         </p>
 
-        <p className="mt-4 text-sm text-[var(--muted)]">Last updated: December 16, 2026.</p>
+        <p className="mt-4 text-sm text-[var(--muted)]">Last updated: December 17, 2026.</p>
         <div className="mt-16 space-y-12">
 
           <section>
@@ -47,10 +47,14 @@ export default function PrivacyPage() {
               selected files in the browser. Analytics does not need those files to measure use.
               A guide visit or displayed result does not prove a problem was solved.
             </p>
-            <p className="mt-4 leading-8 text-[var(--muted)]">Google Analytics also processes ordinary web usage data according to <a className="font-semibold text-[var(--accent)] underline" href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google&apos;s Privacy Policy</a>. You can use browser privacy controls or the <a className="font-semibold text-[var(--accent)] underline" href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">Google Analytics opt-out add-on</a> to limit collection. Preview and local deployments do not load the production analytics tag. Site-controlled pageviews use known public paths without query strings or fragments; the provider has its own processing and settings.</p>
+            <p className="mt-4 leading-8 text-[var(--muted)]">Google Analytics also processes ordinary web usage data according to <a className="font-semibold text-[var(--accent)] underline" href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google&apos;s Privacy Policy</a>. You can use browser privacy controls or the <a className="font-semibold text-[var(--accent)] underline" href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">Google Analytics opt-out add-on</a> to limit collection. Preview and local deployments do not load the production analytics tag. Site-controlled pageviews and guide events use known public paths without query strings or fragments; the provider has its own processing and settings. Shareable example links contain only fixed, public scenario identifiers. They do not include your entered values; unrecognized query parameters block site-controlled analytics for that document.</p>
             <p className="mt-4 leading-8 text-[var(--muted)]">Optional analytics is off by default. The Google tag is not loaded until you accept analytics in this browser and site configuration permits it. Advertising storage, advertising user data and advertising personalization consent remain denied. You may decline without losing access to any guide or tool. Preferences use browser-local storage and are not an account or a consent record on our server.</p>
             <div id="analytics-preferences" className="scroll-mt-28"><AnalyticsPreference language="en" /></div>
             <p id="analytics-preferences-es" className="mt-4 scroll-mt-28"><Link href="/es/privacidad#analytics-preferences" lang="es" className="font-semibold text-[var(--accent)] underline">Política de privacidad en español</Link></p>
+          </section>
+          <section>
+            <h2 className="text-2xl font-semibold">Local tool library</h2>
+            <p className="mt-4 leading-8 text-[var(--muted)]">When you save a tool, we store its public identifier in this browser. Recent-tool history is off by default; if you enable it, the browser remembers up to 12 recently visited tool guides across both languages. Search terms, tool inputs, results, filenames and file contents are not stored by this feature. These preferences are not sent by the library to analytics or to our server. You can clear saved tools or history, or disable history, in the local library settings on the <Link href="/tools" className="font-semibold text-[var(--accent)] underline">tool directory</Link>. This is separate from analytics consent and ordinary pageview measurement.</p>
           </section>
           <section>
             <h2 className="text-2xl font-semibold">Cookies</h2>

@@ -1,4 +1,5 @@
 /** Browser transport for controlled GA4 pageviews. No tool data is accepted here. */
+import { publicPresetId } from "./public-presets.ts";
 import { PRODUCTION_ORIGIN } from "./analytics.ts";
 
 import { readAnalyticsPreference, DENIED_CONSENT, ANALYTICS_ONLY_CONSENT } from "./analytics-consent.ts";
@@ -34,7 +35,7 @@ export function safePageContext(href: string, referrer: string, routes: readonly
     if (url.origin !== PRODUCTION_ORIGIN || url.username || url.password) return null;
     const route = publicRoute(url.pathname, routes);
     if (!route) return null;
-    if (url.search) {
+    if (url.search && !publicPresetId(url.pathname,url.search)) {
       const entries = [...url.searchParams.entries()];
       if (url.pathname !== "/guides" || entries.length !== 1 || entries[0][0] !== "category" ||
           !routes.some(g => g.locale === "en" && g.category === entries[0][1])) return null;
@@ -51,6 +52,7 @@ export function createAnalyticsTransport(browser: Window, doc: Document, id: str
   let previous = "";
   const disable = () => {
     blocked = true;
+    delete browser.__nmAnalyticsPageContext;
     if (validId) (browser as unknown as Record<string, unknown>)[`ga-disable-${id}`] = true;
     return false;
   };
@@ -91,6 +93,7 @@ export function createAnalyticsTransport(browser: Window, doc: Document, id: str
       }
       browser.gtag!("event", "page_view", context);
       previous = context.page_location;
+      browser.__nmAnalyticsPageContext = context;
       return true;
     } catch { return disable(); }
   }

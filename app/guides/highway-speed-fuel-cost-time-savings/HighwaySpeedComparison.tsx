@@ -1,9 +1,11 @@
 "use client";
-
+import {trackToolAction} from '@/lib/analytics';
 import { useState } from "react";
-import { trackEvent } from "@/lib/analytics";
+import {ToolActions,ToolAssumptions,ToolCopy,ToolExample,ToolInputGroup,ToolMethodology,ToolMetric,ToolNotice,ToolNumberField,ToolPresets,ToolPrivacy,ToolResult,ToolResultJump,ToolSummary} from '@/app/components/tools/ToolUX';
+import {describePresetChanges,readToolNumber} from '@/lib/tool-ux';
+import {annualSpeedComparison,speedPriceSensitivity} from '@/lib/tool-ux-automotive';
 import { compareSpeed, speedDefaults, type SpeedInputs } from "./speedModel";
-
+const anchor='highway-speed-comparison';
 const usd = (n: number) => new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 }).format(n);
 const num = (n: number) => new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 }).format(n);
 const fields: { key: keyof SpeedInputs; label: string; min: number; max: number; step: string; hint: string }[] = [
@@ -17,44 +19,22 @@ const fields: { key: keyof SpeedInputs; label: string; min: number; max: number;
   {key: "otherMinutes", label: "Other travel time in both scenarios (min)", min: 0, max: 100000, step: "0.01", hint: "Equal stops, slower segments and delays; their fuel costs are excluded."}
 ];
 
+const presets=[{id:'standard',label:'120-mile example',description:'60 versus 70 mph, 30 versus 25 MPG; illustrative only where lawful and safe.',draft:speedDefaults},{id:'equal',label:'Equal speed and economy',description:'Both at 60 mph and 30 MPG.',draft:{...speedDefaults,faster:'60',mpgFast:'30'}}];
+const formula='Segment time (minutes) = distance / speed × 60\nSegment fuel cost = distance / MPG × price\nCost per hour saved = extra fuel cost / hours saved (undefined at equal speeds)\nAnnual segment costs = per-segment costs × number of comparable segments';
 export default function HighwaySpeedComparison() {
-  const [input, setInput] = useState<SpeedInputs>(speedDefaults);
-  const [active, setActive] = useState(false);
-  const output = compareSpeed(input);
-  const r = active ? output.result : undefined;
-  const metrics = r ? [
-    ["Lower-speed total time", `${num(r.slowMinutes)} min`],
-    ["Higher-speed total time", `${num(r.fastMinutes)} min`],
-    ["Theoretical minutes saved", `${num(r.minutesSaved)} min`],
-    ["Lower-speed segment fuel cost", usd(r.slowFuel)],
-    ["Higher-speed segment fuel cost", usd(r.fastFuel)],
-    ["Extra segment fuel cost at higher speed", usd(r.extraFuel)],
-    ["Extra fuel cost per hour saved", r.costPerHourSaved === null ? "Not applicable" : usd(r.costPerHourSaved)]
-  ] : [];
-  function activate() { if (!active) trackEvent("guide_tool_started", { tool: "highway-speed-comparison" }); setActive(true); }
-  return <section id="highway-speed-comparison" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10">
-    <div className="rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
-      <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">Highway speed comparison</p>
-      <h2 className="mt-3 text-2xl font-semibold">Compare fuel and travel time at two permitted speeds.</h2>
-      <p className="mt-3 leading-7 text-[var(--muted)]">Choose two safe legal speeds on the same steady-speed segment, with your own measured or estimated US MPG. Use the lower applicable posted limit and reduce speeds further for conditions.</p>
-      <div className="mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2">
-        {fields.map(f => <label key={f.key} className="block min-w-0 text-sm font-semibold">{f.label}
-          <input type="number" inputMode={f.step === "1" ? "numeric" : "decimal"} min={f.min} max={f.max} step={f.step} value={input[f.key]} onChange={e => { const value = e.currentTarget.value; activate(); setInput(old => ({ ...old, [f.key]: value })); }} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal" aria-label={f.label} aria-describedby={`highway-speed-comparison-hint-${f.key}`} />
-          <span id={`highway-speed-comparison-hint-${f.key}`} className="mt-1 block text-xs font-normal leading-5 text-[var(--muted)]">{f.hint}</span>
-        </label>)}
-      </div>
-      <div className="mt-5 flex flex-wrap gap-3">
-        <button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Calculate comparison</button>
-        <button type="button" onClick={() => { setInput(speedDefaults); setActive(false); }} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button>
-      </div>
-      <div className="mt-7 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-4 sm:p-5" aria-live="polite">
-        {!active ? <p>Enter your own figures or calculate the illustrative example.</p> : !r ? <p role="alert" className="font-semibold">{output.error}</p> : <>
-          <h3 className="text-xl font-semibold">Scenario results</h3>
-          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">{metrics.map(([label, value]) => <div key={label} data-metric={label} className="min-w-0 rounded-xl border border-[var(--border)] bg-white p-4"><p className="text-sm text-[var(--muted)]">{label}</p><p className="mt-1 text-xl font-semibold tabular-nums [overflow-wrap:anywhere]">{value}</p></div>)}</div>
-          <p className="mt-4 leading-7">Time savings assume constant speed for the entire segment. A negative extra fuel cost means the entered higher-speed MPG uses less fuel. Neither result is a driving recommendation; obey limits and conditions even if the modeled time or fuel difference seems favorable.</p>
-        </>}
-      </div>
-      <p className="mt-4 text-sm leading-6 text-[var(--muted)]">Compare similar trips using recorded data only after parking. Actual speeds, traffic, weather, stops and MPG can change. Costs are fuel only on the selected segment, not total vehicle or route cost.</p>
-    </div>
-  </section>;
+ const [input,setInput]=useState<SpeedInputs>({...speedDefaults}),[active,setActive]=useState(false),[trips,setTrips]=useState('100'),[notice,setNotice]=useState('');
+ const output=compareSpeed(input), r=active?output.result:undefined;
+ const count=readToolNumber(trips,{min:0,max:3660,integer:true});const annual=count.value===null?null:annualSpeedComparison(input,count.value);const rows=count.value===null?[]:speedPriceSensitivity(input,count.value);
+ function load(id:string){const p=presets.find(p=>p.id===id);if(!p)return;setNotice(describePresetChanges(input,p.draft,fields)+(trips!=='100'?' Annual segment count reset to 100.':''));setInput({...p.draft});setTrips('100');setActive(true);}
+ const metrics=r?[["Lower-speed total time",`${num(r.slowMinutes)} min`],["Higher-speed total time",`${num(r.fastMinutes)} min`],["Theoretical minutes saved",`${num(r.minutesSaved)} min`],["Lower-speed segment fuel cost",usd(r.slowFuel)],["Higher-speed segment fuel cost",usd(r.fastFuel)],["Extra segment fuel cost at higher speed",usd(r.extraFuel)],["Extra fuel cost per hour saved",r.costPerHourSaved===null?"Not applicable":usd(r.costPerHourSaved)]]:[];
+ const summary=r?metrics.map(([label,value])=>`${label}: ${value}`).join('\n')+(annual?`\nAnnual extra segment cost: ${usd(annual.extra)}; theoretical hours saved: ${num(annual.hours)}`:'')+'\nIllustrative comparison, not a driving recommendation.':'';
+ return <section id="highway-speed-comparison" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="space-y-5 rounded-2xl border border-[var(--border)] bg-white p-4 sm:p-7">
+ <h2 className="text-2xl font-semibold">Compare fuel and travel time at two permitted speeds.</h2><p className="leading-7 text-[var(--muted)]">Choose two safe legal speeds on the same steady-speed segment, with your own measured or estimated US MPG. Use the lower applicable posted limit and reduce speeds further for conditions.</p>
+ <ToolPresets presets={presets} notice={notice} onLoad={load}/><ToolResultJump target={`${anchor}-results`} preview={r?<>Extra fuel cost: <strong>{usd(r.extraFuel)}</strong></>:'Compare two safe, lawful speeds'}/>
+ <ToolInputGroup title="Segment and fuel assumptions">{fields.map(f=><ToolNumberField key={f.key} label={f.label} value={input[f.key]} rules={{min:f.min,max:f.max}} note={f.hint} customError={f.key==='faster'&&(Number(input.faster)>Number(input.limit)||Number(input.faster)<Number(input.slower))?'Higher speed must be at or below the entered limit and at least the lower speed.':undefined} onChange={value=>{setInput(old=>({...old,[f.key]:value}));setActive(true);setNotice('');}}/>)}<ToolNumberField label="Comparable segments per year" unit="segments" value={trips} rules={{min:0,max:3660,integer:true}} note="Optional annual illustration; one segment is one traversal of the entered distance." onChange={value=>{setTrips(value);setActive(true);setNotice('');}}/></ToolInputGroup>
+ <ToolActions><button type="button" onClick={()=>setActive(true)} className="min-h-11 rounded-lg bg-[var(--accent)] px-4 py-2 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2">Calculate comparison</button><button type="button" data-nm-action="reset" onClick={()=>{if(active||trips!=='100'||fields.some(f=>input[f.key]!==speedDefaults[f.key]))trackToolAction('tool_reset',anchor);setInput({...speedDefaults});setTrips('100');setActive(false);setNotice('');}} className="min-h-11 rounded-lg border border-[var(--border)] px-4 py-2 font-semibold focus-visible:outline-2">Reset</button></ToolActions>
+ <ToolResult id={`${anchor}-results`} ready={Boolean(r&&annual)}>{!active?<ToolNotice>Enter your own figures or calculate the illustrative example.</ToolNotice>:!r?<p role="alert" className="font-semibold text-amber-900">{output.error}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><ToolNotice live>Theoretical time saved: {num(r.minutesSaved)} minutes. The modeled extra fuel cost is {usd(r.extraFuel)} per segment.</ToolNotice><div className="grid gap-3 sm:grid-cols-2">{metrics.map(([label,value])=><div key={label} data-metric={label}><ToolMetric label={label} value={value}/></div>)}</div>
+ {annual?<div className="space-y-3 rounded-xl border border-[var(--border)] p-4"><h3 className="font-semibold">Annual segment fuel costs</h3><p className="text-sm">{trips} comparable segments: {usd(annual.extra)} extra fuel cost and {num(annual.hours)} theoretical hours saved. Bars compare annual fuel cost only.</p>{[['Lower speed',annual.slow],['Higher speed',annual.fast]].map(([label,value])=><div key={label} className="text-sm"><p>{label}: {usd(Number(value))}</p><div aria-hidden="true" className="h-2 rounded bg-[var(--background)]"><div className="h-2 rounded bg-[var(--accent)]" style={{width:`${Number(value)/Math.max(1,annual.slow,annual.fast)*100}%`}}/></div></div>)}<h4 className="font-semibold">Fuel-price sensitivity</h4><table className="w-full text-left text-sm"><thead><tr><th scope="col" className="p-2">Price/gal</th><th scope="col" className="p-2">Annual extra cost</th></tr></thead><tbody>{rows.map(row=><tr key={row.price} className="border-t border-[var(--border)]"><th scope="row" className="p-2 font-normal">{usd(row.price)}</th><td className="p-2">{usd(row.extra)}</td></tr>)}</tbody></table></div>:<ToolNotice tone="warning">Enter a whole annual segment count from 0 to 3,660 to display the annual illustration.</ToolNotice>}
+ <ToolSummary text={summary}/><ToolCopy text={summary} anchor={anchor}/></>}</ToolResult>
+ <ToolAssumptions>Time savings assume constant speed for the entire segment. Other travel time is equal and its fuel costs are excluded. MPG is entered independently; no universal speed-efficiency curve is assumed. Obey applicable minimum and maximum speeds and conditions, regardless of the modeled result. Compare recorded data only after parking.</ToolAssumptions><ToolMethodology><p className="whitespace-pre-wrap break-words">{formula}</p>{r&&<p>{input.distance} ÷ {input.slower} × 60 + {input.otherMinutes} ≈ {num(r.slowMinutes)} min; at {input.faster} mph the corresponding time is {num(r.fastMinutes)} min.</p>}<ToolCopy kind="formula" text={formula}/></ToolMethodology><ToolExample>For 120 miles at 60 versus 70 mph, 30 versus 25 MPG and $3.50/gal, the theoretical saving is 17.14 minutes and additional fuel cost is $2.80. Repeated 100 times, that is $280 and approximately 28.57 hours.</ToolExample><ToolPrivacy><p>Inputs stay in page memory; a copied summary is placed on your clipboard.</p></ToolPrivacy></div></section>;
 }

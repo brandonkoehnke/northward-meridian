@@ -1,35 +1,34 @@
 "use client";
 import { useState } from "react";
 import { trackEvent, trackToolAction } from "@/lib/analytics";
+import { describePresetChanges } from "@/lib/tool-ux";
+import { i2cDetails } from "@/lib/tool-ux-technical";
+import { ToolDecimalField,ToolInputGroup,ToolPresets,ToolResult,ToolResultJump,ToolNotice } from "@/app/components/tools/ToolUX";
+import { TechMetric,TechExplanation,techNum,RangeScreen,TechTable } from "@/app/components/tools/TechnicalUX";
 import { calculate, defaults, type Inputs } from "./model";
-
-type Field={key:keyof Inputs;label:string;hint:string;kind?:string;options?:{value:string;label:string}[]};
-const fields:Field[]=[{"key": "v", "label": "Maximum pull-up supply voltage (V)", "hint": ""}, {"key": "vol", "label": "Specified maximum low-level voltage VOL (V)", "hint": ""}, {"key": "sink", "label": "Guaranteed sink current at VOL (mA)", "hint": ""}, {"key": "cap", "label": "Maximum bus capacitance (pF)", "hint": ""}, {"key": "rise", "label": "Maximum 30–70% rise time (ns)", "hint": ""}, {"key": "r1", "label": "First nominal pull-up (ohms)", "hint": ""}, {"key": "tol1", "label": "First resistor tolerance (%)", "hint": ""}, {"key": "r2", "label": "Existing parallel module pull-up (ohms; 0 = none)", "hint": ""}, {"key": "tol2", "label": "Module resistor tolerance (%)", "hint": ""}];
+const anchor='nm-i2c-pull-up-resistor-range-checker';
+const fields:{key:keyof Inputs;label:string;hint:string}[]=[{"key": "v", "label": "Maximum pull-up supply voltage (V)", "hint": ""}, {"key": "vol", "label": "Specified maximum low-level voltage VOL (V)", "hint": ""}, {"key": "sink", "label": "Guaranteed sink current at VOL (mA)", "hint": ""}, {"key": "cap", "label": "Maximum bus capacitance (pF)", "hint": ""}, {"key": "rise", "label": "Maximum 30–70% rise time (ns)", "hint": ""}, {"key": "r1", "label": "First nominal pull-up (ohms)", "hint": ""}, {"key": "tol1", "label": "First resistor tolerance (%)", "hint": ""}, {"key": "r2", "label": "Existing parallel module pull-up (ohms; 0 = none)", "hint": ""}, {"key": "tol2", "label": "Module resistor tolerance (%)", "hint": ""}];
+const bounds=[[0.1, 12], [0, 12], [0.001, 1000], [0.001, 100000], [0.001, 10000000], [0.01, 100000000], [0, 50], [0, 100000000], [0, 50]];
 const metrics=[["min", "Minimum effective pull-up", "num", " Ω"], ["max", "Maximum effective pull-up", "num", " Ω"], ["nom", "Nominal equivalent resistance", "num", " Ω"], ["low", "Lowest equivalent resistance", "num", " Ω"], ["high", "Highest equivalent resistance", "num", " Ω"], ["riseWorst", "Worst-case modeled rise time", "num", " ns"], ["sinkWorst", "Worst modeled current at VOL", "prec", " mA"], ["status", "Tolerance screen", "str", ""]] as const;
-const fmtNum=(x:number,digits:number)=>new Intl.NumberFormat("en-US",{maximumFractionDigits:digits}).format(Math.abs(x)<0.5*10**-digits?0:x);
-const fmtMoney=(x:number)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(Math.abs(x)<0.005?0:x);
-function format(value:number|string|null,kind:string,suffix:string){
-  if(value===null)return "No positive crossover";
-  if(typeof value==="string")return value;
-  return (kind==="money"||kind==="moneyOrStr"?fmtMoney(value):fmtNum(value,kind==="prec"?4:2))+suffix;
-}
+const presets=[{id:'default',label:'Original example',description:'Restore the illustrative inputs and evaluate.'},{id:'alternate',label:'Single pull-up, no module',description:'A contrasting hypothetical input set.'}];
+const alternate:Inputs={...defaults,r2:"0"};
+const formula='Rmin = (V − VOL) / Isink; Rmax = tr / (0.8473 C); Req = 1 / (1/R1 + 1/R2). Convert mA to A, ns to s and pF to F.';
+function format(value:number|string|null,kind:string,suffix:string){return value===null?'—':typeof value==='string'?value:techNum(Math.abs(value)<.5*10**-(kind==='prec'?4:2)?0:value,kind==='prec'?4:2)+suffix;}
 export default function GuideTool(){
-  const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false);
-
-  const output=calculate(input),r=active?output.result:undefined;
-  function activate(){if(!active)trackEvent("guide_tool_started",{tool:"nm-i2c-pull-up-resistor-range-checker"});setActive(true);}
-  function change(key:keyof Inputs,value:string){setInput(old=>({...old,[key]:value}));activate();}
-  function reset(){if(active)trackToolAction("tool_reset", "nm-i2c-pull-up-resistor-range-checker");setInput(defaults);setActive(false);}
-  return <section id="nm-i2c-pull-up-resistor-range-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
-    <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">{"I²C Worst-Case Pull-Up Range Screen"}</p>
-    <h2 className="mt-3 text-2xl font-semibold">{"Screen a single-voltage passive I²C line using maximum bus capacitance, pull-up tolerance, parallel module resistors and the weakest device sink specification."}</h2>
-    <p className="mt-3 leading-7 text-[var(--muted)]">Example values are editable. Replace them with confirmed information from your own situation.</p>
-
-    <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">{fields.map(f=><label key={f.key} className="block min-w-0 text-sm font-semibold">{f.label}
-      {f.options?<><select aria-label={f.label} aria-describedby={`nm-i2c-pull-up-resistor-range-checker-${f.key}-hint`} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal">{f.options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select><span className="mt-1 block text-xs font-normal leading-5 [overflow-wrap:anywhere]">Selected: {f.options.find(o=>o.value===input[f.key])?.label}</span></>:<input aria-label={f.label} aria-describedby={`nm-i2c-pull-up-resistor-range-checker-${f.key}-hint`} type="text" inputMode={f.kind==="text"||f.kind==="date"?"text":"decimal"} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal"/>}
-      <span id={`nm-i2c-pull-up-resistor-range-checker-${f.key}-hint`} className="mt-1 block text-xs font-normal leading-5 text-[var(--muted)]">{f.hint}</span></label>)}</div>
-    <div className="mt-5 flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Evaluate example or inputs</button><button type="button" data-nm-action="reset" onClick={reset} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
-    <div className="mt-7 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-4 sm:p-5" aria-live="polite" data-nm-result-scope data-nm-result={r ? "ready" : undefined}>{!active?<p>Enter your values or run the example.</p>:!r?<p role="alert" className="font-semibold">{"error" in output ? output.error : "Enter valid inputs to continue."}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">{metrics.map(([key,label,kind,suffix])=><div key={key} data-metric={label} className="min-w-0 rounded-xl border border-[var(--border)] bg-white p-4"><p className="text-sm text-[var(--muted)]">{label}</p><p className="mt-1 text-lg font-semibold [overflow-wrap:anywhere]">{format(r[key],kind,suffix)}</p></div>)}</div></>}</div>
-    <p className="mt-4 text-sm leading-6 text-[var(--muted)]">{"Educational low-voltage passive RC screen only; not a wiring or safety approval. No mixed-voltage, active-pull-up or industrial safety applications."}</p>
-  </div></section>;
+ const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false),[notice,setNotice]=useState('');
+ const output=calculate(input),details=active?i2cDetails(input):null,r=details?.r;
+ function activate(){if(!active)trackEvent('guide_tool_started',{tool:anchor});setActive(true);}
+ function change(key:keyof Inputs,value:string){setInput(old=>({...old,[key]:value}));setNotice('');activate();}
+ function load(id:string){const next=id==='alternate'?alternate:defaults;setNotice(describePresetChanges(input,next,fields));setInput(next);activate();}
+ function reset(){if(active)trackToolAction('tool_reset',anchor);setInput(defaults);setActive(false);setNotice('');}
+ function error(key:keyof Inputs,i:number){const v=input[key].trim(),[min,max]=bounds[i];if(!/^-?(?:\d+(?:\.\d{0,8})?|\.\d{1,8})$/.test(v)||!Number.isFinite(Number(v)))return 'Enter a finite decimal with up to eight decimal places.';if(Number(v)<min||Number(v)>max)return `Enter a value from ${min} to ${max}.`;return key==='vol'&&Number(input.vol)>=Number(input.v)?'VOL must be below maximum pull-up voltage.':undefined;}
+ return <section id="nm-i2c-pull-up-resistor-range-checker" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="min-w-0 space-y-4 rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
+ <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">{"I²C Worst-Case Pull-Up Range Screen"}</p><h2 className="text-2xl font-semibold">{"Screen a single-voltage passive I²C line using maximum bus capacitance, pull-up tolerance, parallel module resistors and the weakest device sink specification."}</h2><p className="leading-7 text-[var(--muted)]">Example values are editable. Replace them with confirmed information from your own situation.</p>
+ <ToolPresets presets={presets} onLoad={load} notice={notice}/><ToolResultJump target={anchor+'-results'} preview={r?r.status:'Evaluate example or inputs'}/>
+ <ToolInputGroup title="Circuit or equipment inputs">{fields.map((f,i)=><ToolDecimalField key={f.key} label={f.label} value={input[f.key]} onChange={v=>change(f.key,v)} error={error(f.key,i)}/>)}</ToolInputGroup>
+ <div className="flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Evaluate example or inputs</button><button type="button" data-nm-action="reset" onClick={reset} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
+ <ToolResult id={anchor+'-results'} ready={Boolean(r)}>{!active?<p>Enter your values or run the example.</p>:!r||!details?<p role="alert" className="font-semibold">{'error' in output?output.error:'Enter valid inputs to continue.'}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><ToolNotice live>{r.status}</ToolNotice><div className="grid gap-3 sm:grid-cols-2">{metrics.map(([key,label,kind,suffix])=><TechMetric key={key} label={label} value={format(r[key],kind,suffix)}/>)}</div>
+ <RangeScreen title="Effective pull-up resistance window" unit="Ω" allowed={[r.min,r.max]} actual={[r.low,r.high]}/><TechMetric label="Maximum capacitance from rise-time limit" value={`${techNum(details.capCeiling)} pF`}/><p className="text-sm">Capacitance ceiling holds the entered tolerance interval fixed and does not establish sink-current compliance.</p><TechTable title="Illustrative nominal resistor candidates" headers={['First pull-up (Ω)','Worst rise (ns)','Worst sink (mA)','Screen']} rows={details.rows.map(({n,result:s})=>[techNum(n),s?techNum(s.riseWorst):'—',s?techNum(s.sinkWorst,4):'—',s?s.status:'Invalid'])}/>
+ <TechExplanation anchor={anchor} formula={formula} substitution={`Rmin = (${input.v} − ${input.vol}) / (${input.sink}/1000) = ${techNum(r.min)} Ω. Rmax = ${input.rise} × 1000 / (0.8473 × ${input.cap}) = ${techNum(r.max)} Ω.`} example={'3.3 V, VOL 0.4 V, 3 mA, 200 pF and 300 ns: effective resistance window 966.67–1,770.33 Ω. A 2.2 kΩ and 4.7 kΩ parallel pair gives 1,498.55 Ω nominal.'} limits={'Single-voltage passive RC screen only. Enter the weakest guaranteed sink specification and maximum bus capacitance; no mixed-voltage, active-pull-up or safety applications. Candidate list is illustrative, not a parts catalog.'} summary={metrics.map(([key,label,kind,suffix])=>`${label}: ${format(r[key],kind,suffix)}`).join('\n')}/></>}</ToolResult>
+ <p className="text-sm leading-6 text-[var(--muted)]">{'Single-voltage passive RC screen only. Enter the weakest guaranteed sink specification and maximum bus capacitance; no mixed-voltage, active-pull-up or safety applications. Candidate list is illustrative, not a parts catalog.'}</p></div></section>;
 }

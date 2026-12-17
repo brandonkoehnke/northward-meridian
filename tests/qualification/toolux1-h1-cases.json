@@ -1,0 +1,361 @@
+[
+  {
+    "slug": "how-much-raise-changing-jobs-worth-it",
+    "family": "finance-career",
+    "focus": "method, presets, substituted calculation, comparison and sensitivity; pair ES",
+    "spec": "toolux1-comparison.spec.mjs",
+    "actions": [
+      "Higher costs and lower benefits",
+      "Capture current offer as A",
+      "Lower costs and better benefits"
+    ]
+  },
+  {
+    "slug": "how-much-is-working-from-home-worth",
+    "family": "finance-career",
+    "focus": "assumption provenance, presets, copy, result hierarchy",
+    "spec": "toolux1-shared.spec.mjs",
+    "actions": [
+      "Hybrid: 3 office days"
+    ]
+  },
+  {
+    "slug": "compare-commute-costs",
+    "family": "finance-career",
+    "focus": "preserve existing comparison; improve methodology and scenario controls",
+    "spec": "toolux1-shared.spec.mjs",
+    "actions": [
+      "Longer drive: fewer office days"
+    ]
+  },
+  {
+    "slug": "what-freelance-hourly-rate-equals-my-salary",
+    "family": "finance-career",
+    "focus": "formula, units, break-even example, reverse/goal feasibility",
+    "spec": "toolux1-financial.spec.mjs",
+    "actions": [
+      "50% billable time"
+    ]
+  },
+  {
+    "slug": "401k-employer-match-vesting-leaving-job",
+    "family": "finance-career",
+    "focus": "vested versus unvested assumptions, scenarios; no tax advice",
+    "spec": "toolux1-financial.spec.mjs",
+    "actions": [
+      "One employer source"
+    ]
+  },
+  {
+    "slug": "mortgage-discount-points-break-even",
+    "family": "finance-career",
+    "focus": "break-even comparison and sensitivity; no loan recommendations",
+    "spec": "toolux1-financial.spec.mjs",
+    "actions": [
+      "Exit after 12 months"
+    ]
+  },
+  {
+    "slug": "zero-percent-financing-vs-cash",
+    "family": "finance-career",
+    "focus": "comparison, cost and liquidity assumptions",
+    "spec": "toolux1-comparison.spec.mjs",
+    "actions": [
+      "Cash discount and fees"
+    ]
+  },
+  {
+    "slug": "credit-card-interest-after-paying-off-balance",
+    "family": "finance-career",
+    "focus": "date and interest assumptions, worked examples; no exact issuer prediction",
+    "spec": "toolux1-financial.spec.mjs",
+    "actions": [
+      "Payoff posts in 25 days"
+    ]
+  },
+  {
+    "slug": "idle-or-turn-car-off-fuel-efficiency",
+    "family": "automotive",
+    "focus": "formula substitution, strict input handling, scope and safety caveats",
+    "spec": "toolux1-automotive.spec.mjs",
+    "actions": [
+      "Longer parked stops"
+    ]
+  },
+  {
+    "slug": "highway-speed-fuel-cost-time-savings",
+    "family": "automotive",
+    "focus": "comparison, fuel/time separation, sensitivity with editable MPG",
+    "spec": "toolux1-automotive.spec.mjs",
+    "actions": [
+      "120-mile example"
+    ]
+  },
+  {
+    "slug": "engine-braking-automatic-transmission",
+    "family": "automotive",
+    "focus": "decision rules, warning states, no safe-speed or RPM certification",
+    "spec": "toolux1-automotive.spec.mjs",
+    "actions": [
+      "Low-traction example"
+    ]
+  },
+  {
+    "slug": "is-gap-insurance-worth-it",
+    "family": "automotive",
+    "focus": "assumptions, examples, paired ES; preserve scope and terms caveats",
+    "spec": "toolux1-automotive.spec.mjs",
+    "actions": [
+      "Loan exceeds vehicle value"
+    ]
+  },
+  {
+    "slug": "auto-loan-refinance-longer-term-cost",
+    "family": "automotive",
+    "focus": "comparison, amortization assumptions, cost versus payment",
+    "spec": "toolux1-automotive.spec.mjs",
+    "actions": [
+      "Lower payment, longer term"
+    ]
+  },
+  {
+    "slug": "is-a-heat-pump-water-heater-worth-it",
+    "family": "home-energy",
+    "focus": "annual cost and payback, sensitivity, source/default provenance",
+    "spec": "toolux1-energy.spec.mjs",
+    "actions": [
+      "Electric resistance replacement"
+    ]
+  },
+  {
+    "slug": "is-a-heat-pump-dryer-worth-it",
+    "family": "home-energy",
+    "focus": "energy and cost assumptions, worked example, scenarios",
+    "spec": "toolux1-energy.spec.mjs",
+    "actions": [
+      "Ten loads per week"
+    ]
+  },
+  {
+    "slug": "dishwasher-vs-hand-washing-cost",
+    "family": "home-energy",
+    "focus": "units, water and energy assumptions, comparable scenarios",
+    "spec": "toolux1-energy.spec.mjs",
+    "actions": [
+      "Running faucet example"
+    ]
+  },
+  {
+    "slug": "time-of-use-electricity-rate-plan-comparison",
+    "family": "home-energy",
+    "focus": "preserve period comparison; table/chart and editable rates",
+    "spec": "toolux1-energy.spec.mjs",
+    "actions": [
+      "Shift 100 kWh"
+    ]
+  },
+  {
+    "slug": "heat-pump-auxiliary-heat-cost",
+    "family": "home-energy",
+    "focus": "power, time and rate units, example and uncertainty",
+    "spec": "toolux1-energy.spec.mjs",
+    "actions": [
+      "Two-stage example"
+    ]
+  },
+  {
+    "slug": "can-this-op-amp-work-with-my-supply-voltage",
+    "family": "engineering-technical",
+    "focus": "provenance and insufficient data; accessible range equivalent",
+    "spec": "toolux1-technical.spec.mjs",
+    "actions": [
+      "5 V LM358 example"
+    ]
+  },
+  {
+    "slug": "i2c-pull-up-resistor-range-checker",
+    "family": "engineering-technical",
+    "focus": "equations, units, lower/upper bound and no feasible range",
+    "spec": "toolux1-technical.spec.mjs",
+    "actions": [
+      "Original example"
+    ]
+  },
+  {
+    "slug": "uart-baud-rate-clock-tolerance-checker",
+    "family": "engineering-technical",
+    "focus": "clock assumptions, tolerance examples, no guaranteed compatibility",
+    "spec": "toolux1-technical.spec.mjs",
+    "actions": [
+      "Original example"
+    ]
+  },
+  {
+    "slug": "led-series-resistor-tolerance-check",
+    "family": "engineering-technical",
+    "focus": "units, tolerance cases, power caveats; bounded reverse feasibility",
+    "spec": "toolux1-technical.spec.mjs",
+    "actions": [
+      "Tighter power limit"
+    ]
+  },
+  {
+    "slug": "ups-watts-va-capacity-check",
+    "family": "engineering-technical",
+    "focus": "W versus VA, constraints and unknown runtime; no safety certification",
+    "spec": "toolux1-technical.spec.mjs",
+    "actions": [
+      "Original example"
+    ]
+  },
+  {
+    "slug": "photo-print-resolution-crop-planner",
+    "family": "engineering-technical",
+    "focus": "unit conversion, ratio and resolution; reverse dimension candidate",
+    "spec": "toolux1-technical.spec.mjs",
+    "actions": [
+      "6000 × 4000 example",
+      "Calculate print plan"
+    ]
+  },
+  {
+    "slug": "photo-date-checker",
+    "family": "data-preservation",
+    "focus": "synthetic JPEG/JSON, comparison, date provenance, error/stale results",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load synthetic example",
+      "Check photo dates"
+    ]
+  },
+  {
+    "slug": "exif-gps-privacy-checker",
+    "family": "data-preservation",
+    "focus": "retain existing synthetic demo; privacy, limits, redacted exports; pair ES",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load example",
+      "Analyze file"
+    ]
+  },
+  {
+    "slug": "verify-sha256-checksum",
+    "family": "data-preservation",
+    "focus": "deterministic sample and known digest, cancellation, copy, privacy",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load synthetic example",
+      "Calculate SHA-256"
+    ]
+  },
+  {
+    "slug": "find-duplicate-files-different-names",
+    "family": "data-preservation",
+    "focus": "synthetic file group, progress/cancel, exact-match limits and redaction",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load synthetic example",
+      "Find duplicates"
+    ]
+  },
+  {
+    "slug": "csv-import-preflight-checker",
+    "family": "data-preservation",
+    "focus": "synthetic sample, delimiter/encoding and malformed input, exports; pair ES",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load example with issues",
+      "Analyze file"
+    ]
+  },
+  {
+    "slug": "cross-platform-file-name-path-compatibility-checker",
+    "family": "data-preservation",
+    "focus": "synthetic paths, rule provenance, no private evidence by default",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load example paths",
+      "Check paths"
+    ]
+  },
+  {
+    "slug": "text-encoding-line-ending-checker",
+    "family": "data-preservation",
+    "focus": "synthetic bytes, detection confidence, invalid encoding and limits",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load example with issues",
+      "Analyze file"
+    ]
+  },
+  {
+    "slug": "srt-webvtt-subtitle-preflight-checker",
+    "family": "data-preservation",
+    "focus": "sample cues, thresholds, errors and preview/export safety",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load example with issues",
+      "Analyze file"
+    ]
+  },
+  {
+    "slug": "compare-two-folders-backup-checker",
+    "family": "data-preservation",
+    "focus": "synthetic inventories, progress, comparison and no completeness guarantee",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Load synthetic folders",
+      "Compare folders",
+      "Verify file contents"
+    ]
+  },
+  {
+    "slug": "why-do-my-photos-show-todays-date",
+    "family": "data-preservation",
+    "focus": "decision-rule worked example and related photo workflow; no file access assumed",
+    "spec": "toolux1-utilities.spec.mjs",
+    "actions": [
+      "Example: newer file date, capture date preserved"
+    ]
+  },
+  {
+    "slug": "cuanto-aumento-sueldo-cambiar-trabajo",
+    "family": "spanish-equivalents",
+    "focus": "parity with EN raise, localized fields/presets/examples",
+    "spec": "toolux1-spanish.spec.mjs",
+    "actions": [
+      "Mayores gastos y menos beneficios",
+      "Guardar oferta A",
+      "Menores gastos y mejores beneficios"
+    ]
+  },
+  {
+    "slug": "vale-la-pena-comprar-gap-para-mi-carro",
+    "family": "spanish-equivalents",
+    "focus": "parity with EN GAP, localized assumptions and limitations",
+    "spec": "toolux1-spanish.spec.mjs",
+    "actions": [
+      "Ejemplo original"
+    ]
+  },
+  {
+    "slug": "revisar-metadatos-exif-gps-fotos",
+    "family": "spanish-equivalents",
+    "focus": "parity with EN EXIF and local report behavior",
+    "spec": "toolux1-spanish.spec.mjs",
+    "actions": [
+      "Cargar ejemplo",
+      "Analizar archivo"
+    ]
+  },
+  {
+    "slug": "revisar-csv-delimitador-codificacion-filas",
+    "family": "spanish-equivalents",
+    "focus": "parity with EN CSV including decimal comma and semicolon example",
+    "spec": "toolux1-spanish.spec.mjs",
+    "actions": [
+      "Cargar ejemplo con problemas",
+      "Analizar archivo"
+    ]
+  }
+]

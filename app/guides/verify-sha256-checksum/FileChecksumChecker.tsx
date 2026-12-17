@@ -2,6 +2,7 @@
 import { useState } from 'react';
 import { trackToolAction } from "@/lib/analytics";
 
+import { checksumExample, SAMPLE_SHA256 } from "@/lib/tool-ux-utilities";
 import { checksumStatus } from '@/lib/fileTools/scan';
 import { useFileScan } from '@/lib/fileTools/useFileScan';
 import { primary, secondary, panel, eyebrow, field, formatBytes } from '@/lib/fileTools/ui';
@@ -19,7 +20,7 @@ export default function FileChecksumChecker() {
     <p className={eyebrow}>File Checksum Checker</p><h2 className="text-2xl font-semibold">Calculate and compare a SHA-256 checksum.</h2>
     <p className="leading-7 text-[var(--muted)]">Choose the downloaded file. Optionally paste the trusted publisher&apos;s SHA-256 value for the exact release. Files are read locally in chunks, not uploaded or changed by this tool.</p>
     <div className="flex flex-wrap gap-3"><label className={`${secondary} cursor-pointer focus-within:ring-2`}>Choose file<input type="file" aria-label="Choose file to hash" className="sr-only" onChange={e=>{const selected=e.currentTarget.files?.[0];e.currentTarget.value='';if(selected){scan.reset();if(file)setExpected('');setFile(selected);setCopy('');}}}/></label><button type="button" className={secondary} data-nm-action="reset" onClick={reset}>Reset</button></div>
-    <p className="break-all text-sm" role="status">{file?`${file.name} — ${formatBytes(file.size)}`:'No file selected.'}</p>
+    <div className="rounded-lg border border-[var(--border)] p-3 text-sm space-y-2"><button type="button" className={secondary} onClick={()=>{scan.reset();setFile(checksumExample());setExpected(SAMPLE_SHA256);setCopy('');}}>Load synthetic example</button><p>Known-answer example: three ASCII bytes, abc, with no newline. Calculate SHA-256 to verify the reference; change one reference character to see a mismatch.</p></div><p className="break-all text-sm" role="status">{file?`${file.name} — ${formatBytes(file.size)}`:'No file selected.'}</p>
     <label className="block text-sm font-semibold">Expected SHA-256 (optional)<textarea className={`${field} font-mono`} rows={3} value={expected} onChange={e=>{setExpected(e.target.value);setCopy('');}} spellCheck={false} autoComplete="off" placeholder="Paste exactly 64 hexadecimal characters" /></label>
     <p className="text-sm text-[var(--muted)]">Use the 64-character digest only, not the filename, a whole checksum manifest, MD5 or SHA-1. Uppercase and lowercase are equivalent.</p>
     <div className="flex flex-wrap gap-3"><button type="button" className={primary} disabled={!file||scan.busy} onClick={()=>{if(file){setCopy('');scan.start({mode:'checksum',file});}}}>Calculate SHA-256</button>{scan.busy&&<button type="button" className={secondary} data-nm-action="cancel" onClick={scan.cancel}>Cancel scan</button>}</div>

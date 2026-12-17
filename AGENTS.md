@@ -17,6 +17,13 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 - Avoid unescaped apostrophes/quotes in JSX and ref reads captured by field arrays during render (`react-hooks/refs`); keep input state editable and apply dependent caps on blur, not every keystroke.
 - Research specific underserved decisions and compare actual competing results. Avoid near-duplicates, unnecessary refactors and unsupported claims. See `CONTENT_STRATEGY.md`.
 
+## Interactive tool requirements (TOOL-UX-1)
+
+- Read `TOOL_UX_STANDARD.md` and `TOOLUX1_CAPABILITIES.md` for applicable new/modified tools. Keep domain-specific engines, independently derived expected values, explicit units/assumptions and synthetic examples. Do not infer accuracy from rendered ready markers or make unsupported safety/contract claims.
+- React-managed inputs/actions must not accept interaction before their client handlers are initialized. Reuse the stable server-false/client-true `useSyncExternalStore` readiness pattern from `app/components/tools/ToolUX.tsx` where suitable. Preserve native disabling for busy/invalid/unavailable states, SSR content/links, no-JS inventory and search independence from storage. Do not claim every historical tool is retrofitted; apply to new and touched interactive controls.
+- Before direct programmatic focus of a control, assert enabled, focus, assert focused, then activate with the keyboard. For native disclosure/scroll regions assert visible and focused. Await explicit preset arrival state before history tests. No sleeps or weaker math assertions to hide a race. Run relevant Chromium/Firefox/WebKit cases during feature development; repeat intermittent failures with representative concurrency and retain traces. Full QA remains mandatory.
+- Public share URLs carry immutable allowlisted public examples only; never current private inputs, file names, results or arbitrary query state. Preserve canonical URLs and consent gates. Current version policy proposal is recorded in `TOOLUX1_CHECKPOINT_H2.md`; do not repurpose an existing public ID. Local library stores public slugs only, recent off by default. No new provider events without explicit privacy review.
+
 ## Mandatory release workflow (post-QA-4)
 
 - Work on a development branch from synchronized `main`. New or modified interactive guides require meaningful browser assertions with independently derived numerical results or explicit decision conditions. Use exact `functional <slug>` titles and capture a verified populated state through `capturePopulated` from `tests/support/populated.mjs`. Add relevant unit and boundary cases; never weaken tests to obtain a pass.

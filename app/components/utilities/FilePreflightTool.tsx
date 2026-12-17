@@ -1,8 +1,9 @@
 "use client";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { trackToolAction } from "@/lib/analytics";
 import { useUtilityJob } from "@/lib/utilities/useUtilityJob";
 import { LIMITS } from "@/lib/utilities/limits";
+import { preflightExample } from "@/lib/tool-ux-utilities";
 import { exifDemoFile } from "@/lib/utilities/exif-demo";
 import { CSV_DEFAULTS, type CsvOptions } from "@/lib/utilities/csv";
 import { SUBTITLE_DEFAULTS, type SubtitleOptions } from "@/lib/utilities/subtitles";
@@ -24,7 +25,14 @@ const limits:Record<Kind,[string,string]>={
  subtitles:["Up to 16 MiB, 100,000 cues and 131,072 characters per cue block. At most 200 diagnostics. STYLE/REGION semantics and full cue-markup conformance are not checked.","Hasta 16 MiB, 100.000 bloques y 131.072 caracteres por bloque. Hasta 200 diagn\u00f3sticos. No se verifican la sem\u00e1ntica STYLE/REGION ni todas las reglas de marcado."]
 };
 const maxBytes:Record<Kind,number>={csv:LIMITS.csvBytes,text:LIMITS.textBytes,metadata:LIMITS.imageBytes,subtitles:LIMITS.subtitleBytes};
+const subscribeHydration = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
+
 export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;anchor:string;locale?:Locale}){
+ const hydrated=useSyncExternalStore(
+  subscribeHydration,clientSnapshot,serverSnapshot
+ );
  const job=useUtilityJob();
  const [file,setFile]=useState<File|null>(null),[inputKey,setInputKey]=useState(0),[sampleReady,setSampleReady]=useState(false);
  const defaults={...CSV_DEFAULTS,decimal:locale==="es"?"," as const:"." as const};
@@ -42,15 +50,14 @@ export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;a
   else job.start({kind,file,options:{...SUBTITLE_DEFAULTS,format,...Object.fromEntries(Object.entries(thresholds).map(([key,value])=>[key,parseNumber(value)]))}});
  }
  function reset(){job.reset();setFile(null);setInputKey(n=>n+1);setSampleReady(false);setCsv(defaults);setEncoding("auto");setFormat("auto");setThresholds({maxCps:"20",maxWpm:"180",maxLine:"42",minSeconds:"1",maxSeconds:"7"});trackToolAction("tool_reset",anchor);}
- function sample(){
-  const text=kind==="csv"?(es?'nombre;importe\r\nJos\u00e9;12,50\r\nAna;8,25\r\n':'id,amount\r\n001,12.50\r\n002,8.25\r\n'):kind==="text"?'first\r\nsecond\nthird\r':'1\n00:00:00,000 --> 00:00:02,000\nHello world!\n\n2\n00:00:02,000 --> 00:00:04,000\nGoodbye\n';
-  job.reset();setInputKey(n=>n+1);setFile(kind==="metadata"?exifDemoFile():new File([text],"example.txt",{type:"text/plain"}));setSampleReady(true);
+ function sample(issues=false){
+  job.reset();setInputKey(n=>n+1);setCsv(es&&kind==="csv"&&issues?{...defaults,delimiter:";"}:defaults);setEncoding("auto");setFormat("auto");setThresholds({maxCps:"20",maxWpm:"180",maxLine:"42",minSeconds:"1",maxSeconds:"7"});setFile(kind==="metadata"?exifDemoFile():preflightExample(kind,es,issues));setSampleReady(true);
  }
  const csvDetails=kind==="csv"&&job.result?.details?job.result.details as {headers:string[];preview:string[][]}:null;
  return <ToolCard locale={locale} title={titles[kind][es?1:0]} description={descriptions[kind][es?1:0]} limits={limits[kind][es?1:0]}>
-  <fieldset disabled={job.busy} className="min-w-0 space-y-5">
+  <fieldset disabled={!hydrated || job.busy} className="min-w-0 space-y-5">
    <FileSelect label={choose(locale,"Choose a local file","Seleccione un archivo local")} accept={kind==="metadata"?".jpg,.jpeg,.png,.webp,.tif,.tiff":kind==="csv"?".csv,.tsv,.txt":kind==="subtitles"?".srt,.vtt,.txt":undefined} inputKey={inputKey} onFile={selectFile}/>
-   {sampleReady?<p className="text-sm" role="status">{choose(locale,"Example loaded in memory. Run the analysis below.","Ejemplo cargado en memoria. Ejecute el an\u00e1lisis a continuaci\u00f3n.")}</p>:null}
+   {file&&<p className="text-sm break-all">{sampleReady?choose(locale,"Active synthetic example: ","Ejemplo sintético activo: "):choose(locale,"Selected file: ","Archivo seleccionado: ")}{file.name}</p>}{sampleReady?<p className="text-sm" role="status">{choose(locale,"Example loaded in memory. The file picker above remains empty until you select your own file. Run the analysis below.","Ejemplo cargado en memoria. El selector permanece vacío hasta que elija su propio archivo. Ejecute el análisis a continuación.")}</p>:null}
    {kind==="metadata"?<p className="text-sm text-[var(--muted)]">{choose(locale,"The example is a synthetic image, not a real photograph. Its location, date and identity fields are illustrative.","El ejemplo es una imagen sintética, no una fotografía real. Sus campos de ubicación, fecha e identidad son ilustrativos.")}</p>:null}
    {kind==="csv"?<>
     <div className="grid min-w-0 gap-4 sm:grid-cols-2">
@@ -62,10 +69,12 @@ export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;a
    </>:null}
    {kind==="text"?<SelectField label="Text encoding" value={encoding} options={encodings} onChange={value=>{job.reset();setEncoding(value as Encoding);}}/>:null}
    {kind==="subtitles"?<div className="grid gap-4 sm:grid-cols-2"><SelectField label="Subtitle format" value={format} options={[["auto","Auto"],["srt","SRT"],["vtt","WebVTT (UTF-8)"]]} onChange={value=>{job.reset();setFormat(value as SubtitleOptions["format"]);}}/>{([['maxCps','Maximum characters per second'],['maxWpm','Maximum words per minute'],['maxLine','Maximum characters per line'],['minSeconds','Minimum cue duration (seconds)'],['maxSeconds','Maximum cue duration (seconds)']] as const).map(([key,caption])=><TextField key={key} label={caption} numeric value={thresholds[key]} onChange={value=>{job.reset();setThresholds(v=>({...v,[key]:value}));}}/>)}</div>:null}
-   <div className="flex flex-wrap gap-3"><button type="button" className={primaryClass} onClick={run}>{choose(locale,"Analyze file","Analizar archivo")}</button><button type="button" className={buttonClass} onClick={sample}>{choose(locale,"Load example","Cargar ejemplo")}</button><button type="button" className={buttonClass} data-nm-action="reset" onClick={reset}>{choose(locale,"Reset","Restablecer")}</button></div>
+   <div className="flex flex-wrap gap-3"><button type="button" className={primaryClass} onClick={run}>{choose(locale,"Analyze file","Analizar archivo")}</button><button type="button" className={buttonClass} onClick={()=>sample()}>{choose(locale,"Load example","Cargar ejemplo")}</button>{kind!=="metadata"&&<button type="button" className={buttonClass} onClick={()=>sample(true)}>{choose(locale,"Load example with issues","Cargar ejemplo con problemas")}</button>}<button type="button" className={buttonClass} data-nm-action="reset" onClick={reset}>{choose(locale,"Reset","Restablecer")}</button></div>
   </fieldset>
+  {es&&(kind==="csv"||kind==="metadata")&&<details className="rounded-xl border border-[var(--border)] p-3"><summary className="cursor-pointer font-semibold text-sm">Cómo interpretar el ejemplo</summary>{kind==="csv"?<p className="mt-2 text-sm leading-6">El ejemplo usa punto y coma como delimitador y coma decimal. Cargue el ejemplo con problemas para ver un registro con una columna adicional; ese ejemplo fija el delimitador en punto y coma para evitar una detección ambigua. Compare el resultado con las reglas de su importador; una advertencia no modifica el archivo. Los códigos técnicos del informe se conservan para facilitar su interpretación en otras herramientas.</p>:<p className="mt-2 text-sm leading-6">La imagen de ejemplo contiene coordenadas sintéticas de 12.5° y −34.5°. El análisis local permite ver la evidencia; la vista previa del informe excluye esa evidencia privada. No detectar una etiqueta GPS no garantiza que la imagen carezca de información identificable. Los códigos técnicos del informe se conservan para facilitar su interpretación en otras herramientas.</p>}</details>}
   <JobStatus {...job} locale={locale}/>
   {job.result?<AnalysisResult result={job.result} anchor={anchor} locale={locale}>
+   <div className="rounded-xl border border-[var(--border)] bg-white p-3 text-sm leading-6"><h4 className="font-semibold">{choose(locale,"What to check next","Qué revisar a continuación")}</h4><p className="mt-1">{!job.result.complete?choose(locale,"Resolve the scan limit or read error and rerun before relying on the findings.","Resuelva el límite o error de lectura y repita el análisis antes de confiar en los hallazgos."):kind==="csv"?choose(locale,"Compare the delimiter, encoding and column counts with your destination importer. Preserve leading zeros and inspect inconsistent records in a copy.","Compare delimitador, codificación y columnas con el importador de destino. Conserve los ceros iniciales y revise los registros inconsistentes en una copia."):kind==="metadata"?choose(locale,"Review location and identity findings before sharing. Inspect a separately sanitized copy with a trusted metadata tool; this inventory does not remove metadata.","Revise ubicación e identidad antes de compartir. Inspeccione una copia saneada con una herramienta de metadatos fiable; este inventario no elimina metadatos."):kind==="text"?"Confirm the encoding expected by the receiving application. Resolve invalid byte sequences and mixed line endings on a copy, then recheck.":"Review overlapping cues and timing warnings in the target player. Make changes on a copy and run preflight again."}</p></div>
    {csvDetails?.preview?<details className="rounded-xl border border-[var(--border)] bg-white p-3"><summary className="cursor-pointer text-sm font-semibold">{choose(locale,"View local data preview (truncated; never exported by default)","Ver datos locales (vista limitada; no se exporta por defecto)")}</summary><div className="mt-3 space-y-3">{csvDetails.preview.map((row,index)=><div key={index} className="rounded-lg border border-[var(--border)] p-3"><p className="text-xs font-semibold">{choose(locale,"Preview row ","Fila de vista previa ")}{index+1}</p><dl className="mt-2 space-y-2">{row.map((cell,column)=><div key={column} className="min-w-0 text-sm [overflow-wrap:anywhere]"><dt className="font-semibold">{csvDetails.headers[column]||choose(locale,`Column ${column+1}`,`Columna ${column+1}`)}</dt><dd className="whitespace-pre-wrap">{cell}</dd></div>)}</dl></div>)}</div></details>:null}
   </AnalysisResult>:null}
  </ToolCard>;

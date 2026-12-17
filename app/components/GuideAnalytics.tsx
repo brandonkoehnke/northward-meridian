@@ -60,7 +60,7 @@ export default function GuideAnalytics({ inventory }: { inventory: readonly Guid
       if (event.type === "click") {
         const button = target.closest<HTMLButtonElement>("button");
         // Reset is not a new start, and file inputs count when a selection changes.
-        if (!button || button.disabled || ["reset", "cancel"].includes(button.dataset.nmAction ?? "")) return;
+        if (!button || button.disabled || ["reset", "cancel", "share"].includes(button.dataset.nmAction ?? "")) return;
       } else {
         if (!(target instanceof HTMLInputElement || target instanceof HTMLSelectElement || target instanceof HTMLTextAreaElement) || target.disabled) return;
         if ((target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement) && target.readOnly) return;

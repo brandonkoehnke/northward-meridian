@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import ts from 'typescript';
 import {guides} from '../../lib/guides.ts';
 const origin='https://www.northwardmeridian.com';
-const modules=Object.fromEntries(['analytics','analytics-transport','analytics-consent'].map(name=>[name+'.ts',ts.transpileModule(readFileSync(new URL(`../../lib/${name}.ts`,import.meta.url),'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText]));
+const modules=Object.fromEntries(['analytics','analytics-transport','analytics-consent','public-presets'].map(name=>[name+'.ts',ts.transpileModule(readFileSync(new URL(`../../lib/${name}.ts`,import.meta.url),'utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ESNext}}).outputText]));
 const routes=guides.filter(g=>g.published).map(({href,title,locale,category})=>({href,title,locale,category}));
 export async function mountTransport(page,{start='/guides',approved=true,site=origin,preference=false,consent="accepted",storageFailure=false,failTag=false}={}){
  const requests=[];
