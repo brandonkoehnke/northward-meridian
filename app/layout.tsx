@@ -9,6 +9,7 @@ import DocumentHtml from "./components/DocumentHtml";
 import Footer from "./components/Footer";
 import Navigation from "./components/Navigation";
 import GuideAnalytics from "./components/GuideAnalytics";
+import { ToolLibraryProvider, ToolVisitControls, type LibraryEntry } from "./components/ToolLibrary";
 import { guides } from "@/lib/guides";
 import { type GuideAnalyticsContext } from "@/lib/analytics";
 
@@ -16,6 +17,8 @@ const analyticsInventory: GuideAnalyticsContext[] = guides.filter(g => g.publish
   slug: g.slug, href: g.href, locale: g.locale,
   ...(g.tool ? { tool: { anchor: g.tool.anchor, type: g.tool.type } } : {}),
 }));
+
+const libraryInventory: LibraryEntry[] = guides.filter(g => g.published && g.tool).map(g => ({slug: g.slug, href: g.href, locale: g.locale, name: g.tool!.name}));
 
 const publicAnalyticsRoutes = guides.filter(g => g.published).map(g => ({ href: g.href, title: g.title, locale: g.locale, category: g.category }));
 
@@ -47,14 +50,18 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} bg-white text-zinc-900 antialiased`}
       >
-        <div className="flex min-h-screen flex-col">
-          <Navigation />
-          <AnalyticsPreference notice />
+        <ToolLibraryProvider inventory={libraryInventory}>
+          <div className="flex min-h-screen flex-col">
+            <Navigation />
+            <AnalyticsPreference notice />
+            <ToolVisitControls inventory={libraryInventory} />
 
-          <div className="flex-1">{children}</div>
+            <div className="flex-1">{children}</div>
 
-          <Footer />
-        </div>
+            <Footer />
+          </div>
+
+        </ToolLibraryProvider>
 
         <GuideAnalytics inventory={analyticsInventory} />
         <Suspense fallback={null}>
