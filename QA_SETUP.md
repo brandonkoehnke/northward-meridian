@@ -1,6 +1,26 @@
 # Northward Meridian — Automated QA
 
-## GROWTH-2 finalization (current; previous counts below historical)
+## Current TOOL-UX-1 qualification (December 17, 2026)
+
+Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
+
+The separate `playwright.toolux1-h1.config.mjs` includes existing TOOL-UX/CONTENT-8/GROWTH-2/LOCALE suites and 41 H1-only tests. Current H1 fixture counts are a dated release inventory, not an evergreen upper bound. When adding guides, intentionally update fixed inventory assertions where applicable or separate the historical cohort check from dynamic registry checks; never reduce coverage or skip an unrelated regression. For new products, run the relevant cross-browser cases early, then full `npm run qa` before PR and after selected ordinary runs. H1 writes separate reports under `qa-reports/toolux1-h1`, so it does not overwrite ordinary `coverage.json`.
+
+```powershell
+npm run test:toolux
+npm run build
+npx playwright test --config=playwright.toolux1-h1.config.mjs --project=h1-webkit --grep "mobile result|keyboard|narrow.screen" --workers=2 --repeat-each=5 --retries=0
+npx playwright test --config=playwright.toolux1-h1.config.mjs --retries=0 --max-failures=3
+npm run qa
+```
+
+The grep is an illustrative prior keyboard stress subset, not a substitute for the relevant feature tests or full matrix. Build before testing a modified application; script/test-only changes need no rebuild if the build is current. Keep analytics disabled in normal QA. Stop manually started local servers before Playwright (port 3100). Use `NM_H1_VISUAL=1` only to capture all selected initial/expanded screenshots; remove env afterward. Archive report and screenshots from the same run; review at full resolution (a contact sheet is a triage aid). Check 320/390/1440, invalid/error/warning state, visible focus, labels, text alternatives, contrast and native print where applicable. No WCAG certification inferred.
+
+Hydration regression: `.focus()` lacks enabled actionability checks. Assert `toBeEnabled`, call `.focus()`, assert `toBeFocused`, then send keys; for native disclosure/scroll regions assert visible and focused. Verify actual resulting focus/state, not just the input DOM value. Preset test must wait for explicit arrival feedback before history mutation. Retain retry-free concurrency stress evidence for intermittent defects; capture traces before rerunning. Never use arbitrary sleeps or silently relax expected math. See `TOOLUX1_CHECKPOINT_H1.md` for actual chronology and `TOOLUX1_CHECKPOINT_H2.md` for disposition.
+
+Use `scripts/measure-toolux1-assets.mjs` under same runtime/browser/lockfile and analytics-off build; record the staged Git tree as well as HEAD if uncommitted. Investigate >20 KiB initial gzip increase per representative route; compare medians/ranges when timings vary. No Core Web Vitals claim. Real-tag replay `scripts/probe-toolux1-real-tag.mjs --allow-google-script` is opt-in with real loader GET, blocked collectors, separate from normal QA; it does not test ingestion. Never commit raw request captures, private files, credentials or `.env*`. Production verification uses `npm run verify:production -- --all` after merge/deployment; inspect consent and metadata separately.
+
+## Historical GROWTH-2 finalization
 
 Pre-amendment owner full Chromium 312/312 and full structural/functional coverage passed; final amendment requires fresh `npm run qa:quick`, GROWTH-2 focused 16 and CONTENT-8 focused 34 invocations, consent UI visual review, route/bundle comparison and full `npm run qa` last (314 expected required passes, 141 optional screenshot skips, 141/141 structural, 140/140 functional and 26 named site checks). The two added cross-browser scenarios test persistent bilingual preference controls, cross-tab preference updates, declined-tool usability, and synthetic canonical transport gating/withdrawal. Actual application UI is exercised on local analytics-disabled deployment; the canonical transport harness uses the real TS modules with a stub provider. Neither certifies real GA behavior or legal compliance. Owner real-tag probe in `GROWTH2_MEASUREMENT.md` is separate, requires explicit approval, and blocks collector requests. No actual GA code in routine QA. Do not enable production analytics before clearance. Targeted visual command includes new notice in both locales and preferences (22 focused images expected; reconcile actual output); review focused screenshots at full resolution and keyboard/mobile. Reuse previous evidence only as historical and record fresh final results. See `GROWTH2_FINALIZATION.md` for amended installation steps.
 
@@ -8,7 +28,7 @@ Pre-amendment owner full Chromium 312/312 and full structural/functional coverag
 
 Baseline CONTENT-8 141/140, 295 Chromium required tests, 34 focused Firefox/WebKit, 48 engine groups. Candidate adds 17 named required Chromium checks and six new focused scenarios × two browser engines (312 expected Chromium passes, 46 focused invocations in two suites). All previous structural/functional regression remains mandatory. New `npm run test:growth2` validates analytics contracts, maintenance and directory negative fixtures. New `npm run qa:growth2:browsers` and `npm run qa:growth2:visual`; keep `npm run qa:content8:browsers`. Run 15 selected guide standard/populated screenshots and 16 focused images. Runner uses Node 24, npm ci, local browsers, no actual GA tag. Compare aggregate and route asset weights with `scripts/measure-route-assets.mjs`; review budget deltas, source link warnings and full-resolution mobile captures. `npm run qa` must be last. See `GROWTH2_INSTALLATION.md` for commands and `GROWTH2_VALIDATION.md` for executed vs pending evidence. GA stream/admin and actual collector traffic clearance is separate, see `GROWTH2_MEASUREMENT.md`. Production verifier now checks exact marked links and locale counts rather than count-only membership. No new public URLs. Keep protected fixture raw Git bytes, no ignored or secret artifacts in commits.
 
-Current operating instructions include the CONTENT-8 development candidate (December 9, 2026), retaining the existing full Chromium release gate and merged CONTENT-4 CI optimization. For the dated inventory and project status, see `HANDOFF.md`; use the registry and fresh QA reports for current counts.
+Historical CONTENT-8 instructions (December 9, 2026) retain the full Chromium release gate and merged CONTENT-4 CI optimization; current counts and guidance are above. For the dated inventory and project status, see `HANDOFF.md`; use the registry and fresh QA reports for current counts.
 
 ## Setup on a fresh checkout
 

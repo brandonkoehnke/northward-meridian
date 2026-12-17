@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { trackToolAction } from "@/lib/analytics";
 import { useUtilityJob } from "@/lib/utilities/useUtilityJob";
 import { LIMITS } from "@/lib/utilities/limits";
@@ -25,7 +25,14 @@ const limits:Record<Kind,[string,string]>={
  subtitles:["Up to 16 MiB, 100,000 cues and 131,072 characters per cue block. At most 200 diagnostics. STYLE/REGION semantics and full cue-markup conformance are not checked.","Hasta 16 MiB, 100.000 bloques y 131.072 caracteres por bloque. Hasta 200 diagn\u00f3sticos. No se verifican la sem\u00e1ntica STYLE/REGION ni todas las reglas de marcado."]
 };
 const maxBytes:Record<Kind,number>={csv:LIMITS.csvBytes,text:LIMITS.textBytes,metadata:LIMITS.imageBytes,subtitles:LIMITS.subtitleBytes};
+const subscribeHydration = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
+
 export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;anchor:string;locale?:Locale}){
+ const hydrated=useSyncExternalStore(
+  subscribeHydration,clientSnapshot,serverSnapshot
+ );
  const job=useUtilityJob();
  const [file,setFile]=useState<File|null>(null),[inputKey,setInputKey]=useState(0),[sampleReady,setSampleReady]=useState(false);
  const defaults={...CSV_DEFAULTS,decimal:locale==="es"?"," as const:"." as const};
@@ -48,7 +55,7 @@ export default function FilePreflightTool({kind,anchor,locale="en"}:{kind:Kind;a
  }
  const csvDetails=kind==="csv"&&job.result?.details?job.result.details as {headers:string[];preview:string[][]}:null;
  return <ToolCard locale={locale} title={titles[kind][es?1:0]} description={descriptions[kind][es?1:0]} limits={limits[kind][es?1:0]}>
-  <fieldset disabled={job.busy} className="min-w-0 space-y-5">
+  <fieldset disabled={!hydrated || job.busy} className="min-w-0 space-y-5">
    <FileSelect label={choose(locale,"Choose a local file","Seleccione un archivo local")} accept={kind==="metadata"?".jpg,.jpeg,.png,.webp,.tif,.tiff":kind==="csv"?".csv,.tsv,.txt":kind==="subtitles"?".srt,.vtt,.txt":undefined} inputKey={inputKey} onFile={selectFile}/>
    {file&&<p className="text-sm break-all">{sampleReady?choose(locale,"Active synthetic example: ","Ejemplo sintético activo: "):choose(locale,"Selected file: ","Archivo seleccionado: ")}{file.name}</p>}{sampleReady?<p className="text-sm" role="status">{choose(locale,"Example loaded in memory. The file picker above remains empty until you select your own file. Run the analysis below.","Ejemplo cargado en memoria. El selector permanece vacío hasta que elija su propio archivo. Ejecute el análisis a continuación.")}</p>:null}
    {kind==="metadata"?<p className="text-sm text-[var(--muted)]">{choose(locale,"The example is a synthetic image, not a real photograph. Its location, date and identity fields are illustrative.","El ejemplo es una imagen sintética, no una fotografía real. Sus campos de ubicación, fecha e identidad son ilustrativos.")}</p>:null}

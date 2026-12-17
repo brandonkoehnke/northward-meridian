@@ -30,5 +30,5 @@ test('toolux1 financial: freelance reverse solving and validation',async({page})
  const salary=t.getByRole('spinbutton',{name:'Annual employee salary',exact:true});await salary.fill('');await expect(salary).toHaveAttribute('aria-invalid','true');await expect(ready(t)).toHaveCount(0);await button(t,'Reset example').click();await expect(ready(t)).toHaveCount(1);await expect(quoted).toHaveValue('100');
 });
 for(const [slug,anchor] of [['how-much-is-working-from-home-worth','remote-work-value-calculator'],['compare-commute-costs','commute-cost-calculator']])test(`toolux1 financial: mobile result jump ${anchor}`,async({page})=>{
- await page.setViewportSize({width:320,height:800});const t=await open(page,slug,anchor);const jump=button(t,'View results');await jump.focus();await page.keyboard.press('Enter');await expect(page.locator(`#${anchor}-results`)).toBeFocused();expect(new URL(page.url()).hash).toBe('');await expect(ready(t)).toHaveCount(1);
+ await page.setViewportSize({width:320,height:800});const t=await open(page,slug,anchor);const jump=button(t,'View results');await expect(jump).toBeEnabled();await jump.focus();await expect(jump).toBeFocused();await page.keyboard.press('Enter');await expect(page.locator(`#${anchor}-results`)).toBeFocused();expect(new URL(page.url()).hash).toBe('');await expect(ready(t)).toHaveCount(1);
 });

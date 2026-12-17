@@ -54,7 +54,7 @@ for(const [path,anchor] of [[remote,'remote-work-value-calculator'],[commute,'co
    await page.setViewportSize({width,height:844});await page.evaluate(()=>document.fonts.ready);
    const pageWidth=await page.evaluate(()=>({w:document.documentElement.clientWidth,s:Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)}));expect(pageWidth.s).toBeLessThanOrEqual(pageWidth.w+1);
  }
- const first=t.getByRole('spinbutton').first();await first.focus();await expect(first).toBeFocused();
+ const first=t.getByRole('spinbutton').first();await expect(first).toBeEnabled();await first.focus();await expect(first).toBeFocused();
  await page.keyboard.press('Tab');await expect(t.getByRole('spinbutton').nth(1)).toBeFocused();
- const reset=btn(t,'Reset example');await reset.focus();await page.keyboard.press('Enter');await expect(ready(t)).toHaveCount(1);
+ const reset=btn(t,'Reset example');await expect(reset).toBeEnabled();await reset.focus();await expect(reset).toBeFocused();await page.keyboard.press('Enter');await expect(ready(t)).toHaveCount(1);
 });

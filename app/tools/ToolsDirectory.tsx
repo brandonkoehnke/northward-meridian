@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { taskFilters } from "@/lib/tool-discovery";
 import { matchesToolSearch, RECENT_LIMIT } from "@/lib/tool-library";
@@ -20,7 +20,14 @@ const copy = {
   es: {search:"Buscar herramientas", placeholder:"Buscar herramientas, calculadoras o temas…", topic:"Filtrar por tema", allTopics:"Todos los temas", task:"Filtrar por tarea", allTasks:"Todas las tareas", type:"Filtrar por tipo", allTypes:"Todos los tipos", view:"Sus herramientas", all:"Todas las herramientas", favorites:"Herramientas guardadas", recent:"Herramientas visitadas recientemente", settings:"Ajustes de la biblioteca local", remember:"Recordar herramientas visitadas recientemente", clearRecent:"Borrar historial reciente", clearFavorites:"Borrar todas las herramientas guardadas", local:`Las herramientas guardadas y hasta ${RECENT_LIMIT} rutas recientes permanecen en este navegador, en ambos idiomas. El historial está desactivado hasta que lo habilite; registra visitas a guías, no resultados. Borrar o desactivar el historial no afecta la analítica ni las herramientas guardadas.`, taskNote:"Los filtros por tarea son selecciones de flujos de trabajo. Elija Todas las tareas para ver la biblioteca completa.", clear:"Borrar filtros", empty:"No hay herramientas que coincidan. Pruebe otra búsqueda o borre los filtros.", emptySaved:"No hay herramientas guardadas que coincidan en este idioma. Guarde herramientas desde sus tarjetas o guías, o borre los filtros.", emptyRecent:"No hay herramientas recientes que coincidan en este idioma. Habilite el historial y visite una guía, o borre los filtros.", unavailable:"El almacenamiento del navegador no está disponible. Puede buscar y usar las herramientas.", failed:"No se pudo guardar su elección en este navegador.", open:"Abrir herramienta", read:"Leer la guía", types:"Tipos de herramientas", noScript:"La búsqueda, los filtros y la biblioteca local requieren JavaScript. Los enlaces a todas las herramientas aparecen abajo."},
 };
 const field = "mt-2 block w-full min-w-0 rounded-lg border border-[var(--border)] bg-white px-3 py-3 font-normal focus-visible:outline-2 focus-visible:outline-[var(--accent)]";
+const subscribeHydration = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
+
 export default function ToolsDirectory({ groups, language = "en" }: { groups: DirectoryGroup[]; language?: LibraryLocale }) {
+  const hydrated = useSyncExternalStore(
+    subscribeHydration, clientSnapshot, serverSnapshot
+  );
   const text = copy[language];
   const {state, available, unavailable, update} = useToolLibrary();
   const [query, setQuery] = useState("");
@@ -51,7 +58,7 @@ export default function ToolsDirectory({ groups, language = "en" }: { groups: Di
         <noscript><p className="mb-4 text-sm">{text.noScript}</p></noscript>
         <div className="grid min-w-0 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <label className="block min-w-0 text-sm font-semibold lg:col-span-2">{text.search}
-            <input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={text.placeholder} className={field} />
+            <input disabled={!hydrated} type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={text.placeholder} className={field} />
           </label>
           <label className="block min-w-0 text-sm font-semibold">{text.view}
             <select aria-label={text.view} ref={viewControl} value={effectiveView} disabled={!available} onChange={event => setView(event.target.value)} className={field}>
@@ -59,17 +66,17 @@ export default function ToolsDirectory({ groups, language = "en" }: { groups: Di
             </select>
           </label>
           <label className="block min-w-0 text-sm font-semibold">{text.topic}
-            <select aria-label={text.topic} value={topic} onChange={event => setTopic(event.target.value)} className={field}>
+            <select disabled={!hydrated} aria-label={text.topic} value={topic} onChange={event => setTopic(event.target.value)} className={field}>
               <option value="All topics">{text.allTopics}</option>{topicOptions.map(value => <option key={value} value={value}>{value}</option>)}
             </select>
           </label>
           <label className="block min-w-0 text-sm font-semibold">{text.type}
-            <select aria-label={text.type} value={type} onChange={event => setType(event.target.value)} className={field}>
+            <select disabled={!hydrated} aria-label={text.type} value={type} onChange={event => setType(event.target.value)} className={field}>
               <option value="all">{text.allTypes}</option>{groups.map(group => <option key={group.id} value={group.id}>{group.title}</option>)}
             </select>
           </label>
           <label className="block min-w-0 text-sm font-semibold">{text.task}
-            <select aria-label={text.task} value={task} onChange={event => setTask(event.target.value)} className={field}>
+            <select disabled={!hydrated} aria-label={text.task} value={task} onChange={event => setTask(event.target.value)} className={field}>
               <option value="all">{text.allTasks}</option>{tasks.map(item => <option key={item.id} value={item.id}>{language === "es" ? spanishTasks[item.id] : item.label}</option>)}
             </select>
           </label>

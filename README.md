@@ -1,6 +1,14 @@
 # Northward Meridian
 
-## LOCALE-1 candidate — December 16, 2026
+## TOOL-UX-1 release candidate — December 17, 2026 (current)
+
+Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
+
+Current development branch `growth/tool-ux-1`, G commit `bd0a831` plus staged H1 fixes and H2 documentation; not merged or deployed. See `TOOLUX1_CHECKPOINT_H2.md` for manual acceptance and release gates, `TOOLUX1_CAPABILITIES.md` for reusable components and `maintenance/toolux1-h1-acceptance.json` for route-specific evidence. `npm run test:toolux` runs the model/contract suite (63 tests in the qualified candidate); `npm run qa` remains the full release gate. For affected features run `npx playwright test --config=playwright.toolux1-h1.config.mjs` before final QA; see `QA_SETUP.md` for scope and future cohort updates. Older candidate sections below are historical, not current status.
+
+New functionality: shared bilingual calculator UI with editable input drafts, labeled examples and methodology, selected comparisons/sensitivity/inverse calculations, privacy-conscious local-file demos/reports, bilingual searchable/filterable tool directory, local favorites and opt-in recent history, fixed public preset links on three guides, user-initiated print summaries. Tool discovery is registry-driven; local library stores only public IDs (not private input state). Read the current `TOOL_UX_STANDARD.md` and `AGENTS.md` before implementing new tools. No new account, upload, arbitrary share state or telemetry event type.
+
+## Historical LOCALE-1 candidate — December 16, 2026
 
 Six new Spanish supporting routes; existing guide URLs remain `/guides/<slug>` and `/es/guides/<slug>`. Locale pairs and fallback destinations are explicit in `lib/locales.ts`; all 141 registry entries and tool engines preserved. English and Spanish privacy controls use the same browser-local preference, each in its own language. `npm run test:locale` is part of `npm run qa`; `npm run verify:production -- --all` also checks localized static pages, directories, document language and reciprocal alternates. See `LOCALE1_IMPLEMENTATION.md` for release qualification and post-deploy targeted IndexNow. Candidate not yet qualified in a production build. Current strategy: LOCALE-1, TOOL-UX-1, FOUNDATIONS-1, CONTENT-9, then DISTRIBUTION-1; see CONTENT_STRATEGY.md.
 

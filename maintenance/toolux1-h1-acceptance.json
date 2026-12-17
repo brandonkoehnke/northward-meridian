@@ -1,0 +1,2221 @@
+{
+  "schemaVersion": 1,
+  "candidateCommit": "bd0a831",
+  "baselineCommit": "52017214e81e5eee465006a05f7df970207801f0",
+  "scope": "H2 evidence reconciliation; pass is limited to the explicit check and evidence. Manual gates remain pending until actual review; no production deployment or exhaustive certification. Candidate HEAD G plus staged H1 corrections, reconstructed and installer-verified; raw artifacts did not record staged tree at collection.",
+  "routes": [
+    {
+      "slug": "how-much-raise-changing-jobs-worth-it",
+      "family": "finance-career",
+      "allocatedFocus": "method, presets, substituted calculation, comparison and sensitivity; pair ES",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-comparison.spec.mjs: Offer A $100,333 break-even; offer B $86,533; horizon delta +$2,400. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-comparison.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Comparable offers and horizon sensitivity; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pass",
+          "evidence": "Owner confirmed native print summary, exclusion of surrounding page/controls, cancel and subsequent interaction in EN/ES raise. Other native browsers not verified."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 8.14 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/how-much-raise-changing-jobs-worth-it/BreakEvenRaiseCalculator.tsx",
+        "app/guides/how-much-raise-changing-jobs-worth-it/page.tsx",
+        "app/guides/how-much-raise-changing-jobs-worth-it/raiseModel.ts"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "how-much-is-working-from-home-worth",
+      "family": "finance-career",
+      "allocatedFocus": "assumption provenance, presets, copy, result hierarchy",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-shared.spec.mjs: $600 hybrid annual savings; 96 hours recovered; negative-pay-cut case. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-shared.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Cash versus time and pay-cut comparison; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/how-much-is-working-from-home-worth/RemoteWorkValueCalculator.tsx",
+        "app/guides/how-much-is-working-from-home-worth/page.tsx",
+        "app/guides/how-much-is-working-from-home-worth/remoteWorkModel.ts"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "compare-commute-costs",
+      "family": "finance-career",
+      "allocatedFocus": "preserve existing comparison; improve methodology and scenario controls",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-shared.spec.mjs: Equal annual cost with fewer office days; 32 fewer hours. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-shared.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Current/proposed commute comparison; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/compare-commute-costs/CommuteCostCalculator.tsx",
+        "app/guides/compare-commute-costs/commuteModel.ts",
+        "app/guides/compare-commute-costs/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "what-freelance-hourly-rate-equals-my-salary",
+      "family": "finance-career",
+      "allocatedFocus": "formula, units, break-even example, reverse/goal feasibility",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-financial.spec.mjs: $116.67/hour at 50% utilization; reverse 1,120 hours at $100/hour. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-financial.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Utilization sensitivity and reverse calculation; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/what-freelance-hourly-rate-equals-my-salary/FreelanceRateCalculator.tsx",
+        "app/guides/what-freelance-hourly-rate-equals-my-salary/freelanceModel.ts",
+        "app/guides/what-freelance-hourly-rate-equals-my-salary/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "401k-employer-match-vesting-leaving-job",
+      "family": "finance-career",
+      "allocatedFocus": "vested versus unvested assumptions, scenarios; no tax advice",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-financial.spec.mjs: $2,400 additional vested balance; fully vested $0. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-financial.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/401k-employer-match-vesting-leaving-job/VestingComparison.tsx",
+        "app/guides/401k-employer-match-vesting-leaving-job/page.tsx",
+        "app/guides/401k-employer-match-vesting-leaving-job/vestingModel.ts"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "mortgage-discount-points-break-even",
+      "family": "finance-career",
+      "allocatedFocus": "break-even comparison and sensitivity; no loan recommendations",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-financial.spec.mjs: 12-month −$2,999.57; 120-month +$5,912.23. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-financial.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Holding-period sensitivity; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/mortgage-discount-points-break-even/GuideTool.tsx",
+        "app/guides/mortgage-discount-points-break-even/model.ts",
+        "app/guides/mortgage-discount-points-break-even/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "zero-percent-financing-vs-cash",
+      "family": "finance-career",
+      "allocatedFocus": "comparison, cost and liquidity assumptions",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-comparison.spec.mjs: $108.98 advantage; −$199.02 with discount/fees; $99.02 funding shortfall. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-comparison.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Funding-aware inverse and return sensitivity; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 7.94 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/zero-percent-financing-vs-cash/CashVsZeroPercentCalculator.tsx",
+        "app/guides/zero-percent-financing-vs-cash/financingModel.ts",
+        "app/guides/zero-percent-financing-vs-cash/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "credit-card-interest-after-paying-off-balance",
+      "family": "finance-career",
+      "allocatedFocus": "date and interest assumptions, worked examples; no exact issuer prediction",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-financial.spec.mjs: $6.58 at 5 days; $32.88 at 25 days. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-financial.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/credit-card-interest-after-paying-off-balance/GuideTool.tsx",
+        "app/guides/credit-card-interest-after-paying-off-balance/model.ts",
+        "app/guides/credit-card-interest-after-paying-off-balance/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "idle-or-turn-car-off-fuel-efficiency",
+      "family": "automotive",
+      "allocatedFocus": "formula substitution, strict input handling, scope and safety caveats",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-automotive.spec.mjs: 30 gal annual consumption; 12-second fuel-only break-even; 29.50 gal net. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-automotive.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Fuel-only reverse duration and price sensitivity; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/idle-or-turn-car-off-fuel-efficiency/IdleVsShutdownCalculator.tsx",
+        "app/guides/idle-or-turn-car-off-fuel-efficiency/idleModel.ts",
+        "app/guides/idle-or-turn-car-off-fuel-efficiency/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "highway-speed-fuel-cost-time-savings",
+      "family": "automotive",
+      "allocatedFocus": "comparison, fuel/time separation, sensitivity with editable MPG",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-automotive.spec.mjs: $280 extra per 100 trips; equal-speed and legal-limit branches. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-automotive.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Annual cost/time and sensitivity visualization; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/highway-speed-fuel-cost-time-savings/HighwaySpeedComparison.tsx",
+        "app/guides/highway-speed-fuel-cost-time-savings/page.tsx",
+        "app/guides/highway-speed-fuel-cost-time-savings/speedModel.ts"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "engine-braking-automatic-transmission",
+      "family": "automotive",
+      "allocatedFocus": "decision rules, warning states, no safe-speed or RPM certification",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-automotive.spec.mjs: Normal operation, traction priority and diagnostic warning. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-automotive.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/engine-braking-automatic-transmission/EngineBrakingCheck.tsx",
+        "app/guides/engine-braking-automatic-transmission/brakingModel.ts",
+        "app/guides/engine-braking-automatic-transmission/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "is-gap-insurance-worth-it",
+      "family": "automotive",
+      "allocatedFocus": "assumptions, examples, paired ES; preserve scope and terms caveats",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-automotive.spec.mjs: $4,000 gap, $4,500 shortfall, $500 hypothetical residual. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-automotive.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Projection and hypothetical coverage scenarios; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/is-gap-insurance-worth-it/GapInsuranceRealityCheck.tsx",
+        "app/guides/is-gap-insurance-worth-it/gapModel.ts",
+        "app/guides/is-gap-insurance-worth-it/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "auto-loan-refinance-longer-term-cost",
+      "family": "automotive",
+      "allocatedFocus": "comparison, amortization assumptions, cost versus payment",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-automotive.spec.mjs: $232.88 monthly reduction, −$675.63 total savings, months 6–36. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-automotive.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Payoff-window comparison; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/auto-loan-refinance-longer-term-cost/RefinanceComparison.tsx",
+        "app/guides/auto-loan-refinance-longer-term-cost/model.ts",
+        "app/guides/auto-loan-refinance-longer-term-cost/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "is-a-heat-pump-water-heater-worth-it",
+      "family": "home-energy",
+      "allocatedFocus": "annual cost and payback, sensitivity, source/default provenance",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-energy.spec.mjs: $450 annual savings, $2,800 ten-year benefit, $0.48/kWh threshold. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-energy.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Ownership costs and electricity price inverse; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 9.02 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/is-a-heat-pump-water-heater-worth-it/HeatPumpWaterHeaterPaybackCheck.tsx",
+        "app/guides/is-a-heat-pump-water-heater-worth-it/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "is-a-heat-pump-dryer-worth-it",
+      "family": "home-energy",
+      "allocatedFocus": "energy and cost assumptions, worked example, scenarios",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-energy.spec.mjs: 520 loads, $156 savings, $960 ten-year benefit; gas branch. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-energy.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Lifecycle cost and usage inverse; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/is-a-heat-pump-dryer-worth-it/HeatPumpDryerPaybackCheck.tsx",
+        "app/guides/is-a-heat-pump-dryer-worth-it/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "dishwasher-vs-hand-washing-cost",
+      "family": "home-energy",
+      "allocatedFocus": "units, water and energy assumptions, comparable scenarios",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-energy.spec.mjs: $133.22 vs $153.15 annual costs; $19.92 difference; 6.7 min threshold. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-energy.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Cost composition and faucet inverse; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/dishwasher-vs-hand-washing-cost/DishwasherVsHandWashingCalculator.tsx",
+        "app/guides/dishwasher-vs-hand-washing-cost/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "time-of-use-electricity-rate-plan-comparison",
+      "family": "home-energy",
+      "allocatedFocus": "preserve period comparison; table/chart and editable rates",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-energy.spec.mjs: $185 shifted bill; $135 at 300 kWh; unreachable threshold. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-energy.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Shift sensitivity and break-even; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/time-of-use-electricity-rate-plan-comparison/TimeOfUseComparison.tsx",
+        "app/guides/time-of-use-electricity-rate-plan-comparison/model.ts",
+        "app/guides/time-of-use-electricity-rate-plan-comparison/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "heat-pump-auxiliary-heat-cost",
+      "family": "home-energy",
+      "allocatedFocus": "power, time and rate units, example and uncertainty",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-energy.spec.mjs: Exclusive stage accounting and price sensitivity in energy spec. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-energy.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Stage cost and price sensitivity; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/heat-pump-auxiliary-heat-cost/AuxHeatCost.tsx",
+        "app/guides/heat-pump-auxiliary-heat-cost/auxModel.ts",
+        "app/guides/heat-pump-auxiliary-heat-cost/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "can-this-op-amp-work-with-my-supply-voltage",
+      "family": "engineering-technical",
+      "allocatedFocus": "provenance and insufficient data; accessible range equivalent",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-technical.spec.mjs: 16 V lower and 13 V upper ideal output clearance; conditional LM358 window. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-technical.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Geometric operating range; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/can-this-op-amp-work-with-my-supply-voltage/OpAmpRangeChecker.tsx",
+        "app/guides/can-this-op-amp-work-with-my-supply-voltage/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "i2c-pull-up-resistor-range-checker",
+      "family": "engineering-technical",
+      "allocatedFocus": "equations, units, lower/upper bound and no feasible range",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-technical.spec.mjs: 225.02 pF ceiling; candidate rise time 266.64 ns. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-technical.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Tolerance window, candidates and capacitance inverse; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 10.32 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/i2c-pull-up-resistor-range-checker/GuideTool.tsx",
+        "app/guides/i2c-pull-up-resistor-range-checker/model.ts",
+        "app/guides/i2c-pull-up-resistor-range-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "uart-baud-rate-clock-tolerance-checker",
+      "family": "engineering-technical",
+      "allocatedFocus": "clock assumptions, tolerance examples, no guaranteed compatibility",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-technical.spec.mjs: 1.005% faster mismatch; 2.5126% sensitivity point. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-technical.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Directional mismatch sensitivity; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/uart-baud-rate-clock-tolerance-checker/GuideTool.tsx",
+        "app/guides/uart-baud-rate-clock-tolerance-checker/model.ts",
+        "app/guides/uart-baud-rate-clock-tolerance-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "led-series-resistor-tolerance-check",
+      "family": "engineering-technical",
+      "allocatedFocus": "units, tolerance cases, power caveats; bounded reverse feasibility",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-technical.spec.mjs: 250.5789 Ω combined minimum; 220 Ω exceeds, 270 Ω within. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-technical.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Worst-case current/power resistance inverse; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/led-series-resistor-tolerance-check/GuideTool.tsx",
+        "app/guides/led-series-resistor-tolerance-check/model.ts",
+        "app/guides/led-series-resistor-tolerance-check/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "ups-watts-va-capacity-check",
+      "family": "engineering-technical",
+      "allocatedFocus": "W versus VA, constraints and unknown runtime; no safety certification",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-technical.spec.mjs: 100 W and 300 VA remaining; zero spare with requested margin. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-technical.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Independent watts and VA, spare capacity inverse; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/ups-watts-va-capacity-check/GuideTool.tsx",
+        "app/guides/ups-watts-va-capacity-check/model.ts",
+        "app/guides/ups-watts-va-capacity-check/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "photo-print-resolution-crop-planner",
+      "family": "engineering-technical",
+      "allocatedFocus": "unit conversion, ratio and resolution; reverse dimension candidate",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-technical.spec.mjs: 500 PPI; 16.67 × 13.33 in at target density. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-technical.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Aspect-preserving reverse size and crop; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/photo-print-resolution-crop-planner/GuideTool.tsx",
+        "app/guides/photo-print-resolution-crop-planner/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "photo-date-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "synthetic JPEG/JSON, comparison, date provenance, error/stale results",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: EXIF 2024 capture date and 2026 modification date; reset and late read cancellation. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 7.17 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/photo-date-checker/PhotoDateChecker.tsx",
+        "app/guides/photo-date-checker/page.tsx",
+        "app/guides/photo-date-checker/photoDates.ts"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "exif-gps-privacy-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "retain existing synthetic demo; privacy, limits, redacted exports; pair ES",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: GPS evidence present; redacted preview excludes exact synthetic coordinates and identity. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 5.52 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/exif-gps-privacy-checker/GuideTool.tsx",
+        "app/guides/exif-gps-privacy-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "verify-sha256-checksum",
+      "family": "data-preservation",
+      "allocatedFocus": "deterministic sample and known digest, cancellation, copy, privacy",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: Known SHA-256 of abc and reference mismatch. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 7.09 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/verify-sha256-checksum/FileChecksumChecker.tsx",
+        "app/guides/verify-sha256-checksum/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "find-duplicate-files-different-names",
+      "family": "data-preservation",
+      "allocatedFocus": "synthetic file group, progress/cancel, exact-match limits and redaction",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: One matching group; 3 logical extra bytes; counts-only download. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/find-duplicate-files-different-names/DuplicateFileFinder.tsx",
+        "app/guides/find-duplicate-files-different-names/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "csv-import-preflight-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "synthetic sample, delimiter/encoding and malformed input, exports; pair ES",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: CSV_WIDTH diagnostic with inconsistent record. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 5.52 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/csv-import-preflight-checker/GuideTool.tsx",
+        "app/guides/csv-import-preflight-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "cross-platform-file-name-path-compatibility-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "synthetic paths, rule provenance, no private evidence by default",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: Six paths, two colliding paths, reserved path diagnostic. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/cross-platform-file-name-path-compatibility-checker/GuideTool.tsx",
+        "app/guides/cross-platform-file-name-path-compatibility-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "text-encoding-line-ending-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "synthetic bytes, detection confidence, invalid encoding and limits",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: INVALID_UTF8 diagnostic; reset. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/text-encoding-line-ending-checker/GuideTool.tsx",
+        "app/guides/text-encoding-line-ending-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "srt-webvtt-subtitle-preflight-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "sample cues, thresholds, errors and preview/export safety",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: SUBTITLE_OVERLAP diagnostic; reset. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/srt-webvtt-subtitle-preflight-checker/GuideTool.tsx",
+        "app/guides/srt-webvtt-subtitle-preflight-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "compare-two-folders-backup-checker",
+      "family": "data-preservation",
+      "allocatedFocus": "synthetic inventories, progress, comparison and no completeness guarantee",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: One missing, two different, zero pending, one byte match after actual verification. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/compare-two-folders-backup-checker/FolderBackupChecker.tsx",
+        "app/guides/compare-two-folders-backup-checker/folderInventory.ts",
+        "app/guides/compare-two-folders-backup-checker/hash.worker.ts",
+        "app/guides/compare-two-folders-backup-checker/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "why-do-my-photos-show-todays-date",
+      "family": "data-preservation",
+      "allocatedFocus": "decision-rule worked example and related photo workflow; no file access assumed",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-utilities.spec.mjs: Capture-date-preserved and Takeout-sidecar diagnostic branches. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-utilities.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/guides/why-do-my-photos-show-todays-date/PhotoDateTroubleshooter.tsx",
+        "app/guides/why-do-my-photos-show-todays-date/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "cuanto-aumento-sueldo-cambiar-trabajo",
+      "family": "spanish-equivalents",
+      "allocatedFocus": "parity with EN raise, localized fields/presets/examples",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-spanish.spec.mjs: 64,400 USD vs 57,200 USD break-even; 4,400 USD horizon delta; currency and time basis. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-spanish.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Offer comparison, horizon sensitivity and optional time; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pass",
+          "evidence": "Owner confirmed native print summary, exclusion of surrounding page/controls, cancel and subsequent interaction in EN/ES raise. Other native browsers not verified."
+        },
+        "assetPerformance": {
+          "status": "pass",
+          "evidence": "Measured same lockfile/runtime/browser: initial gzip delta 8.16 KiB, below 20 KiB review threshold. Synthetic local action times exploratory, no Core Web Vitals certification."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/es/guides/cuanto-aumento-sueldo-cambiar-trabajo/CalculadoraCambioTrabajo.tsx",
+        "app/es/guides/cuanto-aumento-sueldo-cambiar-trabajo/page.tsx",
+        "app/es/guides/cuanto-aumento-sueldo-cambiar-trabajo/raiseModel.ts"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "vale-la-pena-comprar-gap-para-mi-carro",
+      "family": "spanish-equivalents",
+      "allocatedFocus": "parity with EN GAP, localized assumptions and limitations",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-spanish.spec.mjs: $5,000 direct exposure, $4,500 loan-value gap, $500 hypothetical residual. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-spanish.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "pending",
+          "evidence": "Exposure projection and coverage comparison; selected example passed, final assumptions/accessible alternative/round-trip or boundary review pending."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "pending",
+          "evidence": "Shared summary print-media/native-dialog qualification and applicability review."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/es/guides/vale-la-pena-comprar-gap-para-mi-carro/GAPValueCheck.tsx",
+        "app/es/guides/vale-la-pena-comprar-gap-para-mi-carro/gapCostModel.ts",
+        "app/es/guides/vale-la-pena-comprar-gap-para-mi-carro/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "revisar-metadatos-exif-gps-fotos",
+      "family": "spanish-equivalents",
+      "allocatedFocus": "parity with EN EXIF and local report behavior",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-spanish.spec.mjs: GPS evidence present; redacted Spanish JSON excludes private evidence. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-spanish.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/es/guides/revisar-metadatos-exif-gps-fotos/GuideTool.tsx",
+        "app/es/guides/revisar-metadatos-exif-gps-fotos/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    },
+    {
+      "slug": "revisar-csv-delimitador-codificacion-filas",
+      "family": "spanish-equivalents",
+      "allocatedFocus": "parity with EN CSV including decimal comma and semicolon example",
+      "checks": {
+        "inventory": {
+          "status": "pass",
+          "evidence": "Exact cohort and registered anchors preserved; 141/140 static validators and owner G release gate passed."
+        },
+        "workedExample": {
+          "status": "pass",
+          "evidence": "Owner-reported passing toolux1-spanish.spec.mjs: Semicolon chosen for malformed example; CSV_WIDTH; default JSON redaction. Scope is the tested example, not exhaustive model correctness."
+        },
+        "methodologyAndSource": {
+          "status": "pending",
+          "evidence": "Prior checkpoint deterministic examples and model tests retained; H1 screenshot inventory verified. Current engine/formula, source provenance and limitations require full-resolution/editorial review; source reachability not tested here."
+        },
+        "validationRecovery": {
+          "status": "pending",
+          "evidence": "Existing toolux1-spanish.spec.mjs has branch coverage; final focused suites passed across all three browsers. Check remaining domain-specific boundary/recovery states against source; do not claim all branches tested."
+        },
+        "presetsOrSample": {
+          "status": "pending",
+          "evidence": "H1 explicit production example action sequence passed on Chromium, Firefox, WebKit. All offered presets, changed-field feedback and reset still require applicable manual reconciliation."
+        },
+        "advancedPilot": {
+          "status": "not-applicable",
+          "evidence": "No separate comparison/sensitivity/chart/inverse pilot allocated beyond ordinary tool workflow."
+        },
+        "responsiveKeyboardLabels": {
+          "status": "pending",
+          "evidence": "H1 all three browser route tests passed: 320/390/1440 page overflow initial/result/expanded; first action enabled, focused and keyboard activated; limited visible-field label audit. All four Chromium thumbnails screened. Full-resolution visual, contrast, complete focus order and semantics remain pending."
+        },
+        "locale": {
+          "status": "pending",
+          "evidence": "Full localized directory, locale, Spanish focused and H1 browser qualification passed. Owner/editor human wording and formatting reconciliation pending; native OS picker text depends on browser language."
+        },
+        "privacyAndExport": {
+          "status": "pending",
+          "evidence": "Existing scoped export/redaction and analytics contracts plus H1 synthetic CSV/SHA canary and controlled SHA real-tag replay passed. Route-specific default export/summary content and limits still require applicable review; no claim of exhaustive privacy."
+        },
+        "print": {
+          "status": "not-applicable",
+          "evidence": "Not a quantitative print-summary pilot; applicable local export/copy and privacy reviewed separately."
+        },
+        "assetPerformance": {
+          "status": "not-applicable",
+          "evidence": "Outside representative asset comparison; no individual asset-budget certification claimed."
+        }
+      },
+      "editorialSourceFiles": [
+        "app/es/guides/revisar-csv-delimitador-codificacion-filas/GuideTool.tsx",
+        "app/es/guides/revisar-csv-delimitador-codificacion-filas/page.tsx"
+      ],
+      "manualDisposition": "pending"
+    }
+  ],
+  "platformGates": {
+    "fullChromium": {
+      "status": "pass",
+      "evidence": "Owner final H1 408 required passed, 141 optional skipped, structural 141/141, functional 140/140; run fresh full QA last before PR."
+    },
+    "protectedFixtures": {
+      "status": "pass",
+      "evidence": "All 17 CONTENT-8 fixture files match baseline archive byte-for-byte; registry, sitemap source and lockfile unchanged."
+    },
+    "crossBrowser": {
+      "status": "pass",
+      "evidence": "Uploaded results.json: 513 expected passed, zero flaky/skipped/unexpected; 171 per browser. 95 shared and 60 keyboard stress owner-reported."
+    },
+    "controlledProvider": {
+      "status": "pass",
+      "evidence": "Owner probe plus manual request review: 18/18, 3 loader GET allowed, 8 collector attempts blocked, canonical SHA context and no synthetic private canaries. No delivery/ingestion tested."
+    },
+    "productionVerification": {
+      "status": "pending",
+      "evidence": "H3: hosted CI, merge and Vercel verification, canonical/sitemap/locale parity, real deployed consent + payload, GA property admin privacy settings and event ingestion separately. IndexNow only verified materially revised URLs; historical LOCALE closeout if unconfirmed."
+    },
+    "publicPresetVersion": {
+      "status": "pending",
+      "evidence": "H2 recommends immutable route/ID pairs as implicit v1; explicit owner acceptance at release review required. New IDs for material changes; no private state, exact query parsing and clean canonical. No runtime change."
+    },
+    "nativePrint": {
+      "status": "pass",
+      "evidence": "Owner confirmed both raise calculators, print/cancel/restoration; other routes/native browsers not independently verified."
+    },
+    "editorial": {
+      "status": "pending",
+      "evidence": "All 152 reduced contact-sheet captures screened for overall layout; not full-resolution verification. Source links, current claims, units and caveats, full-size visual, keyboard focus/contrast remain manual. See H2 checklist; do not certify by static scan."
+    },
+    "performance": {
+      "status": "pass",
+      "evidence": "12 routes under 20 KiB review budget, shared +2.37 KiB, max +10.32 KiB. Three additional paired samples for four workloads: no consistent material regression. Same runtime/lockfile/browser; no CWV claim."
+    }
+  },
+  "qualificationEvidence": {
+    "standardChromium": 408,
+    "optionalSkipped": 141,
+    "structural": "141/141",
+    "functional": "140/140",
+    "matrix": {
+      "startTime": "2026-12-17T18:41:43.838Z",
+      "duration": 354111.52900000004,
+      "expected": 513,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "visualCount": 152,
+    "visualScope": "All 152 inspected as reduced contact sheets; no full-resolution/contrast or every warning/error-state sign-off.",
+    "ownerNativePrint": "English and Spanish raise confirmed by owner in conversation. Native Safari/Firefox print not independently tested.",
+    "stagedH1TreeReconstructed": "1c2e7113ad1fca278e5d1c7b1d1a8a8ed44b99d7",
+    "archiveSha256": {
+      "TOOLUX1-H1-Visual-QA(1).zip": "a265edc844efd3d8326d0658411088195b63b21f5d9387a2c8e0081e68c61ee0",
+      "TOOLUX1-H1-Performance.zip": "4f028464f1492f968ef0cf30a6dfbdf303c5e676cf74255388927acad571fa6d",
+      "TOOLUX1-H1-Performance-Repeats.zip": "97317a5d21a15fa24237ea2366162e30ddf3db98239e0d857c7e166828c86001"
+    }
+  }
+}

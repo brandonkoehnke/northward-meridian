@@ -11,7 +11,7 @@ test('toolux1 interface: advanced assumptions retain visible previews, edits and
  await page.goto(raise);const t=tool(page),group=t.locator('[data-nm-advanced="Recurring compensation differences"]');
  await expect(group).not.toHaveAttribute('open','');await expect(group.locator('summary')).toContainText('-$3,800');
  await button(t,'Lower costs and better benefits').click();await expect(group.locator('summary')).toContainText('+$2,000');
- await group.locator('summary').focus();await page.keyboard.press('Enter');await expect(group).toHaveAttribute('open','');
+ const summary=group.locator('summary');await expect(summary).toBeVisible();await summary.focus();await expect(summary).toBeFocused();await page.keyboard.press('Enter');await expect(group).toHaveAttribute('open','');
  const bonus=group.getByRole('spinbutton',{name:'Annual bonus difference (new − current)',exact:true});await bonus.fill('500');await expect(group.locator('summary')).toContainText('+$2,500');
  await group.locator('summary').click();await expect(group).not.toHaveAttribute('open','');await expect(bonus).toBeHidden();
  await group.locator('summary').click();await expect(bonus).toHaveValue('500');await group.locator('summary').click();
@@ -28,7 +28,7 @@ for(const [path,accept,decline,slug] of [['/','Accept analytics','Decline analyt
 });
 test('toolux1 interface: compact technical table retains full status and keyboard region',async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.goto('/guides/i2c-pull-up-resistor-range-checker');const t=page.locator('#nm-i2c-pull-up-resistor-range-checker');await button(t,'Original example').click();
- const region=t.getByRole('region',{name:'Illustrative nominal resistor candidates'});await expect(region.getByText('Exceeds limit',{exact:true}).first()).toBeVisible();await expect(region.getByText('At least one entered tolerance limit exceeds the modeled window',{exact:true}).first()).toHaveClass(/sr-only/);await region.focus();await expect(region).toBeFocused();
+ const region=t.getByRole('region',{name:'Illustrative nominal resistor candidates'});await expect(region.getByText('Exceeds limit',{exact:true}).first()).toBeVisible();await expect(region.getByText('At least one entered tolerance limit exceeds the modeled window',{exact:true}).first()).toHaveClass(/sr-only/);await expect(region).toBeVisible();await region.focus();await expect(region).toBeFocused();
  await page.setViewportSize({width:320,height:800});const size=await overflow(page);expect(size.scroll).toBeLessThanOrEqual(size.client+1);await screenshot(page,t,'toolux1-f1-technical');
 });
 test('toolux1 interface: explicitly selected print summary excludes surrounding page and cleans up',async({page})=>{
