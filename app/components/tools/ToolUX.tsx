@@ -10,12 +10,12 @@ const action = 'min-h-11 rounded-lg border border-[var(--border)] bg-white px-4 
 const focus = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]';
 
 /** An editable draft, not a formatted or clamped numeric value. */
-export function ToolNumberField({label, value, onChange, rules = {}, unit, prefix, note, customError, locale = 'en'}: {
+export function ToolNumberField({label, value, onChange, rules = {}, unit, prefix, note, customError, optional = false, locale = 'en'}: {
   label: string; value: string; onChange: (value: string) => void; rules?: NumberRules;
-  unit?: string; prefix?: string; note?: string; customError?: string; locale?: ToolLocale;
+  unit?: string; prefix?: string; note?: string; customError?: string; optional?: boolean; locale?: ToolLocale;
 }) {
   const id = useId();
-  const error = numberIssueText(readToolNumber(value, rules).issue, rules, locale) ?? customError;
+  const error = (optional && !value.trim() ? undefined : numberIssueText(readToolNumber(value, rules).issue, rules, locale)) ?? customError;
   const description = [unit || prefix ? `${id}-unit` : '', note ? `${id}-note` : '', error ? `${id}-error` : ''].filter(Boolean).join(' ');
   return <div className="min-w-0 space-y-2">
     <label htmlFor={id} className="block text-sm font-semibold">{label}</label>
