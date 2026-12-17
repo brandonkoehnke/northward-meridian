@@ -65,4 +65,3 @@ Record an actual manual disposition in `maintenance/toolux1-h1-acceptance.json` 
 - Retain both references. Recheck FuelEconomy.gov during the January 10, 2027 strategic review.
 - Source availability does not independently establish methodological accuracy.
 - No guide content, publication date, or source URL changes required.
-
