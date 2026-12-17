@@ -1,35 +1,34 @@
 "use client";
 import { useState } from "react";
 import { trackEvent, trackToolAction } from "@/lib/analytics";
+import { describePresetChanges } from "@/lib/tool-ux";
+import { upsDetails } from "@/lib/tool-ux-technical";
+import { ToolDecimalField,ToolInputGroup,ToolPresets,ToolResult,ToolResultJump,ToolNotice } from "@/app/components/tools/ToolUX";
+import { TechMetric,TechExplanation,techNum,TechUtilization } from "@/app/components/tools/TechnicalUX";
 import { calculate, defaults, type Inputs } from "./model";
-
-type Field={key:keyof Inputs;label:string;hint:string;kind?:string;options?:{value:string;label:string}[]};
-const fields:Field[]=[{"key": "w1", "label": "Load group 1 real power (W)", "hint": ""}, {"key": "pf1", "label": "Load group 1 power factor", "hint": "Measured or specified true PF, from 0 to 1."}, {"key": "w2", "label": "Load group 2 real power (W)", "hint": ""}, {"key": "pf2", "label": "Load group 2 power factor", "hint": ""}, {"key": "ratingW", "label": "UPS continuous watt rating", "hint": ""}, {"key": "ratingVA", "label": "UPS continuous VA rating", "hint": ""}, {"key": "headroom", "label": "Extra capacity desired (%)", "hint": "Capacity above the modeled load; not percentage of rating."}];
+const anchor='nm-ups-watts-va-capacity-check';
+const fields:{key:keyof Inputs;label:string;hint:string}[]=[{"key": "w1", "label": "Load group 1 real power (W)", "hint": ""}, {"key": "pf1", "label": "Load group 1 power factor", "hint": "Measured or specified true PF, from 0 to 1."}, {"key": "w2", "label": "Load group 2 real power (W)", "hint": ""}, {"key": "pf2", "label": "Load group 2 power factor", "hint": ""}, {"key": "ratingW", "label": "UPS continuous watt rating", "hint": ""}, {"key": "ratingVA", "label": "UPS continuous VA rating", "hint": ""}, {"key": "headroom", "label": "Extra capacity desired (%)", "hint": "Capacity above the modeled load; not percentage of rating."}];
+const bounds=[[0, 100000.0], [0.01, 1], [0, 100000.0], [0.01, 1], [1, 1000000.0], [1, 1000000.0], [0, 200]];
 const metrics=[["watts", "Total real power", "num", " W"], ["va", "Conservative summed apparent power", "num", " VA"], ["requiredW", "Watt rating with desired margin", "num", " W"], ["requiredVA", "VA rating with desired margin", "num", " VA"], ["wLoad", "Watt rating used", "num", "%"], ["vaLoad", "VA rating used", "num", "%"], ["status", "Capacity screen", "str", ""]] as const;
-const fmtNum=(x:number,digits:number)=>new Intl.NumberFormat("en-US",{maximumFractionDigits:digits}).format(Math.abs(x)<0.5*10**-digits?0:x);
-const fmtMoney=(x:number)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(Math.abs(x)<0.005?0:x);
-function format(value:number|string|null,kind:string,suffix:string){
-  if(value===null)return "No positive crossover";
-  if(typeof value==="string")return value;
-  return (kind==="money"||kind==="moneyOrStr"?fmtMoney(value):fmtNum(value,kind==="prec"?4:2))+suffix;
-}
+const presets=[{id:'default',label:'Original example',description:'Restore the illustrative inputs and evaluate.'},{id:'alternate',label:'Apparent-power constraint',description:'A contrasting hypothetical input set.'}];
+const alternate:Inputs={...defaults,ratingVA:"600"};
+const formula='W = Σ Wi; conservative VA = Σ Wi/PFi; required ratings = load × (1 + margin/100). Additional W at a fixed PF is limited by both unused W and unused VA × PF.';
+function format(value:number|string|null,kind:string,suffix:string){return value===null?'—':typeof value==='string'?value:techNum(Math.abs(value)<.5*10**-(kind==='prec'?4:2)?0:value,kind==='prec'?4:2)+suffix;}
 export default function GuideTool(){
-  const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false);
-
-  const output=calculate(input),r=active?output.result:undefined;
-  function activate(){if(!active)trackEvent("guide_tool_started",{tool:"nm-ups-watts-va-capacity-check"});setActive(true);}
-  function change(key:keyof Inputs,value:string){setInput(old=>({...old,[key]:value}));activate();}
-  function reset(){if(active)trackToolAction("tool_reset", "nm-ups-watts-va-capacity-check");setInput(defaults);setActive(false);}
-  return <section id="nm-ups-watts-va-capacity-check" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
-    <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">{"UPS Watts and VA Capacity Screen"}</p>
-    <h2 className="mt-3 text-2xl font-semibold">{"Check both continuous output ratings separately."}</h2>
-    <p className="mt-3 leading-7 text-[var(--muted)]">Example values are editable. Replace them with confirmed information from your own situation.</p>
-
-    <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">{fields.map(f=><label key={f.key} className="block min-w-0 text-sm font-semibold">{f.label}
-      {f.options?<><select aria-label={f.label} aria-describedby={`nm-ups-watts-va-capacity-check-${f.key}-hint`} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal">{f.options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select><span className="mt-1 block text-xs font-normal leading-5 [overflow-wrap:anywhere]">Selected: {f.options.find(o=>o.value===input[f.key])?.label}</span></>:<input aria-label={f.label} aria-describedby={`nm-ups-watts-va-capacity-check-${f.key}-hint`} type="text" inputMode={f.kind==="text"||f.kind==="date"?"text":"decimal"} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal"/>}
-      <span id={`nm-ups-watts-va-capacity-check-${f.key}-hint`} className="mt-1 block text-xs font-normal leading-5 text-[var(--muted)]">{f.hint}</span></label>)}</div>
-    <div className="mt-5 flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Evaluate example or inputs</button><button type="button" data-nm-action="reset" onClick={reset} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
-    <div className="mt-7 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-4 sm:p-5" aria-live="polite" data-nm-result-scope data-nm-result={r ? "ready" : undefined}>{!active?<p>Enter your values or run the example.</p>:!r?<p role="alert" className="font-semibold">{"error" in output ? output.error : "Enter valid inputs to continue."}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">{metrics.map(([key,label,kind,suffix])=><div key={key} data-metric={label} className="min-w-0 rounded-xl border border-[var(--border)] bg-white p-4"><p className="text-sm text-[var(--muted)]">{label}</p><p className="mt-1 text-lg font-semibold [overflow-wrap:anywhere]">{format(r[key],kind,suffix)}</p></div>)}</div></>}</div>
-    <p className="mt-4 text-sm leading-6 text-[var(--muted)]">{"Noncritical plug-in equipment only. No runtime, startup, waveform, installation or electrical safety certification. VA sum is a conservative screen."}</p>
-  </div></section>;
+ const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false),[notice,setNotice]=useState('');
+ const output=calculate(input),details=active?upsDetails(input):null,r=details?.r;
+ function activate(){if(!active)trackEvent('guide_tool_started',{tool:anchor});setActive(true);}
+ function change(key:keyof Inputs,value:string){setInput(old=>({...old,[key]:value}));setNotice('');activate();}
+ function load(id:string){const next=id==='alternate'?alternate:defaults;setNotice(describePresetChanges(input,next,fields));setInput(next);activate();}
+ function reset(){if(active)trackToolAction('tool_reset',anchor);setInput(defaults);setActive(false);setNotice('');}
+ function error(key:keyof Inputs,i:number){const v=input[key].trim(),[min,max]=bounds[i];if(!/^-?\d+(?:\.\d{1,8})?$/.test(v)||!Number.isFinite(Number(v)))return 'Enter a finite decimal with up to eight decimal places.';if(Number(v)<min||Number(v)>max)return `Enter a value from ${min} to ${max}.`;return key==='ratingVA'&&Number(input.ratingVA)<Number(input.ratingW)?'VA rating must be at least the watt rating.':undefined;}
+ return <section id="nm-ups-watts-va-capacity-check" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="min-w-0 space-y-4 rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
+ <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">{"UPS Watts and VA Capacity Screen"}</p><h2 className="text-2xl font-semibold">{"Check both continuous output ratings separately."}</h2><p className="leading-7 text-[var(--muted)]">Example values are editable. Replace them with confirmed information from your own situation.</p>
+ <ToolPresets presets={presets} onLoad={load} notice={notice}/><ToolResultJump target={anchor+'-results'} preview={r?r.status:'Evaluate example or inputs'}/>
+ <ToolInputGroup title="Circuit or equipment inputs">{fields.map((f,i)=><ToolDecimalField key={f.key} label={f.label} value={input[f.key]} onChange={v=>change(f.key,v)} error={error(f.key,i)}/>)}</ToolInputGroup>
+ <div className="flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Evaluate example or inputs</button><button type="button" data-nm-action="reset" onClick={reset} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
+ <ToolResult id={anchor+'-results'} ready={Boolean(r)}>{!active?<p>Enter your values or run the example.</p>:!r||!details?<p role="alert" className="font-semibold">{'error' in output?output.error:'Enter valid inputs to continue.'}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><ToolNotice live>{r.status}</ToolNotice><div className="grid gap-3 sm:grid-cols-2">{metrics.map(([key,label,kind,suffix])=><TechMetric key={key} label={label} value={format(r[key],kind,suffix)}/>)}</div>
+ <TechUtilization items={[{label:'Watt limit',percent:r.wLoad},{label:'VA limit',percent:r.vaLoad}]}/><div className="grid gap-3 sm:grid-cols-2"><TechMetric label="Continuous watt capacity remaining" value={`${techNum(details.w)} W`}/><TechMetric label="Continuous VA capacity remaining" value={`${techNum(details.va)} VA`}/><TechMetric label="Additional watts at group 2 power factor" value={`${techNum(details.additional)} W`}/><TechMetric label="Additional watts preserving desired margin" value={details.withinMargin?`${techNum(details.additionalWithMargin)} W`:'Existing load fails margin'}/></div><p className="text-sm">Additional-load estimates assume PF {details.pf}, additive VA and no startup surge. Zero does not establish spare capacity.</p>
+ <TechExplanation anchor={anchor} formula={formula} substitution={`W = ${input.w1} + ${input.w2} = ${techNum(r.watts)} W. VA = ${input.w1}/${input.pf1} + ${input.w2}/${input.pf2} = ${techNum(r.va)} VA.`} example={'400 W at PF 0.8 plus 100 W at PF 0.5 = 500 W and 700 VA. A 600 W/1,000 VA UPS has 100 W and 300 VA continuous capacity remaining; at PF 0.5, at most 100 additional W before margin.'} limits={'Noncritical plug-in loads only. Use simultaneous measured loads, true power factor and continuous ratings. Conservative VA sum is not a waveform or startup model. No runtime, compatibility or safety certification.'} summary={metrics.map(([key,label,kind,suffix])=>`${label}: ${format(r[key],kind,suffix)}`).join('\n')}/></>}</ToolResult>
+ <p className="text-sm leading-6 text-[var(--muted)]">{'Noncritical plug-in loads only. Use simultaneous measured loads, true power factor and continuous ratings. Conservative VA sum is not a waveform or startup model. No runtime, compatibility or safety certification.'}</p></div></section>;
 }

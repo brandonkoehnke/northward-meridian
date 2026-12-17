@@ -1,35 +1,34 @@
 "use client";
 import { useState } from "react";
 import { trackEvent, trackToolAction } from "@/lib/analytics";
+import { describePresetChanges } from "@/lib/tool-ux";
+import { ledDetails } from "@/lib/tool-ux-technical";
+import { ToolDecimalField,ToolInputGroup,ToolPresets,ToolResult,ToolResultJump,ToolNotice } from "@/app/components/tools/ToolUX";
+import { TechMetric,TechExplanation,techNum,TechTable } from "@/app/components/tools/TechnicalUX";
 import { calculate, defaults, type Inputs } from "./model";
-
-type Field={key:keyof Inputs;label:string;hint:string;kind?:string;options?:{value:string;label:string}[]};
-const fields:Field[]=[{"key": "vsMin", "label": "Minimum supply voltage (V)", "hint": ""}, {"key": "vsMax", "label": "Maximum supply voltage (V)", "hint": ""}, {"key": "vfMin", "label": "Minimum total LED forward voltage (V)", "hint": ""}, {"key": "vfMax", "label": "Maximum total LED forward voltage (V)", "hint": ""}, {"key": "r", "label": "Selected resistor nominal (ohms)", "hint": ""}, {"key": "tol", "label": "Resistor tolerance (%)", "hint": ""}, {"key": "target", "label": "Desired maximum LED current (mA)", "hint": "Use an operating limit from the datasheet, not a pulse rating."}, {"key": "power", "label": "Resistor allowable dissipation (W)", "hint": "Enter derated continuous allowable power for actual temperature."}];
+const anchor='nm-led-series-resistor-tolerance-check';
+const fields:{key:keyof Inputs;label:string;hint:string}[]=[{"key": "vsMin", "label": "Minimum supply voltage (V)", "hint": ""}, {"key": "vsMax", "label": "Maximum supply voltage (V)", "hint": ""}, {"key": "vfMin", "label": "Minimum total LED forward voltage (V)", "hint": ""}, {"key": "vfMax", "label": "Maximum total LED forward voltage (V)", "hint": ""}, {"key": "r", "label": "Selected resistor nominal (ohms)", "hint": ""}, {"key": "tol", "label": "Resistor tolerance (%)", "hint": ""}, {"key": "target", "label": "Desired maximum LED current (mA)", "hint": "Use an operating limit from the datasheet, not a pulse rating."}, {"key": "power", "label": "Resistor allowable dissipation (W)", "hint": "Enter derated continuous allowable power for actual temperature."}];
+const bounds=[[0.01, 24], [0.01, 24], [0.01, 24], [0.01, 24], [0.01, 10000000.0], [0, 50], [0.01, 100], [0.001, 5]];
 const metrics=[["iMin", "Modeled minimum current", "num", " mA"], ["iMax", "Modeled maximum current", "num", " mA"], ["pMax", "Worst-case resistor dissipation", "prec", " W"], ["minNom", "Minimum nominal resistance for current limit", "num", " ohms"], ["util", "Allowable resistor power used", "num", "%"], ["status", "Screening result", "str", ""]] as const;
-const fmtNum=(x:number,digits:number)=>new Intl.NumberFormat("en-US",{maximumFractionDigits:digits}).format(Math.abs(x)<0.5*10**-digits?0:x);
-const fmtMoney=(x:number)=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(Math.abs(x)<0.005?0:x);
-function format(value:number|string|null,kind:string,suffix:string){
-  if(value===null)return "No positive crossover";
-  if(typeof value==="string")return value;
-  return (kind==="money"||kind==="moneyOrStr"?fmtMoney(value):fmtNum(value,kind==="prec"?4:2))+suffix;
-}
+const presets=[{id:'default',label:'Original example',description:'Restore the illustrative inputs and evaluate.'},{id:'alternate',label:'Tighter power limit',description:'A contrasting hypothetical input set.'}];
+const alternate:Inputs={...defaults,power:"0.05"};
+const formula='Rlow = Rnom(1 − tolerance); Imax = max(0, Vsmax − Vfmin)/Rlow; Pmax = max(0, Vsmax − Vfmin)²/Rlow. Minimum nominal R is the larger of the current and power constraints.';
+function format(value:number|string|null,kind:string,suffix:string){return value===null?'—':typeof value==='string'?value:techNum(Math.abs(value)<.5*10**-(kind==='prec'?4:2)?0:value,kind==='prec'?4:2)+suffix;}
 export default function GuideTool(){
-  const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false);
-
-  const output=calculate(input),r=active?output.result:undefined;
-  function activate(){if(!active)trackEvent("guide_tool_started",{tool:"nm-led-series-resistor-tolerance-check"});setActive(true);}
-  function change(key:keyof Inputs,value:string){setInput(old=>({...old,[key]:value}));activate();}
-  function reset(){if(active)trackToolAction("tool_reset", "nm-led-series-resistor-tolerance-check");setInput(defaults);setActive(false);}
-  return <section id="nm-led-series-resistor-tolerance-check" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
-    <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">{"LED Resistor Range Check"}</p>
-    <h2 className="mt-3 text-2xl font-semibold">{"Check current and resistor power at the entered extremes."}</h2>
-    <p className="mt-3 leading-7 text-[var(--muted)]">Example values are editable. Replace them with confirmed information from your own situation.</p>
-
-    <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">{fields.map(f=><label key={f.key} className="block min-w-0 text-sm font-semibold">{f.label}
-      {f.options?<><select aria-label={f.label} aria-describedby={`nm-led-series-resistor-tolerance-check-${f.key}-hint`} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal">{f.options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select><span className="mt-1 block text-xs font-normal leading-5 [overflow-wrap:anywhere]">Selected: {f.options.find(o=>o.value===input[f.key])?.label}</span></>:<input aria-label={f.label} aria-describedby={`nm-led-series-resistor-tolerance-check-${f.key}-hint`} type="text" inputMode={f.kind==="text"||f.kind==="date"?"text":"decimal"} value={input[f.key]} onChange={e=>change(f.key,e.currentTarget.value)} className="mt-2 block w-full min-w-0 rounded-xl border border-[var(--border)] bg-white p-3 text-base font-normal"/>}
-      <span id={`nm-led-series-resistor-tolerance-check-${f.key}-hint`} className="mt-1 block text-xs font-normal leading-5 text-[var(--muted)]">{f.hint}</span></label>)}</div>
-    <div className="mt-5 flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Evaluate example or inputs</button><button type="button" data-nm-action="reset" onClick={reset} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
-    <div className="mt-7 rounded-2xl border border-[var(--border)] bg-[var(--background)] p-4 sm:p-5" aria-live="polite" data-nm-result-scope data-nm-result={r ? "ready" : undefined}>{!active?<p>Enter your values or run the example.</p>:!r?<p role="alert" className="font-semibold">{"error" in output ? output.error : "Enter valid inputs to continue."}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">{metrics.map(([key,label,kind,suffix])=><div key={key} data-metric={label} className="min-w-0 rounded-xl border border-[var(--border)] bg-white p-4"><p className="text-sm text-[var(--muted)]">{label}</p><p className="mt-1 text-lg font-semibold [overflow-wrap:anywhere]">{format(r[key],kind,suffix)}</p></div>)}</div></>}</div>
-    <p className="mt-4 text-sm leading-6 text-[var(--muted)]">{"Low-voltage DC indicator LED string only; no mains, high-power LED or thermal design. Passing entered bounds does not establish circuit safety or reliability."}</p>
-  </div></section>;
+ const [input,setInput]=useState<Inputs>(defaults),[active,setActive]=useState(false),[notice,setNotice]=useState('');
+ const output=calculate(input),details=active?ledDetails(input):null,r=details?.r;
+ function activate(){if(!active)trackEvent('guide_tool_started',{tool:anchor});setActive(true);}
+ function change(key:keyof Inputs,value:string){setInput(old=>({...old,[key]:value}));setNotice('');activate();}
+ function load(id:string){const next=id==='alternate'?alternate:defaults;setNotice(describePresetChanges(input,next,fields));setInput(next);activate();}
+ function reset(){if(active)trackToolAction('tool_reset',anchor);setInput(defaults);setActive(false);setNotice('');}
+ function error(key:keyof Inputs,i:number){const v=input[key].trim(),[min,max]=bounds[i];if(!/^-?\d+(?:\.\d{1,8})?$/.test(v)||!Number.isFinite(Number(v)))return 'Enter a finite decimal with up to eight decimal places.';if(Number(v)<min||Number(v)>max)return `Enter a value from ${min} to ${max}.`;return key==='vsMax'&&Number(input.vsMax)<Number(input.vsMin)?'Maximum must be at least the minimum.':key==='vfMax'&&Number(input.vfMax)<Number(input.vfMin)?'Maximum must be at least the minimum.':undefined;}
+ return <section id="nm-led-series-resistor-tolerance-check" className="mx-auto max-w-4xl scroll-mt-24 px-6 py-10"><div className="min-w-0 space-y-4 rounded-3xl border border-[var(--border)] bg-white p-5 shadow-sm sm:p-8">
+ <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">{"LED Resistor Range Check"}</p><h2 className="text-2xl font-semibold">{"Check current and resistor power at the entered extremes."}</h2><p className="leading-7 text-[var(--muted)]">Example values are editable. Replace them with confirmed information from your own situation.</p>
+ <ToolPresets presets={presets} onLoad={load} notice={notice}/><ToolResultJump target={anchor+'-results'} preview={r?r.status:'Evaluate example or inputs'}/>
+ <ToolInputGroup title="Circuit or equipment inputs">{fields.map((f,i)=><ToolDecimalField key={f.key} label={f.label} value={input[f.key]} onChange={v=>change(f.key,v)} error={error(f.key,i)}/>)}</ToolInputGroup>
+ <div className="flex flex-wrap gap-3"><button type="button" onClick={activate} className="rounded-xl bg-[var(--accent)] px-5 py-3 font-semibold text-white">Evaluate example or inputs</button><button type="button" data-nm-action="reset" onClick={reset} className="rounded-xl border border-[var(--border)] px-5 py-3 font-semibold">Reset</button></div>
+ <ToolResult id={anchor+'-results'} ready={Boolean(r)}>{!active?<p>Enter your values or run the example.</p>:!r||!details?<p role="alert" className="font-semibold">{'error' in output?output.error:'Enter valid inputs to continue.'}</p>:<><h3 className="text-xl font-semibold">Scenario results</h3><ToolNotice live>{r.status}</ToolNotice><div className="grid gap-3 sm:grid-cols-2">{metrics.map(([key,label,kind,suffix])=><TechMetric key={key} label={label} value={format(r[key],kind,suffix)}/>)}</div>
+ <TechMetric label="Minimum nominal resistance for power limit" value={`${techNum(details.powerFloor,4)} Ω`}/><TechMetric label="Minimum nominal resistance for both limits" value={`${techNum(details.floor,4)} Ω`}/><TechTable title="Illustrative nominal resistor candidates" headers={['Nominal Ω','Max mA','Max W','Screen']} rows={details.rows.map(({n,result:s})=>[techNum(n),s?techNum(s.iMax,4):'—',s?techNum(s.pMax,6):'—',s?s.status:'Invalid'])}/>
+ <TechExplanation anchor={anchor} formula={formula} substitution={`Imax = (${input.vsMax} − ${input.vfMin}, clipped at zero) / (${input.r} × (1 − ${input.tol}/100)) = ${techNum(r.iMax,4)} mA after A-to-mA conversion. Pmax = ${techNum(r.pMax,6)} W.`} example={'4.75–5.25 V supply, 1.8–2.2 V LED, 220 Ω ±5%: modeled maximum 16.5072 mA and 0.056950 W.'} limits={'Steady-state low-voltage LED approximation only. Use confirmed forward-voltage bounds and temperature-derated resistor power. No brightness, thermal, transient or safety guarantee; candidate values are illustrative.'} summary={metrics.map(([key,label,kind,suffix])=>`${label}: ${format(r[key],kind,suffix)}`).join('\n')}/></>}</ToolResult>
+ <p className="text-sm leading-6 text-[var(--muted)]">{'Steady-state low-voltage LED approximation only. Use confirmed forward-voltage bounds and temperature-derated resistor power. No brightness, thermal, transient or safety guarantee; candidate values are illustrative.'}</p></div></section>;
 }
