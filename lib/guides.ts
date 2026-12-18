@@ -26,6 +26,68 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "savings-goal-calculator",
+    title: "Savings Goal Calculator: Monthly Savings, Compound Growth and Target Dates",
+    description: "Plan monthly savings, calculate compound interest, find a target month or solve a required return. Compare assumptions and download a private, browser-local schedule.",
+    category: "Personal Finance",
+    href: "/guides/savings-goal-calculator",
+    locale: "en",
+    tags: [
+      "Savings Goal and Target-Date Planner",
+      "compound interest calculator",
+      "investment growth",
+      "monthly savings",
+      "savings target",
+      "savings calculator",
+      "target date planner"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-17",
+    readingTime: "7 min",
+    recommendedFor: "People planning a savings target or checking how regular and one-off contributions change a hypothetical balance.",
+    bottomLine: "Start with the contribution you control. Compare lower-return scenarios, make timing explicit, and treat a required return as a mathematical condition rather than a forecast.",
+    tool: {
+      anchor: "nm-savings-goal-calculator",
+      type: "calculator",
+      name: "Savings Goal and Target-Date Planner"
+    }
+  },
+  {
+    slug: "loan-amortization-extra-payment-calculator",
+    title: "Loan Amortization Calculator: Extra Payments, Interest and Payoff Schedule",
+    description: "Calculate a fixed monthly loan payment and compare recurring or one-off extras. See interest, principal, payoff dates and downloadable amortization schedules.",
+    category: "Personal Finance",
+    href: "/guides/loan-amortization-extra-payment-calculator",
+    locale: "en",
+    tags: [
+      "Loan Amortization and Extra-Payment Planner",
+      "loan payment calculator",
+      "loan payoff",
+      "amortization schedule",
+      "extra principal",
+      "auto loan",
+      "extra payment calculator"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-17",
+    readingTime: "7 min",
+    recommendedFor: "Borrowers comparing monthly fixed-rate loan schedules and the effect of additional payments.",
+    bottomLine: "Hold the regular payment and note rate constant when comparing extras. Check interest and actual cash paid, then confirm the lender uses the same interest and payment-allocation rules.",
+    tool: {
+      anchor: "nm-loan-amortization-extra-payment-calculator",
+      type: "calculator",
+      name: "Loan Amortization and Extra-Payment Planner"
+    }
+  },
+  {
     slug: "revisar-csv-delimitador-codificacion-filas",
     title: "Revisor CSV: delimitador, codificaci\u00f3n, comillas y filas antes de importar",
     description: "Revise un CSV local para detectar comillas incorrectas, columnas inconsistentes, cabeceras y riesgos de importaci\u00f3n, con coma decimal y punto y coma.",

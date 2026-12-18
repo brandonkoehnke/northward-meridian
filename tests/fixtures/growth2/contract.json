@@ -204,6 +204,25 @@
   ],
   "taskFilters": [
     {
+      "id": "saving-investing",
+      "label": "Plan savings and compare cash choices",
+      "slugs": [
+        "savings-goal-calculator",
+        "zero-percent-financing-vs-cash",
+        "early-payment-discount-vs-keep-cash"
+      ]
+    },
+    {
+      "id": "loan-debt",
+      "label": "Understand loan payments and debt",
+      "slugs": [
+        "loan-amortization-extra-payment-calculator",
+        "auto-loan-refinance-longer-term-cost",
+        "extra-principal-to-remove-pmi",
+        "credit-card-interest-after-paying-off-balance"
+      ]
+    },
+    {
       "id": "file-preflight",
       "label": "Check files before importing or moving them",
       "slugs": [
@@ -400,6 +419,31 @@
     ],
     "revisar-metadatos-exif-gps-fotos": [
       "revisar-csv-delimitador-codificacion-filas"
+    ],
+    "savings-goal-calculator": [
+      "loan-amortization-extra-payment-calculator",
+      "zero-percent-financing-vs-cash",
+      "early-payment-discount-vs-keep-cash",
+      "how-much-is-working-from-home-worth"
+    ],
+    "loan-amortization-extra-payment-calculator": [
+      "savings-goal-calculator",
+      "auto-loan-refinance-longer-term-cost",
+      "mortgage-discount-points-break-even",
+      "extra-principal-to-remove-pmi",
+      "is-gap-insurance-worth-it"
+    ],
+    "zero-percent-financing-vs-cash": [
+      "savings-goal-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "credit-card-interest-after-paying-off-balance",
+      "extra-principal-to-remove-pmi",
+      "mortgage-discount-points-break-even",
+      "mortgage-escrow-shortage-payment-increase"
+    ],
+    "early-payment-discount-vs-keep-cash": [
+      "savings-goal-calculator",
+      "loan-amortization-extra-payment-calculator"
     ]
   },
   "browserTests": [
@@ -839,5 +883,23 @@
       "/es/guides/tengo-que-comprar-extras-concesionario#dealer-add-on-cost-calculator",
       "/es/guides/vale-la-pena-comprar-gap-para-mi-carro#gap-value-check"
     ]
-  }
+  },
+  "extensions": [
+    {
+      "initiative": "FOUNDATIONS-1B1",
+      "baseCommit": "96c4618",
+      "taskFiltersAdded": [
+        "saving-investing",
+        "loan-debt"
+      ],
+      "relatedWorkflowsAdded": [
+        "savings-goal-calculator",
+        "loan-amortization-extra-payment-calculator",
+        "zero-percent-financing-vs-cash",
+        "early-payment-discount-vs-keep-cash"
+      ],
+      "taskMembershipCount": 61,
+      "note": "Append financial discovery contracts. Preserve GROWTH-2 baseline metadata, pilot identities, original task memberships and previously curated workflow order. New source candidates still need local qualification."
+    }
+  ]
 }

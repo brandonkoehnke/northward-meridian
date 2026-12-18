@@ -592,6 +592,14 @@
       "reviews": []
     },
     {
+      "slug": "loan-amortization-extra-payment-calculator",
+      "href": "/guides/loan-amortization-extra-payment-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
+      "reviews": []
+    },
+    {
       "slug": "mortgage-discount-points-break-even",
       "href": "/guides/mortgage-discount-points-break-even",
       "locale": "en",
@@ -781,6 +789,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "savings-goal-calculator",
+      "href": "/guides/savings-goal-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
       "reviews": []
     },
     {

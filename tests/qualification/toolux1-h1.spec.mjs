@@ -27,11 +27,25 @@ async function controls(t){
   return !label;
  }).map(e=>({tag:e.tagName,type:e.getAttribute('type'),id:e.id})));
 }
-test('h1 inventory: exact approved cohort and registered identities',()=>{
+test('h1 inventory: exact approved cohort and registered identities',async({page,request})=>{
  const expected=cohort.groups.flatMap(g=>g.tools.map(t=>t.slug)).sort();
  expect(cases.map(c=>c.slug).sort()).toEqual(expected);expect(new Set(expected).size).toBe(38);
- expect(registry.size).toBe(140);expect(guides.filter(g=>g.published)).toHaveLength(141);
+ const published=guides.filter(g=>g.published), currentTools=published.filter(g=>g.tool);
+ expect(new Set(published.map(g=>g.slug)).size).toBe(published.length);
+ expect(new Set(published.map(g=>g.href)).size).toBe(published.length);
+ expect(registry.size).toBe(currentTools.length);
+ expect(new Set(currentTools.map(g=>g.tool.anchor)).size).toBe(currentTools.length);
  for(const c of cases)expect(registry.get(c.slug)?.tool?.anchor,c.slug).toBeTruthy();
+ // Growing inventory must match independently rendered directories and sitemap,
+ // not just a self-derived registry count. The historical 38-route cohort is fixed.
+ for(const [locale,path] of [['en','/tools'],['es','/es/herramientas']]){
+  expect((await page.goto(path)).status()).toBe(200);
+  const actual=await page.locator(`a[data-nm-directory-entry="tools-${locale}"]`).evaluateAll(nodes=>nodes.map(a=>a.getAttribute('href')).sort());
+  expect(actual).toEqual(currentTools.filter(g=>g.locale===locale).map(g=>g.href+'#'+g.tool.anchor).sort());
+ }
+ const response=await request.get('/sitemap.xml');expect(response.ok()).toBe(true);
+ const xml=await response.text();const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
+ for(const g of published)expect(urls.filter(u=>u==='https://www.northwardmeridian.com'+g.href),g.slug).toHaveLength(1);
 });
 for(const c of cases)test(`h1 route ${c.slug}`,async({page})=>{
  const g=registry.get(c.slug);const t=page.locator(`[id="${g.tool.anchor}"]`);const errors=[];page.on('pageerror',e=>errors.push(e.message));

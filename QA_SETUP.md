@@ -1,10 +1,33 @@
 # Northward Meridian — Automated QA
 
-## Current FOUNDATIONS-1 qualification baseline (December 17, 2026)
+## Current FOUNDATIONS-1 B1 qualification (December 17, 2026)
 
-Owner reports `7bc5ff0` merged, final DEV-1 standard full QA 408 required passes/141 optional screenshot skips, 141/141 structural and 140/140 functional, 101.9 s overall/68.2 s browser. Eight local workers, two CI workers; separate H1 matrix 513/513 historical. `FOUNDATIONS1_CHECKPOINT_A.md` defines the product acceptance matrix and planned counts. Checkpoint A changes documentation only, with no new tests or screenshots; run the ordinary full gate on owner-local environment before committing. The NM8 environment executed registry/source-anchor validators and 63/63 TOOL-UX unit tests; the full test-guides script stopped on missing installed `@noble/hashes`, so application lint/build/Playwright remain owner-local. Do not infer a new runtime qualification.
+Qualified parent A: `96c4618`, owner full QA 408 passes / 141 optional skips, 141/141 structural and 140/140 functional. B1 candidate adds two products; its expected final gate is 431 passes / 143 optional skips, 143/143 structural and 142/142 functional. The new focused suite has 21 authored tests (two exact functional titles), three-engine expected total 63. These are source-registration expectations, not executed Playwright results. `FOUNDATIONS1_CHECKPOINT_B1.md` separates the executed pure-model/regression evidence from pending application/browser/native PowerShell qualification.
 
-For each new checkpoint retain exact `functional <slug>` titles, independent mathematical/boundary oracles, `capturePopulated`, relevant three-engine tests, explicit readiness before focus and activation, 320/390/1440 layouts, valid/invalid state and no private input/result telemetry. Add new test files to a separate cross-browser config or existing H1 match list while preserving the historical 38-route cohort. Reconcile the old H1 hardcoded 141/140 inventory assertions, maintenance ledger, dynamic directory/sitemap coverage and audit contracts as the registry grows; no weakening tests. Run targeted links/screenshots and feature tests first, then `npm run qa` last. Wave 1/2/3 release requires appropriate comprehensive cross-browser qualification, visual/editorial approval, consent and privacy, performance review, CI and production verification. Historical qualification details below retain their original scope.
+Use `Qualify-B1.ps1` from the development package for guarded local execution and evidence packaging. It checks the candidate tree, keeps analytics disabled, executes sources and build checks, confirms actual test collection, runs three engines without retries, captures 12 populated + four initial images, and runs full QA last. Stop existing servers on port 3100. Keep current installed dependency versions. Do not commit private data, raw request captures or `qa-reports/`.
+
+Equivalent sequence (stop on the first nonzero exit; the packaged runner enforces this):
+
+```powershell
+npm run check-guide-links -- --guide savings-goal-calculator
+npm run check-guide-links -- --guide loan-amortization-extra-payment-calculator
+npm run qa:quick
+npx playwright test tests/browser/foundations1-b1.spec.mjs --list
+npx playwright test --config=playwright.foundations1.config.mjs --max-failures=3 --retries=0
+$env:NM_POPULATED_SCREENSHOTS = '1'
+npx playwright test tests/browser/foundations1-b1.spec.mjs --max-failures=1 --retries=0
+Remove-Item Env:NM_POPULATED_SCREENSHOTS
+$env:NM_SCREENSHOTS = '1'
+$env:NM_SCREENSHOT_SLUGS = 'savings-goal-calculator,loan-amortization-extra-payment-calculator'
+npx playwright test tests/browser/screenshots.spec.mjs --grep '^screenshots (savings-goal-calculator|loan-amortization-extra-payment-calculator)$' --retries=0
+Remove-Item Env:NM_SCREENSHOTS
+Remove-Item Env:NM_SCREENSHOT_SLUGS
+npm run qa
+```
+
+Actual browser tests cover each solve mode, invalid/infeasible conditions, timing, duplicate one-offs, loan cash allocation/caps, calendar/balance checks, scenario/pagination behavior, downloaded CSV content, copied summaries, print CSS/cleanup (mocked print only), all public presets/history/unsafe queries, directory/favorites/no-JS inventory, storage rejection, private canaries and 320/390/1440 keyboard/layout checks. Ordinary QA disables GA; simulated transport tests are not actual provider payload verification. Manually inspect native printing/cancellation for both planners, full-size visual/editorial evidence and all source warnings. No certification or exhaustive input coverage is inferred.
+
+B1's source-audit regeneration and corrected idle-preset assertion repair a reproduced A-baseline stale expectation. The GROWTH-2 contract extends task/curated membership while retaining old entries; H1 keeps exact 38-route cohort coverage and validates current directory/sitemap membership. Do not revert these intentional growth updates or skip failures. Run the complete relevant legacy + new three-engine matrix, native prints, consent/privacy/performance and CI/production checks at Wave 1 closeout. See A for the overall wave gates.
 
 ## Historical TOOL-UX-1 qualification (December 17, 2026)
 
@@ -184,3 +207,47 @@ Eight workers selected as the local default. CI remains
 at two workers. No production code, test assertions,
 dependencies or release coverage requirements changed.
 Rebenchmark if suite size or hardware changes materially.
+
+## FOUNDATIONS-1 browser scheduling and visual evidence
+
+Dedicated qualification configurations must inherit DEV-1's
+NM_QA_WORKERS convention rather than hardcode a local worker limit.
+
+| Activity | Local default | CI default |
+|---|---:|---:|
+| Full repository functional QA | 8 | 2 |
+| Focused cross-browser qualification | 8 | 2 |
+| Populated visual qualification | 4 | 2 |
+| Initial full-page screenshot diagnostic | 1 | 1 |
+
+A worker limit is a concurrency ceiling. Independent tests within
+a single file require parallel scheduling to use multiple workers.
+
+### B1 measured performance
+
+| Stage | Previous | Parallel | Reduction |
+|---|---:|---:|---:|
+| Cross-browser matrix, 63 tests | 72.0 s | 42.6 s | 40.8% |
+| Populated visual QA, 21 tests | 26.1 s | 10.4 s | 60.2% |
+| Combined | 98.1 s | 53.0 s | 46.0% |
+
+All 84 executions passed after enabling parallel scheduling.
+
+### Screenshot selection and capture
+
+Playwright grep expressions match fully qualified test titles.
+An expression anchored to the beginning of a short test title
+may therefore select no tests.
+
+Use --list to verify the expected selection count before capture.
+
+Initial full-page screenshots failed during B1 with Chromium's
+Page.captureScreenshot protocol error under two-worker execution.
+The precise cause was not established by the error alone.
+
+Isolate capture with one worker before considering layout readiness,
+document dimensions, or other rendering corrections. Do not reduce
+functional test concurrency merely to address screenshot failures.
+
+Run the full release coverage gate after all selected test and
+screenshot runs because selected runs overwrite coverage.json.

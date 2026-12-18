@@ -29,7 +29,8 @@ test('source evidence follows shared preflight implementation, without claiming 
   assert(exif.result_marker.includes('UtilityUI.tsx'));
   const idle=bySlug.get('idle-or-turn-car-off-fuel-efficiency');
   assert(idle.method_note.includes('/page.tsx'));
-  assert.equal(idle.preset_candidate,'not-detected');
+  // TOOL-UX-1C2 added these presets; retain an exact source-evidence requirement.
+  assert(idle.preset_candidate.includes('app/guides/idle-or-turn-car-off-fuel-efficiency/IdleVsShutdownCalculator.tsx:'), idle.preset_candidate);
 });
 test('CSV is escaped, spreadsheet formula safe and reproducible',()=>{
   assert.equal(csvCell('=1+1'),'"\'=1+1"');

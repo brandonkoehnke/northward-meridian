@@ -1,12 +1,14 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — FOUNDATIONS-1 A, December 17, 2026
+## Current handoff - FOUNDATIONS-1 B1 candidate, December 17, 2026
 
-Owner confirmed TOOL-UX-1 and DEV-1 merged and development branches deleted; terminal baseline `7bc5ff0` on synchronized `main` (PR #19; DEV-1 `1fe3a27`, TOOL-UX-1 PR #18 `5f0e014`). NM8 verified all 641 tracked source blobs against the supplied tree, including CRLF normalization; 141 published guides (131 EN, 10 ES), 140 tools (130 EN, 10 ES). Owner's final DEV-1 full QA: 408/408 required, 141 optional skips, complete structural/functional coverage, 101.9 s overall/68.2 s browser. Local default 8 workers, CI 2; see `QA_SETUP.md`. TOOL-UX-1 production inventory parity was reported; deployed interactive smoke/actual GA ingestion and previously recorded manual review limitations are distinct, remain unconfirmed where evidence is absent. Do not restart either release.
+Checkpoint A is qualified and committed at `96c4618` on `growth/foundations-1-wave1`; owner reported a clean working tree and 408 Chromium passes / 141 optional skips, full 141/141 structural and 140/140 functional coverage (125.6 seconds). The exact 642-file A tree is `3c2b35d188609ad07aa9b52ad8560b05b29b17b3`. TOOL-UX-1 and DEV-1 remain completed releases; production/main baseline remains `7bc5ff0`. Historical production smoke/GA-ingestion limitations remain separate, not reopened feature work.
 
-Next approved initiative: FOUNDATIONS-1. `FOUNDATIONS1_CHECKPOINT_A.md` is the product specification, gap audit, math and QA contract. A adds documentation only; B1 starts with Savings Goal & Target-Date Planner and Loan Amortization & Extra-Payment Planner. Develop two related products per checkpoint where appropriate, publish three qualified waves (145/144, 149/148, 152/151 guide/tool counts), not eleven separate releases or a single unqualified batch. Suggested branches `growth/foundations-1-wave1`, then wave2/wave3 after each merge. No app changes in A, no new dependencies, no IndexNow for A. Actual recovery commit after A remains to be recorded from owner output. No duplicate basics-only routes; directory aliases and basic modes within products. Reuse TOOL-UX controls, privacy/consent and existing QA, no new analytics schemas or private-state transfer.
+B1 is implemented, not locally qualified or committed: Savings Goal and Target-Date Planner plus Loan Amortization and Extra-Payment Planner. Candidate 143 guides / 142 tools (133/132 EN, 10/10 ES). `FOUNDATIONS1_CHECKPOINT_B1.md` records interfaces, numerical contracts, 26 passing new unit groups plus four source-audit groups, independent Decimal fixtures, preserved contracts and environment limitations. Actual lint/build/React type checking, Playwright execution/visual review and native PowerShell remain owner-local. Expected new matrix 63 passes, final standard gate 431 passes / 143 optional skips; collection must be confirmed locally. Six populated states plus two full-guide states at two widths produce 16 review images.
 
-Maintain temporary 10/10/70/10 effort split and January 10, 2027 strategic review. Prepare distribution during Wave 1 and review owner-approved pilot launch at its release; CONTENT-9 and wider DISTRIBUTION-1 remain planned. Preserve founder identity and editorial independence. Historical handoff sections below retain dated candidate evidence, not current release status.
+Use the guarded installer and `Qualify-B1.ps1` supplied in the B1 package; full QA runs last. No commit before reviewing local results and screenshots. No push/merge/deploy/IndexNow until authorized Wave 1 release. Follow B1 with B2 debt payoff and compensation, targeting 145/144 at Wave 1. A remains the portfolio specification; B1 explicitly narrows the provisional model cap to $1 trillion for numerical resolution. Existing models/dependencies/privacy transport are preserved; old H1 inventory and discovery/source-audit contracts are deliberately reconciled without dropping coverage. Calendar inputs label months only, public presets never carry private state, no accounts or persistent financial data.
+
+Maintain temporary 10/10/70/10 effort split and January 10, 2027 strategic review. Prepare distribution during Wave 1; preserve founder identity and editorial independence. Historical sections below retain dated evidence, not current release status.
 
 ## Historical handoff — TOOL-UX-1 H2, December 17, 2026
 
@@ -229,3 +231,26 @@ Use a clean, synchronized checkout and `git archive --format=zip --output=NM-han
 - GSC-1 remains separate and pending Google authentication. CONTENT-8 should focus on 8–12 differentiated tools and reuse validated local parsers, not on guide-count growth.
 
 GROWTH-1 founder revision: About includes Brandon Koehnke, mechanical and electrical engineering bachelor’s degrees from Messiah University and an MBA in Organizational Leadership from Eastern University, linked Person/Organization identity, and methodology without development-tool branding. Founder wording approved by the owner; no employer affiliation or endorsement language. General professional-advice limitations remain in methodology and Terms of Use. Shared ArticleHero identifies the publisher in both locales; this is not a claim of personal authorship or expert review. Verify founder details and shared layout before release.
+
+## FOUNDATIONS-1 B1 qualification lessons
+
+Carry the following lessons into B2 and subsequent checkpoints:
+
+- Reuse DEV-1's worker conventions in new qualification configs.
+- Default local focused functional QA to eight workers.
+- Enable parallel scheduling for independent tests in one file.
+- Use four workers for populated visual evidence.
+- Isolate full-page screenshot capture when rendering errors occur.
+- Verify screenshot selectors through Playwright test collection.
+- Confirm accessible control names against shared UI components.
+- Preserve all mathematical, privacy and functional assertions.
+- Run the full coverage gate last.
+- Associate visual evidence with the exact staged candidate tree.
+
+B1 demonstrated a measured 46.0% reduction across its focused
+cross-browser and populated visual qualification stages after
+parallel scheduling improvements.
+
+Do not treat successful selected runs as complete release
+qualification. Full repository QA and visual review are still
+required before committing the checkpoint.

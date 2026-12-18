@@ -4,6 +4,8 @@ export const publicPresets = {
   '/guides/how-much-raise-changing-jobs-worth-it': {anchor:'break-even-raise-calculator', ids:['higher-costs','lower-costs']},
   '/es/guides/cuanto-aumento-sueldo-cambiar-trabajo': {anchor:'calculadora-aumento-sueldo', ids:['higher-costs','lower-costs']},
   '/guides/zero-percent-financing-vs-cash': {anchor:'cash-vs-zero-percent-calculator', ids:['same-price','cash-discount','no-return']},
+  '/guides/savings-goal-calculator': {anchor:'nm-savings-goal-calculator', ids:['compound-growth-v1','monthly-target-v1','zero-growth-v1']},
+  '/guides/loan-amortization-extra-payment-calculator': {anchor:'nm-loan-amortization-extra-payment-calculator', ids:['standard-loan-v1','extra-payment-v1','zero-interest-v1']},
 } as const;
 export type PublicPresetPath = keyof typeof publicPresets;
 function entry(path:string) {

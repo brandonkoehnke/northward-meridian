@@ -38,3 +38,22 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 - Stage only intended files; push the development branch, open a PR and wait for the required GitHub Actions `qa` check. Do not bypass branch protection. Merge after passing CI and human review, then synchronize `main`.
 - Deployment is via Vercel. Verify the live page, canonical URL and sitemap before manual IndexNow notification via `npm run indexnow -- --url /guides/<slug>` (or `/es/guides/<slug>`). Notify only new or materially revised URLs; no notification for QA/docs-only changes. Acceptance is not indexing or search success.
 - QA-4 closed the retrospective coverage initiative. Maintain tests with future guides; do not initiate another broad QA or architecture project without a concrete need. `HANDOFF.md` records the dated baseline; `QA_SETUP.md` owns operational QA details.
+
+## FOUNDATIONS-1 qualification conventions
+
+- Preserve DEV-1 worker conventions in every new Playwright
+  qualification configuration.
+- Default local functional qualification to eight workers.
+- Respect NM_QA_WORKERS and retain the two-worker CI budget.
+- Enable parallel scheduling for independently isolated tests
+  within dedicated qualification files.
+- Use four workers for populated visual qualification unless
+  evidence demonstrates a different requirement.
+- Verify targeted screenshot selection with --list before execution.
+- Isolate full-page screenshot capture when Chromium rendering
+  failures occur; do not serialize unrelated functional tests.
+- Preserve unique evidence paths and candidate-tree traceability.
+- Never weaken mathematical or functional assertions to resolve
+  qualification infrastructure failures.
+- Use actual accessible control names from shared components
+  and localization definitions when authoring browser tests.
