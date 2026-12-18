@@ -26,6 +26,73 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "apy-apr-effective-rate-converter",
+    title: "APY Calculator: Convert Nominal Interest, APY and Borrowing Yield",
+    description: "Convert nominal annual interest to effective annual yield or back again, compare compounding frequencies, and model fixed-payment borrowing yield with explicit fees.",
+    category: "Personal Finance",
+    href: "/guides/apy-apr-effective-rate-converter",
+    locale: "en",
+    tags: [
+      "APY calculator",
+      "APR vs APY",
+      "nominal interest",
+      "effective annual rate",
+      "compound interest rate",
+      "APY to APR",
+      "borrowing yield",
+      "loan fee calculator"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "People comparing stated interest rates with annual yields, or exploring how a one-time loan fee affects a simplified cash-flow yield.",
+    bottomLine: "Compare rates on the same basis. Deposit APY reflects compounding, while disclosed borrowing APR can include fees and uses specific rules; a modeled cash-flow yield is not a statutory disclosure.",
+    tool: {
+      anchor: "nm-apy-apr-effective-rate-converter",
+      type: "calculator",
+      name: "APY / APR / Effective Rate Converter",
+      description: "Convert nominal annual interest to effective annual yield or back again, compare compounding frequencies, and model fixed-payment borrowing yield with explicit fees."
+    }
+  },
+  {
+    slug: "real-return-purchasing-power-calculator",
+    title: "Inflation Calculator: Real Return and Future Purchasing Power",
+    description: "Calculate inflation-adjusted real returns, future purchasing power, the future amount needed to match today’s spending, and the nominal return required for a real target.",
+    category: "Personal Finance",
+    href: "/guides/real-return-purchasing-power-calculator",
+    locale: "en",
+    tags: [
+      "inflation calculator",
+      "real return",
+      "future purchasing power",
+      "inflation adjusted",
+      "real interest rate",
+      "required nominal return",
+      "future dollars",
+      "purchasing power calculator"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Anyone comparing an assumed investment growth rate with inflation or estimating the purchasing power of a future fixed amount.",
+    bottomLine: "Divide the nominal growth factor by the inflation factor. Projected dollar balances and purchasing power in start-period dollars are different; constant-rate scenarios are not forecasts.",
+    tool: {
+      anchor: "nm-real-return-purchasing-power-calculator",
+      type: "calculator",
+      name: "Real Return and Purchasing-Power Calculator",
+      description: "Calculate inflation-adjusted real returns, future purchasing power, the future amount needed to match today’s spending, and the nominal return required for a real target."
+    }
+  },
+  {
     slug: "effective-compensation-calculator",
     title: "Salary to Hourly Calculator: Effective Pay, PTO and Total Compensation",
     description: "Convert salary to hourly or hourly to annual pay, then compare gross cash and total compensation per hour actually worked, including PTO, bonuses and benefits.",

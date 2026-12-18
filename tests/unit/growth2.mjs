@@ -101,7 +101,7 @@ await check('approved pilot and discovery identities resolve to unchanged regist
   assert.deepEqual(taskFilters,contract.taskFilters.map(({id,label,slugs})=>({id,label,slugs})));
   for(const t of taskFilters){assert.equal(new Set(t.slugs).size,t.slugs.length);for(const slug of t.slugs){assert.equal(bySlug.get(slug)?.locale,'en');assert.ok(bySlug.get(slug)?.tool);assert.ok(tasksForSlug(slug).includes(t.id));}}
   // B1 adds seven distinct financial task members; B2 adds debt payoff and compensation. All original 54 remain in the fixture.
-  assert.equal(new Set(taskFilters.flatMap(t=>t.slugs)).size,63);assert.deepEqual(tasksForSlug('unregistered'),[]);
+  assert.equal(new Set(taskFilters.flatMap(t=>t.slugs)).size,65);assert.deepEqual(tasksForSlug('unregistered'),[]);
 });
 await check('curated related order, locale and limits; no duplicate or self links',()=>{
   assert.deepEqual(curatedRelated,contract.curatedRelated);

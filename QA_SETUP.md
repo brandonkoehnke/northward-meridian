@@ -302,3 +302,11 @@ Previously passing functional matrices may be retained when:
 
 Do not reuse retained results when production models, application
 behavior or corresponding functional assertions have changed.
+
+## C1 qualification and production URL convention
+
+Retain eight local functional workers (NM_QA_WORKERS override, CI two), four local populated visual workers (CI two), and serial shared full-page screenshot capture with dimension readiness, diagnostics and one narrowly scoped recovery. C1 runner preflights actual collection: 25 C1 tests; 210 combined FOUNDATIONS browser executions; two initial screenshots. Full QA runs last (484 required passes / 147 optional skips expected; 147/147 structural, 146/146 functional). The legacy 513-execution matrix is scheduled at Wave 2 closeout, not repeated on the intermediate C1 checkpoint. Do not weaken a test or count a static registration as actual execution.
+
+`Qualify-C1.ps1 -ResumeAfterMatrix` may retain the C1 matrix only when a previous invocation wrote a successful receipt for the exact same parent commit and candidate tree, the matrix JSON hash agrees, its recorded run timestamp is valid and all 210 results are clean. It reruns collection, link checks, quick QA, fresh visual captures and full release QA; it cannot resume a different candidate or a failed matrix. Retained versus fresh evidence is recorded explicitly. Preserve the original runner and receipts; if files are missing or mismatched, use a full run.
+
+After the Wave 2 merge and Vercel Ready status, use the canonical origin `https://www.northwardmeridian.com` in release verification. Existing `npm run verify:production -- --all` verifies the full public inventory; targeted checks must compare the final URL, actual canonical tag and sitemap URL, not the requested apex hostname. IndexNow only the new or materially changed canonical routes after successful production checks. C1 is not a standalone production release.

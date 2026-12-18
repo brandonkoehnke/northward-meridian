@@ -64,6 +64,14 @@
       "reviews": []
     },
     {
+      "slug": "apy-apr-effective-rate-converter",
+      "href": "/guides/apy-apr-effective-rate-converter",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review primary source definitions, fee conventions and bounded mathematical assumptions.",
+      "reviews": []
+    },
+    {
       "slug": "auto-loan-refinance-longer-term-cost",
       "href": "/guides/auto-loan-refinance-longer-term-cost",
       "locale": "en",
@@ -725,6 +733,14 @@
       "locale": "es",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "real-return-purchasing-power-calculator",
+      "href": "/guides/real-return-purchasing-power-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "User-assumed forward inflation and return mathematics; verify real/nominal units and model boundaries.",
       "reviews": []
     },
     {

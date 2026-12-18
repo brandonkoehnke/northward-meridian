@@ -2040,3 +2040,7 @@ After Wave 1 production qualification, proceed to C1:
 
 The eleven-product scope and three-wave publishing strategy
 remain unchanged.
+
+## Wave 1 live; Wave 2 C1 candidate
+
+Wave 1 was released on December 18, 2026 (PR #20, `669d0e7`). Four guides are live, with canonical/sitemap checks and IndexNow acceptance recorded; indexing and acquisition outcomes remain unmeasured here. Production inventory 145 guides / 144 tools. C1 adds the APY/APR/Effective Rate Converter and Real Return/Purchasing-Power Calculator to the candidate, bringing it to 147 guides / 146 tools. Preserve the differentiated simple modes, transparent cash-flow/rate conventions, and decision-tool links. C2 completes the mortgage pair and Wave 2; publish only after qualified release. Distribution preparation and the January 10, 2027 strategic review remain in effect.

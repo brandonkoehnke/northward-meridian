@@ -208,6 +208,8 @@
       "label": "Plan savings and compare cash choices",
       "slugs": [
         "savings-goal-calculator",
+        "apy-apr-effective-rate-converter",
+        "real-return-purchasing-power-calculator",
         "zero-percent-financing-vs-cash",
         "early-payment-discount-vs-keep-cash"
       ]
@@ -217,6 +219,7 @@
       "label": "Understand loan payments and debt",
       "slugs": [
         "debt-payoff-strategy-calculator",
+        "apy-apr-effective-rate-converter",
         "loan-amortization-extra-payment-calculator",
         "auto-loan-refinance-longer-term-cost",
         "extra-principal-to-remove-pmi",
@@ -426,7 +429,9 @@
       "loan-amortization-extra-payment-calculator",
       "zero-percent-financing-vs-cash",
       "early-payment-discount-vs-keep-cash",
-      "how-much-is-working-from-home-worth"
+      "how-much-is-working-from-home-worth",
+      "apy-apr-effective-rate-converter",
+      "real-return-purchasing-power-calculator"
     ],
     "loan-amortization-extra-payment-calculator": [
       "savings-goal-calculator",
@@ -460,6 +465,18 @@
       "how-much-is-working-from-home-worth",
       "compare-commute-costs",
       "is-unlimited-pto-better-than-fixed-pto"
+    ],
+    "apy-apr-effective-rate-converter": [
+      "savings-goal-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "real-return-purchasing-power-calculator",
+      "zero-percent-financing-vs-cash"
+    ],
+    "real-return-purchasing-power-calculator": [
+      "savings-goal-calculator",
+      "apy-apr-effective-rate-converter",
+      "effective-compensation-calculator",
+      "zero-percent-financing-vs-cash"
     ]
   },
   "browserTests": [

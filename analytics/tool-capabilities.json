@@ -88,6 +88,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "apy-apr-effective-rate-converter",
+      "href": "/guides/apy-apr-effective-rate-converter",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
+    },
+    {
       "slug": "auto-loan-refinance-longer-term-cost",
       "href": "/guides/auto-loan-refinance-longer-term-cost",
       "locale": "en",
@@ -1070,6 +1082,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "real-return-purchasing-power-calculator",
+      "href": "/guides/real-return-purchasing-power-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
       "slug": "remove-underground-oil-tank-before-selling-house",

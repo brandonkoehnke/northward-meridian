@@ -74,3 +74,8 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
   four-worker populated visual qualification.
 - Verify screenshot test collection before execution.
 - Preserve evidence freshness, hashes and candidate-tree identity.
+
+## Production canonical and matrix evidence
+
+- Northward Meridian canonical origin is `https://www.northwardmeridian.com`; apex requests redirect. Compare final URL, canonical and sitemap, and confirm the correct deployment commit before IndexNow.
+- Same-candidate qualification resumption must verify an actual successful report, candidate identity and report integrity; record retained evidence as retained. Never reuse failed, stale/unattributed or different-candidate functional matrix evidence.

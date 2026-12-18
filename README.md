@@ -666,3 +666,7 @@ Full local QA completed in 111.5 seconds.
 Production status must be confirmed separately following merge
 and deployment verification. See FOUNDATIONS1_CHECKPOINT_B2.md
 for qualification evidence and limitations.
+
+## Wave 1 released; C1 candidate
+
+Wave 1 PR #20 (`669d0e7`) is live: 145 guides, 144 interactive tools, 457 required Chromium tests at release qualification. Vercel Ready, all four new pages HTTP 200 with matching www canonicals and sitemap entries, and IndexNow accepted all four submissions. C1 candidate expands the toolkit with a mathematical annual-rate/borrowing-yield converter and a forward inflation/real-return planner. Candidate inventory 147 guides / 146 tools; local full QA and visual acceptance pending. See `FOUNDATIONS1_CHECKPOINT_C1.md`. The live canonical origin is `https://www.northwardmeridian.com`; the apex host redirects. IndexNow acceptance is not indexing.

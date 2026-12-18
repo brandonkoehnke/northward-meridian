@@ -300,3 +300,9 @@ Nonblocking UI backlog:
 - Continue evaluating wide mobile financial schedules.
 - Preserve internal calculation precision while simplifying
   displayed synthetic example rates where appropriate.
+
+## Released Wave 1 and C1 handoff (December 18, 2026)
+
+Wave 1 production is confirmed by the owner: PR #20, main `669d0e7`, tree `b3782ff6d9978388b6ac864d967366a66c7a1ccf`, clean synchronized main. Vercel Ready; four new routes HTTP 200, www canonical and sitemap 4/4, sitemap 159 URLs, four IndexNow submissions accepted. Live inventory 145 guides / 144 tools. Indexing, interactive production smoke and actual analytics delivery remain distinct from these checks. Use the canonical www hostname in future production checks (or compare the final destination to canonical and sitemap); do not mistake apex redirection for a metadata defect.
+
+C1 adds `apy-apr-effective-rate-converter` and `real-return-purchasing-power-calculator` on `growth/foundations-1-wave2`. Candidate inventory 147 guides / 146 tools (English 137/136; Spanish 10/10). C1 is an intermediate checkpoint: expected 25 new browser tests, 210 FOUNDATIONS three-browser executions, 484 required full Chromium passes and 147 optional screenshot skips. Qualification pending until owner executes the runner. No legacy matrix repeat solely for C1; the complete Wave 2 release qualification is planned for C2. See `FOUNDATIONS1_CHECKPOINT_C1.md` for models, evidence and limitations. No change to the roadmap, six-product distribution pilot, or January 10 strategic review. No push/merge/deploy/IndexNow for C1 alone.
