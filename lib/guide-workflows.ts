@@ -109,4 +109,6 @@ export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
   "effective-compensation-calculator": ["how-much-raise-changing-jobs-worth-it", "what-freelance-hourly-rate-equals-my-salary", "how-much-is-working-from-home-worth", "compare-commute-costs", "is-unlimited-pto-better-than-fixed-pto"],
   "zero-percent-financing-vs-cash": ["savings-goal-calculator", "loan-amortization-extra-payment-calculator", "credit-card-interest-after-paying-off-balance", "extra-principal-to-remove-pmi", "mortgage-discount-points-break-even", "mortgage-escrow-shortage-payment-increase"],
   "early-payment-discount-vs-keep-cash": ["savings-goal-calculator", "loan-amortization-extra-payment-calculator"],
+  "mortgage-cash-flow-calculator": ["extra-mortgage-payment-vs-invest", "loan-amortization-extra-payment-calculator", "mortgage-discount-points-break-even", "extra-principal-to-remove-pmi", "mortgage-escrow-shortage-payment-increase"],
+  "extra-mortgage-payment-vs-invest": ["mortgage-cash-flow-calculator", "loan-amortization-extra-payment-calculator", "apy-apr-effective-rate-converter", "real-return-purchasing-power-calculator", "savings-goal-calculator", "extra-principal-to-remove-pmi"],
 };

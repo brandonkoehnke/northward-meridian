@@ -9,3 +9,7 @@ The production models use JavaScript numbers with explicit numerical domains; fi
 ## C1 independent rate and inflation oracles
 
 `finance-c1-oracles.json` is generated offline by `python tests/fixtures/foundations1/generate-c1-oracles.py` with 70-digit Decimal arithmetic. The file contains 60 nominal/effective conversions with six comparison frequencies each, 25 equal-payment yields using direct discounted cash-flow summation, and 112 real-return projections (364 independently sampled dated rows and 336 inflation scenarios). The generator neither imports nor executes the TypeScript engines. Expected Decimal values are serialized as strings; tests apply tight scale-aware floating-point tolerances. Boundary, rejection, export, discovery and public-identifier contracts supplement the independent examples. Regenerate only from the independent script and review any diff. Existing B1/B2 fixtures remain unchanged.
+
+## C2 independent mortgage oracles
+
+`finance-c2-oracles.json` is generated offline by `python tests/fixtures/foundations1/generate-c2-oracles.py` using 70-digit Decimal, direct discounted payment sums and independent iterative monthly cash ledgers. 49 housing cases, 84 matched-budget comparisons, 2,953 housing months, 5,626 paired monthly allocation rows and 252 return scenario rows. Tests preserve independent values, allocation conservation and 140 known-term payoff conditioning combinations; compare diffs before accepting expected-value changes. No legacy fixtures regenerated.

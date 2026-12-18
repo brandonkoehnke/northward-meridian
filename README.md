@@ -670,3 +670,7 @@ for qualification evidence and limitations.
 ## Wave 1 released; C1 candidate
 
 Wave 1 PR #20 (`669d0e7`) is live: 145 guides, 144 interactive tools, 457 required Chromium tests at release qualification. Vercel Ready, all four new pages HTTP 200 with matching www canonicals and sitemap entries, and IndexNow accepted all four submissions. C1 candidate expands the toolkit with a mathematical annual-rate/borrowing-yield converter and a forward inflation/real-return planner. Candidate inventory 147 guides / 146 tools; local full QA and visual acceptance pending. See `FOUNDATIONS1_CHECKPOINT_C1.md`. The live canonical origin is `https://www.northwardmeridian.com`; the apex host redirects. IndexNow acceptance is not indexing.
+
+## FOUNDATIONS-1 C2 candidate
+
+Wave 1 remains live (145 guides / 144 tools). C1 is committed; C2 adds mortgage cash-flow and matched-budget mortgage-vs-invest tools, bringing the local candidate to 149 guides / 148 tools. See `FOUNDATIONS1_CHECKPOINT_C2.md` for independent model evidence, numerical bounds and pending release gates. No new dependencies.

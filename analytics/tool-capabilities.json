@@ -484,6 +484,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "extra-mortgage-payment-vs-invest",
+      "href": "/guides/extra-mortgage-payment-vs-invest",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1C2-owner-qualification"
+    },
+    {
       "slug": "extra-principal-to-remove-pmi",
       "href": "/guides/extra-principal-to-remove-pmi",
       "locale": "en",
@@ -914,6 +926,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
+    },
+    {
+      "slug": "mortgage-cash-flow-calculator",
+      "href": "/guides/mortgage-cash-flow-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1C2-owner-qualification"
     },
     {
       "slug": "mortgage-discount-points-break-even",

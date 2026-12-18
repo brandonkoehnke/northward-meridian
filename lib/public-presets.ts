@@ -10,6 +10,8 @@ export const publicPresets = {
   '/guides/real-return-purchasing-power-calculator': {anchor:'nm-real-return-purchasing-power-calculator', ids:['real-return-v1','future-purchasing-v1','required-real-v1']},
   '/guides/debt-payoff-strategy-calculator': {anchor:'nm-debt-payoff-strategy-calculator', ids:['single-debt-v1','two-debt-windfall-v1','zero-rate-rollover-v1']},
   '/guides/effective-compensation-calculator': {anchor:'nm-effective-compensation-calculator', ids:['salary-base-v1','salary-pto-benefits-v1','hourly-overtime-v1']},
+  '/guides/mortgage-cash-flow-calculator': {anchor:'nm-mortgage-cash-flow-calculator', ids:['mortgage-payment-v1','mortgage-ownership-v1','cash-home-v1']},
+  '/guides/extra-mortgage-payment-vs-invest': {anchor:'nm-extra-mortgage-payment-vs-invest', ids:['mortgage-surplus-v1','equal-budget-zero-v1','mortgage-windfall-v1']},
 } as const;
 export type PublicPresetPath = keyof typeof publicPresets;
 function entry(path:string) {

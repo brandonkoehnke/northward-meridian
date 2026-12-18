@@ -210,6 +210,7 @@
         "savings-goal-calculator",
         "apy-apr-effective-rate-converter",
         "real-return-purchasing-power-calculator",
+        "extra-mortgage-payment-vs-invest",
         "zero-percent-financing-vs-cash",
         "early-payment-discount-vs-keep-cash"
       ]
@@ -219,6 +220,8 @@
       "label": "Understand loan payments and debt",
       "slugs": [
         "debt-payoff-strategy-calculator",
+        "mortgage-cash-flow-calculator",
+        "extra-mortgage-payment-vs-invest",
         "apy-apr-effective-rate-converter",
         "loan-amortization-extra-payment-calculator",
         "auto-loan-refinance-longer-term-cost",
@@ -477,6 +480,21 @@
       "apy-apr-effective-rate-converter",
       "effective-compensation-calculator",
       "zero-percent-financing-vs-cash"
+    ],
+    "mortgage-cash-flow-calculator": [
+      "extra-mortgage-payment-vs-invest",
+      "loan-amortization-extra-payment-calculator",
+      "mortgage-discount-points-break-even",
+      "extra-principal-to-remove-pmi",
+      "mortgage-escrow-shortage-payment-increase"
+    ],
+    "extra-mortgage-payment-vs-invest": [
+      "mortgage-cash-flow-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "apy-apr-effective-rate-converter",
+      "real-return-purchasing-power-calculator",
+      "savings-goal-calculator",
+      "extra-principal-to-remove-pmi"
     ]
   },
   "browserTests": [

@@ -336,6 +336,14 @@
       "reviews": []
     },
     {
+      "slug": "extra-mortgage-payment-vs-invest",
+      "href": "/guides/extra-mortgage-payment-vs-invest",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential financial assumptions: review primary mortgage sources, rate and expense conventions, contract limitations and mathematical model.",
+      "reviews": []
+    },
+    {
       "slug": "extra-principal-to-remove-pmi",
       "href": "/guides/extra-principal-to-remove-pmi",
       "locale": "en",
@@ -621,6 +629,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
+      "reviews": []
+    },
+    {
+      "slug": "mortgage-cash-flow-calculator",
+      "href": "/guides/mortgage-cash-flow-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential financial assumptions: review primary mortgage sources, rate and expense conventions, contract limitations and mathematical model.",
       "reviews": []
     },
     {

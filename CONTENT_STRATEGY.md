@@ -2044,3 +2044,7 @@ remain unchanged.
 ## Wave 1 live; Wave 2 C1 candidate
 
 Wave 1 was released on December 18, 2026 (PR #20, `669d0e7`). Four guides are live, with canonical/sitemap checks and IndexNow acceptance recorded; indexing and acquisition outcomes remain unmeasured here. Production inventory 145 guides / 144 tools. C1 adds the APY/APR/Effective Rate Converter and Real Return/Purchasing-Power Calculator to the candidate, bringing it to 147 guides / 146 tools. Preserve the differentiated simple modes, transparent cash-flow/rate conventions, and decision-tool links. C2 completes the mortgage pair and Wave 2; publish only after qualified release. Distribution preparation and the January 10, 2027 strategic review remain in effect.
+
+## FOUNDATIONS-1 C2 implementation
+
+Eight of eleven products are implemented (149 guide / 148 tool candidate). Wave 2 combines C1 rates/purchasing power and C2 mortgage decisions; publication remains pending qualification and release. After Wave 2 verification proceed to D1 opportunity cost and TVM, then D2 retirement and E closeout. Preserve January 10, 2027 strategic review and distribution roadmap; no additional infrastructure initiative planned.

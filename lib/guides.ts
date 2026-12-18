@@ -26,6 +26,76 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "mortgage-cash-flow-calculator",
+    title: "Mortgage Payment Calculator: Principal, Interest and Full Housing Costs",
+    description: "Estimate monthly mortgage principal and interest, taxes, insurance, PMI, HOA and maintenance reserves. Project extra principal, rising ownership costs and cash after payoff.",
+    category: "Personal Finance",
+    href: "/guides/mortgage-cash-flow-calculator",
+    locale: "en",
+    tags: [
+      "mortgage payment calculator",
+      "PITI calculator",
+      "mortgage cash flow",
+      "mortgage calculator with taxes and insurance",
+      "PMI calculator",
+      "HOA dues",
+      "escrow",
+      "extra principal",
+      "home ownership cost"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning",
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "7 min",
+    recommendedFor: "Home buyers and homeowners comparing fixed mortgage payments with total ownership cash needs, including costs that continue after payoff.",
+    bottomLine: "Principal and interest are only one part of housing cash flow. Keep debt service, ownership expenses, reserves and upfront cash distinct; use actual lender and property cost estimates.",
+    tool: {
+      anchor: "nm-mortgage-cash-flow-calculator",
+      type: "calculator",
+      name: "Mortgage Cash-Flow Planner",
+      description: "Estimate monthly mortgage principal and interest, taxes, insurance, PMI, HOA and maintenance reserves. Project extra principal, rising ownership costs and cash after payoff."
+    }
+  },
+  {
+    slug: "extra-mortgage-payment-vs-invest",
+    title: "Pay Off Your Mortgage Early or Invest? Compare the Same Monthly Surplus",
+    description: "Compare extra mortgage payments with investing the same cash, reinvest freed payments after payoff, calculate a break-even return and test alternative returns.",
+    category: "Personal Finance",
+    href: "/guides/extra-mortgage-payment-vs-invest",
+    locale: "en",
+    tags: [
+      "pay mortgage early or invest",
+      "mortgage payoff vs investing",
+      "extra mortgage payment vs invest",
+      "mortgage overpayment calculator",
+      "mortgage prepayment vs investment",
+      "break even investment return",
+      "mortgage opportunity cost"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning",
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "7 min",
+    recommendedFor: "Homeowners with a fixed-rate mortgage and surplus cash who want a same-budget comparison rather than an interest-savings-only calculation.",
+    bottomLine: "Compare investments minus remaining debt at the same horizon, with the same cash budget and reinvestment after payoff. The mathematical crossover does not account for the different liquidity and risk of the alternatives.",
+    tool: {
+      anchor: "nm-extra-mortgage-payment-vs-invest",
+      type: "calculator",
+      name: "Extra Mortgage Payment vs. Invest Calculator",
+      description: "Compare extra mortgage payments with investing the same cash, reinvest freed payments after payoff, calculate a break-even return and test alternative returns."
+    }
+  },
+  {
     slug: "apy-apr-effective-rate-converter",
     title: "APY Calculator: Convert Nominal Interest, APY and Borrowing Yield",
     description: "Convert nominal annual interest to effective annual yield or back again, compare compounding frequencies, and model fixed-payment borrowing yield with explicit fees.",
