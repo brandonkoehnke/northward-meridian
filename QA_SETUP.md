@@ -1,5 +1,9 @@
 # Northward Meridian — Automated QA
 
+## Current DEV-2 workflow (December 18, 2026)
+
+Wave 3 owner qualified 571 required Chromium tests / 152 optional screenshots. DEV-2 adds one required inexpensive sitemap/declared-metadata test; expected ordinary gate 572 passes / 152 optional skips, 152/152 structure and 151/151 function. Actual owner-local collection/run pending. Full rendered metadata check, full unit regression, 8 local/2 CI workers and GitHub Actions gate retained. `npm run qa:affected -- --plan` inspects staged changes and actual collection; `npm run qa:affected -- --links` executes quick checks and selected browser/visual checks. Unknown/shared changes use ordinary full QA or block; run relevant separate matrices for shared changes. Selected evidence is separate and never full release acceptance. Use new unique `regular-<batch>.test.mjs` and `regular-<batch>.spec.mjs` files; see `DEV2_IMPLEMENTATION.md`. For 100+ guide branches use local checkpoints and full `npm run qa` once before the production PR. Bulk verification/submission via `release:batch` only on synchronized main after deployment; no auto-submit. Earlier QA statuses below are historical.
+
 ## Current FOUNDATIONS-1 B1 qualification (December 17, 2026)
 
 Qualified parent A: `96c4618`, owner full QA 408 passes / 141 optional skips, 141/141 structural and 140/140 functional. B1 candidate adds two products; its expected final gate is 431 passes / 143 optional skips, 143/143 structural and 142/142 functional. The new focused suite has 21 authored tests (two exact functional titles), three-engine expected total 63. These are source-registration expectations, not executed Playwright results. `FOUNDATIONS1_CHECKPOINT_B1.md` separates the executed pure-model/regression evidence from pending application/browser/native PowerShell qualification.

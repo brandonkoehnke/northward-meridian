@@ -100,8 +100,9 @@ await check('approved pilot and discovery identities resolve to unchanged regist
   assert.deepEqual(homepageToolSlugs,contract.homepage.map(x=>x.slug));
   assert.deepEqual(taskFilters,contract.taskFilters.map(({id,label,slugs})=>({id,label,slugs})));
   for(const t of taskFilters){assert.equal(new Set(t.slugs).size,t.slugs.length);for(const slug of t.slugs){assert.equal(bySlug.get(slug)?.locale,'en');assert.ok(bySlug.get(slug)?.tool);assert.ok(tasksForSlug(slug).includes(t.id));}}
-  // FOUNDATIONS adds financial task members; all original 54 remain in the fixture.
-  assert.equal(new Set(taskFilters.flatMap(t=>t.slugs)).size,70);assert.deepEqual(tasksForSlug('unregistered'),[]);
+  // DEV-2 freezes all 70 historical members and their lens order separately.
+  // Current membership must still exactly match the approved evolving contract.
+  assert.ok(new Set(taskFilters.flatMap(t=>t.slugs)).size>=70);assert.deepEqual(tasksForSlug('unregistered'),[]);
 });
 await check('curated related order, locale and limits; no duplicate or self links',()=>{
   assert.deepEqual(curatedRelated,contract.curatedRelated);

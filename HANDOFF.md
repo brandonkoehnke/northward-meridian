@@ -1,5 +1,9 @@
 # Northward Meridian — Chat Handoff
 
+## Current handoff — DEV-2 (December 18, 2026)
+
+Wave 3 released; owner output confirms 166 sitemap URLs, all five HTTP/canonical/sitemap checks and IndexNow accepted. Final committed candidate tree `a821f75481bedc1fed73231f6905e2bb7b3abf87`, E commit `c7f5eae`; actual merge SHA not supplied. 152 guides/151 tools, 571 local required browser passes, 1,430 model groups; native E manual acceptance owner-confirmed, no actual GA ingestion or search indexing claim. DEV-2 implements local staged-diff qualification and bulk release tooling, pending owner-local qualification. Read `DEV2_IMPLEMENTATION.md` first. Keep 8 local/2 CI, full release QA unchanged except one additional required sitemap/metadata check. Future CONTENT-9 may target 100+ valuable additions (252+ total) in checkpoints of 10–20 and one integrated release; no quota, no duplicate intent. DISTRIBUTION-1 concurrent with owner-approved activity, then FLAGSHIP-1 and FOUNDATIONS-2. Retain January 10 strategic review and transition to acquisition-focused allocation. Do not expand DEV-2 into another platform initiative. Prior candidate sections below are historical.
+
 ## Current handoff - FOUNDATIONS-1 B1 candidate, December 17, 2026
 
 Checkpoint A is qualified and committed at `96c4618` on `growth/foundations-1-wave1`; owner reported a clean working tree and 408 Chromium passes / 141 optional skips, full 141/141 structural and 140/140 functional coverage (125.6 seconds). The exact 642-file A tree is `3c2b35d188609ad07aa9b52ad8560b05b29b17b3`. TOOL-UX-1 and DEV-1 remain completed releases; production/main baseline remains `7bc5ff0`. Historical production smoke/GA-ingestion limitations remain separate, not reopened feature work.

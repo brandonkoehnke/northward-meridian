@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { buildCoverage } from '../support/coverage-core.mjs';
 const guides=[{slug:'a',published:true,tool:{}},{slug:'b',published:true,tool:{}},{slug:'static',published:true},{slug:'draft',published:false,tool:{}}];
-const inventory=['functional a','functional b','structure a','structure b','structure static','directory inventory and filtering','sitemap and unique guide metadata',
+const inventory=['functional a','functional b','structure a','structure b','structure static','directory inventory and filtering','sitemap and unique guide metadata','sitemap registry parity and unique declared metadata',
   'growth analytics: first interaction, result, clipboard success and related navigation',
   'growth analytics: invalid inputs and reset do not create result events',
   'growth analytics: local file inputs send only registered public metadata',

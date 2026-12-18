@@ -6,14 +6,21 @@ const root = process.cwd();
 const args = process.argv.slice(2);
 const help = args.includes('--help');
 const dryRun = args.includes('--dry-run');
-const guideAt = args.indexOf('--guide');
-const guide = guideAt >= 0 ? args[guideAt + 1] : null;
-const allowed = new Set(['--help', '--dry-run', '--guide']);
-if (args.some(a => a.startsWith('--') && !allowed.has(a)) || (guideAt >= 0 && (!guide || guide.startsWith('--')))) {
-  console.error('Usage: node scripts/check-guide-links.mjs [--guide slug] [--dry-run]');
-  process.exit(2);
+const selected = new Set();
+for (let i = 0; i < args.length; i++) {
+  if (args[i] === '--guide') {
+    const slug = args[++i];
+    if (!slug || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error('--guide requires a guide slug');
+    selected.add(slug);
+  } else if (args[i] === '--guide-file') {
+    const file = args[++i];
+    if (!file || file.startsWith('--')) throw new Error('--guide-file requires a JSON path');
+    const slugs = JSON.parse(await fs.readFile(file, 'utf8'));
+    if (!Array.isArray(slugs) || !slugs.length || slugs.some(s => typeof s !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s))) throw new Error('Expected a nonempty JSON array of guide slugs');
+    for (const slug of slugs) selected.add(slug);
+  } else if (!['--help', '--dry-run'].includes(args[i])) throw new Error(`Unknown option: ${args[i]}`);
 }
-if (help) { console.log('Usage: node scripts/check-guide-links.mjs [--guide slug] [--dry-run]'); process.exit(0); }
+if (help) { console.log('Usage: node scripts/check-guide-links.mjs [--guide slug]... [--guide-file file.json] [--dry-run]'); process.exit(0); }
 
 async function collect(dir) {
   try {
@@ -28,8 +35,10 @@ async function collect(dir) {
 }
 
 const roots = [path.join(root, 'app', 'guides'), path.join(root, 'app', 'es', 'guides')];
-const files = (await Promise.all(roots.map(collect))).flat().filter(f => !guide || f.split(path.sep).includes(guide));
-if (guide && !files.length) { console.error(`No files found for guide: ${guide}`); process.exit(2); }
+const allFiles = (await Promise.all(roots.map(collect))).flat();
+const guideSlug = f => { const relative = path.relative(root, f).split(path.sep); return relative[1] === 'es' ? relative[3] : relative[2]; };
+const files = allFiles.filter(f => !selected.size || selected.has(guideSlug(f)));
+for (const slug of selected) if (!files.some(f => guideSlug(f) === slug)) { console.error(`No files found for guide: ${slug}`); process.exit(2); }
 if (!files.length) { console.error('No guide source files found. Run from the NM project root.'); process.exit(2); }
 
 const references = new Map();

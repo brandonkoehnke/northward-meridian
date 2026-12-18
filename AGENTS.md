@@ -98,3 +98,9 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 ## Final FOUNDATIONS maintenance
 
 E repairs verified B1/B2 numerical-conditioning defects, keeping derived loan terms separate from entered cash budgets. Reuse stable fixed-term and bounded high-precision decimal ledgers only where their conventions fit. Preserve independent previous fixtures; positive sub-cent balances are not automatically paid off. Run the complete matrices and full gate after engine changes. Worker diagnostics use identical candidate/build/test inventory; never change CI defaults or reduce coverage to improve timing. See `FOUNDATIONS1_CHECKPOINT_E.md`.
+
+## DEV-2 regular guide checkpoints
+
+- Follow `DEV2_IMPLEMENTATION.md`: local 10–20-guide checkpoints in a larger release branch, not a production deployment per checkpoint. Use staged-diff `qa:affected`, preserve full `npm run qa` before PR and full CI.
+- Add unique `regular-<batch>.test.mjs` and `regular-<batch>.spec.mjs` files for new interactive products; preserve historical fixtures, exact functional titles, independent numerical cases and populated capture. Do not weaken old assertions to support growth.
+- Unknown/shared changes expand scope; failed collection blocks qualification. Never use selected evidence as release proof. Keep eight local/two CI workers. Bulk release is owner-invoked after correct deployment; plan/verification does not submit by default. No new dependencies or runtime redesign in DEV-2.
