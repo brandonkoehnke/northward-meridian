@@ -682,3 +682,7 @@ Wave 2 production has 149 guides/148 tools; owner verified the four new routes, 
 ## FOUNDATIONS-1 D2 candidate
 
 All eleven planned financial products are implemented locally. D2 adds a retirement savings target and starting contribution gap planner, bringing the candidate to 152 guides / 151 tools. See `FOUNDATIONS1_CHECKPOINT_D2.md`. Production remains at Wave 2's 149 guides / 148 tools until D2 qualification, E maintenance and final Wave 3 release. No new dependencies or retirement-law calculations.
+
+## FOUNDATIONS-1 final maintenance candidate
+
+D2 reported successful local automated QA (564 required passes, 152 optional skips). E repairs long/high-rate loan and debt arithmetic; 152 guides/151 tools unchanged. All 1430 FOUNDATIONS model groups and four source-audit groups passed in the development environment. Full browser qualification, performance measurements, human acceptance and production release remain pending; see `FOUNDATIONS1_CHECKPOINT_E.md` and `QA_SETUP.md`. No new dependencies or analytics policy changes.

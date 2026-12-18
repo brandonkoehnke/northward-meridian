@@ -385,7 +385,7 @@ export const guides: GuideSummary[] = [
       "purchase-financing"
     ],
     updated: "December 2026",
-    lastModified: "2026-12-17",
+    lastModified: "2026-12-18",
     readingTime: "7 min",
     recommendedFor: "Borrowers comparing monthly fixed-rate loan schedules and the effect of additional payments.",
     bottomLine: "Hold the regular payment and note rate constant when comparing extras. Check interest and actual cash paid, then confirm the lender uses the same interest and payment-allocation rules.",

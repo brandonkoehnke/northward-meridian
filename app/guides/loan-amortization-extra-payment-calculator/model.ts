@@ -1,5 +1,7 @@
-import { amortizeFixedRate, levelPayment, balanceAt, type AmortizationInput, type AmortizationResult } from '../../../lib/finance/amortization.ts';
-import { MAX_INPUT_MONEY, MAX_PERIODS, ceilCents } from '../../../lib/finance/common.ts';
+import { levelPayment, balanceAt, type AmortizationInput, type AmortizationResult } from '../../../lib/finance/amortization.ts';
+import { MAX_INPUT_MONEY, MAX_PERIODS } from '../../../lib/finance/common.ts';
+import { amortizeLevelTerm } from '../../../lib/finance/fixed-term.ts';
+import { amortizeEnteredPayment, minimumLevelPayment } from '../../../lib/finance/entered-loan.ts';
 import { readNumber, readEvents, validateStartMonth, monthLabel, money, decimal, csvText, describeEvents,
   type EventDraft, type Errors } from '../../../lib/finance/forms.ts';
 export type LoanDraft = {
@@ -25,7 +27,8 @@ export function calculateLoan(draft: LoanDraft): { errors: Errors; result: LoanR
   const errors: Errors = {};
   if (!['term', 'payment'].includes(draft.mode)) errors.mode = 'Choose a supported payment mode.';
   const principal = readNumber(draft.principal, 'principal', { min: 0.01, max: MAX_INPUT_MONEY }, errors);
-  const annualRate = readNumber(draft.annualRate, 'annualRate', { min: 0, max: 100 }, errors) / 100;
+  const annualRatePercent = readNumber(draft.annualRate, 'annualRate', { min: 0, max: 100 }, errors);
+  const annualRate = annualRatePercent / 100;
   const term = draft.mode === 'term' ? readNumber(draft.term, 'term', { min: 1, max: MAX_PERIODS, integer: true }, errors) : 12;
   const enteredPayment = draft.mode === 'payment' ? readNumber(draft.payment, 'payment', { min: 0, max: MAX_INPUT_MONEY }, errors) : 0;
   const horizon = draft.mode === 'payment' ? readNumber(draft.horizon, 'horizon', { min: 1, max: MAX_PERIODS, integer: true }, errors) : MAX_PERIODS;
@@ -36,21 +39,22 @@ export function calculateLoan(draft: LoanDraft): { errors: Errors; result: LoanR
   validateStartMonth(draft.startMonth, errors);
   if (Object.keys(errors).length) return { errors, result: null };
   try {
-    const payment = draft.mode === 'term' ? levelPayment(principal, annualRate / 12, term) : enteredPayment;
-    const input: AmortizationInput = { principal, rate: annualRate / 12, payment, periods: horizon, extra, events };
-    const baseline = amortizeFixedRate({ ...input, extra: 0, events: [] });
-    const accelerated = amortizeFixedRate(input);
+    // Subnormal rates can lose precision in the level-payment formula.
+    // At this cutoff even the maximum balance/horizon accrues far below a cent.
+    const rawRate = annualRatePercent / 1200;
+    const rate = rawRate < 1e-250 ? 0 : rawRate;
+    const payment = draft.mode === 'term' ? levelPayment(principal, rate, term) : enteredPayment;
+    const input: AmortizationInput = { principal, rate, payment, periods: horizon, extra, events };
+    // Keep the known term as an independent constraint; an extreme derived
+    // payment can round to interest-only in binary floating point. Never
+    // infer that term from a separately entered contractual payment.
+    const schedule = (plan: AmortizationInput) => draft.mode === 'term'
+      ? amortizeLevelTerm({ ...plan, term })
+      : amortizeEnteredPayment({ ...plan, annualRatePercent });
+    const baseline = schedule({ ...input, extra: 0, events: [] });
+    const accelerated = schedule(input);
     const bothPaid = baseline.status === 'paid-off' && accelerated.status === 'paid-off';
-    let targetPayment = targetTerm === null ? null : ceilCents(levelPayment(principal, annualRate / 12, targetTerm));
-    if (targetPayment !== null) {
-      const checked = amortizeFixedRate({ ...input, payment: targetPayment, periods: targetTerm!, extra: 0, events: [] });
-      if (checked.status !== 'paid-off') {
-        targetPayment += 0.01;
-        if (amortizeFixedRate({ ...input, payment: targetPayment, periods: targetTerm!, extra: 0, events: [] }).status !== 'paid-off') {
-          throw new RangeError('The alternative payment failed its forward payoff check.');
-        }
-      }
-    }
+    const targetPayment = targetTerm === null ? null : minimumLevelPayment(principal, annualRatePercent, targetTerm);
     return { errors, result: { draft, input, baseline, accelerated, annualRate, inspectMonth,
       baselineBalance: balanceAt(baseline, inspectMonth, principal), acceleratedBalance: balanceAt(accelerated, inspectMonth, principal),
       interestSaved: bothPaid ? baseline.interest - accelerated.interest : null,
@@ -70,7 +74,7 @@ export function loanSummary(result: LoanResult): string {
     r.interestSaved === null ? 'Lifetime savings unavailable: at least one scenario is not paid within the horizon.' : `Interest avoided: ${money(r.interestSaved)}; months saved: ${r.monthsSaved}.`,
     `Actual total cash paid with extras: ${money(a.paid)}; final payment: ${a.finalPayment === null ? 'not reached' : money(a.finalPayment)}; unused planned one-off cash: ${money(a.unusedEventAmount)}.`,
     `Balances at ${monthLabel(r.draft.startMonth, r.inspectMonth)}: baseline ${money(r.baselineBalance)}; with extras ${money(r.acceleratedBalance)}.`,
-    r.targetPayment === null ? '' : `Independent ${r.targetTerm}-month payoff payment without extras: ${money(r.targetPayment)} (rounded up and checked).`,
+    r.targetPayment === null ? '' : `Independent ${r.targetTerm}-month payoff payment without extras: ${money(r.targetPayment)} (minimum sufficient cent verified against the payment equation).`,
     `Unpaid interest added to balance in the extra-payment scenario: ${money(a.capitalizedInterest)}. Capitalization is a simplified model assumption, not a lender rule.`,
     'Fixed-rate monthly model, end-month payments, full internal precision and display rounded to cents. Extras cover unpaid interest before principal. No daily accrual, fees, penalties, escrow, precomputed interest or lender allocation rules. This is not a payoff quote.',
     'Private inputs stay in page memory; this exported summary contains entered financial values.',
