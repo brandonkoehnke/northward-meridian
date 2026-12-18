@@ -318,3 +318,7 @@ Expected C2 collection 28; combined FOUNDATIONS 294 executions; legacy 513; init
 ## D1 qualification
 
 D1 adds 28 browser cases, for 126 per browser and 378 combined FOUNDATION executions. Expected full Chromium gate: 544 passes, 151 optional screenshot skips, 151 structural and 150 functional passes. Confirm actual collection. The 16-image D1 evidence archive uses the existing eight/four/one-worker conventions and candidate/hash-guarded matrix resumption. The legacy 513-execution matrix is deferred to final Wave 3 qualification. The B1 amortization precision follow-up must be independently corrected and regression-qualified before final release.
+
+## D2 intermediate qualification and E release
+
+D2 uses the same guarded installation and exact-candidate matrix receipt, but focuses its three-browser matrix on the new retirement test file (19 cases per browser, 57 executions). Full `npm run qa` still exercises every current Chromium regression. Expected full gate: 564 required passes, 152 optional screenshot skips, 152/152 structural and 151/151 functional. Ten images cover the initial guide, default gap, capped-match/escalation, spending-based target and invalid withdrawal input on desktop and mobile. Keep the 8/4/1 local worker settings and 2-worker CI budget. E must rerun complete current FOUNDATIONS and legacy matrices on the final candidate after B1's calculation maintenance; D2's focused evidence alone is not release qualification. Do not interpret authored counts as observed collection.

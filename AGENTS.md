@@ -89,3 +89,8 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 
 - Opportunity comparisons must match initial and recurring resources and preserve the original debt payment after extra principal; distinguish modeled spending, retained cash, invested assets and debt. Verify allocation conservation and avoid claiming personal recommendations.
 - TVM inverse results must satisfy the supported rate/term domain and a verified nonnegative forward balance path; distinguish no solution, ambiguity and invalid inputs. Use the documented timing and rate basis rather than silently mixing effective rates and note APR.
+
+## D2 retirement and final release gate
+
+- Separate starting personal, fixed employer and explicitly capped matching deposits. Annual personal increases occur every 12 months; the fixed employer amount and eligible cap stay fixed. Solve the starting contribution in whole cents; verify the resulting forward plan. A balance target is not a retirement-readiness or safe-withdrawal determination. Do not hardcode statutory limits.
+- Preserve existing public-preset entry order and immutable identities. D2 is an intermediate checkpoint: qualify its new browser cases in all three engines plus full Chromium QA. E must execute the complete current FOUNDATIONS and historical legacy matrices against the final corrected candidate before release.

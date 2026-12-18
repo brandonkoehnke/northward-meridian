@@ -259,8 +259,8 @@ test('B1 inventory: preserve every baseline route/tool and add the two independe
   for (const slug of [S, L]) assert.equal(ledger.guides.filter(g => g.slug === slug).length, 1);
 });
 test('B1 discovery: aliases, task lenses, related links and identifier-only favorites', () => {
-  // B2 intentionally appends effective compensation to the existing job-change lens. Preserve every historical member and its order.
-  for (const old of baseline.taskFilters) assert.deepEqual(taskFilters.find(t => t.id === old.id), { id: old.id, label: old.label, slugs: old.id === 'job-change' ? [...old.slugs, 'effective-compensation-calculator'] : old.slugs });
+  // B2 and D2 append compensation and retirement to the job-change lens. Preserve every historical member and its order.
+  for (const old of baseline.taskFilters) assert.deepEqual(taskFilters.find(t => t.id === old.id), { id: old.id, label: old.label, slugs: old.id === 'job-change' ? [...old.slugs, 'effective-compensation-calculator', 'retirement-contribution-gap-calculator'] : old.slugs });
   for (const [slug, links] of Object.entries(baseline.curatedRelated)) assert.deepEqual(curatedRelated[slug], links);
   for (const from of ['zero-percent-financing-vs-cash', 'early-payment-discount-vs-keep-cash']) assert.ok(getRelatedGuides(from).some(g => g.slug === S));
   const known = new Set(guides.filter(g => g.published && g.tool).map(g => g.slug));

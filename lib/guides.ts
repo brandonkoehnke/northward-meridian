@@ -26,6 +26,41 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "retirement-contribution-gap-calculator",
+    title: "Retirement Savings Calculator: How Much More Should You Contribute?",
+    description: "Estimate your retirement contribution gap using current savings, target balance or spending, employer contributions, capped matching, inflation and return scenarios.",
+    category: "Personal Finance",
+    href: "/guides/retirement-contribution-gap-calculator",
+    locale: "en",
+    tags: [
+      "retirement savings calculator",
+      "retirement contribution calculator",
+      "retirement gap",
+      "401k savings calculator",
+      "retirement planning",
+      "employer match",
+      "retirement age",
+      "retirement target",
+      "retirement contribution gap"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning",
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "7 min",
+    recommendedFor: "People comparing their current personal and employer retirement contributions with a balance target at a chosen date.",
+    bottomLine: "Estimate the starting personal contribution needed to meet an entered retirement target, after employer contributions and inflation. Compare assumptions and timing; a balance target alone does not establish retirement readiness.",
+    tool: {
+      anchor: "nm-retirement-contribution-gap-calculator",
+      type: "calculator",
+      name: "Retirement Contribution Gap Planner",
+      description: "Estimate your retirement contribution gap using current savings, target balance or spending, employer contributions, capped matching, inflation and return scenarios."
+    }
+  },
+  {
     slug: "opportunity-cost-calculator",
     title: "Opportunity Cost Calculator: Spend, Save, Invest or Pay Debt?",
     description: "Estimate the future value of money spent today or monthly. Compare retaining cash, investing and optional fixed-rate debt repayment using equal cash resources and inflation-adjusted results.",
@@ -3292,7 +3327,8 @@ const priorityRelated: Readonly<Record<string, readonly string[]>> = {
   "leave-job-repay-tuition-reimbursement": ["how-much-raise-changing-jobs-worth-it", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest"],
   "sign-on-bonus-repayment-calculator": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "leave-job-before-rsus-vest"],
   "leave-job-before-rsus-vest": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "sign-on-bonus-repayment-calculator"],
-  "401k-employer-match-vesting-leaving-job": ["how-much-raise-changing-jobs-worth-it", "401k-loan-after-leaving-job-offset", "leave-job-before-rsus-vest"],
+  "401k-employer-match-vesting-leaving-job": ["how-much-raise-changing-jobs-worth-it", "401k-loan-after-leaving-job-offset", "leave-job-before-rsus-vest", "retirement-contribution-gap-calculator"],
+  "401k-max-out-early-miss-employer-match": ["retirement-contribution-gap-calculator", "401k-employer-match-vesting-leaving-job"],
   "401k-loan-after-leaving-job-offset": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "401k-direct-indirect-rollover-withholding"],
   "idle-or-turn-car-off-fuel-efficiency": ["engine-braking-automatic-transmission", "highway-speed-fuel-cost-time-savings", "compare-commute-costs"],
   "engine-braking-automatic-transmission": ["idle-or-turn-car-off-fuel-efficiency", "highway-speed-fuel-cost-time-savings"],

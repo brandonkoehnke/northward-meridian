@@ -14,6 +14,7 @@ export const publicPresets = {
   '/guides/extra-mortgage-payment-vs-invest': {anchor:'nm-extra-mortgage-payment-vs-invest', ids:['mortgage-surplus-v1','equal-budget-zero-v1','mortgage-windfall-v1']},
   '/guides/opportunity-cost-calculator': {anchor:'nm-opportunity-cost-calculator', ids:['spend-once-v1','monthly-spending-v1','debt-choice-v1']},
   '/guides/time-value-of-money-calculator': {anchor:'nm-time-value-of-money-calculator', ids:['future-lump-v1','present-lump-v1','monthly-payment-v1']},
+  '/guides/retirement-contribution-gap-calculator': {anchor:'nm-retirement-contribution-gap-calculator', ids:['retirement-gap-v1','retirement-match-v1','retirement-spending-v1']},
 } as const;
 export type PublicPresetPath = keyof typeof publicPresets;
 function entry(path:string) {

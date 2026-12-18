@@ -816,6 +816,14 @@
       "reviews": []
     },
     {
+      "slug": "retirement-contribution-gap-calculator",
+      "href": "/guides/retirement-contribution-gap-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Retirement planning and employer contribution assumptions: verify primary sources, target basis, capped match, inverse boundaries and limitations; do not infer plan law or safe withdrawals.",
+      "reviews": []
+    },
+    {
       "slug": "revisar-csv-delimitador-codificacion-filas",
       "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
       "locale": "es",

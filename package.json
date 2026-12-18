@@ -35,7 +35,7 @@
     "qa:locale:visual": "playwright test --config=playwright.locale-visual.config.mjs",
     "qa:locale:browsers": "playwright test --config=playwright.locale.config.mjs",
     "test:toolux": "node --experimental-strip-types --test tests/unit/toolux1-shared.mjs tests/unit/toolux1-financial.mjs tests/unit/toolux1-comparison.mjs tests/unit/toolux1-automotive.mjs tests/unit/toolux1-energy.mjs tests/unit/toolux1-technical.mjs tests/unit/toolux1-utilities.mjs tests/unit/toolux1-library.mjs tests/unit/toolux1-sharing.mjs tests/unit/toolux1-spanish.mjs",
-    "test:foundations1": "node --experimental-strip-types --test tests/unit/foundations1-b1.mjs tests/unit/foundations1-b2.mjs tests/unit/foundations1-c1.mjs tests/unit/foundations1-c2.mjs tests/unit/foundations1-d1.mjs && node --experimental-strip-types --test tests/unit/toolux1-audit.mjs",
+    "test:foundations1": "node --experimental-strip-types --test tests/unit/foundations1-b1.mjs tests/unit/foundations1-b2.mjs tests/unit/foundations1-c1.mjs tests/unit/foundations1-c2.mjs tests/unit/foundations1-d1.mjs tests/unit/foundations1-d2.mjs && node --experimental-strip-types --test tests/unit/toolux1-audit.mjs",
     "qa:foundations1:browsers": "playwright test --config=playwright.foundations1.config.mjs"
   },
   "dependencies": {

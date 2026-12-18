@@ -678,3 +678,7 @@ Wave 1 remains live (145 guides / 144 tools). C1 is committed; C2 adds mortgage 
 ## FOUNDATIONS-1 Wave 3 in development
 
 Wave 2 production has 149 guides/148 tools; owner verified the four new routes, canonicals, sitemap and IndexNow acceptance. D1 candidate adds Opportunity Cost and Time Value of Money (151 guides/150 tools) with equal-resource comparisons and signed periodic cash flows. See FOUNDATIONS1_CHECKPOINT_D1.md for qualification status and limitations. Production publication remains pending Wave 3 completion.
+
+## FOUNDATIONS-1 D2 candidate
+
+All eleven planned financial products are implemented locally. D2 adds a retirement savings target and starting contribution gap planner, bringing the candidate to 152 guides / 151 tools. See `FOUNDATIONS1_CHECKPOINT_D2.md`. Production remains at Wave 2's 149 guides / 148 tools until D2 qualification, E maintenance and final Wave 3 release. No new dependencies or retirement-law calculations.

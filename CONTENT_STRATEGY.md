@@ -2052,3 +2052,7 @@ Eight of eleven products are implemented (149 guide / 148 tool candidate). Wave 
 ## Wave 3 implementation
 
 Wave 2 is released; D1 implements two additional foundational products, bringing the candidate to ten of eleven. D2 retirement and E final acceptance remain, including the B1 numerical-conditioning follow-up. Preserve the January 10, 2027 strategic review and distribution preparation; no new infrastructure initiative or broadened product scope.
+
+## FOUNDATIONS-1 D2 candidate
+
+All eleven planned products are implemented at the 152-guide / 151-tool candidate inventory, with retirement contributions linked to the savings, purchasing-power, TVM and compensation workflows. D2 is not a production release. Complete E's numerical maintenance, comprehensive qualification and release before starting another broad product initiative. Preserve the existing distribution pilot, no unauthorized outreach, and January 10, 2027 strategy review. Do not extend the eleven-product scope simply to increase inventory.
