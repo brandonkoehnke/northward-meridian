@@ -251,3 +251,54 @@ functional test concurrency merely to address screenshot failures.
 
 Run the full release coverage gate after all selected test and
 screenshot runs because selected runs overwrite coverage.json.
+
+## FOUNDATIONS-1 Wave 1 qualification (B2)
+
+Use the package's Qualify-B2.ps1 after clean installation/staging. Actual test collection is preflighted with the list reporter before building: B2 24, FOUNDATIONS matrix 135, legacy H1 matrix 513, initial screenshot selection 2. The focused matrix inherits NM_QA_WORKERS (8 default, CI 2) with fully parallel independent tests; legacy matrix retains original file scheduling with the same worker ceiling. Populated visual run uses 4 local/2 CI workers and unique evidence paths; initial full-page capture remains at one worker after B1's operational resolution. Do not mask failures with retries. Both matrix JSON reports must show all expected passes, zero unexpected/skipped/flaky results. Full ordinary QA runs last (457 required passes expected, 145 optional skips; structural 145/145, functional 144/144). Archive all 16 fresh B2 images with hashes, exact candidate tree, collections, both matrices and final coverage. Owner checks real print/cancel, reviews visuals, editorial limits and source-link warnings. These are targets, not evidence until executed locally. Preserve the existing TOOL-UX-1 cohort, dependencies and analytics consent contracts.
+
+## FOUNDATIONS-1 B2 screenshot qualification
+
+Serial execution alone did not eliminate the Chromium
+Page.captureScreenshot protocol failure observed during B1 and B2.
+
+The shared screenshot suite now waits for page load, fonts and
+stable dimensions across consecutive animation frames.
+
+Capture dimensions are logged. One bounded recovery attempt is
+permitted for the specific screenshot protocol failure.
+
+The recovery mechanism is not a functional test retry.
+
+### Verified diagnostic
+
+All four FOUNDATIONS Wave 1 routes passed desktop and mobile
+full-page capture on their first attempts.
+
+| Guide | Desktop height | Mobile height |
+|---|---:|---:|
+| Savings | 10691 | 15864 |
+| Loan amortization | 10969 | 16508 |
+| Debt payoff | 10299 | 15572 |
+| Compensation | 10532 | 16265 |
+
+Four tests passed in 6.8 seconds, with no capture recovery attempts.
+
+The underlying Chromium failure mechanism remains unconfirmed.
+Rendering readiness is a supported working hypothesis, not a
+conclusively established root cause.
+
+### Qualification resumption
+
+Previously passing functional matrices may be retained when:
+
+- Their complete reports remain available and valid.
+- The original candidate identity is recorded.
+- A Git tree comparison proves subsequent changes are limited
+  to unrelated optional screenshot infrastructure.
+- Corrected screenshot evidence is independently qualified.
+- The final full repository release gate is executed.
+- The evidence manifest distinguishes retained and newly
+  executed qualification results.
+
+Do not reuse retained results when production models, application
+behavior or corresponding functional assertions have changed.

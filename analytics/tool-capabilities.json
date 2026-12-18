@@ -316,6 +316,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "debt-payoff-strategy-calculator",
+      "href": "/guides/debt-payoff-strategy-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
+    },
+    {
       "slug": "dehumidifier-replacement-energy-payback",
       "href": "/guides/dehumidifier-replacement-energy-payback",
       "locale": "en",
@@ -386,6 +398,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "effective-compensation-calculator",
+      "href": "/guides/effective-compensation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
       "slug": "email-attachment-smaller-than-message-size-limit",

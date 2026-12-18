@@ -642,3 +642,27 @@ The production GA tag is restricted to the canonical origin and a valid measurem
 ## CONTENT-8 local utility candidate
 
 The integrated #132-141 candidate adds shared browser-local processing and ten tool-first guides, for 141 registry guides / 140 tools. See `CONTENT8_IMPLEMENTATION.md` (scope/limits), `CONTENT8_DEPENDENCIES.md` (dependency/bundle review), `CONTENT8_VALIDATION.md` (local results and outstanding evidence) and `CONTENT8_INSTALLATION.md` (guarded installation and QA). Owner-local full Chromium QA (295 passes), targeted Firefox/WebKit (34 passes) and overall visual review passed. Production release remains pending. The full Chromium release gate is preserved; targeted Firefox/WebKit tests supplement it. No commit, push, merge or deployment is performed by the installer.
+
+### FOUNDATIONS-1 Wave 1 candidate (B2)
+
+Debt Payoff Strategy and Effective Compensation join the B1 savings and loan planners in the development branch: 145 guides / 144 tools expected. Basic calculators remain directly discoverable; advanced comparisons, transparent assumptions, local exports and fixed public examples are available without an account. See FOUNDATIONS1_CHECKPOINT_B2.md and QA_SETUP.md for the guarded installation, model conventions and wave qualification. This candidate is not a production release until the owner completes qualification and hosted release checks.
+
+## FOUNDATIONS-1 Wave 1 qualification summary
+
+The locally qualified Wave 1 candidate contains:
+
+- 145 guides.
+- 144 interactive tools.
+- 457 passing required Chromium tests.
+- 135 passing FOUNDATIONS cross-browser executions.
+- 513 passing legacy cross-browser executions.
+- Complete structural and functional release coverage.
+
+The Wave 1 financial toolkit includes savings, loan amortization,
+debt payoff and effective compensation planners.
+
+Full local QA completed in 111.5 seconds.
+
+Production status must be confirmed separately following merge
+and deployment verification. See FOUNDATIONS1_CHECKPOINT_B2.md
+for qualification evidence and limitations.

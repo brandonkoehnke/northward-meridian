@@ -49,15 +49,15 @@ export function CashEvents({ events, change, errors, horizon, kind }: {
     {errors.events && <p role="alert" className="text-sm text-amber-900">{errors.events}</p>}
   </fieldset>;
 }
-export function FinanceDownload({ content, filename, label, anchor, csv = true }: {
-  content: string; filename: string; label: string; anchor: string; csv?: boolean;
+export function FinanceDownload({ content, filename, label, anchor, csv = true, generate }: {
+  content: string; filename: string; label: string; anchor: string; csv?: boolean; generate?: () => string;
 }) {
   const [feedback, setFeedback] = useState<{ content: string; message: string } | null>(null);
   function download() {
     let url: string | null = null;
     const link = document.createElement('a');
     try {
-      url = URL.createObjectURL(new Blob([content], { type: csv ? 'text/csv;charset=utf-8' : 'text/plain;charset=utf-8' }));
+      url = URL.createObjectURL(new Blob([generate ? generate() : content], { type: csv ? 'text/csv;charset=utf-8' : 'text/plain;charset=utf-8' }));
       link.href = url; link.download = filename; document.body.appendChild(link); link.click();
       setFeedback({ content, message: 'Download requested. The file contains entered financial values.' });
       trackToolAction('tool_export', anchor);

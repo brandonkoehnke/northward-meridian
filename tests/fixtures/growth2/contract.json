@@ -216,6 +216,7 @@
       "id": "loan-debt",
       "label": "Understand loan payments and debt",
       "slugs": [
+        "debt-payoff-strategy-calculator",
         "loan-amortization-extra-payment-calculator",
         "auto-loan-refinance-longer-term-cost",
         "extra-principal-to-remove-pmi",
@@ -314,7 +315,8 @@
         "401k-max-out-early-miss-employer-match",
         "is-unlimited-pto-better-than-fixed-pto",
         "what-freelance-hourly-rate-equals-my-salary",
-        "is-a-professional-certification-worth-it"
+        "is-a-professional-certification-worth-it",
+        "effective-compensation-calculator"
       ]
     }
   ],
@@ -431,7 +433,8 @@
       "auto-loan-refinance-longer-term-cost",
       "mortgage-discount-points-break-even",
       "extra-principal-to-remove-pmi",
-      "is-gap-insurance-worth-it"
+      "is-gap-insurance-worth-it",
+      "debt-payoff-strategy-calculator"
     ],
     "zero-percent-financing-vs-cash": [
       "savings-goal-calculator",
@@ -444,6 +447,19 @@
     "early-payment-discount-vs-keep-cash": [
       "savings-goal-calculator",
       "loan-amortization-extra-payment-calculator"
+    ],
+    "debt-payoff-strategy-calculator": [
+      "loan-amortization-extra-payment-calculator",
+      "credit-card-interest-after-paying-off-balance",
+      "savings-goal-calculator",
+      "auto-loan-refinance-longer-term-cost"
+    ],
+    "effective-compensation-calculator": [
+      "how-much-raise-changing-jobs-worth-it",
+      "what-freelance-hourly-rate-equals-my-salary",
+      "how-much-is-working-from-home-worth",
+      "compare-commute-costs",
+      "is-unlimited-pto-better-than-fixed-pto"
     ]
   },
   "browserTests": [

@@ -2016,3 +2016,27 @@ Decision basis: GSC Web search, November 9–December 6 (28 days), property-leve
 GROWTH-1 prioritizes existing pages: parcel locker (759 impressions, 6 clicks), photos showing today's date (429, 1), idle vs shutdown (258, 0), break-even raise (323, 2), engine braking (147, 2), external SSD (94, 0). These are signals, not proof that titles caused low CTR. Improve answer-first alignment and workflow links without changing canonical paths or rewriting unrelated guides. Track baseline and compare subsequent comparable 28-day windows by page and publication/revision age. Query rows are incomplete; do not manufacture query-level attribution. No automatic expansion of USPS while new pages mature.
 
 Tool-engagement measurement: use safe fixed custom actions and public guide identifiers only. Distinguish starts from rendered results, successful copy/export and repeat resets; do not treat any of these as solved problems, revenue, or unique users. Coverage differs by event; compare instrumented cohorts and inspect GA4 configuration before drawing conclusions. Record the deployment date as a measurement discontinuity. Next, pursue GSC-1 and a smaller utility-focused CONTENT-8; prioritize meaningful work on user-selected local data over interchangeable formula pages.
+
+### FOUNDATIONS-1 Wave 1 B2 candidate
+
+The initial four financial products are implemented as a candidate (145 guides, 144 tools). Debt payoff includes an ordinary single-balance mode and matched-budget strategies; effective compensation includes direct salary/hourly conversion, distinct paid/worked hours and employer benefits. Keep the original product plan, public discovery terms, independent methodology and privacy positioning. Qualify and release Wave 1 before C1; no new infrastructure initiative. Prepare distribution examples offline without altering the approved six-tool pilot or representing unmeasured demand as traffic.
+
+## FOUNDATIONS-1 Wave 1 development complete
+
+Four of eleven planned foundational financial products are
+implemented and locally qualified.
+
+The qualified candidate contains 145 guides and 144 tools.
+Production publication remains pending Wave 1 release.
+
+Retain the existing distribution preparation and January 10, 2027
+strategic review. Do not expand the infrastructure roadmap solely
+because the financial toolkit is growing.
+
+After Wave 1 production qualification, proceed to C1:
+
+- APY / APR / Effective Rate Converter.
+- Real Return and Purchasing-Power Calculator.
+
+The eleven-product scope and three-wave publishing strategy
+remain unchanged.

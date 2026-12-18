@@ -254,3 +254,49 @@ parallel scheduling improvements.
 Do not treat successful selected runs as complete release
 qualification. Full repository QA and visual review are still
 required before committing the checkpoint.
+
+## FOUNDATIONS-1 B2 candidate handoff
+
+B2 adds debt payoff and effective compensation; expected post-install inventory 145 guides / 144 tools. The package requires the committed B1 closeout tree `56e9bb2c7718fe0692771e5b1dd821dc62457ec5`; actual owner commit ID and B1 native print verification must be confirmed, not assumed. B2 unit/model/source checks passed locally; see FOUNDATIONS1_CHECKPOINT_B2.md for boundaries and pending application/owner verification. Before Wave 1 release qualify 135 new-product cross-browser executions, 513 legacy executions, 24 populated B2 tests, two serial initial screenshot tests and full QA (457 expected required passes, 145 optional skips). Review evidence, source warnings, native printing/cancellation. No push/merge or IndexNow until owner approval and release gates. C1 follows qualified Wave 1 release; retain corrected worker and screenshot collection conventions.
+
+## FOUNDATIONS-1 Wave 1 qualified baseline
+
+B1 and B2 establish four foundational financial products:
+
+- Savings Goal and Target-Date Planner.
+- Loan Amortization and Extra-Payment Planner.
+- Debt Payoff Strategy Planner.
+- Effective Compensation Calculator.
+
+Qualified inventory: 145 guides and 144 interactive tools.
+
+The Wave 1 candidate passed 135 FOUNDATIONS cross-browser tests,
+513 legacy cross-browser tests and 457 required Chromium tests.
+Structural and functional coverage remain complete.
+
+B2 full QA runtime was 111.5 seconds.
+
+The shared full-page screenshot infrastructure now checks document
+readiness, logs dimensions and provides one bounded capture recovery
+attempt. All four Wave 1 guides passed the corrected diagnostic.
+
+Preserve these conventions for C1 and subsequent checkpoints.
+
+Retained cross-browser evidence applies to the original B2 matrix
+tree; subsequent changes were confined to optional screenshot
+infrastructure before final full regression qualification.
+
+Wave 1 production deployment remains a separate release operation.
+Verify the deployment, canonicals, sitemap and public presets before
+submitting the four new canonical URLs through IndexNow.
+
+Next development checkpoint: FOUNDATIONS-1C1, following Wave 1
+release verification.
+
+Nonblocking UI backlog:
+
+- Improve mobile financial chart label readability.
+- Improve presentation of coincident comparison chart series.
+- Continue evaluating wide mobile financial schedules.
+- Preserve internal calculation precision while simplifying
+  displayed synthetic example rates where appropriate.

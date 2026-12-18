@@ -21,6 +21,7 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
   "id": "loan-debt",
   "label": "Understand loan payments and debt",
   "slugs": [
+    "debt-payoff-strategy-calculator",
     "loan-amortization-extra-payment-calculator",
     "auto-loan-refinance-longer-term-cost",
     "extra-principal-to-remove-pmi",
@@ -119,7 +120,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "401k-max-out-early-miss-employer-match",
       "is-unlimited-pto-better-than-fixed-pto",
       "what-freelance-hourly-rate-equals-my-salary",
-      "is-a-professional-certification-worth-it"
+      "is-a-professional-certification-worth-it",
+      "effective-compensation-calculator"
     ]
   }
 ];

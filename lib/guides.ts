@@ -26,6 +26,74 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "effective-compensation-calculator",
+    title: "Salary to Hourly Calculator: Effective Pay, PTO and Total Compensation",
+    description: "Convert salary to hourly or hourly to annual pay, then compare gross cash and total compensation per hour actually worked, including PTO, bonuses and benefits.",
+    category: "Career",
+    href: "/guides/effective-compensation-calculator",
+    locale: "en",
+    tags: [
+      "salary to hourly",
+      "hourly to salary",
+      "hourly to annual",
+      "annual pay calculator",
+      "total compensation",
+      "PTO",
+      "benefits",
+      "effective hourly rate",
+      "overtime calculator"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Employees comparing salary and hourly pay or normalizing an offer with a different paid schedule, actual working time, bonus and employer benefit value.",
+    bottomLine: "Separate paid hours from hours actually worked and gross cash from estimated employer benefits. PTO already included in base pay must not be counted a second time.",
+    tool: {
+      anchor: "nm-effective-compensation-calculator",
+      type: "calculator",
+      name: "Effective Compensation Calculator",
+      description: "Convert salary to hourly or hourly to annual pay, then compare gross cash and total compensation per hour actually worked, including PTO, bonuses and benefits."
+    }
+  },
+  {
+    slug: "debt-payoff-strategy-calculator",
+    title: "Debt Payoff Calculator: Avalanche, Snowball and Custom Order",
+    description: "Calculate a single debt payoff or compare avalanche, snowball and custom repayment strategies with fixed minimums, monthly budgets and one-off windfalls.",
+    category: "Personal Finance",
+    href: "/guides/debt-payoff-strategy-calculator",
+    locale: "en",
+    tags: [
+      "debt payoff calculator",
+      "debt snowball",
+      "debt avalanche",
+      "credit card payoff",
+      "windfalls",
+      "debt repayment schedule",
+      "debt payoff strategy",
+      "debt free date"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "People estimating the payoff time for one balance or planning how to allocate a fixed monthly budget among multiple debts.",
+    bottomLine: "Keep the monthly budget and minimum payments identical when comparing strategies. Review payoff timing, interest, and unpaid debt together; a mathematical interest advantage does not establish which plan is sustainable.",
+    tool: {
+      anchor: "nm-debt-payoff-strategy-calculator",
+      type: "calculator",
+      name: "Debt Payoff Strategy Planner",
+      description: "Calculate a single debt payoff or compare avalanche, snowball and custom repayment strategies with fixed minimums, monthly budgets and one-off windfalls."
+    }
+  },
+  {
     slug: "savings-goal-calculator",
     title: "Savings Goal Calculator: Monthly Savings, Compound Growth and Target Dates",
     description: "Plan monthly savings, calculate compound interest, find a target month or solve a required return. Compare assumptions and download a private, browser-local schedule.",
@@ -3014,7 +3082,8 @@ const priorityRelated: Readonly<Record<string, readonly string[]>> = {
   "google-takeout-json-files-not-matching-photos": ["why-do-my-photos-show-todays-date", "photo-date-checker", "which-google-takeout-files-can-i-delete"],
   "which-google-takeout-files-can-i-delete": ["google-takeout-json-files-not-matching-photos", "photo-date-checker", "why-do-my-photos-show-todays-date"],
   "how-much-raise-changing-jobs-worth-it": ["compare-commute-costs", "leave-job-repay-tuition-reimbursement", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest", "401k-employer-match-vesting-leaving-job", "401k-loan-after-leaving-job-offset"],
-  "compare-commute-costs": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement"],
+  "compare-commute-costs": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "effective-compensation-calculator"],
+  "credit-card-interest-after-paying-off-balance": ["debt-payoff-strategy-calculator", "loan-amortization-extra-payment-calculator"],
   "leave-job-repay-tuition-reimbursement": ["how-much-raise-changing-jobs-worth-it", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest"],
   "sign-on-bonus-repayment-calculator": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "leave-job-before-rsus-vest"],
   "leave-job-before-rsus-vest": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "sign-on-bonus-repayment-calculator"],

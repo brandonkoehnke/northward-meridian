@@ -102,7 +102,9 @@ export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
     "revisar-csv-delimitador-codificacion-filas"
   ],
   "savings-goal-calculator": ["loan-amortization-extra-payment-calculator", "zero-percent-financing-vs-cash", "early-payment-discount-vs-keep-cash", "how-much-is-working-from-home-worth"],
-  "loan-amortization-extra-payment-calculator": ["savings-goal-calculator", "auto-loan-refinance-longer-term-cost", "mortgage-discount-points-break-even", "extra-principal-to-remove-pmi", "is-gap-insurance-worth-it"],
+  "loan-amortization-extra-payment-calculator": ["savings-goal-calculator", "auto-loan-refinance-longer-term-cost", "mortgage-discount-points-break-even", "extra-principal-to-remove-pmi", "is-gap-insurance-worth-it", "debt-payoff-strategy-calculator"],
+  "debt-payoff-strategy-calculator": ["loan-amortization-extra-payment-calculator", "credit-card-interest-after-paying-off-balance", "savings-goal-calculator", "auto-loan-refinance-longer-term-cost"],
+  "effective-compensation-calculator": ["how-much-raise-changing-jobs-worth-it", "what-freelance-hourly-rate-equals-my-salary", "how-much-is-working-from-home-worth", "compare-commute-costs", "is-unlimited-pto-better-than-fixed-pto"],
   "zero-percent-financing-vs-cash": ["savings-goal-calculator", "loan-amortization-extra-payment-calculator", "credit-card-interest-after-paying-off-balance", "extra-principal-to-remove-pmi", "mortgage-discount-points-break-even", "mortgage-escrow-shortage-payment-increase"],
   "early-payment-discount-vs-keep-cash": ["savings-goal-calculator", "loan-amortization-extra-payment-calculator"],
 };

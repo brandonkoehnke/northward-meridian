@@ -216,6 +216,14 @@
       "reviews": []
     },
     {
+      "slug": "debt-payoff-strategy-calculator",
+      "href": "/guides/debt-payoff-strategy-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Bounded assumption-based financial arithmetic; review rate/compensation assumptions and primary sources, not contractual or legal advice.",
+      "reviews": []
+    },
+    {
       "slug": "dehumidifier-replacement-energy-payback",
       "href": "/guides/dehumidifier-replacement-energy-payback",
       "locale": "en",
@@ -269,6 +277,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "effective-compensation-calculator",
+      "href": "/guides/effective-compensation-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Bounded assumption-based financial arithmetic; review rate/compensation assumptions and primary sources, not contractual or legal advice.",
       "reviews": []
     },
     {

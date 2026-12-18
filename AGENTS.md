@@ -57,3 +57,20 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
   qualification infrastructure failures.
 - Use actual accessible control names from shared components
   and localization definitions when authoring browser tests.
+
+## Full-page screenshot capture requirements
+
+- Use the shared screenshot infrastructure in screenshots.spec.mjs.
+- Establish page-load, font and stable document-dimension readiness
+  before requesting full-page screenshots.
+- Record viewport dimensions, document dimensions and device pixel ratio.
+- Permit one explicitly logged recovery attempt only for the
+  recognized Chromium screenshot capture protocol failure.
+- Do not extend screenshot recovery behavior to functional or
+  mathematical assertions.
+- Keep initial full-page capture serial unless independently
+  qualified evidence supports higher concurrency.
+- Preserve eight-worker local functional qualification and
+  four-worker populated visual qualification.
+- Verify screenshot test collection before execution.
+- Preserve evidence freshness, hashes and candidate-tree identity.
