@@ -214,3 +214,7 @@ The final documentation-only closeout follows the recorded
 application and test candidate without changing runtime behavior.
 
 Next checkpoint: FOUNDATIONS-1B2.
+
+## E numerical maintenance follow-up
+
+The historical B1 release evidence above remains intact. E corrects the verified long/high-rate conditioning issue in both known-term and contractual-payment modes, and verifies minimum sufficient alternative-payment cents using exact rational arithmetic. B1's live model no longer uses repeated binary subtraction for contractual payments. See `FOUNDATIONS1_CHECKPOINT_E.md` for independent evidence and final qualification status.

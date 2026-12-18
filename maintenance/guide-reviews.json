@@ -664,6 +664,14 @@
       "reviews": []
     },
     {
+      "slug": "opportunity-cost-calculator",
+      "href": "/guides/opportunity-cost-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential financial assumptions: review primary sources, cash-flow and compounding conventions, inverse boundaries and model limitations.",
+      "reviews": []
+    },
+    {
       "slug": "passport-arrival-before-trip-planner",
       "href": "/guides/passport-arrival-before-trip-planner",
       "locale": "en",
@@ -808,6 +816,14 @@
       "reviews": []
     },
     {
+      "slug": "retirement-contribution-gap-calculator",
+      "href": "/guides/retirement-contribution-gap-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Retirement planning and employer contribution assumptions: verify primary sources, target basis, capped match, inverse boundaries and limitations; do not infer plan law or safe withdrawals.",
+      "reviews": []
+    },
+    {
       "slug": "revisar-csv-delimitador-codificacion-filas",
       "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
       "locale": "es",
@@ -925,6 +941,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "time-value-of-money-calculator",
+      "href": "/guides/time-value-of-money-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential financial assumptions: review primary sources, cash-flow and compounding conventions, inverse boundaries and model limitations.",
       "reviews": []
     },
     {

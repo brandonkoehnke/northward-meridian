@@ -17,10 +17,10 @@ export function calculateDebt(draft: DebtDraft): { errors: Errors; result: DebtR
   const errors: Errors = {};
   if (draft.debts.length < 1 || draft.debts.length > MAX_DEBTS) errors.debts = `Enter 1 to ${MAX_DEBTS} debts.`;
   if (!debtStrategies.includes(draft.strategy)) errors.strategy = 'Choose a supported strategy.';
-  const debts = draft.debts.slice(0, MAX_DEBTS).map(d => ({ id: d.id,
+  const debts = draft.debts.slice(0, MAX_DEBTS).map(d => { const annualRatePercent=readNumber(d.annualRate, `debt.${d.id}.annualRate`, { min: 0, max: 100 }, errors); return { id: d.id,
     principal: readNumber(d.balance, `debt.${d.id}.balance`, { min: 0, max: MAX_INPUT_MONEY }, errors),
-    rate: readNumber(d.annualRate, `debt.${d.id}.annualRate`, { min: 0, max: 100 }, errors) / 1200,
-    minimum: readNumber(d.minimum, `debt.${d.id}.minimum`, { min: 0, max: MAX_INPUT_MONEY }, errors) }));
+    annualRatePercent, rate: annualRatePercent / 1200,
+    minimum: readNumber(d.minimum, `debt.${d.id}.minimum`, { min: 0, max: MAX_INPUT_MONEY }, errors) }; });
   const budget = readNumber(draft.budget, 'budget', { min: 0, max: MAX_INPUT_MONEY }, errors);
   const periods = readNumber(draft.horizon, 'horizon', { min: 1, max: MAX_PERIODS, integer: true }, errors);
   const events = readEvents(draft.events, periods, errors);
@@ -43,7 +43,7 @@ export function debtSummary(r: DebtResult) {
     ...r.scenarios.map(s => `${strategyLabel[s.strategy]}: ${s.status}; payoff ${label(s.payoffMonth)}; first initially open debt paid ${label(s.firstPayoffMonth)}; interest accrued ${money(s.interest)}; cash paid ${money(s.paid)}; ending debt ${money(s.balance)}; unpaid interest added ${money(s.capitalizedInterest)}; unused scheduled windfalls ${money(s.unusedWindfall)}; unused regular cash during modeled months ${money(s.unusedBudget)}.`),
     `Selected schedule: ${strategyLabel[r.selected.strategy]}.`,
     ...r.selected.accounts.map(a => `Debt ${a.id}: payoff ${label(a.payoffMonth)}; ending balance ${money(a.balance)}; interest accrued ${money(a.interest)}; paid ${money(a.paid)}.`),
-    'Same budget and windfalls in each scenario. Monthly interest = opening balance * annual rate / 12. Minimums first; remaining budget then windfall rolls through priority debts. Snowball ranks post-minimum amounts still due; equal priorities use stable debt IDs. Unpaid interest is capitalized. No new charges, changing rates/minima, fees, daily accrual, grace periods, contractual allocation rules or legal priority claims. Incomplete projections are not lifetime payoff costs. Full precision internally; display rounds to cents. Private values stay in page memory unless explicitly exported.'
+    'Same budget and windfalls in each scenario. Monthly interest = opening balance * annual rate / 12. Minimums first; remaining budget then windfall rolls through priority debts. Snowball ranks post-minimum amounts still due; equal priorities use stable debt IDs. Unpaid interest is capitalized. No new charges, changing rates/minima, fees, daily accrual, grace periods, contractual allocation rules or legal priority claims. Incomplete projections are not lifetime payoff costs. High-precision decimal cash ledger; display rounds to cents. A positive sub-cent balance is not treated as paid off. Private values stay in page memory unless explicitly exported.'
   ].join('\n');
 }
 export function debtCsv(r: DebtResult) {

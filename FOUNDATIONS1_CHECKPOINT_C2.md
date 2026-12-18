@@ -102,3 +102,7 @@ This final documentation-only closeout preserves the qualified
 application and test candidate without modifying runtime behavior.
 
 Next action: Wave 2 pull request and production qualification.
+
+## Wave 2 production closeout
+
+Owner confirmed merge and remote branch deletion. After the initial 404/159-URL snapshot, the canonical www production check passed for all four new routes (HTTP 200, canonical and sitemap true; 163 sitemap URLs). All four IndexNow submissions were then accepted again (HTTP 200). This does not establish actual indexing, interactive production smoke testing or analytics ingestion. The merge commit hash was not supplied; the committed Wave 2 tree is `4202b862703d9a5d05e2edf03277eb4d8ea8fee5` and D1 requires synchronized origin/main at that tree.

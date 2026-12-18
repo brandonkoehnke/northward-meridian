@@ -976,6 +976,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "opportunity-cost-calculator",
+      "href": "/guides/opportunity-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1D1-owner-qualification"
+    },
+    {
       "slug": "passport-arrival-before-trip-planner",
       "href": "/guides/passport-arrival-before-trip-planner",
       "locale": "en",
@@ -1192,6 +1204,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "retirement-contribution-gap-calculator",
+      "href": "/guides/retirement-contribution-gap-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1D2-owner-qualification"
+    },
+    {
       "slug": "revisar-csv-delimitador-codificacion-filas",
       "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
       "locale": "es",
@@ -1370,6 +1394,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "time-value-of-money-calculator",
+      "href": "/guides/time-value-of-money-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1D1-owner-qualification"
     },
     {
       "slug": "timelapse-camera-storage-battery-planner",

@@ -84,3 +84,17 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 
 - C2 uses a stable known-level-term mortgage schedule without migrating previously qualified contractual-payment models. Preserve independent numerical conditioning and cash conservation tests; review any legacy-engine migration separately.
 - For multi-matrix qualification, retain only a successful exact-parent/exact-candidate receipt and matching report hash for each matrix separately. A missing receipt requires executing that matrix; invalid or mismatched evidence stops qualification. Run the final full repository gate after visual capture.
+
+## D1 equal-resource and inverse conventions
+
+- Opportunity comparisons must match initial and recurring resources and preserve the original debt payment after extra principal; distinguish modeled spending, retained cash, invested assets and debt. Verify allocation conservation and avoid claiming personal recommendations.
+- TVM inverse results must satisfy the supported rate/term domain and a verified nonnegative forward balance path; distinguish no solution, ambiguity and invalid inputs. Use the documented timing and rate basis rather than silently mixing effective rates and note APR.
+
+## D2 retirement and final release gate
+
+- Separate starting personal, fixed employer and explicitly capped matching deposits. Annual personal increases occur every 12 months; the fixed employer amount and eligible cap stay fixed. Solve the starting contribution in whole cents; verify the resulting forward plan. A balance target is not a retirement-readiness or safe-withdrawal determination. Do not hardcode statutory limits.
+- Preserve existing public-preset entry order and immutable identities. D2 is an intermediate checkpoint: qualify its new browser cases in all three engines plus full Chromium QA. E must execute the complete current FOUNDATIONS and historical legacy matrices against the final corrected candidate before release.
+
+## Final FOUNDATIONS maintenance
+
+E repairs verified B1/B2 numerical-conditioning defects, keeping derived loan terms separate from entered cash budgets. Reuse stable fixed-term and bounded high-precision decimal ledgers only where their conventions fit. Preserve independent previous fixtures; positive sub-cent balances are not automatically paid off. Run the complete matrices and full gate after engine changes. Worker diagnostics use identical candidate/build/test inventory; never change CI defaults or reduce coverage to improve timing. See `FOUNDATIONS1_CHECKPOINT_E.md`.

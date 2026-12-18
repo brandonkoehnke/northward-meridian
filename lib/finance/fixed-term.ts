@@ -1,7 +1,7 @@
 /** Numerically stable remaining-term schedule for known level-payment loans.
  * Reuses the existing payment formula and amortization row contract, but avoids
  * repeatedly subtracting nearly equal interest and payments on long/high-rate terms.
- * Contractual-payment/negative-amortization models retain amortizeFixedRate unchanged.
+ * Entered contractual payments and debt allocation use the separate decimal ledger.
  */
 import { levelPayment, type AmortizationResult, type AmortizationRow } from './amortization.ts';
 import { bounded, eventMap, modelAmount, moneyTolerance, MAX_INPUT_MONEY, MAX_PERIODS, type CashEvent } from './common.ts';

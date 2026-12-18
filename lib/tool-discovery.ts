@@ -12,6 +12,9 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
   "id": "saving-investing",
   "label": "Plan savings and compare cash choices",
   "slugs": [
+    "retirement-contribution-gap-calculator",
+    "opportunity-cost-calculator",
+    "time-value-of-money-calculator",
     "savings-goal-calculator",
     "apy-apr-effective-rate-converter",
     "real-return-purchasing-power-calculator",
@@ -127,7 +130,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "is-unlimited-pto-better-than-fixed-pto",
       "what-freelance-hourly-rate-equals-my-salary",
       "is-a-professional-certification-worth-it",
-      "effective-compensation-calculator"
+      "effective-compensation-calculator",
+      "retirement-contribution-gap-calculator"
     ]
   }
 ];

@@ -674,3 +674,15 @@ Wave 1 PR #20 (`669d0e7`) is live: 145 guides, 144 interactive tools, 457 requir
 ## FOUNDATIONS-1 C2 candidate
 
 Wave 1 remains live (145 guides / 144 tools). C1 is committed; C2 adds mortgage cash-flow and matched-budget mortgage-vs-invest tools, bringing the local candidate to 149 guides / 148 tools. See `FOUNDATIONS1_CHECKPOINT_C2.md` for independent model evidence, numerical bounds and pending release gates. No new dependencies.
+
+## FOUNDATIONS-1 Wave 3 in development
+
+Wave 2 production has 149 guides/148 tools; owner verified the four new routes, canonicals, sitemap and IndexNow acceptance. D1 candidate adds Opportunity Cost and Time Value of Money (151 guides/150 tools) with equal-resource comparisons and signed periodic cash flows. See FOUNDATIONS1_CHECKPOINT_D1.md for qualification status and limitations. Production publication remains pending Wave 3 completion.
+
+## FOUNDATIONS-1 D2 candidate
+
+All eleven planned financial products are implemented locally. D2 adds a retirement savings target and starting contribution gap planner, bringing the candidate to 152 guides / 151 tools. See `FOUNDATIONS1_CHECKPOINT_D2.md`. Production remains at Wave 2's 149 guides / 148 tools until D2 qualification, E maintenance and final Wave 3 release. No new dependencies or retirement-law calculations.
+
+## FOUNDATIONS-1 final maintenance candidate
+
+D2 reported successful local automated QA (564 required passes, 152 optional skips). E repairs long/high-rate loan and debt arithmetic; 152 guides/151 tools unchanged. All 1430 FOUNDATIONS model groups and four source-audit groups passed in the development environment. Full browser qualification, performance measurements, human acceptance and production release remain pending; see `FOUNDATIONS1_CHECKPOINT_E.md` and `QA_SETUP.md`. No new dependencies or analytics policy changes.

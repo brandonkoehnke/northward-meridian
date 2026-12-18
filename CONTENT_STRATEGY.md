@@ -2048,3 +2048,15 @@ Wave 1 was released on December 18, 2026 (PR #20, `669d0e7`). Four guides are li
 ## FOUNDATIONS-1 C2 implementation
 
 Eight of eleven products are implemented (149 guide / 148 tool candidate). Wave 2 combines C1 rates/purchasing power and C2 mortgage decisions; publication remains pending qualification and release. After Wave 2 verification proceed to D1 opportunity cost and TVM, then D2 retirement and E closeout. Preserve January 10, 2027 strategic review and distribution roadmap; no additional infrastructure initiative planned.
+
+## Wave 3 implementation
+
+Wave 2 is released; D1 implements two additional foundational products, bringing the candidate to ten of eleven. D2 retirement and E final acceptance remain, including the B1 numerical-conditioning follow-up. Preserve the January 10, 2027 strategic review and distribution preparation; no new infrastructure initiative or broadened product scope.
+
+## FOUNDATIONS-1 D2 candidate
+
+All eleven planned products are implemented at the 152-guide / 151-tool candidate inventory, with retirement contributions linked to the savings, purchasing-power, TVM and compensation workflows. D2 is not a production release. Complete E's numerical maintenance, comprehensive qualification and release before starting another broad product initiative. Preserve the existing distribution pilot, no unauthorized outreach, and January 10, 2027 strategy review. Do not extend the eleven-product scope simply to increase inventory.
+
+## FOUNDATIONS-1 E release preparation
+
+All eleven products implemented at the planned 152/151 candidate inventory; E is targeted numerical maintenance and qualification, not a new product initiative. B1/B2 verified arithmetic defects are repaired in the E candidate. Production remains 149/148 until acceptance and release. Preserve approved selective CONTENT-9 then active DISTRIBUTION-1, followed by FLAGSHIP-1 and FOUNDATIONS-2; no further broad infrastructure gate. January 10, 2027 review remains scheduled. No acquisition or engagement outcome is inferred from implementation or test counts.

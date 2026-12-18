@@ -26,6 +26,109 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "retirement-contribution-gap-calculator",
+    title: "Retirement Savings Calculator: How Much More Should You Contribute?",
+    description: "Estimate your retirement contribution gap using current savings, target balance or spending, employer contributions, capped matching, inflation and return scenarios.",
+    category: "Personal Finance",
+    href: "/guides/retirement-contribution-gap-calculator",
+    locale: "en",
+    tags: [
+      "retirement savings calculator",
+      "retirement contribution calculator",
+      "retirement gap",
+      "401k savings calculator",
+      "retirement planning",
+      "employer match",
+      "retirement age",
+      "retirement target",
+      "retirement contribution gap"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning",
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "7 min",
+    recommendedFor: "People comparing their current personal and employer retirement contributions with a balance target at a chosen date.",
+    bottomLine: "Estimate the starting personal contribution needed to meet an entered retirement target, after employer contributions and inflation. Compare assumptions and timing; a balance target alone does not establish retirement readiness.",
+    tool: {
+      anchor: "nm-retirement-contribution-gap-calculator",
+      type: "calculator",
+      name: "Retirement Contribution Gap Planner",
+      description: "Estimate your retirement contribution gap using current savings, target balance or spending, employer contributions, capped matching, inflation and return scenarios."
+    }
+  },
+  {
+    slug: "opportunity-cost-calculator",
+    title: "Opportunity Cost Calculator: Spend, Save, Invest or Pay Debt?",
+    description: "Estimate the future value of money spent today or monthly. Compare retaining cash, investing and optional fixed-rate debt repayment using equal cash resources and inflation-adjusted results.",
+    category: "Personal Finance",
+    href: "/guides/opportunity-cost-calculator",
+    locale: "en",
+    tags: [
+      "opportunity cost calculator",
+      "cost of spending",
+      "spend vs save",
+      "foregone future value",
+      "debt vs invest",
+      "recurring spending",
+      "invest instead of spending"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning",
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Anyone weighing a purchase, recurring expense or alternative use of available cash.",
+    bottomLine: "Compare the same cash resources at the same horizon. Separate foregone growth from original spending, and compare assets less debt when debt is included. Financial differences do not measure the personal value of a purchase.",
+    tool: {
+      anchor: "nm-opportunity-cost-calculator",
+      type: "calculator",
+      name: "Opportunity Cost Calculator",
+      description: "Estimate the future value of money spent today or monthly. Compare retaining cash, investing and optional fixed-rate debt repayment using equal cash resources and inflation-adjusted results."
+    }
+  },
+  {
+    slug: "time-value-of-money-calculator",
+    title: "Time Value of Money Calculator: Present Value, Future Value, Payment, Rate and Term",
+    description: "Solve present or future value, regular payment, annual return or whole-period target timing. Compare ordinary and beginning payments with annual or monthly compounding.",
+    category: "Personal Finance",
+    href: "/guides/time-value-of-money-calculator",
+    locale: "en",
+    tags: [
+      "present value calculator",
+      "future value calculator",
+      "payment calculator",
+      "TVM",
+      "time value of money",
+      "annuity calculator",
+      "discount rate calculator",
+      "ordinary annuity",
+      "annuity due"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning",
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Anyone comparing amounts across time, regular deposits or withdrawals, or calculating an unknown payment, discount rate or target period.",
+    bottomLine: "Use one consistent effective annual rate and payment cadence. Solve only an identifiable variable, verify the forward balance and distinguish the timing of regular payments.",
+    tool: {
+      anchor: "nm-time-value-of-money-calculator",
+      type: "calculator",
+      name: "Time Value of Money Workbench",
+      description: "Solve present or future value, regular payment, annual return or whole-period target timing. Compare ordinary and beginning payments with annual or monthly compounding."
+    }
+  },
+  {
     slug: "mortgage-cash-flow-calculator",
     title: "Mortgage Payment Calculator: Principal, Interest and Full Housing Costs",
     description: "Estimate monthly mortgage principal and interest, taxes, insurance, PMI, HOA and maintenance reserves. Project extra principal, rising ownership costs and cash after payoff.",
@@ -282,7 +385,7 @@ export const guides: GuideSummary[] = [
       "purchase-financing"
     ],
     updated: "December 2026",
-    lastModified: "2026-12-17",
+    lastModified: "2026-12-18",
     readingTime: "7 min",
     recommendedFor: "Borrowers comparing monthly fixed-rate loan schedules and the effect of additional payments.",
     bottomLine: "Hold the regular payment and note rate constant when comparing extras. Check interest and actual cash paid, then confirm the lender uses the same interest and payment-allocation rules.",
@@ -3224,7 +3327,8 @@ const priorityRelated: Readonly<Record<string, readonly string[]>> = {
   "leave-job-repay-tuition-reimbursement": ["how-much-raise-changing-jobs-worth-it", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest"],
   "sign-on-bonus-repayment-calculator": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "leave-job-before-rsus-vest"],
   "leave-job-before-rsus-vest": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "sign-on-bonus-repayment-calculator"],
-  "401k-employer-match-vesting-leaving-job": ["how-much-raise-changing-jobs-worth-it", "401k-loan-after-leaving-job-offset", "leave-job-before-rsus-vest"],
+  "401k-employer-match-vesting-leaving-job": ["how-much-raise-changing-jobs-worth-it", "401k-loan-after-leaving-job-offset", "leave-job-before-rsus-vest", "retirement-contribution-gap-calculator"],
+  "401k-max-out-early-miss-employer-match": ["retirement-contribution-gap-calculator", "401k-employer-match-vesting-leaving-job"],
   "401k-loan-after-leaving-job-offset": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "401k-direct-indirect-rollover-withholding"],
   "idle-or-turn-car-off-fuel-efficiency": ["engine-braking-automatic-transmission", "highway-speed-fuel-cost-time-savings", "compare-commute-costs"],
   "engine-braking-automatic-transmission": ["idle-or-turn-car-off-fuel-efficiency", "highway-speed-fuel-cost-time-savings"],

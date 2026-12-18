@@ -207,6 +207,9 @@
       "id": "saving-investing",
       "label": "Plan savings and compare cash choices",
       "slugs": [
+        "retirement-contribution-gap-calculator",
+        "opportunity-cost-calculator",
+        "time-value-of-money-calculator",
         "savings-goal-calculator",
         "apy-apr-effective-rate-converter",
         "real-return-purchasing-power-calculator",
@@ -322,7 +325,8 @@
         "is-unlimited-pto-better-than-fixed-pto",
         "what-freelance-hourly-rate-equals-my-salary",
         "is-a-professional-certification-worth-it",
-        "effective-compensation-calculator"
+        "effective-compensation-calculator",
+        "retirement-contribution-gap-calculator"
       ]
     }
   ],
@@ -467,7 +471,8 @@
       "what-freelance-hourly-rate-equals-my-salary",
       "how-much-is-working-from-home-worth",
       "compare-commute-costs",
-      "is-unlimited-pto-better-than-fixed-pto"
+      "is-unlimited-pto-better-than-fixed-pto",
+      "retirement-contribution-gap-calculator"
     ],
     "apy-apr-effective-rate-converter": [
       "savings-goal-calculator",
@@ -479,7 +484,8 @@
       "savings-goal-calculator",
       "apy-apr-effective-rate-converter",
       "effective-compensation-calculator",
-      "zero-percent-financing-vs-cash"
+      "zero-percent-financing-vs-cash",
+      "retirement-contribution-gap-calculator"
     ],
     "mortgage-cash-flow-calculator": [
       "extra-mortgage-payment-vs-invest",
@@ -495,6 +501,30 @@
       "real-return-purchasing-power-calculator",
       "savings-goal-calculator",
       "extra-principal-to-remove-pmi"
+    ],
+    "opportunity-cost-calculator": [
+      "time-value-of-money-calculator",
+      "savings-goal-calculator",
+      "extra-mortgage-payment-vs-invest",
+      "real-return-purchasing-power-calculator",
+      "zero-percent-financing-vs-cash",
+      "debt-payoff-strategy-calculator"
+    ],
+    "time-value-of-money-calculator": [
+      "opportunity-cost-calculator",
+      "savings-goal-calculator",
+      "apy-apr-effective-rate-converter",
+      "real-return-purchasing-power-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "retirement-contribution-gap-calculator"
+    ],
+    "retirement-contribution-gap-calculator": [
+      "savings-goal-calculator",
+      "real-return-purchasing-power-calculator",
+      "time-value-of-money-calculator",
+      "effective-compensation-calculator",
+      "401k-max-out-early-miss-employer-match",
+      "401k-employer-match-vesting-leaving-job"
     ]
   },
   "browserTests": [
@@ -951,6 +981,12 @@
       ],
       "taskMembershipCount": 61,
       "note": "Append financial discovery contracts. Preserve GROWTH-2 baseline metadata, pilot identities, original task memberships and previously curated workflow order. New source candidates still need local qualification."
+    },
+    {
+      "initiative": "FOUNDATIONS-1D2",
+      "baseCommit": "4d6e078",
+      "taskMembershipCount": 70,
+      "note": "Add retirement to savings and job-change lenses and append related links without changing the original pilot or existing curated order."
     }
   ]
 }
