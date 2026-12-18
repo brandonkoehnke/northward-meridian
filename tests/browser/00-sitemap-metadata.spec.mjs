@@ -1,6 +1,8 @@
 import { test, expect } from '@playwright/test';
 import { guides } from '../../lib/guides.ts';
 import { SITE_PATHS } from '../../lib/locales.ts';
+import { sitemapCheck } from '../../scripts/production-check-core.mjs';
+import { catalogErrors, metadataCheck } from '../../scripts/dev2-core.mjs';
 
 const origin = 'https://www.northwardmeridian.com';
 const published = guides.filter(g => g.published);
@@ -13,7 +15,8 @@ test('sitemap and unique guide metadata', async ({
   request,
   page,
 }) => {
-  test.setTimeout(240000);
+  // Preserve the complete rendered metadata check at larger inventory sizes.
+  test.setTimeout(Math.max(240000, published.length * 2000));
 
   const res = await request.get('/sitemap.xml');
 
@@ -58,4 +61,16 @@ test('sitemap and unique guide metadata', async ({
     titles.add(title);
     descriptions.add(desc);
   }
+});
+
+// Inexpensive incremental metadata check; the rendered uniqueness sweep above
+// remains a required full-release test and is not replaced by this one.
+test(metadataCheck, async ({ request }) => {
+  expect(catalogErrors(guides)).toEqual([]);
+  const res = await request.get('/sitemap.xml');
+  expect(res.ok()).toBeTruthy();
+  const result = sitemapCheck(await res.text(), guides);
+  expect(result.errors).toEqual([]);
+  expect(result.count).toBe(SITE_PATHS.length + published.length);
+  expect(result.guideCount).toBe(published.length);
 });

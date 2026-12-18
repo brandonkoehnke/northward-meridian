@@ -17,7 +17,7 @@ export function buildCoverage({guides,inventory,selected,runStatus,requireFull})
   const toolsDetail=tools.map(g=>row(g.slug,'functional'));
   const count=(rows,key)=>rows.filter(r=>r[key]).length;
   const structuralPassed=count(guidesDetail,'passed'), functionalPassed=count(toolsDetail,'passed');
-  const requiredSiteTests=['directory inventory and filtering','sitemap and unique guide metadata',
+  const requiredSiteTests=['directory inventory and filtering','sitemap and unique guide metadata','sitemap registry parity and unique declared metadata',
     'growth analytics: first interaction, result, clipboard success and related navigation',
     'growth analytics: invalid inputs and reset do not create result events',
     'growth analytics: local file inputs send only registered public metadata',

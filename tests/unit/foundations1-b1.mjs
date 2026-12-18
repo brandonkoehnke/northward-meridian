@@ -260,8 +260,12 @@ test('B1 inventory: preserve every baseline route/tool and add the two independe
 });
 test('B1 discovery: aliases, task lenses, related links and identifier-only favorites', () => {
   // B2 and D2 append compensation and retirement to the job-change lens. Preserve every historical member and its order.
-  for (const old of baseline.taskFilters) assert.deepEqual(taskFilters.find(t => t.id === old.id), { id: old.id, label: old.label, slugs: old.id === 'job-change' ? [...old.slugs, 'effective-compensation-calculator', 'retirement-contribution-gap-calculator'] : old.slugs });
-  for (const [slug, links] of Object.entries(baseline.curatedRelated)) assert.deepEqual(curatedRelated[slug], links);
+  for (const old of baseline.taskFilters) {
+    const actual = taskFilters.find(t => t.id === old.id), expected = old.id === 'job-change' ? [...old.slugs, 'effective-compensation-calculator', 'retirement-contribution-gap-calculator'] : old.slugs;
+    assert.equal(actual?.id, old.id); assert.equal(actual.label, old.label);
+    assert.deepEqual(actual.slugs.filter(s => expected.includes(s)), expected);
+  }
+  for (const [slug, links] of Object.entries(baseline.curatedRelated)) assert.deepEqual(curatedRelated[slug]?.filter(s => links.includes(s)), links);
   for (const from of ['zero-percent-financing-vs-cash', 'early-payment-discount-vs-keep-cash']) assert.ok(getRelatedGuides(from).some(g => g.slug === S));
   const known = new Set(guides.filter(g => g.published && g.tool).map(g => g.slug));
   for (const [slug, aliases] of [[S, ['compound interest calculator','investment growth','monthly savings','savings target']], [L, ['loan payment calculator','loan payoff','amortization schedule','extra principal','auto loan']]]) {

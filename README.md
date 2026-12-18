@@ -1,5 +1,9 @@
 # Northward Meridian
 
+## Current development baseline — DEV-2 (December 18, 2026)
+
+FOUNDATIONS-1 is released: 152 guides / 151 tools (142/141 EN, 10/10 ES). Owner confirmed Wave 3's 166 sitemap URLs, five route/canonical/sitemap checks and five accepted IndexNow submissions. Recovery tree `a821f75481bedc1fed73231f6905e2bb7b3abf87`; final Wave 3 local qualification 571 required passes / 152 optional skips, 1,430 model groups and both matrices. Actual merge SHA and production smoke/real GA ingestion remain distinct. DEV-2 is an unqualified tooling candidate, not a deployment. Read `DEV2_IMPLEMENTATION.md` for the current workflow. Stage changes, `npm run qa:affected -- --plan`, then `npm run qa:affected -- --links` for each local 10–20-guide checkpoint; `npm run qa` once before the integrated production PR (and unchanged CI). Post-merge `npm run release:batch -- --base <prior-production-commit> --plan`, verify correct Vercel deployment and smoke, then `--submit` explicitly. Targeted QA does not replace the full gate. Older status sections are historical.
+
 ## Current development baseline - FOUNDATIONS-1 B1 candidate (December 17, 2026)
 
 TOOL-UX-1 and DEV-1 are merged; production/main recovery point is `7bc5ff0`. Checkpoint A is qualified and committed at `96c4618` on `growth/foundations-1-wave1` (owner full QA 408 required passes / 141 optional skips, 141/141 structural, 140/140 functional). DEV-1 preserves eight local workers and two CI workers. These are historical owner-local results, not a live production guarantee.

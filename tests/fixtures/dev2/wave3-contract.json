@@ -1,0 +1,1815 @@
+{
+  "tree": "a821f75481bedc1fed73231f6905e2bb7b3abf87",
+  "guides": [
+    {
+      "slug": "retirement-contribution-gap-calculator",
+      "href": "/guides/retirement-contribution-gap-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-retirement-contribution-gap-calculator"
+      }
+    },
+    {
+      "slug": "opportunity-cost-calculator",
+      "href": "/guides/opportunity-cost-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-opportunity-cost-calculator"
+      }
+    },
+    {
+      "slug": "time-value-of-money-calculator",
+      "href": "/guides/time-value-of-money-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-time-value-of-money-calculator"
+      }
+    },
+    {
+      "slug": "mortgage-cash-flow-calculator",
+      "href": "/guides/mortgage-cash-flow-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-mortgage-cash-flow-calculator"
+      }
+    },
+    {
+      "slug": "extra-mortgage-payment-vs-invest",
+      "href": "/guides/extra-mortgage-payment-vs-invest",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-extra-mortgage-payment-vs-invest"
+      }
+    },
+    {
+      "slug": "apy-apr-effective-rate-converter",
+      "href": "/guides/apy-apr-effective-rate-converter",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-apy-apr-effective-rate-converter"
+      }
+    },
+    {
+      "slug": "real-return-purchasing-power-calculator",
+      "href": "/guides/real-return-purchasing-power-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-real-return-purchasing-power-calculator"
+      }
+    },
+    {
+      "slug": "effective-compensation-calculator",
+      "href": "/guides/effective-compensation-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-effective-compensation-calculator"
+      }
+    },
+    {
+      "slug": "debt-payoff-strategy-calculator",
+      "href": "/guides/debt-payoff-strategy-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-debt-payoff-strategy-calculator"
+      }
+    },
+    {
+      "slug": "savings-goal-calculator",
+      "href": "/guides/savings-goal-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-savings-goal-calculator"
+      }
+    },
+    {
+      "slug": "loan-amortization-extra-payment-calculator",
+      "href": "/guides/loan-amortization-extra-payment-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-loan-amortization-extra-payment-calculator"
+      }
+    },
+    {
+      "slug": "revisar-csv-delimitador-codificacion-filas",
+      "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
+      "locale": "es",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-revisar-csv-delimitador-codificacion-filas"
+      }
+    },
+    {
+      "slug": "revisar-metadatos-exif-gps-fotos",
+      "href": "/es/guides/revisar-metadatos-exif-gps-fotos",
+      "locale": "es",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-revisar-metadatos-exif-gps-fotos"
+      }
+    },
+    {
+      "slug": "3d-printing-filament-inventory-job-planner",
+      "href": "/guides/3d-printing-filament-inventory-job-planner",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-3d-printing-filament-inventory-job-planner"
+      }
+    },
+    {
+      "slug": "shipping-box-fit-dim-optimizer",
+      "href": "/guides/shipping-box-fit-dim-optimizer",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-shipping-box-fit-dim-optimizer"
+      }
+    },
+    {
+      "slug": "srt-webvtt-subtitle-preflight-checker",
+      "href": "/guides/srt-webvtt-subtitle-preflight-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-srt-webvtt-subtitle-preflight-checker"
+      }
+    },
+    {
+      "slug": "photo-print-resolution-crop-planner",
+      "href": "/guides/photo-print-resolution-crop-planner",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-photo-print-resolution-crop-planner"
+      }
+    },
+    {
+      "slug": "exif-gps-privacy-checker",
+      "href": "/guides/exif-gps-privacy-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-exif-gps-privacy-checker"
+      }
+    },
+    {
+      "slug": "cross-platform-file-name-path-compatibility-checker",
+      "href": "/guides/cross-platform-file-name-path-compatibility-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-cross-platform-file-name-path-compatibility-checker"
+      }
+    },
+    {
+      "slug": "text-encoding-line-ending-checker",
+      "href": "/guides/text-encoding-line-ending-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-text-encoding-line-ending-checker"
+      }
+    },
+    {
+      "slug": "csv-import-preflight-checker",
+      "href": "/guides/csv-import-preflight-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-csv-import-preflight-checker"
+      }
+    },
+    {
+      "slug": "precheck-global-entry-nexus-clear-comparacion",
+      "href": "/es/guides/precheck-global-entry-nexus-clear-comparacion",
+      "locale": "es",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-precheck-global-entry-nexus-clear-comparacion"
+      }
+    },
+    {
+      "slug": "usps-en-transito-llegando-tarde",
+      "href": "/es/guides/usps-en-transito-llegando-tarde",
+      "locale": "es",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-usps-en-transito-llegando-tarde"
+      }
+    },
+    {
+      "slug": "camping-power-station-daily-energy-planner",
+      "href": "/guides/camping-power-station-daily-energy-planner",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-camping-power-station-daily-energy-planner"
+      }
+    },
+    {
+      "slug": "usb-drive-smaller-than-advertised-capacity-checker",
+      "href": "/guides/usb-drive-smaller-than-advertised-capacity-checker",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-usb-drive-smaller-than-advertised-capacity-checker"
+      }
+    },
+    {
+      "slug": "early-payment-discount-vs-keep-cash",
+      "href": "/guides/early-payment-discount-vs-keep-cash",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-early-payment-discount-vs-keep-cash"
+      }
+    },
+    {
+      "slug": "rv-shore-power-load-checker",
+      "href": "/guides/rv-shore-power-load-checker",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-rv-shore-power-load-checker"
+      }
+    },
+    {
+      "slug": "rent-vs-buy-camera-gear",
+      "href": "/guides/rent-vs-buy-camera-gear",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-rent-vs-buy-camera-gear"
+      }
+    },
+    {
+      "slug": "college-meal-plan-cost-per-meal",
+      "href": "/guides/college-meal-plan-cost-per-meal",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-college-meal-plan-cost-per-meal"
+      }
+    },
+    {
+      "slug": "uart-baud-rate-clock-tolerance-checker",
+      "href": "/guides/uart-baud-rate-clock-tolerance-checker",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-uart-baud-rate-clock-tolerance-checker"
+      }
+    },
+    {
+      "slug": "compare-college-financial-aid-offers",
+      "href": "/guides/compare-college-financial-aid-offers",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-compare-college-financial-aid-offers"
+      }
+    },
+    {
+      "slug": "i2c-pull-up-resistor-range-checker",
+      "href": "/guides/i2c-pull-up-resistor-range-checker",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-i2c-pull-up-resistor-range-checker"
+      }
+    },
+    {
+      "slug": "phone-trade-in-vs-private-sale",
+      "href": "/guides/phone-trade-in-vs-private-sale",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-phone-trade-in-vs-private-sale"
+      }
+    },
+    {
+      "slug": "prepay-lease-miles-vs-overage",
+      "href": "/guides/prepay-lease-miles-vs-overage",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-prepay-lease-miles-vs-overage"
+      }
+    },
+    {
+      "slug": "rental-car-toll-plan-worth-it",
+      "href": "/guides/rental-car-toll-plan-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-rental-car-toll-plan-worth-it"
+      }
+    },
+    {
+      "slug": "window-ac-vs-portable-ac-running-cost",
+      "href": "/guides/window-ac-vs-portable-ac-running-cost",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-window-ac-vs-portable-ac-running-cost"
+      }
+    },
+    {
+      "slug": "winter-tires-second-set-cost-comparison",
+      "href": "/guides/winter-tires-second-set-cost-comparison",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-winter-tires-second-set-cost-comparison"
+      }
+    },
+    {
+      "slug": "basic-economy-vs-main-cabin-real-cost",
+      "href": "/guides/basic-economy-vs-main-cabin-real-cost",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-basic-economy-vs-main-cabin-real-cost"
+      }
+    },
+    {
+      "slug": "usps-shipping-label-created-awaiting-item",
+      "href": "/guides/usps-shipping-label-created-awaiting-item",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-usps-shipping-label-created-awaiting-item"
+      }
+    },
+    {
+      "slug": "precheck-global-entry-nexus-clear-comparison",
+      "href": "/guides/precheck-global-entry-nexus-clear-comparison",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-precheck-global-entry-nexus-clear-comparison"
+      }
+    },
+    {
+      "slug": "usps-in-transit-next-facility-arriving-late",
+      "href": "/guides/usps-in-transit-next-facility-arriving-late",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-usps-in-transit-next-facility-arriving-late"
+      }
+    },
+    {
+      "slug": "power-bank-wh-airplane-carry-on-checker",
+      "href": "/guides/power-bank-wh-airplane-carry-on-checker",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-power-bank-wh-airplane-carry-on-checker"
+      }
+    },
+    {
+      "slug": "passport-arrival-before-trip-planner",
+      "href": "/guides/passport-arrival-before-trip-planner",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-passport-arrival-before-trip-planner"
+      }
+    },
+    {
+      "slug": "checked-baggage-vs-shipping-luggage",
+      "href": "/guides/checked-baggage-vs-shipping-luggage",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-checked-baggage-vs-shipping-luggage"
+      }
+    },
+    {
+      "slug": "airline-24-hour-cancellation-rule-checker",
+      "href": "/guides/airline-24-hour-cancellation-rule-checker",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-airline-24-hour-cancellation-rule-checker"
+      }
+    },
+    {
+      "slug": "national-park-annual-pass-cost-comparison",
+      "href": "/guides/national-park-annual-pass-cost-comparison",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-national-park-annual-pass-cost-comparison"
+      }
+    },
+    {
+      "slug": "credit-card-interest-after-paying-off-balance",
+      "href": "/guides/credit-card-interest-after-paying-off-balance",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-credit-card-interest-after-paying-off-balance"
+      }
+    },
+    {
+      "slug": "water-meter-leak-cost-calculator",
+      "href": "/guides/water-meter-leak-cost-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-water-meter-leak-cost-calculator"
+      }
+    },
+    {
+      "slug": "timelapse-camera-storage-battery-planner",
+      "href": "/guides/timelapse-camera-storage-battery-planner",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-timelapse-camera-storage-battery-planner"
+      }
+    },
+    {
+      "slug": "ups-watts-va-capacity-check",
+      "href": "/guides/ups-watts-va-capacity-check",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-ups-watts-va-capacity-check"
+      }
+    },
+    {
+      "slug": "401k-loan-after-leaving-job-offset",
+      "href": "/guides/401k-loan-after-leaving-job-offset",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-401k-loan-after-leaving-job-offset"
+      }
+    },
+    {
+      "slug": "led-series-resistor-tolerance-check",
+      "href": "/guides/led-series-resistor-tolerance-check",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-led-series-resistor-tolerance-check"
+      }
+    },
+    {
+      "slug": "wallpaper-pattern-repeat-roll-calculator",
+      "href": "/guides/wallpaper-pattern-repeat-roll-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-wallpaper-pattern-repeat-roll-calculator"
+      }
+    },
+    {
+      "slug": "extra-principal-to-remove-pmi",
+      "href": "/guides/extra-principal-to-remove-pmi",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-extra-principal-to-remove-pmi"
+      }
+    },
+    {
+      "slug": "mortgage-discount-points-break-even",
+      "href": "/guides/mortgage-discount-points-break-even",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-mortgage-discount-points-break-even"
+      }
+    },
+    {
+      "slug": "401k-direct-indirect-rollover-withholding",
+      "href": "/guides/401k-direct-indirect-rollover-withholding",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-401k-direct-indirect-rollover-withholding"
+      }
+    },
+    {
+      "slug": "dehumidifier-replacement-energy-payback",
+      "href": "/guides/dehumidifier-replacement-energy-payback",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-dehumidifier-replacement-energy-payback"
+      }
+    },
+    {
+      "slug": "will-furniture-fit-through-doorway",
+      "href": "/guides/will-furniture-fit-through-doorway",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-will-furniture-fit-through-doorway"
+      }
+    },
+    {
+      "slug": "cloud-backup-upload-time-calculator",
+      "href": "/guides/cloud-backup-upload-time-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "nm-cloud-backup-upload-time-calculator"
+      }
+    },
+    {
+      "slug": "mortgage-escrow-shortage-payment-increase",
+      "href": "/guides/mortgage-escrow-shortage-payment-increase",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nm-mortgage-escrow-shortage-payment-increase"
+      }
+    },
+    {
+      "slug": "usps-shipping-partner-awaiting-item",
+      "href": "/guides/usps-shipping-partner-awaiting-item",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "nm-usps-shipping-partner-awaiting-item"
+      }
+    },
+    {
+      "slug": "dash-cam-sd-card-recording-time",
+      "href": "/guides/dash-cam-sd-card-recording-time",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "dash-cam-retention"
+      }
+    },
+    {
+      "slug": "time-of-use-electricity-rate-plan-comparison",
+      "href": "/guides/time-of-use-electricity-rate-plan-comparison",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "time-of-use-comparison"
+      }
+    },
+    {
+      "slug": "android-phone-charges-but-no-usb-file-transfer",
+      "href": "/guides/android-phone-charges-but-no-usb-file-transfer",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "android-transfer-checker"
+      }
+    },
+    {
+      "slug": "email-attachment-smaller-than-message-size-limit",
+      "href": "/guides/email-attachment-smaller-than-message-size-limit",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "attachment-size-checker"
+      }
+    },
+    {
+      "slug": "zip-extraction-disk-space-needed",
+      "href": "/guides/zip-extraction-disk-space-needed",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "zip-space-checker"
+      }
+    },
+    {
+      "slug": "car-insurance-pay-in-full-vs-monthly",
+      "href": "/guides/car-insurance-pay-in-full-vs-monthly",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "premium-installment-comparison"
+      }
+    },
+    {
+      "slug": "auto-loan-refinance-longer-term-cost",
+      "href": "/guides/auto-loan-refinance-longer-term-cost",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "refinance-comparison"
+      }
+    },
+    {
+      "slug": "401k-max-out-early-miss-employer-match",
+      "href": "/guides/401k-max-out-early-miss-employer-match",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "match-timing-comparison"
+      }
+    },
+    {
+      "slug": "usps-entregado-a-agente-no-recibi-paquete",
+      "href": "/es/guides/usps-entregado-a-agente-no-recibi-paquete",
+      "locale": "es",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "lista-agente-usps"
+      }
+    },
+    {
+      "slug": "usps-insufficient-address-no-such-number",
+      "href": "/guides/usps-insufficient-address-no-such-number",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "address-return-checker"
+      }
+    },
+    {
+      "slug": "ev-charging-per-minute-vs-kwh",
+      "href": "/guides/ev-charging-per-minute-vs-kwh",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "charging-tariff-comparison"
+      }
+    },
+    {
+      "slug": "windows-zip-destination-path-too-long",
+      "href": "/guides/windows-zip-destination-path-too-long",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "zip-path-checker"
+      }
+    },
+    {
+      "slug": "size-on-disk-larger-than-file-size",
+      "href": "/guides/size-on-disk-larger-than-file-size",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "allocation-comparison"
+      }
+    },
+    {
+      "slug": "401k-employer-match-vesting-leaving-job",
+      "href": "/guides/401k-employer-match-vesting-leaving-job",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "vesting-comparison"
+      }
+    },
+    {
+      "slug": "usps-awaiting-delivery-scan",
+      "href": "/guides/usps-awaiting-delivery-scan",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "delivery-scan-checker"
+      }
+    },
+    {
+      "slug": "heat-pump-auxiliary-heat-cost",
+      "href": "/guides/heat-pump-auxiliary-heat-cost",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "aux-heat-cost"
+      }
+    },
+    {
+      "slug": "highway-speed-fuel-cost-time-savings",
+      "href": "/guides/highway-speed-fuel-cost-time-savings",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "highway-speed-comparison"
+      }
+    },
+    {
+      "slug": "file-too-large-for-fat32",
+      "href": "/guides/file-too-large-for-fat32",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "fat32-size-checker"
+      }
+    },
+    {
+      "slug": "home-insurance-claim-or-pay-out-of-pocket",
+      "href": "/guides/home-insurance-claim-or-pay-out-of-pocket",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "claim-comparison"
+      }
+    },
+    {
+      "slug": "usps-paquete-casillero-sin-llave",
+      "href": "/es/guides/usps-paquete-casillero-sin-llave",
+      "locale": "es",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "lista-casillero-usps"
+      }
+    },
+    {
+      "slug": "usb-c-dock-only-one-monitor",
+      "href": "/guides/usb-c-dock-only-one-monitor",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "dual-monitor-checker"
+      }
+    },
+    {
+      "slug": "leave-job-before-rsus-vest",
+      "href": "/guides/leave-job-before-rsus-vest",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "rsu-exit-calculator"
+      }
+    },
+    {
+      "slug": "google-takeout-json-files-not-matching-photos",
+      "href": "/guides/google-takeout-json-files-not-matching-photos",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "takeout-match-audit"
+      }
+    },
+    {
+      "slug": "cuanto-aumento-sueldo-cambiar-trabajo",
+      "href": "/es/guides/cuanto-aumento-sueldo-cambiar-trabajo",
+      "locale": "es",
+      "tool": {
+        "type": "calculator",
+        "anchor": "calculadora-aumento-sueldo"
+      }
+    },
+    {
+      "slug": "sign-on-bonus-repayment-calculator",
+      "href": "/guides/sign-on-bonus-repayment-calculator",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "sign-on-bonus-planner"
+      }
+    },
+    {
+      "slug": "usps-no-access-to-delivery-location",
+      "href": "/guides/usps-no-access-to-delivery-location",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "no-access-checker"
+      }
+    },
+    {
+      "slug": "compare-commute-costs",
+      "href": "/guides/compare-commute-costs",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "commute-cost-calculator"
+      }
+    },
+    {
+      "slug": "higher-wattage-usb-c-laptop-charger",
+      "href": "/guides/higher-wattage-usb-c-laptop-charger",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "charger-compatibility-checker"
+      }
+    },
+    {
+      "slug": "usps-delivered-to-agent-no-package",
+      "href": "/guides/usps-delivered-to-agent-no-package",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "agent-delivery-checker"
+      }
+    },
+    {
+      "slug": "verify-sha256-checksum",
+      "href": "/guides/verify-sha256-checksum",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "checksum-checker"
+      }
+    },
+    {
+      "slug": "find-duplicate-files-different-names",
+      "href": "/guides/find-duplicate-files-different-names",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "duplicate-finder"
+      }
+    },
+    {
+      "slug": "photo-date-checker",
+      "href": "/guides/photo-date-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "photo-date-tool"
+      }
+    },
+    {
+      "slug": "compare-two-folders-backup-checker",
+      "href": "/guides/compare-two-folders-backup-checker",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "folder-checker"
+      }
+    },
+    {
+      "slug": "extract-multiple-google-takeout-zip-files",
+      "href": "/guides/extract-multiple-google-takeout-zip-files",
+      "locale": "en",
+      "tool": {
+        "type": "utility",
+        "anchor": "archive-checker"
+      }
+    },
+    {
+      "slug": "does-a-heat-pump-dryer-need-a-drain",
+      "href": "/guides/does-a-heat-pump-dryer-need-a-drain",
+      "locale": "en",
+      "tool": null
+    },
+    {
+      "slug": "usps-available-for-pickup-no-notice",
+      "href": "/guides/usps-available-for-pickup-no-notice",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "pickup-readiness-checker"
+      }
+    },
+    {
+      "slug": "usps-delivered-to-parcel-locker-no-key",
+      "href": "/guides/usps-delivered-to-parcel-locker-no-key",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "parcel-locker-checker"
+      }
+    },
+    {
+      "slug": "which-google-takeout-files-can-i-delete",
+      "href": "/guides/which-google-takeout-files-can-i-delete",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "takeout-file-checker"
+      }
+    },
+    {
+      "slug": "why-do-my-photos-show-todays-date",
+      "href": "/guides/why-do-my-photos-show-todays-date",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "photo-date-checker"
+      }
+    },
+    {
+      "slug": "portable-power-station-shuts-off-with-battery-left",
+      "href": "/guides/portable-power-station-shuts-off-with-battery-left",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "shutdown-checker"
+      }
+    },
+    {
+      "slug": "ethernet-stuck-at-100-mbps",
+      "href": "/guides/ethernet-stuck-at-100-mbps",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "ethernet-checker"
+      }
+    },
+    {
+      "slug": "why-is-my-external-ssd-so-slow",
+      "href": "/guides/why-is-my-external-ssd-so-slow",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "ssd-checker"
+      }
+    },
+    {
+      "slug": "usb-c-monitor-not-working",
+      "href": "/guides/usb-c-monitor-not-working",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "usb-c-video-checker"
+      }
+    },
+    {
+      "slug": "keep-downsize-or-empty-storage-unit",
+      "href": "/guides/keep-downsize-or-empty-storage-unit",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "storage-decision-calculator"
+      }
+    },
+    {
+      "slug": "what-happens-to-files-when-you-cancel-cloud-storage",
+      "href": "/guides/what-happens-to-files-when-you-cancel-cloud-storage",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "cancellation-checker"
+      }
+    },
+    {
+      "slug": "can-i-use-ai-for-my-college-assignment",
+      "href": "/guides/can-i-use-ai-for-my-college-assignment",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "ai-policy-checker"
+      }
+    },
+    {
+      "slug": "leave-job-repay-tuition-reimbursement",
+      "href": "/guides/leave-job-repay-tuition-reimbursement",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "leave-now-calculator"
+      }
+    },
+    {
+      "slug": "can-this-op-amp-work-with-my-supply-voltage",
+      "href": "/guides/can-this-op-amp-work-with-my-supply-voltage",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "op-amp-checker"
+      }
+    },
+    {
+      "slug": "premium-credit-card-annual-fee",
+      "href": "/guides/premium-credit-card-annual-fee",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "premium-card-value-calculator"
+      }
+    },
+    {
+      "slug": "repair-or-replace-water-heater",
+      "href": "/guides/repair-or-replace-water-heater",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "scorecard"
+      }
+    },
+    {
+      "slug": "is-service-line-coverage-worth-it",
+      "href": "/guides/is-service-line-coverage-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "coverage-check"
+      }
+    },
+    {
+      "slug": "should-i-buy-a-timeshare-resale",
+      "href": "/guides/should-i-buy-a-timeshare-resale",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "comparison"
+      }
+    },
+    {
+      "slug": "replace-roof-before-selling-house",
+      "href": "/guides/replace-roof-before-selling-house",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "roof-check"
+      }
+    },
+    {
+      "slug": "septic-inspection-before-selling-house",
+      "href": "/guides/septic-inspection-before-selling-house",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "septic-check"
+      }
+    },
+    {
+      "slug": "replace-galvanized-plumbing-before-selling-house",
+      "href": "/guides/replace-galvanized-plumbing-before-selling-house",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "plumbing-check"
+      }
+    },
+    {
+      "slug": "remove-underground-oil-tank-before-selling-house",
+      "href": "/guides/remove-underground-oil-tank-before-selling-house",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "tank-check"
+      }
+    },
+    {
+      "slug": "idle-or-turn-car-off-fuel-efficiency",
+      "href": "/guides/idle-or-turn-car-off-fuel-efficiency",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "idle-calculator"
+      }
+    },
+    {
+      "slug": "roof-rack-gas-mileage-cost",
+      "href": "/guides/roof-rack-gas-mileage-cost",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "roof-rack-calculator"
+      }
+    },
+    {
+      "slug": "engine-braking-automatic-transmission",
+      "href": "/guides/engine-braking-automatic-transmission",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "engine-braking-check"
+      }
+    },
+    {
+      "slug": "tonneau-cover-gas-savings-payback",
+      "href": "/guides/tonneau-cover-gas-savings-payback",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "tonneau-payback-calculator"
+      }
+    },
+    {
+      "slug": "dirty-engine-air-filter-gas-mileage",
+      "href": "/guides/dirty-engine-air-filter-gas-mileage",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "air-filter-reality-check"
+      }
+    },
+    {
+      "slug": "closing-vents-unused-rooms-save-energy",
+      "href": "/guides/closing-vents-unused-rooms-save-energy",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "vent-closing-reality-check"
+      }
+    },
+    {
+      "slug": "can-chest-freezer-save-money",
+      "href": "/guides/can-chest-freezer-save-money",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "chest-freezer-payback-calculator"
+      }
+    },
+    {
+      "slug": "dishwasher-vs-hand-washing-cost",
+      "href": "/guides/dishwasher-vs-hand-washing-cost",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "dishwasher-vs-hand-washing-calculator"
+      }
+    },
+    {
+      "slug": "zero-percent-financing-vs-cash",
+      "href": "/guides/zero-percent-financing-vs-cash",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "cash-vs-zero-percent-calculator"
+      }
+    },
+    {
+      "slug": "is-gap-insurance-worth-it",
+      "href": "/guides/is-gap-insurance-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "gap-insurance-reality-check"
+      }
+    },
+    {
+      "slug": "is-tire-road-hazard-protection-worth-it",
+      "href": "/guides/is-tire-road-hazard-protection-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "tire-road-hazard-value-check"
+      }
+    },
+    {
+      "slug": "should-i-buy-a-nas-or-use-cloud-storage",
+      "href": "/guides/should-i-buy-a-nas-or-use-cloud-storage",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "nas-vs-cloud-reality-check"
+      }
+    },
+    {
+      "slug": "is-a-water-softener-worth-it",
+      "href": "/guides/is-a-water-softener-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "water-softener-payback-check"
+      }
+    },
+    {
+      "slug": "is-a-home-energy-audit-worth-it",
+      "href": "/guides/is-a-home-energy-audit-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "home-energy-audit-value-check"
+      }
+    },
+    {
+      "slug": "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "href": "/guides/do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "backup-coverage-check"
+      }
+    },
+    {
+      "slug": "does-turning-the-thermostat-down-at-night-save-money",
+      "href": "/guides/does-turning-the-thermostat-down-at-night-save-money",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "thermostat-setback-savings-calculator"
+      }
+    },
+    {
+      "slug": "is-an-extended-warranty-worth-it",
+      "href": "/guides/is-an-extended-warranty-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "extended-warranty-value-calculator"
+      }
+    },
+    {
+      "slug": "home-inspection-before-selling-house",
+      "href": "/guides/home-inspection-before-selling-house",
+      "locale": "en",
+      "tool": {
+        "type": "decision-check",
+        "anchor": "pre-listing-inspection-decision-check"
+      }
+    },
+    {
+      "slug": "is-a-level-2-home-ev-charger-worth-it",
+      "href": "/guides/is-a-level-2-home-ev-charger-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "level-2-home-charger-calculator"
+      }
+    },
+    {
+      "slug": "is-travel-insurance-worth-it",
+      "href": "/guides/is-travel-insurance-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "travel-insurance-coverage-gap"
+      }
+    },
+    {
+      "slug": "is-a-heat-pump-water-heater-worth-it",
+      "href": "/guides/is-a-heat-pump-water-heater-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "hpwh-payback-calculator"
+      }
+    },
+    {
+      "slug": "is-a-home-battery-backup-worth-it",
+      "href": "/guides/is-a-home-battery-backup-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "home-battery-coverage-check"
+      }
+    },
+    {
+      "slug": "is-a-heat-pump-dryer-worth-it",
+      "href": "/guides/is-a-heat-pump-dryer-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "heat-pump-dryer-payback-check"
+      }
+    },
+    {
+      "slug": "is-a-whole-house-generator-worth-it",
+      "href": "/guides/is-a-whole-house-generator-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "whole-house-generator-cost-check"
+      }
+    },
+    {
+      "slug": "is-all-wheel-drive-worth-it",
+      "href": "/guides/is-all-wheel-drive-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "awd-ownership-cost-check"
+      }
+    },
+    {
+      "slug": "is-gigabit-internet-worth-it",
+      "href": "/guides/is-gigabit-internet-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "gigabit-internet-cost-check"
+      }
+    },
+    {
+      "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
+      "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
+      "locale": "es",
+      "tool": {
+        "type": "calculator",
+        "anchor": "negative-equity-trade-in-check"
+      }
+    },
+    {
+      "slug": "tengo-que-comprar-extras-concesionario",
+      "href": "/es/guides/tengo-que-comprar-extras-concesionario",
+      "locale": "es",
+      "tool": {
+        "type": "calculator",
+        "anchor": "dealer-add-on-cost-calculator"
+      }
+    },
+    {
+      "slug": "vale-la-pena-comprar-gap-para-mi-carro",
+      "href": "/es/guides/vale-la-pena-comprar-gap-para-mi-carro",
+      "locale": "es",
+      "tool": {
+        "type": "calculator",
+        "anchor": "gap-value-check"
+      }
+    },
+    {
+      "slug": "how-much-raise-changing-jobs-worth-it",
+      "href": "/guides/how-much-raise-changing-jobs-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "break-even-raise-calculator"
+      }
+    },
+    {
+      "slug": "what-freelance-hourly-rate-equals-my-salary",
+      "href": "/guides/what-freelance-hourly-rate-equals-my-salary",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "freelance-rate-calculator"
+      }
+    },
+    {
+      "slug": "is-unlimited-pto-better-than-fixed-pto",
+      "href": "/guides/is-unlimited-pto-better-than-fixed-pto",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "pto-comparison-check"
+      }
+    },
+    {
+      "slug": "how-much-money-save-changing-your-own-oil",
+      "href": "/guides/how-much-money-save-changing-your-own-oil",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "oil-change-savings-calculator"
+      }
+    },
+    {
+      "slug": "how-much-is-working-from-home-worth",
+      "href": "/guides/how-much-is-working-from-home-worth",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "remote-work-value-calculator"
+      }
+    },
+    {
+      "slug": "is-a-professional-certification-worth-it",
+      "href": "/guides/is-a-professional-certification-worth-it",
+      "locale": "en",
+      "tool": {
+        "type": "calculator",
+        "anchor": "certification-roi-calculator"
+      }
+    }
+  ],
+  "taskFilters": [
+    {
+      "id": "saving-investing",
+      "label": "Plan savings and compare cash choices",
+      "slugs": [
+        "retirement-contribution-gap-calculator",
+        "opportunity-cost-calculator",
+        "time-value-of-money-calculator",
+        "savings-goal-calculator",
+        "apy-apr-effective-rate-converter",
+        "real-return-purchasing-power-calculator",
+        "extra-mortgage-payment-vs-invest",
+        "zero-percent-financing-vs-cash",
+        "early-payment-discount-vs-keep-cash"
+      ]
+    },
+    {
+      "id": "loan-debt",
+      "label": "Understand loan payments and debt",
+      "slugs": [
+        "debt-payoff-strategy-calculator",
+        "mortgage-cash-flow-calculator",
+        "extra-mortgage-payment-vs-invest",
+        "apy-apr-effective-rate-converter",
+        "loan-amortization-extra-payment-calculator",
+        "auto-loan-refinance-longer-term-cost",
+        "extra-principal-to-remove-pmi",
+        "credit-card-interest-after-paying-off-balance"
+      ]
+    },
+    {
+      "id": "file-preflight",
+      "label": "Check files before importing or moving them",
+      "slugs": [
+        "csv-import-preflight-checker",
+        "text-encoding-line-ending-checker",
+        "cross-platform-file-name-path-compatibility-checker",
+        "verify-sha256-checksum",
+        "file-too-large-for-fat32",
+        "windows-zip-destination-path-too-long",
+        "email-attachment-smaller-than-message-size-limit",
+        "usb-drive-smaller-than-advertised-capacity-checker",
+        "size-on-disk-larger-than-file-size"
+      ]
+    },
+    {
+      "id": "photo-media",
+      "label": "Check photos and media",
+      "slugs": [
+        "exif-gps-privacy-checker",
+        "photo-date-checker",
+        "why-do-my-photos-show-todays-date",
+        "photo-print-resolution-crop-planner",
+        "srt-webvtt-subtitle-preflight-checker",
+        "timelapse-camera-storage-battery-planner",
+        "google-takeout-json-files-not-matching-photos"
+      ]
+    },
+    {
+      "id": "backup-migration",
+      "label": "Check backups or exports",
+      "slugs": [
+        "compare-two-folders-backup-checker",
+        "find-duplicate-files-different-names",
+        "verify-sha256-checksum",
+        "extract-multiple-google-takeout-zip-files",
+        "google-takeout-json-files-not-matching-photos",
+        "which-google-takeout-files-can-i-delete",
+        "photo-date-checker",
+        "zip-extraction-disk-space-needed",
+        "windows-zip-destination-path-too-long",
+        "cloud-backup-upload-time-calculator",
+        "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+        "what-happens-to-files-when-you-cancel-cloud-storage",
+        "should-i-buy-a-nas-or-use-cloud-storage"
+      ]
+    },
+    {
+      "id": "connectivity",
+      "label": "Troubleshoot connections and storage",
+      "slugs": [
+        "why-is-my-external-ssd-so-slow",
+        "usb-c-dock-only-one-monitor",
+        "usb-c-monitor-not-working",
+        "ethernet-stuck-at-100-mbps",
+        "android-phone-charges-but-no-usb-file-transfer",
+        "higher-wattage-usb-c-laptop-charger",
+        "is-gigabit-internet-worth-it",
+        "usb-drive-smaller-than-advertised-capacity-checker"
+      ]
+    },
+    {
+      "id": "delivery",
+      "label": "Understand a delivery status",
+      "slugs": [
+        "usps-shipping-label-created-awaiting-item",
+        "usps-in-transit-next-facility-arriving-late",
+        "usps-shipping-partner-awaiting-item",
+        "usps-insufficient-address-no-such-number",
+        "usps-awaiting-delivery-scan",
+        "usps-no-access-to-delivery-location",
+        "usps-delivered-to-agent-no-package",
+        "usps-available-for-pickup-no-notice",
+        "usps-delivered-to-parcel-locker-no-key"
+      ]
+    },
+    {
+      "id": "job-change",
+      "label": "Compare jobs and compensation",
+      "slugs": [
+        "how-much-raise-changing-jobs-worth-it",
+        "compare-commute-costs",
+        "how-much-is-working-from-home-worth",
+        "leave-job-repay-tuition-reimbursement",
+        "sign-on-bonus-repayment-calculator",
+        "leave-job-before-rsus-vest",
+        "401k-employer-match-vesting-leaving-job",
+        "401k-loan-after-leaving-job-offset",
+        "401k-direct-indirect-rollover-withholding",
+        "401k-max-out-early-miss-employer-match",
+        "is-unlimited-pto-better-than-fixed-pto",
+        "what-freelance-hourly-rate-equals-my-salary",
+        "is-a-professional-certification-worth-it",
+        "effective-compensation-calculator",
+        "retirement-contribution-gap-calculator"
+      ]
+    }
+  ],
+  "curatedRelated": {
+    "why-do-my-photos-show-todays-date": [
+      "photo-date-checker",
+      "google-takeout-json-files-not-matching-photos",
+      "which-google-takeout-files-can-i-delete",
+      "extract-multiple-google-takeout-zip-files",
+      "exif-gps-privacy-checker"
+    ],
+    "photo-date-checker": [
+      "why-do-my-photos-show-todays-date",
+      "google-takeout-json-files-not-matching-photos",
+      "which-google-takeout-files-can-i-delete",
+      "exif-gps-privacy-checker",
+      "extract-multiple-google-takeout-zip-files"
+    ],
+    "google-takeout-json-files-not-matching-photos": [
+      "why-do-my-photos-show-todays-date",
+      "photo-date-checker",
+      "which-google-takeout-files-can-i-delete",
+      "extract-multiple-google-takeout-zip-files",
+      "compare-two-folders-backup-checker"
+    ],
+    "which-google-takeout-files-can-i-delete": [
+      "google-takeout-json-files-not-matching-photos",
+      "photo-date-checker",
+      "why-do-my-photos-show-todays-date",
+      "verify-sha256-checksum",
+      "find-duplicate-files-different-names",
+      "compare-two-folders-backup-checker"
+    ],
+    "extract-multiple-google-takeout-zip-files": [
+      "google-takeout-json-files-not-matching-photos",
+      "zip-extraction-disk-space-needed",
+      "windows-zip-destination-path-too-long",
+      "compare-two-folders-backup-checker",
+      "which-google-takeout-files-can-i-delete"
+    ],
+    "compare-two-folders-backup-checker": [
+      "find-duplicate-files-different-names",
+      "verify-sha256-checksum",
+      "extract-multiple-google-takeout-zip-files",
+      "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "cross-platform-file-name-path-compatibility-checker"
+    ],
+    "find-duplicate-files-different-names": [
+      "compare-two-folders-backup-checker",
+      "verify-sha256-checksum",
+      "which-google-takeout-files-can-i-delete",
+      "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive"
+    ],
+    "verify-sha256-checksum": [
+      "compare-two-folders-backup-checker",
+      "find-duplicate-files-different-names",
+      "which-google-takeout-files-can-i-delete"
+    ],
+    "exif-gps-privacy-checker": [
+      "photo-date-checker",
+      "why-do-my-photos-show-todays-date",
+      "photo-print-resolution-crop-planner",
+      "cross-platform-file-name-path-compatibility-checker"
+    ],
+    "photo-print-resolution-crop-planner": [
+      "exif-gps-privacy-checker",
+      "photo-date-checker",
+      "why-do-my-photos-show-todays-date"
+    ],
+    "csv-import-preflight-checker": [
+      "text-encoding-line-ending-checker",
+      "cross-platform-file-name-path-compatibility-checker"
+    ],
+    "cross-platform-file-name-path-compatibility-checker": [
+      "windows-zip-destination-path-too-long",
+      "compare-two-folders-backup-checker",
+      "csv-import-preflight-checker",
+      "extract-multiple-google-takeout-zip-files",
+      "exif-gps-privacy-checker"
+    ],
+    "text-encoding-line-ending-checker": [
+      "csv-import-preflight-checker",
+      "srt-webvtt-subtitle-preflight-checker"
+    ],
+    "srt-webvtt-subtitle-preflight-checker": [
+      "text-encoding-line-ending-checker"
+    ],
+    "zip-extraction-disk-space-needed": [
+      "extract-multiple-google-takeout-zip-files",
+      "windows-zip-destination-path-too-long",
+      "file-too-large-for-fat32",
+      "size-on-disk-larger-than-file-size"
+    ],
+    "windows-zip-destination-path-too-long": [
+      "cross-platform-file-name-path-compatibility-checker",
+      "extract-multiple-google-takeout-zip-files",
+      "zip-extraction-disk-space-needed",
+      "file-too-large-for-fat32"
+    ],
+    "revisar-csv-delimitador-codificacion-filas": [
+      "revisar-metadatos-exif-gps-fotos"
+    ],
+    "revisar-metadatos-exif-gps-fotos": [
+      "revisar-csv-delimitador-codificacion-filas"
+    ],
+    "savings-goal-calculator": [
+      "loan-amortization-extra-payment-calculator",
+      "zero-percent-financing-vs-cash",
+      "early-payment-discount-vs-keep-cash",
+      "how-much-is-working-from-home-worth",
+      "apy-apr-effective-rate-converter",
+      "real-return-purchasing-power-calculator"
+    ],
+    "loan-amortization-extra-payment-calculator": [
+      "savings-goal-calculator",
+      "auto-loan-refinance-longer-term-cost",
+      "mortgage-discount-points-break-even",
+      "extra-principal-to-remove-pmi",
+      "is-gap-insurance-worth-it",
+      "debt-payoff-strategy-calculator"
+    ],
+    "debt-payoff-strategy-calculator": [
+      "loan-amortization-extra-payment-calculator",
+      "credit-card-interest-after-paying-off-balance",
+      "savings-goal-calculator",
+      "auto-loan-refinance-longer-term-cost"
+    ],
+    "apy-apr-effective-rate-converter": [
+      "savings-goal-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "real-return-purchasing-power-calculator",
+      "zero-percent-financing-vs-cash"
+    ],
+    "real-return-purchasing-power-calculator": [
+      "savings-goal-calculator",
+      "apy-apr-effective-rate-converter",
+      "effective-compensation-calculator",
+      "zero-percent-financing-vs-cash",
+      "retirement-contribution-gap-calculator"
+    ],
+    "effective-compensation-calculator": [
+      "how-much-raise-changing-jobs-worth-it",
+      "what-freelance-hourly-rate-equals-my-salary",
+      "how-much-is-working-from-home-worth",
+      "compare-commute-costs",
+      "is-unlimited-pto-better-than-fixed-pto",
+      "retirement-contribution-gap-calculator"
+    ],
+    "zero-percent-financing-vs-cash": [
+      "savings-goal-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "credit-card-interest-after-paying-off-balance",
+      "extra-principal-to-remove-pmi",
+      "mortgage-discount-points-break-even",
+      "mortgage-escrow-shortage-payment-increase"
+    ],
+    "early-payment-discount-vs-keep-cash": [
+      "savings-goal-calculator",
+      "loan-amortization-extra-payment-calculator"
+    ],
+    "mortgage-cash-flow-calculator": [
+      "extra-mortgage-payment-vs-invest",
+      "loan-amortization-extra-payment-calculator",
+      "mortgage-discount-points-break-even",
+      "extra-principal-to-remove-pmi",
+      "mortgage-escrow-shortage-payment-increase"
+    ],
+    "extra-mortgage-payment-vs-invest": [
+      "mortgage-cash-flow-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "apy-apr-effective-rate-converter",
+      "real-return-purchasing-power-calculator",
+      "savings-goal-calculator",
+      "extra-principal-to-remove-pmi"
+    ],
+    "opportunity-cost-calculator": [
+      "time-value-of-money-calculator",
+      "savings-goal-calculator",
+      "extra-mortgage-payment-vs-invest",
+      "real-return-purchasing-power-calculator",
+      "zero-percent-financing-vs-cash",
+      "debt-payoff-strategy-calculator"
+    ],
+    "time-value-of-money-calculator": [
+      "opportunity-cost-calculator",
+      "savings-goal-calculator",
+      "apy-apr-effective-rate-converter",
+      "real-return-purchasing-power-calculator",
+      "loan-amortization-extra-payment-calculator",
+      "retirement-contribution-gap-calculator"
+    ],
+    "retirement-contribution-gap-calculator": [
+      "savings-goal-calculator",
+      "real-return-purchasing-power-calculator",
+      "time-value-of-money-calculator",
+      "effective-compensation-calculator",
+      "401k-max-out-early-miss-employer-match",
+      "401k-employer-match-vesting-leaving-job"
+    ]
+  },
+  "homepageToolSlugs": [
+    "csv-import-preflight-checker",
+    "exif-gps-privacy-checker",
+    "cross-platform-file-name-path-compatibility-checker",
+    "text-encoding-line-ending-checker",
+    "srt-webvtt-subtitle-preflight-checker",
+    "photo-date-checker"
+  ],
+  "publicPresets": {
+    "/guides/how-much-raise-changing-jobs-worth-it": {
+      "anchor": "break-even-raise-calculator",
+      "ids": [
+        "higher-costs",
+        "lower-costs"
+      ]
+    },
+    "/es/guides/cuanto-aumento-sueldo-cambiar-trabajo": {
+      "anchor": "calculadora-aumento-sueldo",
+      "ids": [
+        "higher-costs",
+        "lower-costs"
+      ]
+    },
+    "/guides/zero-percent-financing-vs-cash": {
+      "anchor": "cash-vs-zero-percent-calculator",
+      "ids": [
+        "same-price",
+        "cash-discount",
+        "no-return"
+      ]
+    },
+    "/guides/savings-goal-calculator": {
+      "anchor": "nm-savings-goal-calculator",
+      "ids": [
+        "compound-growth-v1",
+        "monthly-target-v1",
+        "zero-growth-v1"
+      ]
+    },
+    "/guides/loan-amortization-extra-payment-calculator": {
+      "anchor": "nm-loan-amortization-extra-payment-calculator",
+      "ids": [
+        "standard-loan-v1",
+        "extra-payment-v1",
+        "zero-interest-v1"
+      ]
+    },
+    "/guides/apy-apr-effective-rate-converter": {
+      "anchor": "nm-apy-apr-effective-rate-converter",
+      "ids": [
+        "monthly-nominal-v1",
+        "effective-to-nominal-v1",
+        "upfront-fee-v1"
+      ]
+    },
+    "/guides/real-return-purchasing-power-calculator": {
+      "anchor": "nm-real-return-purchasing-power-calculator",
+      "ids": [
+        "real-return-v1",
+        "future-purchasing-v1",
+        "required-real-v1"
+      ]
+    },
+    "/guides/debt-payoff-strategy-calculator": {
+      "anchor": "nm-debt-payoff-strategy-calculator",
+      "ids": [
+        "single-debt-v1",
+        "two-debt-windfall-v1",
+        "zero-rate-rollover-v1"
+      ]
+    },
+    "/guides/effective-compensation-calculator": {
+      "anchor": "nm-effective-compensation-calculator",
+      "ids": [
+        "salary-base-v1",
+        "salary-pto-benefits-v1",
+        "hourly-overtime-v1"
+      ]
+    },
+    "/guides/mortgage-cash-flow-calculator": {
+      "anchor": "nm-mortgage-cash-flow-calculator",
+      "ids": [
+        "mortgage-payment-v1",
+        "mortgage-ownership-v1",
+        "cash-home-v1"
+      ]
+    },
+    "/guides/extra-mortgage-payment-vs-invest": {
+      "anchor": "nm-extra-mortgage-payment-vs-invest",
+      "ids": [
+        "mortgage-surplus-v1",
+        "equal-budget-zero-v1",
+        "mortgage-windfall-v1"
+      ]
+    },
+    "/guides/opportunity-cost-calculator": {
+      "anchor": "nm-opportunity-cost-calculator",
+      "ids": [
+        "spend-once-v1",
+        "monthly-spending-v1",
+        "debt-choice-v1"
+      ]
+    },
+    "/guides/time-value-of-money-calculator": {
+      "anchor": "nm-time-value-of-money-calculator",
+      "ids": [
+        "future-lump-v1",
+        "present-lump-v1",
+        "monthly-payment-v1"
+      ]
+    },
+    "/guides/retirement-contribution-gap-calculator": {
+      "anchor": "nm-retirement-contribution-gap-calculator",
+      "ids": [
+        "retirement-gap-v1",
+        "retirement-match-v1",
+        "retirement-spending-v1"
+      ]
+    }
+  }
+}
