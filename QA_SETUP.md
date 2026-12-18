@@ -1,6 +1,35 @@
 # Northward Meridian — Automated QA
 
-## Current TOOL-UX-1 qualification (December 17, 2026)
+## Current FOUNDATIONS-1 B1 qualification (December 17, 2026)
+
+Qualified parent A: `96c4618`, owner full QA 408 passes / 141 optional skips, 141/141 structural and 140/140 functional. B1 candidate adds two products; its expected final gate is 431 passes / 143 optional skips, 143/143 structural and 142/142 functional. The new focused suite has 21 authored tests (two exact functional titles), three-engine expected total 63. These are source-registration expectations, not executed Playwright results. `FOUNDATIONS1_CHECKPOINT_B1.md` separates the executed pure-model/regression evidence from pending application/browser/native PowerShell qualification.
+
+Use `Qualify-B1.ps1` from the development package for guarded local execution and evidence packaging. It checks the candidate tree, keeps analytics disabled, executes sources and build checks, confirms actual test collection, runs three engines without retries, captures 12 populated + four initial images, and runs full QA last. Stop existing servers on port 3100. Keep current installed dependency versions. Do not commit private data, raw request captures or `qa-reports/`.
+
+Equivalent sequence (stop on the first nonzero exit; the packaged runner enforces this):
+
+```powershell
+npm run check-guide-links -- --guide savings-goal-calculator
+npm run check-guide-links -- --guide loan-amortization-extra-payment-calculator
+npm run qa:quick
+npx playwright test tests/browser/foundations1-b1.spec.mjs --list
+npx playwright test --config=playwright.foundations1.config.mjs --max-failures=3 --retries=0
+$env:NM_POPULATED_SCREENSHOTS = '1'
+npx playwright test tests/browser/foundations1-b1.spec.mjs --max-failures=1 --retries=0
+Remove-Item Env:NM_POPULATED_SCREENSHOTS
+$env:NM_SCREENSHOTS = '1'
+$env:NM_SCREENSHOT_SLUGS = 'savings-goal-calculator,loan-amortization-extra-payment-calculator'
+npx playwright test tests/browser/screenshots.spec.mjs --grep '^screenshots (savings-goal-calculator|loan-amortization-extra-payment-calculator)$' --retries=0
+Remove-Item Env:NM_SCREENSHOTS
+Remove-Item Env:NM_SCREENSHOT_SLUGS
+npm run qa
+```
+
+Actual browser tests cover each solve mode, invalid/infeasible conditions, timing, duplicate one-offs, loan cash allocation/caps, calendar/balance checks, scenario/pagination behavior, downloaded CSV content, copied summaries, print CSS/cleanup (mocked print only), all public presets/history/unsafe queries, directory/favorites/no-JS inventory, storage rejection, private canaries and 320/390/1440 keyboard/layout checks. Ordinary QA disables GA; simulated transport tests are not actual provider payload verification. Manually inspect native printing/cancellation for both planners, full-size visual/editorial evidence and all source warnings. No certification or exhaustive input coverage is inferred.
+
+B1's source-audit regeneration and corrected idle-preset assertion repair a reproduced A-baseline stale expectation. The GROWTH-2 contract extends task/curated membership while retaining old entries; H1 keeps exact 38-route cohort coverage and validates current directory/sitemap membership. Do not revert these intentional growth updates or skip failures. Run the complete relevant legacy + new three-engine matrix, native prints, consent/privacy/performance and CI/production checks at Wave 1 closeout. See A for the overall wave gates.
+
+## Historical TOOL-UX-1 qualification (December 17, 2026)
 
 Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
 
@@ -178,3 +207,98 @@ Eight workers selected as the local default. CI remains
 at two workers. No production code, test assertions,
 dependencies or release coverage requirements changed.
 Rebenchmark if suite size or hardware changes materially.
+
+## FOUNDATIONS-1 browser scheduling and visual evidence
+
+Dedicated qualification configurations must inherit DEV-1's
+NM_QA_WORKERS convention rather than hardcode a local worker limit.
+
+| Activity | Local default | CI default |
+|---|---:|---:|
+| Full repository functional QA | 8 | 2 |
+| Focused cross-browser qualification | 8 | 2 |
+| Populated visual qualification | 4 | 2 |
+| Initial full-page screenshot diagnostic | 1 | 1 |
+
+A worker limit is a concurrency ceiling. Independent tests within
+a single file require parallel scheduling to use multiple workers.
+
+### B1 measured performance
+
+| Stage | Previous | Parallel | Reduction |
+|---|---:|---:|---:|
+| Cross-browser matrix, 63 tests | 72.0 s | 42.6 s | 40.8% |
+| Populated visual QA, 21 tests | 26.1 s | 10.4 s | 60.2% |
+| Combined | 98.1 s | 53.0 s | 46.0% |
+
+All 84 executions passed after enabling parallel scheduling.
+
+### Screenshot selection and capture
+
+Playwright grep expressions match fully qualified test titles.
+An expression anchored to the beginning of a short test title
+may therefore select no tests.
+
+Use --list to verify the expected selection count before capture.
+
+Initial full-page screenshots failed during B1 with Chromium's
+Page.captureScreenshot protocol error under two-worker execution.
+The precise cause was not established by the error alone.
+
+Isolate capture with one worker before considering layout readiness,
+document dimensions, or other rendering corrections. Do not reduce
+functional test concurrency merely to address screenshot failures.
+
+Run the full release coverage gate after all selected test and
+screenshot runs because selected runs overwrite coverage.json.
+
+## FOUNDATIONS-1 Wave 1 qualification (B2)
+
+Use the package's Qualify-B2.ps1 after clean installation/staging. Actual test collection is preflighted with the list reporter before building: B2 24, FOUNDATIONS matrix 135, legacy H1 matrix 513, initial screenshot selection 2. The focused matrix inherits NM_QA_WORKERS (8 default, CI 2) with fully parallel independent tests; legacy matrix retains original file scheduling with the same worker ceiling. Populated visual run uses 4 local/2 CI workers and unique evidence paths; initial full-page capture remains at one worker after B1's operational resolution. Do not mask failures with retries. Both matrix JSON reports must show all expected passes, zero unexpected/skipped/flaky results. Full ordinary QA runs last (457 required passes expected, 145 optional skips; structural 145/145, functional 144/144). Archive all 16 fresh B2 images with hashes, exact candidate tree, collections, both matrices and final coverage. Owner checks real print/cancel, reviews visuals, editorial limits and source-link warnings. These are targets, not evidence until executed locally. Preserve the existing TOOL-UX-1 cohort, dependencies and analytics consent contracts.
+
+## FOUNDATIONS-1 B2 screenshot qualification
+
+Serial execution alone did not eliminate the Chromium
+Page.captureScreenshot protocol failure observed during B1 and B2.
+
+The shared screenshot suite now waits for page load, fonts and
+stable dimensions across consecutive animation frames.
+
+Capture dimensions are logged. One bounded recovery attempt is
+permitted for the specific screenshot protocol failure.
+
+The recovery mechanism is not a functional test retry.
+
+### Verified diagnostic
+
+All four FOUNDATIONS Wave 1 routes passed desktop and mobile
+full-page capture on their first attempts.
+
+| Guide | Desktop height | Mobile height |
+|---|---:|---:|
+| Savings | 10691 | 15864 |
+| Loan amortization | 10969 | 16508 |
+| Debt payoff | 10299 | 15572 |
+| Compensation | 10532 | 16265 |
+
+Four tests passed in 6.8 seconds, with no capture recovery attempts.
+
+The underlying Chromium failure mechanism remains unconfirmed.
+Rendering readiness is a supported working hypothesis, not a
+conclusively established root cause.
+
+### Qualification resumption
+
+Previously passing functional matrices may be retained when:
+
+- Their complete reports remain available and valid.
+- The original candidate identity is recorded.
+- A Git tree comparison proves subsequent changes are limited
+  to unrelated optional screenshot infrastructure.
+- Corrected screenshot evidence is independently qualified.
+- The final full repository release gate is executed.
+- The evidence manifest distinguishes retained and newly
+  executed qualification results.
+
+Do not reuse retained results when production models, application
+behavior or corresponding functional assertions have changed.

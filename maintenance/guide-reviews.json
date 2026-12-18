@@ -216,6 +216,14 @@
       "reviews": []
     },
     {
+      "slug": "debt-payoff-strategy-calculator",
+      "href": "/guides/debt-payoff-strategy-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Bounded assumption-based financial arithmetic; review rate/compensation assumptions and primary sources, not contractual or legal advice.",
+      "reviews": []
+    },
+    {
       "slug": "dehumidifier-replacement-energy-payback",
       "href": "/guides/dehumidifier-replacement-energy-payback",
       "locale": "en",
@@ -269,6 +277,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "effective-compensation-calculator",
+      "href": "/guides/effective-compensation-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Bounded assumption-based financial arithmetic; review rate/compensation assumptions and primary sources, not contractual or legal advice.",
       "reviews": []
     },
     {
@@ -592,6 +608,14 @@
       "reviews": []
     },
     {
+      "slug": "loan-amortization-extra-payment-calculator",
+      "href": "/guides/loan-amortization-extra-payment-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
+      "reviews": []
+    },
+    {
       "slug": "mortgage-discount-points-break-even",
       "href": "/guides/mortgage-discount-points-break-even",
       "locale": "en",
@@ -781,6 +805,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "savings-goal-calculator",
+      "href": "/guides/savings-goal-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
       "reviews": []
     },
     {

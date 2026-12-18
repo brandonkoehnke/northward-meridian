@@ -8,6 +8,26 @@ export const homepageToolSlugs: readonly string[] = [
   "photo-date-checker"
 ];
 export const taskFilters: readonly {id:string;label:string;slugs:readonly string[]}[] = [
+{
+  "id": "saving-investing",
+  "label": "Plan savings and compare cash choices",
+  "slugs": [
+    "savings-goal-calculator",
+    "zero-percent-financing-vs-cash",
+    "early-payment-discount-vs-keep-cash"
+  ]
+},
+{
+  "id": "loan-debt",
+  "label": "Understand loan payments and debt",
+  "slugs": [
+    "debt-payoff-strategy-calculator",
+    "loan-amortization-extra-payment-calculator",
+    "auto-loan-refinance-longer-term-cost",
+    "extra-principal-to-remove-pmi",
+    "credit-card-interest-after-paying-off-balance"
+  ]
+},
   {
     "id": "file-preflight",
     "label": "Check files before importing or moving them",
@@ -100,7 +120,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "401k-max-out-early-miss-employer-match",
       "is-unlimited-pto-better-than-fixed-pto",
       "what-freelance-hourly-rate-equals-my-salary",
-      "is-a-professional-certification-worth-it"
+      "is-a-professional-certification-worth-it",
+      "effective-compensation-calculator"
     ]
   }
 ];

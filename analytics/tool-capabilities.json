@@ -316,6 +316,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "debt-payoff-strategy-calculator",
+      "href": "/guides/debt-payoff-strategy-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
+    },
+    {
       "slug": "dehumidifier-replacement-energy-payback",
       "href": "/guides/dehumidifier-replacement-energy-payback",
       "locale": "en",
@@ -386,6 +398,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "effective-compensation-calculator",
+      "href": "/guides/effective-compensation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
       "slug": "email-attachment-smaller-than-message-size-limit",
@@ -868,6 +892,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "loan-amortization-extra-payment-calculator",
+      "href": "/guides/loan-amortization-extra-payment-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
+    },
+    {
       "slug": "mortgage-discount-points-break-even",
       "href": "/guides/mortgage-discount-points-break-even",
       "locale": "en",
@@ -1154,6 +1190,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "savings-goal-calculator",
+      "href": "/guides/savings-goal-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
     },
     {
       "slug": "septic-inspection-before-selling-house",

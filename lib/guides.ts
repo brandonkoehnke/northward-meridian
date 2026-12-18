@@ -26,6 +26,136 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "effective-compensation-calculator",
+    title: "Salary to Hourly Calculator: Effective Pay, PTO and Total Compensation",
+    description: "Convert salary to hourly or hourly to annual pay, then compare gross cash and total compensation per hour actually worked, including PTO, bonuses and benefits.",
+    category: "Career",
+    href: "/guides/effective-compensation-calculator",
+    locale: "en",
+    tags: [
+      "salary to hourly",
+      "hourly to salary",
+      "hourly to annual",
+      "annual pay calculator",
+      "total compensation",
+      "PTO",
+      "benefits",
+      "effective hourly rate",
+      "overtime calculator"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Employees comparing salary and hourly pay or normalizing an offer with a different paid schedule, actual working time, bonus and employer benefit value.",
+    bottomLine: "Separate paid hours from hours actually worked and gross cash from estimated employer benefits. PTO already included in base pay must not be counted a second time.",
+    tool: {
+      anchor: "nm-effective-compensation-calculator",
+      type: "calculator",
+      name: "Effective Compensation Calculator",
+      description: "Convert salary to hourly or hourly to annual pay, then compare gross cash and total compensation per hour actually worked, including PTO, bonuses and benefits."
+    }
+  },
+  {
+    slug: "debt-payoff-strategy-calculator",
+    title: "Debt Payoff Calculator: Avalanche, Snowball and Custom Order",
+    description: "Calculate a single debt payoff or compare avalanche, snowball and custom repayment strategies with fixed minimums, monthly budgets and one-off windfalls.",
+    category: "Personal Finance",
+    href: "/guides/debt-payoff-strategy-calculator",
+    locale: "en",
+    tags: [
+      "debt payoff calculator",
+      "debt snowball",
+      "debt avalanche",
+      "credit card payoff",
+      "windfalls",
+      "debt repayment schedule",
+      "debt payoff strategy",
+      "debt free date"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "People estimating the payoff time for one balance or planning how to allocate a fixed monthly budget among multiple debts.",
+    bottomLine: "Keep the monthly budget and minimum payments identical when comparing strategies. Review payoff timing, interest, and unpaid debt together; a mathematical interest advantage does not establish which plan is sustainable.",
+    tool: {
+      anchor: "nm-debt-payoff-strategy-calculator",
+      type: "calculator",
+      name: "Debt Payoff Strategy Planner",
+      description: "Calculate a single debt payoff or compare avalanche, snowball and custom repayment strategies with fixed minimums, monthly budgets and one-off windfalls."
+    }
+  },
+  {
+    slug: "savings-goal-calculator",
+    title: "Savings Goal Calculator: Monthly Savings, Compound Growth and Target Dates",
+    description: "Plan monthly savings, calculate compound interest, find a target month or solve a required return. Compare assumptions and download a private, browser-local schedule.",
+    category: "Personal Finance",
+    href: "/guides/savings-goal-calculator",
+    locale: "en",
+    tags: [
+      "Savings Goal and Target-Date Planner",
+      "compound interest calculator",
+      "investment growth",
+      "monthly savings",
+      "savings target",
+      "savings calculator",
+      "target date planner"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-17",
+    readingTime: "7 min",
+    recommendedFor: "People planning a savings target or checking how regular and one-off contributions change a hypothetical balance.",
+    bottomLine: "Start with the contribution you control. Compare lower-return scenarios, make timing explicit, and treat a required return as a mathematical condition rather than a forecast.",
+    tool: {
+      anchor: "nm-savings-goal-calculator",
+      type: "calculator",
+      name: "Savings Goal and Target-Date Planner"
+    }
+  },
+  {
+    slug: "loan-amortization-extra-payment-calculator",
+    title: "Loan Amortization Calculator: Extra Payments, Interest and Payoff Schedule",
+    description: "Calculate a fixed monthly loan payment and compare recurring or one-off extras. See interest, principal, payoff dates and downloadable amortization schedules.",
+    category: "Personal Finance",
+    href: "/guides/loan-amortization-extra-payment-calculator",
+    locale: "en",
+    tags: [
+      "Loan Amortization and Extra-Payment Planner",
+      "loan payment calculator",
+      "loan payoff",
+      "amortization schedule",
+      "extra principal",
+      "auto loan",
+      "extra payment calculator"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-17",
+    readingTime: "7 min",
+    recommendedFor: "Borrowers comparing monthly fixed-rate loan schedules and the effect of additional payments.",
+    bottomLine: "Hold the regular payment and note rate constant when comparing extras. Check interest and actual cash paid, then confirm the lender uses the same interest and payment-allocation rules.",
+    tool: {
+      anchor: "nm-loan-amortization-extra-payment-calculator",
+      type: "calculator",
+      name: "Loan Amortization and Extra-Payment Planner"
+    }
+  },
+  {
     slug: "revisar-csv-delimitador-codificacion-filas",
     title: "Revisor CSV: delimitador, codificaci\u00f3n, comillas y filas antes de importar",
     description: "Revise un CSV local para detectar comillas incorrectas, columnas inconsistentes, cabeceras y riesgos de importaci\u00f3n, con coma decimal y punto y coma.",
@@ -2952,7 +3082,8 @@ const priorityRelated: Readonly<Record<string, readonly string[]>> = {
   "google-takeout-json-files-not-matching-photos": ["why-do-my-photos-show-todays-date", "photo-date-checker", "which-google-takeout-files-can-i-delete"],
   "which-google-takeout-files-can-i-delete": ["google-takeout-json-files-not-matching-photos", "photo-date-checker", "why-do-my-photos-show-todays-date"],
   "how-much-raise-changing-jobs-worth-it": ["compare-commute-costs", "leave-job-repay-tuition-reimbursement", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest", "401k-employer-match-vesting-leaving-job", "401k-loan-after-leaving-job-offset"],
-  "compare-commute-costs": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement"],
+  "compare-commute-costs": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "effective-compensation-calculator"],
+  "credit-card-interest-after-paying-off-balance": ["debt-payoff-strategy-calculator", "loan-amortization-extra-payment-calculator"],
   "leave-job-repay-tuition-reimbursement": ["how-much-raise-changing-jobs-worth-it", "sign-on-bonus-repayment-calculator", "leave-job-before-rsus-vest"],
   "sign-on-bonus-repayment-calculator": ["how-much-raise-changing-jobs-worth-it", "leave-job-repay-tuition-reimbursement", "leave-job-before-rsus-vest"],
   "leave-job-before-rsus-vest": ["how-much-raise-changing-jobs-worth-it", "401k-employer-match-vesting-leaving-job", "sign-on-bonus-repayment-calculator"],

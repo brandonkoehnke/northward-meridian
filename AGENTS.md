@@ -24,6 +24,11 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 - Before direct programmatic focus of a control, assert enabled, focus, assert focused, then activate with the keyboard. For native disclosure/scroll regions assert visible and focused. Await explicit preset arrival state before history tests. No sleeps or weaker math assertions to hide a race. Run relevant Chromium/Firefox/WebKit cases during feature development; repeat intermittent failures with representative concurrency and retain traces. Full QA remains mandatory.
 - Public share URLs carry immutable allowlisted public examples only; never current private inputs, file names, results or arbitrary query state. Preserve canonical URLs and consent gates. Current version policy proposal is recorded in `TOOLUX1_CHECKPOINT_H2.md`; do not repurpose an existing public ID. Local library stores public slugs only, recent off by default. No new provider events without explicit privacy review.
 
+## FOUNDATIONS-1 product development
+
+- Read `FOUNDATIONS1_CHECKPOINT_A.md` for the approved grouped checkpoint direction and proposed route/math contracts. Build new financial primitives alongside the first concrete consumers, not a universal framework; keep legacy qualified engines unchanged unless a verified need justifies migration. Every new product needs a directly discoverable basic mode, clear rate/timing/rounding conventions, independent math oracles, bounded inverse/invalid behavior and meaningful cross-browser tests.
+- Add registry metadata, maintenance records, task/related links only for actual published targets; preserve old URLs/dates, locale pairs, 38-route historical TOOL-UX evidence and complete current coverage. New public examples use immutable versioned IDs; never change meanings of existing IDs or send private values. No A-only new routes or IndexNow. Qualify and release each wave using the existing gate; no external action without owner authorization.
+
 ## Mandatory release workflow (post-QA-4)
 
 - Work on a development branch from synchronized `main`. New or modified interactive guides require meaningful browser assertions with independently derived numerical results or explicit decision conditions. Use exact `functional <slug>` titles and capture a verified populated state through `capturePopulated` from `tests/support/populated.mjs`. Add relevant unit and boundary cases; never weaken tests to obtain a pass.
@@ -33,3 +38,39 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 - Stage only intended files; push the development branch, open a PR and wait for the required GitHub Actions `qa` check. Do not bypass branch protection. Merge after passing CI and human review, then synchronize `main`.
 - Deployment is via Vercel. Verify the live page, canonical URL and sitemap before manual IndexNow notification via `npm run indexnow -- --url /guides/<slug>` (or `/es/guides/<slug>`). Notify only new or materially revised URLs; no notification for QA/docs-only changes. Acceptance is not indexing or search success.
 - QA-4 closed the retrospective coverage initiative. Maintain tests with future guides; do not initiate another broad QA or architecture project without a concrete need. `HANDOFF.md` records the dated baseline; `QA_SETUP.md` owns operational QA details.
+
+## FOUNDATIONS-1 qualification conventions
+
+- Preserve DEV-1 worker conventions in every new Playwright
+  qualification configuration.
+- Default local functional qualification to eight workers.
+- Respect NM_QA_WORKERS and retain the two-worker CI budget.
+- Enable parallel scheduling for independently isolated tests
+  within dedicated qualification files.
+- Use four workers for populated visual qualification unless
+  evidence demonstrates a different requirement.
+- Verify targeted screenshot selection with --list before execution.
+- Isolate full-page screenshot capture when Chromium rendering
+  failures occur; do not serialize unrelated functional tests.
+- Preserve unique evidence paths and candidate-tree traceability.
+- Never weaken mathematical or functional assertions to resolve
+  qualification infrastructure failures.
+- Use actual accessible control names from shared components
+  and localization definitions when authoring browser tests.
+
+## Full-page screenshot capture requirements
+
+- Use the shared screenshot infrastructure in screenshots.spec.mjs.
+- Establish page-load, font and stable document-dimension readiness
+  before requesting full-page screenshots.
+- Record viewport dimensions, document dimensions and device pixel ratio.
+- Permit one explicitly logged recovery attempt only for the
+  recognized Chromium screenshot capture protocol failure.
+- Do not extend screenshot recovery behavior to functional or
+  mathematical assertions.
+- Keep initial full-page capture serial unless independently
+  qualified evidence supports higher concurrency.
+- Preserve eight-worker local functional qualification and
+  four-worker populated visual qualification.
+- Verify screenshot test collection before execution.
+- Preserve evidence freshness, hashes and candidate-tree identity.

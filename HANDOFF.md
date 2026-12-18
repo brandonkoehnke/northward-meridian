@@ -1,6 +1,16 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — TOOL-UX-1 H2, December 17, 2026
+## Current handoff - FOUNDATIONS-1 B1 candidate, December 17, 2026
+
+Checkpoint A is qualified and committed at `96c4618` on `growth/foundations-1-wave1`; owner reported a clean working tree and 408 Chromium passes / 141 optional skips, full 141/141 structural and 140/140 functional coverage (125.6 seconds). The exact 642-file A tree is `3c2b35d188609ad07aa9b52ad8560b05b29b17b3`. TOOL-UX-1 and DEV-1 remain completed releases; production/main baseline remains `7bc5ff0`. Historical production smoke/GA-ingestion limitations remain separate, not reopened feature work.
+
+B1 is implemented, not locally qualified or committed: Savings Goal and Target-Date Planner plus Loan Amortization and Extra-Payment Planner. Candidate 143 guides / 142 tools (133/132 EN, 10/10 ES). `FOUNDATIONS1_CHECKPOINT_B1.md` records interfaces, numerical contracts, 26 passing new unit groups plus four source-audit groups, independent Decimal fixtures, preserved contracts and environment limitations. Actual lint/build/React type checking, Playwright execution/visual review and native PowerShell remain owner-local. Expected new matrix 63 passes, final standard gate 431 passes / 143 optional skips; collection must be confirmed locally. Six populated states plus two full-guide states at two widths produce 16 review images.
+
+Use the guarded installer and `Qualify-B1.ps1` supplied in the B1 package; full QA runs last. No commit before reviewing local results and screenshots. No push/merge/deploy/IndexNow until authorized Wave 1 release. Follow B1 with B2 debt payoff and compensation, targeting 145/144 at Wave 1. A remains the portfolio specification; B1 explicitly narrows the provisional model cap to $1 trillion for numerical resolution. Existing models/dependencies/privacy transport are preserved; old H1 inventory and discovery/source-audit contracts are deliberately reconciled without dropping coverage. Calendar inputs label months only, public presets never carry private state, no accounts or persistent financial data.
+
+Maintain temporary 10/10/70/10 effort split and January 10, 2027 strategic review. Prepare distribution during Wave 1; preserve founder identity and editorial independence. Historical sections below retain dated evidence, not current release status.
+
+## Historical handoff — TOOL-UX-1 H2, December 17, 2026
 
 Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
 
@@ -221,3 +231,72 @@ Use a clean, synchronized checkout and `git archive --format=zip --output=NM-han
 - GSC-1 remains separate and pending Google authentication. CONTENT-8 should focus on 8–12 differentiated tools and reuse validated local parsers, not on guide-count growth.
 
 GROWTH-1 founder revision: About includes Brandon Koehnke, mechanical and electrical engineering bachelor’s degrees from Messiah University and an MBA in Organizational Leadership from Eastern University, linked Person/Organization identity, and methodology without development-tool branding. Founder wording approved by the owner; no employer affiliation or endorsement language. General professional-advice limitations remain in methodology and Terms of Use. Shared ArticleHero identifies the publisher in both locales; this is not a claim of personal authorship or expert review. Verify founder details and shared layout before release.
+
+## FOUNDATIONS-1 B1 qualification lessons
+
+Carry the following lessons into B2 and subsequent checkpoints:
+
+- Reuse DEV-1's worker conventions in new qualification configs.
+- Default local focused functional QA to eight workers.
+- Enable parallel scheduling for independent tests in one file.
+- Use four workers for populated visual evidence.
+- Isolate full-page screenshot capture when rendering errors occur.
+- Verify screenshot selectors through Playwright test collection.
+- Confirm accessible control names against shared UI components.
+- Preserve all mathematical, privacy and functional assertions.
+- Run the full coverage gate last.
+- Associate visual evidence with the exact staged candidate tree.
+
+B1 demonstrated a measured 46.0% reduction across its focused
+cross-browser and populated visual qualification stages after
+parallel scheduling improvements.
+
+Do not treat successful selected runs as complete release
+qualification. Full repository QA and visual review are still
+required before committing the checkpoint.
+
+## FOUNDATIONS-1 B2 candidate handoff
+
+B2 adds debt payoff and effective compensation; expected post-install inventory 145 guides / 144 tools. The package requires the committed B1 closeout tree `56e9bb2c7718fe0692771e5b1dd821dc62457ec5`; actual owner commit ID and B1 native print verification must be confirmed, not assumed. B2 unit/model/source checks passed locally; see FOUNDATIONS1_CHECKPOINT_B2.md for boundaries and pending application/owner verification. Before Wave 1 release qualify 135 new-product cross-browser executions, 513 legacy executions, 24 populated B2 tests, two serial initial screenshot tests and full QA (457 expected required passes, 145 optional skips). Review evidence, source warnings, native printing/cancellation. No push/merge or IndexNow until owner approval and release gates. C1 follows qualified Wave 1 release; retain corrected worker and screenshot collection conventions.
+
+## FOUNDATIONS-1 Wave 1 qualified baseline
+
+B1 and B2 establish four foundational financial products:
+
+- Savings Goal and Target-Date Planner.
+- Loan Amortization and Extra-Payment Planner.
+- Debt Payoff Strategy Planner.
+- Effective Compensation Calculator.
+
+Qualified inventory: 145 guides and 144 interactive tools.
+
+The Wave 1 candidate passed 135 FOUNDATIONS cross-browser tests,
+513 legacy cross-browser tests and 457 required Chromium tests.
+Structural and functional coverage remain complete.
+
+B2 full QA runtime was 111.5 seconds.
+
+The shared full-page screenshot infrastructure now checks document
+readiness, logs dimensions and provides one bounded capture recovery
+attempt. All four Wave 1 guides passed the corrected diagnostic.
+
+Preserve these conventions for C1 and subsequent checkpoints.
+
+Retained cross-browser evidence applies to the original B2 matrix
+tree; subsequent changes were confined to optional screenshot
+infrastructure before final full regression qualification.
+
+Wave 1 production deployment remains a separate release operation.
+Verify the deployment, canonicals, sitemap and public presets before
+submitting the four new canonical URLs through IndexNow.
+
+Next development checkpoint: FOUNDATIONS-1C1, following Wave 1
+release verification.
+
+Nonblocking UI backlog:
+
+- Improve mobile financial chart label readability.
+- Improve presentation of coincident comparison chart series.
+- Continue evaluating wide mobile financial schedules.
+- Preserve internal calculation precision while simplifying
+  displayed synthetic example rates where appropriate.

@@ -1,6 +1,16 @@
 # Northward Meridian Content Strategy
 
-## Current release-preparation status — December 17, 2026
+## Current product expansion — FOUNDATIONS-1, December 17, 2026
+
+TOOL-UX-1 and DEV-1 are merged; owner baseline `7bc5ff0`. No additional infrastructure initiative is required. The completed FOUNDATIONS-1 competitive research supports eleven connected financial products in three waves: savings/loan/debt/compensation; rates/real return/mortgage cash flow/mortgage vs invest; opportunity cost/TVM/retirement contribution gap. `FOUNDATIONS1_CHECKPOINT_A.md` owns scope, gap audit, mathematical and publishing contracts; one English guide/tool per product, projected 152/151 inventory on completion. Generic search intents (compound interest, salary-to-hourly, loan payment, PV/FV) remain first-class searchable modes. Competitive saturation alone is not grounds to exclude useful basic functionality. No claims of measured search demand or guaranteed engagement from qualitative research.
+
+Develop grouped checkpoints and release after each qualified wave. Prepare distribution during Wave 1 and assess launching the owner-approved pilot after its release; do not wait for all eleven to prepare channels. CONTENT-9 and wider DISTRIBUTION-1 remain planned. Preserve temporary 10/10/70/10 and January 10 review, longer-term 40/20/30/10 reference; do not expand pre-distribution scope for polish. Maintain privacy-first local processing, no arbitrary private URL state, editorial independence and outcome-neutral monetization. Product count is inventory, not success. Historical status below remains dated evidence rather than current release state.
+
+### B1 implementation checkpoint
+
+A was owner-qualified and committed at `96c4618`. B1 now implements the savings and loan planners as two distinct English products; candidate inventory 143/142, not a production-release claim. Basic compound-growth and loan-payment queries are explicit modes and directory aliases rather than duplicate landing pages. New savings/investing and loan/debt task filters and workflow links connect existing decision guides. No measured demand, acquisition, engagement or revenue uplift is claimed. Qualify B1 locally before committing, then implement B2 debt and compensation before the first 145/144 publishing wave. Preserve the three-wave plan and prepare distribution alongside development. `FOUNDATIONS1_CHECKPOINT_B1.md` records numerical scope and acceptance; no monetization or analytics-policy change.
+
+## Historical release-preparation status — December 17, 2026
 
 TOOL-UX-1 A–G feature work complete; H1 automated browser matrix, performance, controlled real-tag replay and native EN/ES raise printing accepted within documented scope. H2 documentation/remaining manual acceptance is underway; H3 release not yet performed. The next substantive initiative is FOUNDATIONS-1 (gap audit before creation), then CONTENT-9, then active DISTRIBUTION-1. Keep the temporary 10/10/70/10 allocation and January 10, 2027 review; do not delay distribution for nonblocking visual polish or another major infrastructure release. The new standard is `TOOL_UX_STANDARD.md`; actual evidence and limitations in `TOOLUX1_CHECKPOINT_H2.md`. Earlier approved planning below remains authoritative for scope, not a current release status. Do not claim 38 new guides, improved traffic, conversion or revenue from this retrofit.
 
@@ -2006,3 +2016,27 @@ Decision basis: GSC Web search, November 9–December 6 (28 days), property-leve
 GROWTH-1 prioritizes existing pages: parcel locker (759 impressions, 6 clicks), photos showing today's date (429, 1), idle vs shutdown (258, 0), break-even raise (323, 2), engine braking (147, 2), external SSD (94, 0). These are signals, not proof that titles caused low CTR. Improve answer-first alignment and workflow links without changing canonical paths or rewriting unrelated guides. Track baseline and compare subsequent comparable 28-day windows by page and publication/revision age. Query rows are incomplete; do not manufacture query-level attribution. No automatic expansion of USPS while new pages mature.
 
 Tool-engagement measurement: use safe fixed custom actions and public guide identifiers only. Distinguish starts from rendered results, successful copy/export and repeat resets; do not treat any of these as solved problems, revenue, or unique users. Coverage differs by event; compare instrumented cohorts and inspect GA4 configuration before drawing conclusions. Record the deployment date as a measurement discontinuity. Next, pursue GSC-1 and a smaller utility-focused CONTENT-8; prioritize meaningful work on user-selected local data over interchangeable formula pages.
+
+### FOUNDATIONS-1 Wave 1 B2 candidate
+
+The initial four financial products are implemented as a candidate (145 guides, 144 tools). Debt payoff includes an ordinary single-balance mode and matched-budget strategies; effective compensation includes direct salary/hourly conversion, distinct paid/worked hours and employer benefits. Keep the original product plan, public discovery terms, independent methodology and privacy positioning. Qualify and release Wave 1 before C1; no new infrastructure initiative. Prepare distribution examples offline without altering the approved six-tool pilot or representing unmeasured demand as traffic.
+
+## FOUNDATIONS-1 Wave 1 development complete
+
+Four of eleven planned foundational financial products are
+implemented and locally qualified.
+
+The qualified candidate contains 145 guides and 144 tools.
+Production publication remains pending Wave 1 release.
+
+Retain the existing distribution preparation and January 10, 2027
+strategic review. Do not expand the infrastructure roadmap solely
+because the financial toolkit is growing.
+
+After Wave 1 production qualification, proceed to C1:
+
+- APY / APR / Effective Rate Converter.
+- Real Return and Purchasing-Power Calculator.
+
+The eleven-product scope and three-wave publishing strategy
+remain unchanged.
