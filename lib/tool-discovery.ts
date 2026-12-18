@@ -13,6 +13,9 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
   "label": "Plan savings and compare cash choices",
   "slugs": [
     "savings-goal-calculator",
+    "apy-apr-effective-rate-converter",
+    "real-return-purchasing-power-calculator",
+    "extra-mortgage-payment-vs-invest",
     "zero-percent-financing-vs-cash",
     "early-payment-discount-vs-keep-cash"
   ]
@@ -22,6 +25,9 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
   "label": "Understand loan payments and debt",
   "slugs": [
     "debt-payoff-strategy-calculator",
+    "mortgage-cash-flow-calculator",
+    "extra-mortgage-payment-vs-invest",
+    "apy-apr-effective-rate-converter",
     "loan-amortization-extra-payment-calculator",
     "auto-loan-refinance-longer-term-cost",
     "extra-principal-to-remove-pmi",

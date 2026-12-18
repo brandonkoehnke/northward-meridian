@@ -300,3 +300,13 @@ Nonblocking UI backlog:
 - Continue evaluating wide mobile financial schedules.
 - Preserve internal calculation precision while simplifying
   displayed synthetic example rates where appropriate.
+
+## Released Wave 1 and C1 handoff (December 18, 2026)
+
+Wave 1 production is confirmed by the owner: PR #20, main `669d0e7`, tree `b3782ff6d9978388b6ac864d967366a66c7a1ccf`, clean synchronized main. Vercel Ready; four new routes HTTP 200, www canonical and sitemap 4/4, sitemap 159 URLs, four IndexNow submissions accepted. Live inventory 145 guides / 144 tools. Indexing, interactive production smoke and actual analytics delivery remain distinct from these checks. Use the canonical www hostname in future production checks (or compare the final destination to canonical and sitemap); do not mistake apex redirection for a metadata defect.
+
+C1 adds `apy-apr-effective-rate-converter` and `real-return-purchasing-power-calculator` on `growth/foundations-1-wave2`. Candidate inventory 147 guides / 146 tools (English 137/136; Spanish 10/10). C1 is an intermediate checkpoint: expected 25 new browser tests, 210 FOUNDATIONS three-browser executions, 484 required full Chromium passes and 147 optional screenshot skips. Qualification pending until owner executes the runner. No legacy matrix repeat solely for C1; the complete Wave 2 release qualification is planned for C2. See `FOUNDATIONS1_CHECKPOINT_C1.md` for models, evidence and limitations. No change to the roadmap, six-product distribution pilot, or January 10 strategic review. No push/merge/deploy/IndexNow for C1 alone.
+
+## C2 / Wave 2 candidate
+
+C1 owner-qualified commit `26716af` (tree `df7b64afde0dc130b9d42a182801fa82db3fdcd7`) on `growth/foundations-1-wave2` is the recovery point. C2 implements mortgage cash-flow and matched-budget extra mortgage payment vs. invest, bringing the candidate to 149 guides / 148 tools (8/11 FOUNDATIONS). Local qualification, visual review and release remain pending. C2's new stable fixed-term path avoids long/high-rate cancellation; older qualified models are unchanged and B1's extreme-domain conditioning is a separate maintenance follow-up. Preserve reserve versus expense and same-budget reinvestment semantics. At release run both matrices, final QA, verify canonical www production routes and submit the four Wave 2 URLs only after deployment verification. D1 follows Wave 2 release.

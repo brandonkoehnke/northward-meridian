@@ -64,6 +64,14 @@
       "reviews": []
     },
     {
+      "slug": "apy-apr-effective-rate-converter",
+      "href": "/guides/apy-apr-effective-rate-converter",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review primary source definitions, fee conventions and bounded mathematical assumptions.",
+      "reviews": []
+    },
+    {
       "slug": "auto-loan-refinance-longer-term-cost",
       "href": "/guides/auto-loan-refinance-longer-term-cost",
       "locale": "en",
@@ -325,6 +333,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "extra-mortgage-payment-vs-invest",
+      "href": "/guides/extra-mortgage-payment-vs-invest",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential financial assumptions: review primary mortgage sources, rate and expense conventions, contract limitations and mathematical model.",
       "reviews": []
     },
     {
@@ -616,6 +632,14 @@
       "reviews": []
     },
     {
+      "slug": "mortgage-cash-flow-calculator",
+      "href": "/guides/mortgage-cash-flow-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Consequential financial assumptions: review primary mortgage sources, rate and expense conventions, contract limitations and mathematical model.",
+      "reviews": []
+    },
+    {
       "slug": "mortgage-discount-points-break-even",
       "href": "/guides/mortgage-discount-points-break-even",
       "locale": "en",
@@ -725,6 +749,14 @@
       "locale": "es",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "real-return-purchasing-power-calculator",
+      "href": "/guides/real-return-purchasing-power-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "User-assumed forward inflation and return mathematics; verify real/nominal units and model boundaries.",
       "reviews": []
     },
     {

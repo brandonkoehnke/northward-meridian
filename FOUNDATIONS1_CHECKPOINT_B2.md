@@ -104,3 +104,7 @@ qualified application and test candidate without modifying
 runtime behavior.
 
 Next action: Wave 1 pull request and production qualification.
+
+## Wave 1 production release (December 18, 2026)
+
+Owner-confirmed PR #20 merged to `main` at `669d0e7`, tree `b3782ff6d9978388b6ac864d967366a66c7a1ccf`. Vercel showed the production deployment Ready (67-second build). All four new pages returned HTTP 200 at the canonical `https://www.northwardmeridian.com` host; final destinations, canonical metadata and sitemap entries agreed. Sitemap contained 159 URLs. The previous false-negative check compared the apex request URL to the www canonical; the initial 404 response also predated the newly available routes. Owner supplied four successful IndexNow HTTP 200 receipts; acceptance is not search-engine indexing. Local `main` synchronized, working tree clean, development branch deleted. The record does not establish actual search indexing, real GA ingestion or an independently executed interactive production smoke test.

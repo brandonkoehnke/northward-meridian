@@ -26,6 +26,143 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "mortgage-cash-flow-calculator",
+    title: "Mortgage Payment Calculator: Principal, Interest and Full Housing Costs",
+    description: "Estimate monthly mortgage principal and interest, taxes, insurance, PMI, HOA and maintenance reserves. Project extra principal, rising ownership costs and cash after payoff.",
+    category: "Personal Finance",
+    href: "/guides/mortgage-cash-flow-calculator",
+    locale: "en",
+    tags: [
+      "mortgage payment calculator",
+      "PITI calculator",
+      "mortgage cash flow",
+      "mortgage calculator with taxes and insurance",
+      "PMI calculator",
+      "HOA dues",
+      "escrow",
+      "extra principal",
+      "home ownership cost"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning",
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "7 min",
+    recommendedFor: "Home buyers and homeowners comparing fixed mortgage payments with total ownership cash needs, including costs that continue after payoff.",
+    bottomLine: "Principal and interest are only one part of housing cash flow. Keep debt service, ownership expenses, reserves and upfront cash distinct; use actual lender and property cost estimates.",
+    tool: {
+      anchor: "nm-mortgage-cash-flow-calculator",
+      type: "calculator",
+      name: "Mortgage Cash-Flow Planner",
+      description: "Estimate monthly mortgage principal and interest, taxes, insurance, PMI, HOA and maintenance reserves. Project extra principal, rising ownership costs and cash after payoff."
+    }
+  },
+  {
+    slug: "extra-mortgage-payment-vs-invest",
+    title: "Pay Off Your Mortgage Early or Invest? Compare the Same Monthly Surplus",
+    description: "Compare extra mortgage payments with investing the same cash, reinvest freed payments after payoff, calculate a break-even return and test alternative returns.",
+    category: "Personal Finance",
+    href: "/guides/extra-mortgage-payment-vs-invest",
+    locale: "en",
+    tags: [
+      "pay mortgage early or invest",
+      "mortgage payoff vs investing",
+      "extra mortgage payment vs invest",
+      "mortgage overpayment calculator",
+      "mortgage prepayment vs investment",
+      "break even investment return",
+      "mortgage opportunity cost"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning",
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "7 min",
+    recommendedFor: "Homeowners with a fixed-rate mortgage and surplus cash who want a same-budget comparison rather than an interest-savings-only calculation.",
+    bottomLine: "Compare investments minus remaining debt at the same horizon, with the same cash budget and reinvestment after payoff. The mathematical crossover does not account for the different liquidity and risk of the alternatives.",
+    tool: {
+      anchor: "nm-extra-mortgage-payment-vs-invest",
+      type: "calculator",
+      name: "Extra Mortgage Payment vs. Invest Calculator",
+      description: "Compare extra mortgage payments with investing the same cash, reinvest freed payments after payoff, calculate a break-even return and test alternative returns."
+    }
+  },
+  {
+    slug: "apy-apr-effective-rate-converter",
+    title: "APY Calculator: Convert Nominal Interest, APY and Borrowing Yield",
+    description: "Convert nominal annual interest to effective annual yield or back again, compare compounding frequencies, and model fixed-payment borrowing yield with explicit fees.",
+    category: "Personal Finance",
+    href: "/guides/apy-apr-effective-rate-converter",
+    locale: "en",
+    tags: [
+      "APY calculator",
+      "APR vs APY",
+      "nominal interest",
+      "effective annual rate",
+      "compound interest rate",
+      "APY to APR",
+      "borrowing yield",
+      "loan fee calculator"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing",
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "People comparing stated interest rates with annual yields, or exploring how a one-time loan fee affects a simplified cash-flow yield.",
+    bottomLine: "Compare rates on the same basis. Deposit APY reflects compounding, while disclosed borrowing APR can include fees and uses specific rules; a modeled cash-flow yield is not a statutory disclosure.",
+    tool: {
+      anchor: "nm-apy-apr-effective-rate-converter",
+      type: "calculator",
+      name: "APY / APR / Effective Rate Converter",
+      description: "Convert nominal annual interest to effective annual yield or back again, compare compounding frequencies, and model fixed-payment borrowing yield with explicit fees."
+    }
+  },
+  {
+    slug: "real-return-purchasing-power-calculator",
+    title: "Inflation Calculator: Real Return and Future Purchasing Power",
+    description: "Calculate inflation-adjusted real returns, future purchasing power, the future amount needed to match today’s spending, and the nominal return required for a real target.",
+    category: "Personal Finance",
+    href: "/guides/real-return-purchasing-power-calculator",
+    locale: "en",
+    tags: [
+      "inflation calculator",
+      "real return",
+      "future purchasing power",
+      "inflation adjusted",
+      "real interest rate",
+      "required nominal return",
+      "future dollars",
+      "purchasing power calculator"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Anyone comparing an assumed investment growth rate with inflation or estimating the purchasing power of a future fixed amount.",
+    bottomLine: "Divide the nominal growth factor by the inflation factor. Projected dollar balances and purchasing power in start-period dollars are different; constant-rate scenarios are not forecasts.",
+    tool: {
+      anchor: "nm-real-return-purchasing-power-calculator",
+      type: "calculator",
+      name: "Real Return and Purchasing-Power Calculator",
+      description: "Calculate inflation-adjusted real returns, future purchasing power, the future amount needed to match today’s spending, and the nominal return required for a real target."
+    }
+  },
+  {
     slug: "effective-compensation-calculator",
     title: "Salary to Hourly Calculator: Effective Pay, PTO and Total Compensation",
     description: "Convert salary to hourly or hourly to annual pay, then compare gross cash and total compensation per hour actually worked, including PTO, bonuses and benefits.",

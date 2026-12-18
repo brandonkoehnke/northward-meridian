@@ -5,3 +5,11 @@
 `baseline-contract.json` records the A inventory, original fixed public preset IDs, existing task/curated memberships and all 17 protected CONTENT-8 fixture SHA256 values. Byte-sensitive fixtures keep raw bytes; ordinary Git text uses LF normalization to support Windows checkouts. B1 tests preserve these facts while deliberately extending the portfolio. The baseline does not claim every historical input combination is covered.
 
 The production models use JavaScript numbers with explicit numerical domains; fixture checks use tight absolute/scale-aware floating-point tolerance, and explicit currency-rounding assertions remain separate. Rate-boundary, zero/near-zero, invalid, impossible, negative-growth, underpayment, final-partial-payment, unused-event, conservation and privacy-schema tests supplement the grid. See `FOUNDATIONS1_CHECKPOINT_B1.md` for actual executed versus pending evidence.
+
+## C1 independent rate and inflation oracles
+
+`finance-c1-oracles.json` is generated offline by `python tests/fixtures/foundations1/generate-c1-oracles.py` with 70-digit Decimal arithmetic. The file contains 60 nominal/effective conversions with six comparison frequencies each, 25 equal-payment yields using direct discounted cash-flow summation, and 112 real-return projections (364 independently sampled dated rows and 336 inflation scenarios). The generator neither imports nor executes the TypeScript engines. Expected Decimal values are serialized as strings; tests apply tight scale-aware floating-point tolerances. Boundary, rejection, export, discovery and public-identifier contracts supplement the independent examples. Regenerate only from the independent script and review any diff. Existing B1/B2 fixtures remain unchanged.
+
+## C2 independent mortgage oracles
+
+`finance-c2-oracles.json` is generated offline by `python tests/fixtures/foundations1/generate-c2-oracles.py` using 70-digit Decimal, direct discounted payment sums and independent iterative monthly cash ledgers. 49 housing cases, 84 matched-budget comparisons, 2,953 housing months, 5,626 paired monthly allocation rows and 252 return scenario rows. Tests preserve independent values, allocation conservation and 140 known-term payoff conditioning combinations; compare diffs before accepting expected-value changes. No legacy fixtures regenerated.
