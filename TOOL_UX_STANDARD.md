@@ -1,6 +1,6 @@
 # Northward Meridian — TOOL-UX product standard
 
-Version 1.1 release-preparation standard (2026-12-17), incorporating H1 lessons. Apply to new and materially revised interactive tools; not a claim that every existing route meets it. H2 acceptance and H3 production verification remain separate. Preserve existing STYLE_GUIDE.md and AGENTS.md rules; integrate the final approved contract into those documents at closeout. Shared primitives should be composable, bilingual and extracted from at least two real implementations, not a new universal tool framework.
+Version 1.1 release-preparation standard (2026-12-17), incorporating H1 lessons. Apply to new and materially revised interactive tools; not a claim that every existing route meets it. H2/H3 historical acceptance and production verification remain distinct from the owner-confirmed merged release; do not imply unrecorded checks passed. See `FOUNDATIONS1_CHECKPOINT_A.md` for the new product-specific financial contracts. Preserve existing STYLE_GUIDE.md and AGENTS.md rules; integrate the final approved contract into those documents at closeout. Shared primitives should be composable, bilingual and extracted from at least two real implementations, not a new universal tool framework.
 
 ## 1. Common interaction contract
 

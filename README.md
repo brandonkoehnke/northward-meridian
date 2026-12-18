@@ -1,6 +1,12 @@
 # Northward Meridian
 
-## TOOL-UX-1 release candidate — December 17, 2026 (current)
+## Current development baseline — FOUNDATIONS-1 (December 17, 2026)
+
+TOOL-UX-1 (PR #18, `5f0e014`) and DEV-1 (PR #19, `7bc5ff0`) are merged per owner terminal evidence. The synchronized main baseline has 141 guides / 140 tools, with 408 required Chromium tests, 141 optional screenshot skips and complete structural/functional coverage; DEV-1 selects eight local workers, two CI workers. These are dated owner-local results, not a live guarantee. TOOL-UX-1 inventory parity reported in production; final manual interactive smoke and actual GA ingestion remain separate closeout items. See historical checkpoint evidence and `QA_SETUP.md`.
+
+FOUNDATIONS-1 expands the connected financial toolkit in three waves, eleven English products. Read `FOUNDATIONS1_CHECKPOINT_A.md` for the gap audit, names/slugs, mathematical contracts, acceptance and planned checkpoints. A is documentation-only; B1 implements savings and amortization with reusable bounded financial primitives. No private state in share URLs, storage or telemetry; keep fixed public presets, local calculations, existing registry and consent architecture. Do not reopen the merged platform releases or initiate another broad infrastructure project. Use existing `npm run qa`, targeted cross-browser checks and visual review; validate sources and verify production before new URL submissions. See `AGENTS.md`, `TOOL_UX_STANDARD.md` and `CONTENT_STRATEGY.md`.
+
+## Historical TOOL-UX-1 release candidate — December 17, 2026
 
 Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
 

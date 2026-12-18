@@ -1,6 +1,12 @@
 # Northward Meridian — Automated QA
 
-## Current TOOL-UX-1 qualification (December 17, 2026)
+## Current FOUNDATIONS-1 qualification baseline (December 17, 2026)
+
+Owner reports `7bc5ff0` merged, final DEV-1 standard full QA 408 required passes/141 optional screenshot skips, 141/141 structural and 140/140 functional, 101.9 s overall/68.2 s browser. Eight local workers, two CI workers; separate H1 matrix 513/513 historical. `FOUNDATIONS1_CHECKPOINT_A.md` defines the product acceptance matrix and planned counts. Checkpoint A changes documentation only, with no new tests or screenshots; run the ordinary full gate on owner-local environment before committing. The NM8 environment executed registry/source-anchor validators and 63/63 TOOL-UX unit tests; the full test-guides script stopped on missing installed `@noble/hashes`, so application lint/build/Playwright remain owner-local. Do not infer a new runtime qualification.
+
+For each new checkpoint retain exact `functional <slug>` titles, independent mathematical/boundary oracles, `capturePopulated`, relevant three-engine tests, explicit readiness before focus and activation, 320/390/1440 layouts, valid/invalid state and no private input/result telemetry. Add new test files to a separate cross-browser config or existing H1 match list while preserving the historical 38-route cohort. Reconcile the old H1 hardcoded 141/140 inventory assertions, maintenance ledger, dynamic directory/sitemap coverage and audit contracts as the registry grows; no weakening tests. Run targeted links/screenshots and feature tests first, then `npm run qa` last. Wave 1/2/3 release requires appropriate comprehensive cross-browser qualification, visual/editorial approval, consent and privacy, performance review, CI and production verification. Historical qualification details below retain their original scope.
+
+## Historical TOOL-UX-1 qualification (December 17, 2026)
 
 Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
 

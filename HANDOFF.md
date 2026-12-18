@@ -1,6 +1,14 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — TOOL-UX-1 H2, December 17, 2026
+## Current handoff — FOUNDATIONS-1 A, December 17, 2026
+
+Owner confirmed TOOL-UX-1 and DEV-1 merged and development branches deleted; terminal baseline `7bc5ff0` on synchronized `main` (PR #19; DEV-1 `1fe3a27`, TOOL-UX-1 PR #18 `5f0e014`). NM8 verified all 641 tracked source blobs against the supplied tree, including CRLF normalization; 141 published guides (131 EN, 10 ES), 140 tools (130 EN, 10 ES). Owner's final DEV-1 full QA: 408/408 required, 141 optional skips, complete structural/functional coverage, 101.9 s overall/68.2 s browser. Local default 8 workers, CI 2; see `QA_SETUP.md`. TOOL-UX-1 production inventory parity was reported; deployed interactive smoke/actual GA ingestion and previously recorded manual review limitations are distinct, remain unconfirmed where evidence is absent. Do not restart either release.
+
+Next approved initiative: FOUNDATIONS-1. `FOUNDATIONS1_CHECKPOINT_A.md` is the product specification, gap audit, math and QA contract. A adds documentation only; B1 starts with Savings Goal & Target-Date Planner and Loan Amortization & Extra-Payment Planner. Develop two related products per checkpoint where appropriate, publish three qualified waves (145/144, 149/148, 152/151 guide/tool counts), not eleven separate releases or a single unqualified batch. Suggested branches `growth/foundations-1-wave1`, then wave2/wave3 after each merge. No app changes in A, no new dependencies, no IndexNow for A. Actual recovery commit after A remains to be recorded from owner output. No duplicate basics-only routes; directory aliases and basic modes within products. Reuse TOOL-UX controls, privacy/consent and existing QA, no new analytics schemas or private-state transfer.
+
+Maintain temporary 10/10/70/10 effort split and January 10, 2027 strategic review. Prepare distribution during Wave 1 and review owner-approved pilot launch at its release; CONTENT-9 and wider DISTRIBUTION-1 remain planned. Preserve founder identity and editorial independence. Historical handoff sections below retain dated candidate evidence, not current release status.
+
+## Historical handoff — TOOL-UX-1 H2, December 17, 2026
 
 Owner-local December 17, 2026 qualification: 408 required Chromium passes, 141 optional skips, 141/141 structural and 140/140 functional; separate matrix 513/513 (171 each Chromium, Firefox, WebKit), no flaky/skipped/unexpected results. 38 selected routes; 141 guides and 140 registered tools unchanged. Native EN/ES raise printing owner-confirmed. Controlled real tag 18/18 checks, all eight collector attempts blocked; no ingestion tested. Twelve-route compressed asset comparison accepted (maximum +10.32 KiB, shared +2.37 KiB); repeated synthetic file timings no material regression observed. No new dependencies.
 

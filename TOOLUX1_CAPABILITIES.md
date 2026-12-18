@@ -1,6 +1,6 @@
 # TOOL-UX-1 reusable capabilities and follow-on backlog
 
-Status: December 17, 2026 H2 candidate; A–G implemented and H1 automated qualification passed. This inventory describes implemented infrastructure and selected pilots, not a claim that every feature exists on all 140 tools. The registry is authoritative for routes. See the per-route acceptance register and H2 for evidence and limitations.
+Status: TOOL-UX-1 merged PR #18 per owner terminal (`5f0e014`); DEV-1 merged PR #19 (`7bc5ff0`). A–G implemented and H1 automated qualification passed. Historical H2 evidence retains its original scope; production interactive smoke and actual GA ingestion remain unconfirmed. FOUNDATIONS-1 product contracts are in `FOUNDATIONS1_CHECKPOINT_A.md`. This inventory describes implemented infrastructure and selected pilots, not a claim that every feature exists on all 140 tools. The registry is authoritative for routes. See the per-route acceptance register and H2 for evidence and limitations.
 
 ## Reuse before building
 
