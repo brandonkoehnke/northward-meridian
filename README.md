@@ -674,3 +674,7 @@ Wave 1 PR #20 (`669d0e7`) is live: 145 guides, 144 interactive tools, 457 requir
 ## FOUNDATIONS-1 C2 candidate
 
 Wave 1 remains live (145 guides / 144 tools). C1 is committed; C2 adds mortgage cash-flow and matched-budget mortgage-vs-invest tools, bringing the local candidate to 149 guides / 148 tools. See `FOUNDATIONS1_CHECKPOINT_C2.md` for independent model evidence, numerical bounds and pending release gates. No new dependencies.
+
+## FOUNDATIONS-1 Wave 3 in development
+
+Wave 2 production has 149 guides/148 tools; owner verified the four new routes, canonicals, sitemap and IndexNow acceptance. D1 candidate adds Opportunity Cost and Time Value of Money (151 guides/150 tools) with equal-resource comparisons and signed periodic cash flows. See FOUNDATIONS1_CHECKPOINT_D1.md for qualification status and limitations. Production publication remains pending Wave 3 completion.

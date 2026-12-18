@@ -12,6 +12,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
   "id": "saving-investing",
   "label": "Plan savings and compare cash choices",
   "slugs": [
+    "opportunity-cost-calculator",
+    "time-value-of-money-calculator",
     "savings-goal-calculator",
     "apy-apr-effective-rate-converter",
     "real-return-purchasing-power-calculator",

@@ -111,4 +111,6 @@ export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
   "early-payment-discount-vs-keep-cash": ["savings-goal-calculator", "loan-amortization-extra-payment-calculator"],
   "mortgage-cash-flow-calculator": ["extra-mortgage-payment-vs-invest", "loan-amortization-extra-payment-calculator", "mortgage-discount-points-break-even", "extra-principal-to-remove-pmi", "mortgage-escrow-shortage-payment-increase"],
   "extra-mortgage-payment-vs-invest": ["mortgage-cash-flow-calculator", "loan-amortization-extra-payment-calculator", "apy-apr-effective-rate-converter", "real-return-purchasing-power-calculator", "savings-goal-calculator", "extra-principal-to-remove-pmi"],
+  "opportunity-cost-calculator": ["time-value-of-money-calculator", "savings-goal-calculator", "extra-mortgage-payment-vs-invest", "real-return-purchasing-power-calculator", "zero-percent-financing-vs-cash", "debt-payoff-strategy-calculator"],
+  "time-value-of-money-calculator": ["opportunity-cost-calculator", "savings-goal-calculator", "apy-apr-effective-rate-converter", "real-return-purchasing-power-calculator", "loan-amortization-extra-payment-calculator"],
 };

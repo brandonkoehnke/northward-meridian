@@ -84,3 +84,8 @@ Before changing guide architecture or generating a new guide, read `README.md`, 
 
 - C2 uses a stable known-level-term mortgage schedule without migrating previously qualified contractual-payment models. Preserve independent numerical conditioning and cash conservation tests; review any legacy-engine migration separately.
 - For multi-matrix qualification, retain only a successful exact-parent/exact-candidate receipt and matching report hash for each matrix separately. A missing receipt requires executing that matrix; invalid or mismatched evidence stops qualification. Run the final full repository gate after visual capture.
+
+## D1 equal-resource and inverse conventions
+
+- Opportunity comparisons must match initial and recurring resources and preserve the original debt payment after extra principal; distinguish modeled spending, retained cash, invested assets and debt. Verify allocation conservation and avoid claiming personal recommendations.
+- TVM inverse results must satisfy the supported rate/term domain and a verified nonnegative forward balance path; distinguish no solution, ambiguity and invalid inputs. Use the documented timing and rate basis rather than silently mixing effective rates and note APR.

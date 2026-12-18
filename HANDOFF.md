@@ -310,3 +310,9 @@ C1 adds `apy-apr-effective-rate-converter` and `real-return-purchasing-power-cal
 ## C2 / Wave 2 candidate
 
 C1 owner-qualified commit `26716af` (tree `df7b64afde0dc130b9d42a182801fa82db3fdcd7`) on `growth/foundations-1-wave2` is the recovery point. C2 implements mortgage cash-flow and matched-budget extra mortgage payment vs. invest, bringing the candidate to 149 guides / 148 tools (8/11 FOUNDATIONS). Local qualification, visual review and release remain pending. C2's new stable fixed-term path avoids long/high-rate cancellation; older qualified models are unchanged and B1's extreme-domain conditioning is a separate maintenance follow-up. Preserve reserve versus expense and same-budget reinvestment semantics. At release run both matrices, final QA, verify canonical www production routes and submit the four Wave 2 URLs only after deployment verification. D1 follows Wave 2 release.
+
+## Wave 2 production and D1 candidate
+
+Wave 2 was merged and its remote branch deleted per owner. Production verification confirmed 163 sitemap URLs, all four C1/C2 routes HTTP 200 with canonical and sitemap checks true, then four IndexNow submissions accepted (HTTP 200). Initial 404s preceded the successful verification; submission acceptance is not indexing. New merge hash not supplied; use synchronized origin/main and exact tree `4202b862703d9a5d05e2edf03277eb4d8ea8fee5` for D1. Interactive production smoke/real GA ingestion not established by those checks.
+
+D1 implements opportunity cost and TVM (151 guides/150 tools candidate). See FOUNDATIONS1_CHECKPOINT_D1.md for supported domains, independent tests and pending acceptance. D2 retirement and final E acceptance follow on Wave 3; retain the B1 extreme-input conditioning correction as a mandatory final release item.

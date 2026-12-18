@@ -13,3 +13,7 @@ The production models use JavaScript numbers with explicit numerical domains; fi
 ## C2 independent mortgage oracles
 
 `finance-c2-oracles.json` is generated offline by `python tests/fixtures/foundations1/generate-c2-oracles.py` using 70-digit Decimal, direct discounted payment sums and independent iterative monthly cash ledgers. 49 housing cases, 84 matched-budget comparisons, 2,953 housing months, 5,626 paired monthly allocation rows and 252 return scenario rows. Tests preserve independent values, allocation conservation and 140 known-term payoff conditioning combinations; compare diffs before accepting expected-value changes. No legacy fixtures regenerated.
+
+## D1 independent opportunity and TVM oracles
+
+`finance-d1-oracles.json` is generated offline by `python tests/fixtures/foundations1/generate-d1-oracles.py` with 70-digit Decimal arithmetic and independent iterative ledgers. 58 opportunity cases (4,888 representative branch-month rows; every scenario includes independent terminal totals) and 395 TVM cases (8,510 period rows). Long conditioning sweeps sample the independently expected rows while tests check conservation on every actual opportunity row (38,173 across the cases). Expected values are serialized at 35 significant digits. Inverse endpoint, signed withdrawal, zero-period, immediate debt reduction and equal-resource contracts supplement the grids. Review diffs before accepting regeneration; no prior oracles changed.

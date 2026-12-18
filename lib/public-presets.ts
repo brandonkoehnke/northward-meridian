@@ -12,6 +12,8 @@ export const publicPresets = {
   '/guides/effective-compensation-calculator': {anchor:'nm-effective-compensation-calculator', ids:['salary-base-v1','salary-pto-benefits-v1','hourly-overtime-v1']},
   '/guides/mortgage-cash-flow-calculator': {anchor:'nm-mortgage-cash-flow-calculator', ids:['mortgage-payment-v1','mortgage-ownership-v1','cash-home-v1']},
   '/guides/extra-mortgage-payment-vs-invest': {anchor:'nm-extra-mortgage-payment-vs-invest', ids:['mortgage-surplus-v1','equal-budget-zero-v1','mortgage-windfall-v1']},
+  '/guides/opportunity-cost-calculator': {anchor:'nm-opportunity-cost-calculator', ids:['spend-once-v1','monthly-spending-v1','debt-choice-v1']},
+  '/guides/time-value-of-money-calculator': {anchor:'nm-time-value-of-money-calculator', ids:['future-lump-v1','present-lump-v1','monthly-payment-v1']},
 } as const;
 export type PublicPresetPath = keyof typeof publicPresets;
 function entry(path:string) {

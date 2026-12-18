@@ -26,6 +26,74 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "opportunity-cost-calculator",
+    title: "Opportunity Cost Calculator: Spend, Save, Invest or Pay Debt?",
+    description: "Estimate the future value of money spent today or monthly. Compare retaining cash, investing and optional fixed-rate debt repayment using equal cash resources and inflation-adjusted results.",
+    category: "Personal Finance",
+    href: "/guides/opportunity-cost-calculator",
+    locale: "en",
+    tags: [
+      "opportunity cost calculator",
+      "cost of spending",
+      "spend vs save",
+      "foregone future value",
+      "debt vs invest",
+      "recurring spending",
+      "invest instead of spending"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning",
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Anyone weighing a purchase, recurring expense or alternative use of available cash.",
+    bottomLine: "Compare the same cash resources at the same horizon. Separate foregone growth from original spending, and compare assets less debt when debt is included. Financial differences do not measure the personal value of a purchase.",
+    tool: {
+      anchor: "nm-opportunity-cost-calculator",
+      type: "calculator",
+      name: "Opportunity Cost Calculator",
+      description: "Estimate the future value of money spent today or monthly. Compare retaining cash, investing and optional fixed-rate debt repayment using equal cash resources and inflation-adjusted results."
+    }
+  },
+  {
+    slug: "time-value-of-money-calculator",
+    title: "Time Value of Money Calculator: Present Value, Future Value, Payment, Rate and Term",
+    description: "Solve present or future value, regular payment, annual return or whole-period target timing. Compare ordinary and beginning payments with annual or monthly compounding.",
+    category: "Personal Finance",
+    href: "/guides/time-value-of-money-calculator",
+    locale: "en",
+    tags: [
+      "present value calculator",
+      "future value calculator",
+      "payment calculator",
+      "TVM",
+      "time value of money",
+      "annuity calculator",
+      "discount rate calculator",
+      "ordinary annuity",
+      "annuity due"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning",
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-18",
+    readingTime: "6 min",
+    recommendedFor: "Anyone comparing amounts across time, regular deposits or withdrawals, or calculating an unknown payment, discount rate or target period.",
+    bottomLine: "Use one consistent effective annual rate and payment cadence. Solve only an identifiable variable, verify the forward balance and distinguish the timing of regular payments.",
+    tool: {
+      anchor: "nm-time-value-of-money-calculator",
+      type: "calculator",
+      name: "Time Value of Money Workbench",
+      description: "Solve present or future value, regular payment, annual return or whole-period target timing. Compare ordinary and beginning payments with annual or monthly compounding."
+    }
+  },
+  {
     slug: "mortgage-cash-flow-calculator",
     title: "Mortgage Payment Calculator: Principal, Interest and Full Housing Costs",
     description: "Estimate monthly mortgage principal and interest, taxes, insurance, PMI, HOA and maintenance reserves. Project extra principal, rising ownership costs and cash after payoff.",

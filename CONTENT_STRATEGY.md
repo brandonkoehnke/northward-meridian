@@ -2048,3 +2048,7 @@ Wave 1 was released on December 18, 2026 (PR #20, `669d0e7`). Four guides are li
 ## FOUNDATIONS-1 C2 implementation
 
 Eight of eleven products are implemented (149 guide / 148 tool candidate). Wave 2 combines C1 rates/purchasing power and C2 mortgage decisions; publication remains pending qualification and release. After Wave 2 verification proceed to D1 opportunity cost and TVM, then D2 retirement and E closeout. Preserve January 10, 2027 strategic review and distribution roadmap; no additional infrastructure initiative planned.
+
+## Wave 3 implementation
+
+Wave 2 is released; D1 implements two additional foundational products, bringing the candidate to ten of eleven. D2 retirement and E final acceptance remain, including the B1 numerical-conditioning follow-up. Preserve the January 10, 2027 strategic review and distribution preparation; no new infrastructure initiative or broadened product scope.
