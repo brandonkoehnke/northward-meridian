@@ -1,8 +1,8 @@
 # Northward Meridian Content Strategy
 
-## CONTENT-9G final batch (December 21, 2026)
+## CONTENT-9H transition to acquisition (December 21, 2026)
 
-Candidate completes the planned 120 new guides, totaling 272 guides and 271 tools; 12 new Spanish translations take the Spanish inventory to 22. Eight new English tools remain narrowly scoped consumer/business decisions, with verified user-entered quotes for USPS rather than hardcoded volatile rates. Qualify G, then integrate and audit in H before release. Maintain existing 40/20/30/10 acquisition/analytics/development/maintenance growth direction and January 10 review; counts are delivery metrics, not traffic or product-market fit. No new scope creep before distribution.
+The integrated candidate contains all 120 planned additions, 272 guides / 271 tools, including 22 Spanish products. Development and automated release qualification are complete; production release remains pending. Complete H5/H6 before treating new routes as live. Preserve six-product DISTRIBUTION-1 pilot with owner-approved external contributions; establish post-release GSC and consented result-bearing engagement cohorts, separate owner/testing activity, and track indexing without equating IndexNow acceptance with indexing. Shift planning allocation toward 40% acquisition / 20% analytics / 30% development / 10% maintenance; retain January 10, 2027 review. FLAGSHIP-1 and FOUNDATIONS-2 remain evidence-led follow-ons, not immediate bulk quotas. Product count is a delivery metric, not demonstrated demand or revenue. Keep source exceptions on maintenance backlog and avoid new infrastructure scope by default.
 
 ## Current growth direction — DEV-2 / CONTENT-9 (December 18, 2026)
 

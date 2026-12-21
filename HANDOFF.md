@@ -1,8 +1,8 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — CONTENT-9G candidate (December 21, 2026)
+## Current handoff — CONTENT-9H (December 21, 2026)
 
-Owner baseline `33473aa51857ef22cf576665c77cb9f84e646493`, tree `56095a2452957e60359ee7f91f3b24613947706c`, clean `content/content-9`; main `18626ab`. 9B–9F committed; 9G implementation candidate completes 120 planned additions (272/271, 250/249 EN and 22/22 ES). G's 134 new/843 combined regular groups and strict pure models passed here; local full qualification and manual acceptance pending. Read `CONTENT9_CHECKPOINT_G.md`; preserve DEV-2 full fallback due shared locale/table changes. No push/merge/deploy until H. Then distribution/acquisition and January 10 review; avoid unnecessary infrastructure scope.
+All six CONTENT-9 batches committed at `4daee18c3ee3432d4fe0b7b17c43433c0c86dc2d` on `content/content-9`; qualified application tree `b89ccf04f5ba9443c98e4dc7e98339b454f4d1e3`, prior production `18626abb22e44f9e4d6a88cbb4ac723834c5c939`. Candidate 272 guides / 271 tools (250/249 EN, 22/22 ES), 120 new and three revised existing guides. Integrated full fallback passed (241.2 s), 854 Chromium + 1,708 Firefox/WebKit passes, 272/271 coverage; 124 external URLs checked (99 OK, 25 provisional warnings, zero confirmed 404/410). Owner confirmed proceeding after manual-acceptance request; independent full-resolution/native-print/editorial verification not established. See `CONTENT9_CHECKPOINT_H.md`. H4 documentation-only; no production merge/deploy/IndexNow evidence yet. Use one PR with required CI, then clean synchronized main and DEV-2 release:batch against original production base; verify correct deployment and smoke before explicit submission. Next: active DISTRIBUTION-1, acquisition/analytics, January 10 strategic review; no broad infrastructure initiative. Historical sections below do not override current state.
 
 ## Current handoff — DEV-2 (December 18, 2026)
 

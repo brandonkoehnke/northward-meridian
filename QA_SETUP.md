@@ -1,8 +1,8 @@
 # Northward Meridian — Automated QA
 
-## Current CONTENT-9G workflow (December 21, 2026)
+## Current CONTENT-9H qualification (December 21, 2026)
 
-G is a shared-locale change: `qa:affected -- --plan` must report full fallback, then `qa:affected -- --links` runs the full ordinary gate. The package runner uses actual collection, full coverage 272/271, focused 9G and locale Firefox/WebKit tests plus new structural tests, and 80 fresh initial/populated images. Keep local analytics off and 8/4/1 worker budget. Do not force affected mode. Source warnings, full-resolution visual/editorial and native print checks remain manual. See `CONTENT9_CHECKPOINT_G.md`. G qualification is not authorization to release; H retains the integrated gate.
+Qualified application tree `b89ccf04f5ba9443c98e4dc7e98339b454f4d1e3` against original production `18626ab`: DEV-2 full fallback, ordinary gate 241.2 s (browser 171.8 s), 854 Chromium required passes / 272 optional skips, full 272/271 coverage. Separate Firefox/WebKit matrix 1,708 passed / 544 skipped, zero unexpected/flaky, 334.1 s. Preserve local evidence outside Git, analytics off, CI unchanged. Source sweep 124 URLs: 99 OK, 18 HTTP 403, 5 HTTP 429, 2 HTTP 503; provisional exceptions recorded in H. Owner acceptance of remaining manual items is not independently verified execution. H4 changes documentation only; no additional local full browser rerun required for unchanged application, but required CI on the release branch remains mandatory. Production verification is separate. See `CONTENT9_CHECKPOINT_H.md`.
 
 ## Current DEV-2 workflow (December 18, 2026)
 

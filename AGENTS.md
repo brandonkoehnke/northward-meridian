@@ -8,9 +8,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-## CONTENT-9G bilingual qualification
+## CONTENT-9H release handoff
 
-Read `CONTENT9_CHECKPOINT_G.md` before the next change. Preserve 12 new explicit translation pairs, English mathematical engines and old revision dates. Translate validation, outputs and copy/print UI rather than cloning financial engines. Shared locale and table changes require full DEV-2 fallback and focused locale/functional cross-browser coverage. G owner qualification and manual acceptance precede its local commit; H remains separate integrated qualification, with no unauthorized release.
+Read `CONTENT9_CHECKPOINT_H.md` for the current qualified application tree and release gates. All 120 additions are committed; integrated full and three-engine qualification passed. H4 is documentation-only; do not equate acceptance with deployment. Preserve all 12 reciprocal translation pairs, shared English calculation engines and DEV-2 full fallback. Keep CI and production verification intact. No new feature work before release. After H6, prioritize acquisition and measurement; external actions require owner authorization.
 
 ## Northward Meridian repository guidance (maintained)
 

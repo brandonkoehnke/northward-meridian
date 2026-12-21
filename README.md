@@ -1,8 +1,8 @@
 # Northward Meridian
 
-## Current development baseline — CONTENT-9G (December 21, 2026)
+## Current release baseline — CONTENT-9H (December 21, 2026)
 
-Owner confirmed FOUNDATIONS-1 and DEV-2 released, 9B–9F committed on `content/content-9` at `33473aa`. G candidate adds the final 20 (eight English and twelve Spanish) for 272 guides / 271 tools; no new dependencies, 12 reciprocal translations reuse existing engines. Candidate is not committed or released. See `CONTENT9_CHECKPOINT_G.md`; full DEV-2 fallback and focused locale/browser matrix are required. CONTENT-9H is integrated qualification and release. Prior candidate sections are historical.
+All 120 CONTENT-9 additions are implemented and committed. Application candidate `4daee18` has 272 guides / 271 tools (250/249 EN, 22/22 ES); prior production remains 152/151 until verified release. Integrated three-browser qualification: 2,562 passes, 816 optional screenshot skips, zero unexpected failures reported, full 272/271 coverage. Source verification: 99 OK, 25 provisional warnings, zero confirmed 404/410. See `CONTENT9_CHECKPOINT_H.md` for evidence, acceptance limitations and release procedure. H4 is documentation-only; required CI, PR/merge, production smoke, bulk verification and explicit IndexNow remain pending. Historical status sections below are not current.
 
 ## Current development baseline — DEV-2 (December 18, 2026)
 
