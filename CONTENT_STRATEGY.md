@@ -1,5 +1,9 @@
 # Northward Meridian Content Strategy
 
+## CONTENT-9G final batch (December 21, 2026)
+
+Candidate completes the planned 120 new guides, totaling 272 guides and 271 tools; 12 new Spanish translations take the Spanish inventory to 22. Eight new English tools remain narrowly scoped consumer/business decisions, with verified user-entered quotes for USPS rather than hardcoded volatile rates. Qualify G, then integrate and audit in H before release. Maintain existing 40/20/30/10 acquisition/analytics/development/maintenance growth direction and January 10 review; counts are delivery metrics, not traffic or product-market fit. No new scope creep before distribution.
+
 ## Current growth direction — DEV-2 / CONTENT-9 (December 18, 2026)
 
 FOUNDATIONS-1 is released at 152 guides/151 tools. Owner approved a bounded DEV-2 initiative to enable large integrated batches, potentially 100+ additional guides in CONTENT-9 (252+ total if all opportunities warrant publication). This supersedes the earlier approximate 175-guide planning boundary, not editorial rigor or individual product utility. Research underserved queries, audit the existing inventory and competing resources, avoid duplicate intents, and qualify local batches of 10–20 before one integrated production gate/PR. Do not publish to satisfy quotas; simple reference pages and focused tools are valid. Run active DISTRIBUTION-1 concurrently with CONTENT-9, only owner-approved external actions; track publication cohorts using existing analytics/GSC. FLAGSHIP-1 and FOUNDATIONS-2 follow. Transition toward 40% acquisition, 20% analytics, 30% development, 10% maintenance as a planning allocation and keep January 10, 2027 review. See `DEV2_IMPLEMENTATION.md`; no further infrastructure initiative by default. Historic milestones below are not current status.

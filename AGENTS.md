@@ -8,6 +8,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## CONTENT-9G bilingual qualification
+
+Read `CONTENT9_CHECKPOINT_G.md` before the next change. Preserve 12 new explicit translation pairs, English mathematical engines and old revision dates. Translate validation, outputs and copy/print UI rather than cloning financial engines. Shared locale and table changes require full DEV-2 fallback and focused locale/functional cross-browser coverage. G owner qualification and manual acceptance precede its local commit; H remains separate integrated qualification, with no unauthorized release.
+
 ## Northward Meridian repository guidance (maintained)
 
 Before changing guide architecture or generating a new guide, read `README.md`, `STYLE_GUIDE.md`, `CONTENT_STRATEGY.md`, `HANDOFF.md` and `QA_SETUP.md`. Preserve the Next.js-managed block above; consult installed Next.js documentation as instructed there.

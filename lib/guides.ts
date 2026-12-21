@@ -26,6 +26,568 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "rental-car-prepaid-fuel-comparison",
+    title: "Rental Car Prepaid Fuel vs. Refilling Calculator",
+    description: "Compare prepaid rental fuel with refilling or paying a return fuel charge using expected fuel use and actual quoted terms.",
+    category: "Travel",
+    href: "/guides/rental-car-prepaid-fuel-comparison",
+    locale: "en",
+    tags: [
+      "rental car prepaid fuel comparison",
+      "rental car prepaid fuel vs. refilling calculator",
+      "travel-logistics"
+    ],
+    published: true,
+    clusters: [
+      "travel-logistics"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "With 10 gallons consumed, a $3.50 local price and a $5 detour cost, self-refilling costs $40 versus $48 prepaid. The return-charge example costs $100.",
+    tool: {
+      anchor: "nm-rental-car-prepaid-fuel-comparison",
+      type: "calculator",
+      name: "Rental Car Prepaid Fuel vs. Refilling Calculator",
+      description: "Compare prepaid rental fuel with refilling or paying a return fuel charge using expected fuel use and actual quoted terms."
+    }
+  },
+  {
+    slug: "airport-parking-vs-rideshare-cost",
+    title: "Airport Parking vs. Rideshare Cost Calculator",
+    description: "Compare round-trip airport transportation and parking using quoted fares, parking billing days, tolls and driving costs.",
+    category: "Travel",
+    href: "/guides/airport-parking-vs-rideshare-cost",
+    locale: "en",
+    tags: [
+      "airport parking vs rideshare cost",
+      "airport parking vs. rideshare cost calculator",
+      "travel-logistics"
+    ],
+    published: true,
+    clusters: [
+      "travel-logistics"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "Seven $15 parking days plus $5 fixed fees, $20 driving cost and $8 tolls total $138. Two rides costing $75 and $80 plus $10 additional fees total $165.",
+    tool: {
+      anchor: "nm-airport-parking-vs-rideshare-cost",
+      type: "calculator",
+      name: "Airport Parking vs. Rideshare Cost Calculator",
+      description: "Compare round-trip airport transportation and parking using quoted fares, parking billing days, tolls and driving costs."
+    }
+  },
+  {
+    slug: "concentrated-product-dilution-cost",
+    title: "Concentrated Product Dilution Cost Calculator",
+    description: "Compare the cost per usable liter of a labeled concentrate mixture and a ready-to-use product.",
+    category: "Household",
+    href: "/guides/concentrated-product-dilution-cost",
+    locale: "en",
+    tags: [
+      "concentrated product dilution cost",
+      "concentrated product dilution cost calculator",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "A 1 L, $12 concentrate with a verified 1 part concentrate to 9 parts water ratio prepares 10 L. With 10% loss and $0.09 water cost, 9 L usable cost $12.09, or $1.3433/L.",
+    tool: {
+      anchor: "nm-concentrated-product-dilution-cost",
+      type: "calculator",
+      name: "Concentrated Product Dilution Cost Calculator",
+      description: "Compare the cost per usable liter of a labeled concentrate mixture and a ready-to-use product."
+    }
+  },
+  {
+    slug: "bulk-buying-spoilage-break-even",
+    title: "Bulk Buying vs. Spoilage Break-Even Calculator",
+    description: "Compare small and bulk packages on cost per consumed unit after entered spoilage and incremental storage costs.",
+    category: "Household",
+    href: "/guides/bulk-buying-spoilage-break-even",
+    locale: "en",
+    tags: [
+      "bulk buying spoilage break even",
+      "bulk buying vs. spoilage break-even calculator",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "A $6 two-unit pack costs $3 per consumed unit without waste. A $22 ten-unit pack with $1 storage cost and 20% waste costs $2.875 per consumed unit. Break-even waste is about 23.33%.",
+    tool: {
+      anchor: "nm-bulk-buying-spoilage-break-even",
+      type: "calculator",
+      name: "Bulk Buying vs. Spoilage Break-Even Calculator",
+      description: "Compare small and bulk packages on cost per consumed unit after entered spoilage and incremental storage costs."
+    }
+  },
+  {
+    slug: "printer-subscription-vs-cartridge-cost",
+    title: "Printer Ink Subscription vs. Cartridge Cost Calculator",
+    description: "Compare recurring page-based subscription charges and effective cartridge consumption cost using representative monthly usage and quoted overage blocks.",
+    category: "Technology",
+    href: "/guides/printer-subscription-vs-cartridge-cost",
+    locale: "en",
+    tags: [
+      "printer subscription vs cartridge cost",
+      "printer ink subscription vs. cartridge cost calculator",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "At 100 pages/month, a $6 plan including 50 pages with $1.50 per 10 additional pages costs $162 over 12 months. A $45 set yielding 300 usable pages costs $180 on a consumption basis.",
+    tool: {
+      anchor: "nm-printer-subscription-vs-cartridge-cost",
+      type: "calculator",
+      name: "Printer Ink Subscription vs. Cartridge Cost Calculator",
+      description: "Compare recurring page-based subscription charges and effective cartridge consumption cost using representative monthly usage and quoted overage blocks."
+    }
+  },
+  {
+    slug: "foreign-transaction-atm-fee-comparison",
+    title: "Foreign Transaction and ATM Fee Comparison Calculator",
+    description: "Compare two payment methods using the same purchase and cash-withdrawal amounts, entered exchange markups and ATM fees.",
+    category: "Travel",
+    href: "/guides/foreign-transaction-atm-fee-comparison",
+    locale: "en",
+    tags: [
+      "foreign transaction atm fee comparison",
+      "foreign transaction and atm fee comparison calculator",
+      "travel-logistics"
+    ],
+    published: true,
+    clusters: [
+      "travel-logistics"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "For $800 in purchases and $200 cash over two withdrawals, method A at 3% on both plus $5 per withdrawal costs $40 extra; method B at 0% purchases, 1% cash and $2 per withdrawal costs $6 extra.",
+    tool: {
+      anchor: "nm-foreign-transaction-atm-fee-comparison",
+      type: "calculator",
+      name: "Foreign Transaction and ATM Fee Comparison Calculator",
+      description: "Compare two payment methods using the same purchase and cash-withdrawal amounts, entered exchange markups and ATM fees."
+    }
+  },
+  {
+    slug: "software-subscription-seat-utilization",
+    title: "Software Subscription Seat Utilization Calculator",
+    description: "Estimate subscription cost per active seat and savings from right-sizing paid licenses subject to commitments and seat floors.",
+    category: "Technology",
+    href: "/guides/software-subscription-seat-utilization",
+    locale: "en",
+    tags: [
+      "software subscription seat utilization",
+      "software subscription seat utilization calculator",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "50 seats at $15/month, 32 active, a three-seat buffer and three locked months: reducing to 35 seats for nine months saves $2,025 before a $25 change cost, or $2,000 net.",
+    tool: {
+      anchor: "nm-software-subscription-seat-utilization",
+      type: "calculator",
+      name: "Software Subscription Seat Utilization Calculator",
+      description: "Estimate subscription cost per active seat and savings from right-sizing paid licenses subject to commitments and seat floors."
+    }
+  },
+  {
+    slug: "compare-usps-postage-shipping-cost",
+    title: "USPS Postage and Shipping Cost Comparison Calculator",
+    description: "Compare two verified domestic USPS shipping quotes including packaging, optional services, drop-off costs and stated delivery windows.",
+    category: "Household",
+    href: "/guides/compare-usps-postage-shipping-cost",
+    locale: "en",
+    tags: [
+      "compare usps postage shipping cost",
+      "usps postage and shipping cost comparison calculator",
+      "delivery-and-returns"
+    ],
+    published: true,
+    clusters: [
+      "delivery-and-returns"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "Option A at $8 postage, $1.50 packaging and $2 drop-off totals $11.50. Option B at $13 postage and $2 drop-off totals $15. The $3.50 difference buys a different quoted window in this synthetic scenario.",
+    tool: {
+      anchor: "nm-compare-usps-postage-shipping-cost",
+      type: "calculator",
+      name: "USPS Postage and Shipping Cost Comparison Calculator",
+      description: "Compare two verified domestic USPS shipping quotes including packaging, optional services, drop-off costs and stated delivery windows."
+    }
+  },
+  {
+    slug: "aumento-pago-hipoteca-deficit-escrow",
+    title: "¿Por qué subió mi pago hipotecario por un déficit de escrow?",
+    description: "Separa el aumento mensual de la cuenta de depósito en garantía (escrow) del pago temporal para cubrir un déficit.",
+    category: "Finanzas personales",
+    href: "/es/guides/aumento-pago-hipoteca-deficit-escrow",
+    locale: "es",
+    tags: [
+      "aumento pago hipoteca deficit escrow",
+      "¿por qué subió mi pago hipotecario por un déficit de escrow?",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con $1,200 de capital e intereses, $5,400 de desembolsos anuales y un déficit de $1,200 a 12 meses, el pago estimado es $1,750; después del déficit, $1,650 si nada más cambia.",
+    tool: {
+      anchor: "nm-aumento-pago-hipoteca-deficit-escrow",
+      type: "calculator",
+      name: "¿Por qué subió mi pago hipotecario por un déficit de escrow?",
+      description: "Separa el aumento mensual de la cuenta de depósito en garantía (escrow) del pago temporal para cubrir un déficit."
+    }
+  },
+  {
+    slug: "costo-aire-acondicionado-ventana-vs-portatil",
+    title: "Aire acondicionado de ventana vs. portátil: costo de uso",
+    description: "Compara consumo anual y costo total de dos equipos con potencia media, horas de uso, tarifa eléctrica y precio instalado.",
+    category: "Hogar",
+    href: "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
+    locale: "es",
+    tags: [
+      "costo aire acondicionado ventana vs portatil",
+      "aire acondicionado de ventana vs. portátil: costo de uso",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Un equipo de 650 W durante 600 horas/año consume 390 kWh. Uno portátil de 1,000 W durante 800 horas consume 800 kWh. Con los precios del ejemplo, el portátil cuesta $560 más a cinco años.",
+    tool: {
+      anchor: "nm-costo-aire-acondicionado-ventana-vs-portatil",
+      type: "calculator",
+      name: "Aire acondicionado de ventana vs. portátil: costo de uso",
+      description: "Compara consumo anual y costo total de dos equipos con potencia media, horas de uso, tarifa eléctrica y precio instalado."
+    }
+  },
+  {
+    slug: "hibrido-vs-gasolina-punto-equilibrio",
+    title: "Carro híbrido vs. gasolina: calculadora de punto de equilibrio",
+    description: "Calcula el ahorro de combustible y el tiempo para recuperar la diferencia de precio de un híbrido convencional.",
+    category: "Automóviles",
+    href: "/es/guides/hibrido-vs-gasolina-punto-equilibrio",
+    locale: "es",
+    tags: [
+      "hibrido vs gasolina punto equilibrio",
+      "carro híbrido vs. gasolina: calculadora de punto de equilibrio",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Si el carro de gasolina consume 500 galones al año y el híbrido 300, a $4/galón se ahorran $800 anuales antes de otros gastos. Un sobreprecio de $3,000 se recupera en 3.75 años en ese escenario.",
+    tool: {
+      anchor: "nm-hibrido-vs-gasolina-punto-equilibrio",
+      type: "calculator",
+      name: "Carro híbrido vs. gasolina: calculadora de punto de equilibrio",
+      description: "Calcula el ahorro de combustible y el tiempo para recuperar la diferencia de precio de un híbrido convencional."
+    }
+  },
+  {
+    slug: "comprar-carro-arrendado-o-devolver",
+    title: "¿Comprar o devolver mi carro arrendado? Calculadora de costos",
+    description: "Compara comprar el carro al final del lease o devolverlo y adquirir otro, con el mismo plazo de propiedad.",
+    category: "Automóviles",
+    href: "/es/guides/comprar-carro-arrendado-o-devolver",
+    locale: "es",
+    tags: [
+      "comprar carro arrendado o devolver",
+      "¿comprar o devolver mi carro arrendado? calculadora de costos",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con las cotizaciones sintéticas del ejemplo, comprar cuesta $14,000 y devolver y reemplazar $15,600 durante el mismo plazo, una diferencia de $1,600.",
+    tool: {
+      anchor: "nm-comprar-carro-arrendado-o-devolver",
+      type: "calculator",
+      name: "¿Comprar o devolver mi carro arrendado? Calculadora de costos",
+      description: "Compara comprar el carro al final del lease o devolverlo y adquirir otro, con el mismo plazo de propiedad."
+    }
+  },
+  {
+    slug: "costo-fuga-agua-medidor",
+    title: "Calculadora del costo de una posible fuga de agua",
+    description: "Estima el caudal y costo variable de una posible fuga con dos lecturas del medidor y las tarifas de agua y alcantarillado.",
+    category: "Hogar",
+    href: "/es/guides/costo-fuga-agua-medidor",
+    locale: "es",
+    tags: [
+      "costo fuga agua medidor",
+      "calculadora del costo de una posible fuga de agua",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Una diferencia de 4 galones en 2 horas equivale a 2 gal/h. A $12 por mil galones, la proyección de 30 días es $17.28 y la anual es $210.24.",
+    tool: {
+      anchor: "nm-costo-fuga-agua-medidor",
+      type: "calculator",
+      name: "Calculadora del costo de una posible fuga de agua",
+      description: "Estima el caudal y costo variable de una posible fuga con dos lecturas del medidor y las tarifas de agua y alcantarillado."
+    }
+  },
+  {
+    slug: "meta-fondo-emergencia-calculadora",
+    title: "Calculadora para determinar tu fondo de emergencia",
+    description: "Estima cuánto efectivo líquido reservar según gastos esenciales, ingresos fiables, meses de cobertura y una reserva adicional.",
+    category: "Finanzas personales",
+    href: "/es/guides/meta-fondo-emergencia-calculadora",
+    locale: "es",
+    tags: [
+      "meta fondo emergencia calculadora",
+      "calculadora para determinar tu fondo de emergencia",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con $3,000 de gastos mensuales, una reserva puntual de $2,000 y una meta de seis meses, necesitas $20,000. Si ya tienes $12,000 y ahorras $500 al mes, el faltante se cubre en 16 meses.",
+    tool: {
+      anchor: "nm-meta-fondo-emergencia-calculadora",
+      type: "calculator",
+      name: "Calculadora para determinar tu fondo de emergencia",
+      description: "Estima cuánto efectivo líquido reservar según gastos esenciales, ingresos fiables, meses de cobertura y una reserva adicional."
+    }
+  },
+  {
+    slug: "transferencia-saldo-tarjeta-punto-equilibrio",
+    title: "Transferencia de saldo de tarjeta: calculadora de punto de equilibrio",
+    description: "Compara el costo de una transferencia de saldo, la comisión, el plazo promocional y el interés posterior con la deuda actual.",
+    category: "Finanzas personales",
+    href: "/es/guides/transferencia-saldo-tarjeta-punto-equilibrio",
+    locale: "es",
+    tags: [
+      "transferencia saldo tarjeta punto equilibrio",
+      "transferencia de saldo de tarjeta: calculadora de punto de equilibrio",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Transferir $6,000 con una comisión del 3% agrega $180. A 0% durante 12 meses, se necesitan $515/mes para pagar los $6,180 antes del vencimiento, sin compras nuevas.",
+    tool: {
+      anchor: "nm-transferencia-saldo-tarjeta-punto-equilibrio",
+      type: "calculator",
+      name: "Transferencia de saldo de tarjeta: calculadora de punto de equilibrio",
+      description: "Compara el costo de una transferencia de saldo, la comisión, el plazo promocional y el interés posterior con la deuda actual."
+    }
+  },
+  {
+    slug: "refinanciar-hipoteca-punto-equilibrio",
+    title: "Refinanciar una hipoteca: calculadora de costos y punto de equilibrio",
+    description: "Compara los intereses, costos de cierre, pagos y deuda pendiente de tu hipoteca actual y una refinanciación cotizada.",
+    category: "Finanzas personales",
+    href: "/es/guides/refinanciar-hipoteca-punto-equilibrio",
+    locale: "es",
+    tags: [
+      "refinanciar hipoteca punto equilibrio",
+      "refinanciar una hipoteca: calculadora de costos y punto de equilibrio",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Si los intereses actuales a cinco años son $55,770.92 y los refinanciados $36,930.86, con $5,000 de cargos, el ahorro estimado es $13,840.07. El saldo restante también debe compararse.",
+    tool: {
+      anchor: "nm-refinanciar-hipoteca-punto-equilibrio",
+      type: "calculator",
+      name: "Refinanciar una hipoteca: calculadora de costos y punto de equilibrio",
+      description: "Compara los intereses, costos de cierre, pagos y deuda pendiente de tu hipoteca actual y una refinanciación cotizada."
+    }
+  },
+  {
+    slug: "comparar-ofertas-trabajo-compensacion-total",
+    title: "Comparador de ofertas de trabajo y compensación total",
+    description: "Compara dos ofertas con salario, pago por hora, bonos, beneficios, días libres, gastos y tiempo de traslado.",
+    category: "Empleo",
+    href: "/es/guides/comparar-ofertas-trabajo-compensacion-total",
+    locale: "es",
+    tags: [
+      "comparar ofertas trabajo compensacion total",
+      "comparador de ofertas de trabajo y compensación total",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "En el ejemplo, A tiene un valor anual de $92,000 y B de $93,500; al incluir el traslado, el valor estimado por hora es aproximadamente $41.72 y $45.83 respectivamente.",
+    tool: {
+      anchor: "nm-comparar-ofertas-trabajo-compensacion-total",
+      type: "calculator",
+      name: "Comparador de ofertas de trabajo y compensación total",
+      description: "Compara dos ofertas con salario, pago por hora, bonos, beneficios, días libres, gastos y tiempo de traslado."
+    }
+  },
+  {
+    slug: "comparar-plan-salud-hdhp-ppo",
+    title: "Plan de salud HDHP vs. PPO: calculadora de costos",
+    description: "Compara dos cotizaciones de seguro médico de Estados Unidos con primas, deducibles, coaseguro, máximo de bolsillo y aporte del empleador.",
+    category: "Empleo",
+    href: "/es/guides/comparar-plan-salud-hdhp-ppo",
+    locale: "es",
+    tags: [
+      "comparar plan salud hdhp ppo",
+      "plan de salud hdhp vs. ppo: calculadora de costos",
+      "employee-benefits"
+    ],
+    published: true,
+    clusters: [
+      "employee-benefits"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con $5,000 en cargos cubiertos, ambas cotizaciones del ejemplo tienen $4,600 de costo bruto. Un aporte utilizable del empleador de $750 reduce el costo económico del HDHP a $3,850.",
+    tool: {
+      anchor: "nm-comparar-plan-salud-hdhp-ppo",
+      type: "calculator",
+      name: "Plan de salud HDHP vs. PPO: calculadora de costos",
+      description: "Compara dos cotizaciones de seguro médico de Estados Unidos con primas, deducibles, coaseguro, máximo de bolsillo y aporte del empleador."
+    }
+  },
+  {
+    slug: "reparar-o-reemplazar-carro",
+    title: "¿Reparar o reemplazar mi carro? Calculadora de costos",
+    description: "Compara conservar el carro con una reparación o comprar un reemplazo, usando costos de reparación, financiación y valor de reventa.",
+    category: "Automóviles",
+    href: "/es/guides/reparar-o-reemplazar-carro",
+    locale: "es",
+    tags: [
+      "reparar o reemplazar carro",
+      "¿reparar o reemplazar mi carro? calculadora de costos",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "En el ejemplo, conservar cuesta entre $8,500 y $11,500 y reemplazar $9,000. El resultado depende de los gastos futuros, por lo que conviene considerar ambos escenarios.",
+    tool: {
+      anchor: "nm-reparar-o-reemplazar-carro",
+      type: "calculator",
+      name: "¿Reparar o reemplazar mi carro? Calculadora de costos",
+      description: "Compara conservar el carro con una reparación o comprar un reemplazo, usando costos de reparación, financiación y valor de reventa."
+    }
+  },
+  {
+    slug: "mejorar-router-o-plan-internet",
+    title: "¿Mejorar el router o el plan de internet? Calculadora de costos",
+    description: "Compara velocidad medida por cable y Wi-Fi con la demanda simultánea, y el costo de cambiar el router o subir el plan.",
+    category: "Tecnología",
+    href: "/es/guides/mejorar-router-o-plan-internet",
+    locale: "es",
+    tags: [
+      "mejorar router o plan internet",
+      "¿mejorar el router o el plan de internet? calculadora de costos",
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con 280 Mbps por cable, 80 Mbps por Wi-Fi y 150 Mbps de demanda, conviene investigar la vía Wi-Fi primero; un router de $180 se compara con $480 de costo adicional del plan en el plazo del ejemplo.",
+    tool: {
+      anchor: "nm-mejorar-router-o-plan-internet",
+      type: "calculator",
+      name: "¿Mejorar el router o el plan de internet? Calculadora de costos",
+      description: "Compara velocidad medida por cable y Wi-Fi con la demanda simultánea, y el costo de cambiar el router o subir el plan."
+    }
+  },
+  {
     slug: "air-purifier-annual-cost-calculator",
     title: "Air Purifier Annual Operating Cost Calculator",
     description: "Compare two air purifiers using actual average power, operating hours, filter cost and purchase prices.",

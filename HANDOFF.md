@@ -1,5 +1,9 @@
 # Northward Meridian — Chat Handoff
 
+## Current handoff — CONTENT-9G candidate (December 21, 2026)
+
+Owner baseline `33473aa51857ef22cf576665c77cb9f84e646493`, tree `56095a2452957e60359ee7f91f3b24613947706c`, clean `content/content-9`; main `18626ab`. 9B–9F committed; 9G implementation candidate completes 120 planned additions (272/271, 250/249 EN and 22/22 ES). G's 134 new/843 combined regular groups and strict pure models passed here; local full qualification and manual acceptance pending. Read `CONTENT9_CHECKPOINT_G.md`; preserve DEV-2 full fallback due shared locale/table changes. No push/merge/deploy until H. Then distribution/acquisition and January 10 review; avoid unnecessary infrastructure scope.
+
 ## Current handoff — DEV-2 (December 18, 2026)
 
 Wave 3 released; owner output confirms 166 sitemap URLs, all five HTTP/canonical/sitemap checks and IndexNow accepted. Final committed candidate tree `a821f75481bedc1fed73231f6905e2bb7b3abf87`, E commit `c7f5eae`; actual merge SHA not supplied. 152 guides/151 tools, 571 local required browser passes, 1,430 model groups; native E manual acceptance owner-confirmed, no actual GA ingestion or search indexing claim. DEV-2 implements local staged-diff qualification and bulk release tooling, pending owner-local qualification. Read `DEV2_IMPLEMENTATION.md` first. Keep 8 local/2 CI, full release QA unchanged except one additional required sitemap/metadata check. Future CONTENT-9 may target 100+ valuable additions (252+ total) in checkpoints of 10–20 and one integrated release; no quota, no duplicate intent. DISTRIBUTION-1 concurrent with owner-approved activity, then FLAGSHIP-1 and FOUNDATIONS-2. Retain January 10 strategic review and transition to acquisition-focused allocation. Do not expand DEV-2 into another platform initiative. Prior candidate sections below are historical.

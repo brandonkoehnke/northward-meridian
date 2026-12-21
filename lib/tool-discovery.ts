@@ -110,7 +110,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "usps-no-access-to-delivery-location",
       "usps-delivered-to-agent-no-package",
       "usps-available-for-pickup-no-notice",
-      "usps-delivered-to-parcel-locker-no-key"
+      "usps-delivered-to-parcel-locker-no-key",
+      "compare-usps-postage-shipping-cost"
     ]
   },
   {
@@ -165,7 +166,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "api-pagination-call-time-calculator",
       "ipv4-subnet-vlsm-planner",
       "ipv6-prefix-subnet-planner",
-      "dns-ttl-cache-expiry-calculator"
+      "dns-ttl-cache-expiry-calculator",
+      "software-subscription-seat-utilization"
     ]
   },
   {

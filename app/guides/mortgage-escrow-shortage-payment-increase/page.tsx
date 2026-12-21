@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { localeAlternates } from "@/lib/locales";
 import GuideLayout from "@/app/components/article/GuideLayout";
 import GuideSection from "@/app/components/article/GuideSection";
 import DecisionChecklist from "@/app/components/article/DecisionChecklist";
@@ -12,7 +13,7 @@ const slug="mortgage-escrow-shortage-payment-increase";
 const guide=(()=>{const found=getGuideBySlug(slug);if(!found)throw new Error(`Missing guide: ${slug}`);return found;})();
 const site="https://www.northwardmeridian.com",url=`${site}${guide.href}`,published="2026-12-08";
 const seoTitle=guide.title;
-export const metadata:Metadata={title:seoTitle,description:guide.description,alternates:{canonical:url},openGraph:{type:"article",title:seoTitle,description:guide.description,url,siteName:"Northward Meridian",publishedTime:published,modifiedTime:guide.lastModified},twitter:{card:"summary",title:seoTitle,description:guide.description}};
+export const metadata:Metadata={title:seoTitle,description:guide.description,alternates:localeAlternates(guide.href),openGraph:{type:"article",title:seoTitle,description:guide.description,url,siteName:"Northward Meridian",publishedTime:published,modifiedTime:guide.lastModified},twitter:{card:"summary",title:seoTitle,description:guide.description}};
 const structuredData={"@context":"https://schema.org","@type":"Article",headline:guide.title,description:guide.description,datePublished:published,dateModified:guide.lastModified,mainEntityOfPage:url,inLanguage:"en",author:{"@type":"Organization",name:"Northward Meridian",url:`${site}/about`},publisher:{"@type":"Organization",name:"Northward Meridian",url:site}};
 const sections=[{"id": "nm-mortgage-escrow-shortage-payment-increase", "label": "Interactive tool"}, {"id": "detail-1", "label": "Read the escrow analysis in two parts"}, {"id": "detail-2", "label": "Reconcile the statement"}, {"id": "detail-3", "label": "After the shortage is repaid"}, {"id": "checklist", "label": "Decision checklist"}, {"id": "takeaways", "label": "Key takeaways"}, {"id": "sources", "label": "Sources"}] as const;
 export default function GuidePage(){

@@ -1,5 +1,9 @@
 # Northward Meridian — Automated QA
 
+## Current CONTENT-9G workflow (December 21, 2026)
+
+G is a shared-locale change: `qa:affected -- --plan` must report full fallback, then `qa:affected -- --links` runs the full ordinary gate. The package runner uses actual collection, full coverage 272/271, focused 9G and locale Firefox/WebKit tests plus new structural tests, and 80 fresh initial/populated images. Keep local analytics off and 8/4/1 worker budget. Do not force affected mode. Source warnings, full-resolution visual/editorial and native print checks remain manual. See `CONTENT9_CHECKPOINT_G.md`. G qualification is not authorization to release; H retains the integrated gate.
+
 ## Current DEV-2 workflow (December 18, 2026)
 
 Wave 3 owner qualified 571 required Chromium tests / 152 optional screenshots. DEV-2 adds one required inexpensive sitemap/declared-metadata test; expected ordinary gate 572 passes / 152 optional skips, 152/152 structure and 151/151 function. Actual owner-local collection/run pending. Full rendered metadata check, full unit regression, 8 local/2 CI workers and GitHub Actions gate retained. `npm run qa:affected -- --plan` inspects staged changes and actual collection; `npm run qa:affected -- --links` executes quick checks and selected browser/visual checks. Unknown/shared changes use ordinary full QA or block; run relevant separate matrices for shared changes. Selected evidence is separate and never full release acceptance. Use new unique `regular-<batch>.test.mjs` and `regular-<batch>.spec.mjs` files; see `DEV2_IMPLEMENTATION.md`. For 100+ guide branches use local checkpoints and full `npm run qa` once before the production PR. Bulk verification/submission via `release:batch` only on synchronized main after deployment; no auto-submit. Earlier QA statuses below are historical.

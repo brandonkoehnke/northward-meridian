@@ -11,6 +11,18 @@ export const SITE_PAIRS = [
   ["/terms", "/es/terminos"],
 ] as const;
 export const GUIDE_PAIRS = [
+  ["/guides/mortgage-escrow-shortage-payment-increase", "/es/guides/aumento-pago-hipoteca-deficit-escrow"],
+  ["/guides/window-ac-vs-portable-ac-running-cost", "/es/guides/costo-aire-acondicionado-ventana-vs-portatil"],
+  ["/guides/hybrid-vs-gas-break-even-calculator", "/es/guides/hibrido-vs-gasolina-punto-equilibrio"],
+  ["/guides/lease-buyout-vs-return-calculator", "/es/guides/comprar-carro-arrendado-o-devolver"],
+  ["/guides/water-meter-leak-cost-calculator", "/es/guides/costo-fuga-agua-medidor"],
+  ["/guides/emergency-fund-target-calculator", "/es/guides/meta-fondo-emergencia-calculadora"],
+  ["/guides/balance-transfer-break-even-calculator", "/es/guides/transferencia-saldo-tarjeta-punto-equilibrio"],
+  ["/guides/mortgage-refinance-cost-calculator", "/es/guides/refinanciar-hipoteca-punto-equilibrio"],
+  ["/guides/job-offer-total-compensation-calculator", "/es/guides/comparar-ofertas-trabajo-compensacion-total"],
+  ["/guides/hdhp-vs-ppo-cost-calculator", "/es/guides/comparar-plan-salud-hdhp-ppo"],
+  ["/guides/repair-or-replace-car-calculator", "/es/guides/reparar-o-reemplazar-carro"],
+  ["/guides/router-vs-internet-plan-upgrade", "/es/guides/mejorar-router-o-plan-internet"],
   ["/guides/how-much-raise-changing-jobs-worth-it", "/es/guides/cuanto-aumento-sueldo-cambiar-trabajo"],
   ["/guides/precheck-global-entry-nexus-clear-comparison", "/es/guides/precheck-global-entry-nexus-clear-comparacion"],
   ["/guides/csv-import-preflight-checker", "/es/guides/revisar-csv-delimitador-codificacion-filas"],
