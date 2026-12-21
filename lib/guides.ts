@@ -26,6 +26,566 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "thread-pitch-tpi-converter",
+    title: "Thread Pitch, TPI and Lead Converter",
+    description: "Convert millimeter thread pitch, threads per inch and multi-start screw lead; estimate pitch from measured crest intervals.",
+    category: "Engineering",
+    href: "/guides/thread-pitch-tpi-converter",
+    locale: "en",
+    tags: [
+      "thread pitch, tpi and lead converter",
+      "thread pitch tpi converter",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for thread pitch, tpi and lead converter.",
+    bottomLine: "20 TPI gives a 1.27 mm pitch; with two starts, axial travel is 2.54 mm per revolution.",
+    tool: {
+      anchor: "nm-thread-pitch-tpi-converter",
+      type: "utility",
+      name: "Thread Pitch, TPI and Lead Converter",
+      description: "Convert millimeter thread pitch, threads per inch and multi-start screw lead; estimate pitch from measured crest intervals."
+    }
+  },
+  {
+    slug: "tolerance-stackup-calculator",
+    title: "Linear Tolerance Stack-Up Calculator",
+    description: "Combine signed asymmetric dimensional contributors into a worst-case interval and an optional independent standard-deviation RSS estimate.",
+    category: "Engineering",
+    href: "/guides/tolerance-stackup-calculator",
+    locale: "en",
+    tags: [
+      "linear tolerance stack-up calculator",
+      "tolerance stackup calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for linear tolerance stack-up calculator.",
+    bottomLine: "100 +0.2/−0.1 minus 60 +0.1/−0.05 minus 30 +0.05/−0.1 gives nominal 10 mm, minimum 9.75 mm, maximum 10.35 mm.",
+    tool: {
+      anchor: "nm-tolerance-stackup-calculator",
+      type: "calculator",
+      name: "Linear Tolerance Stack-Up Calculator",
+      description: "Combine signed asymmetric dimensional contributors into a worst-case interval and an optional independent standard-deviation RSS estimate."
+    }
+  },
+  {
+    slug: "lead-screw-step-resolution-calculator",
+    title: "Lead Screw Travel, RPM and Step Resolution Calculator",
+    description: "Calculate theoretical travel per motor revolution, microsteps per millimeter, pulse rate and required motor speed from screw lead and reduction.",
+    category: "Engineering",
+    href: "/guides/lead-screw-step-resolution-calculator",
+    locale: "en",
+    tags: [
+      "lead screw travel, rpm and step resolution calculator",
+      "lead screw step resolution calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for lead screw travel, rpm and step resolution calculator.",
+    bottomLine: "A 5 mm lead, 2:1 reduction, 200 full steps and 16 microsteps yields 1,280 increments/mm, 0.78125 µm per increment, and 1,200 motor RPM at 50 mm/s.",
+    tool: {
+      anchor: "nm-lead-screw-step-resolution-calculator",
+      type: "calculator",
+      name: "Lead Screw Travel, RPM and Step Resolution Calculator",
+      description: "Calculate theoretical travel per motor revolution, microsteps per millimeter, pulse rate and required motor speed from screw lead and reduction."
+    }
+  },
+  {
+    slug: "compound-gear-ratio-calculator",
+    title: "Compound Gear Ratio, Speed and Torque Calculator",
+    description: "Calculate stage-by-stage speed ratios, rotation direction and modeled output torque for a compound external gear train.",
+    category: "Engineering",
+    href: "/guides/compound-gear-ratio-calculator",
+    locale: "en",
+    tags: [
+      "compound gear ratio, speed and torque calculator",
+      "compound gear ratio calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for compound gear ratio, speed and torque calculator.",
+    bottomLine: "20:60 then 15:30 gives 6:1 reduction, 200 RPM from 1,200 RPM, same rotation direction, and 43.2 N·m modeled output from 10 N·m at 90% and 80% stage efficiency.",
+    tool: {
+      anchor: "nm-compound-gear-ratio-calculator",
+      type: "calculator",
+      name: "Compound Gear Ratio, Speed and Torque Calculator",
+      description: "Calculate stage-by-stage speed ratios, rotation direction and modeled output torque for a compound external gear train."
+    }
+  },
+  {
+    slug: "pulley-belt-speed-calculator",
+    title: "Pulley Ratio, Belt Speed and Open Belt Length Calculator",
+    description: "Estimate driven speed and ideal open-belt geometry from pitch diameters, shaft speed and center distance.",
+    category: "Engineering",
+    href: "/guides/pulley-belt-speed-calculator",
+    locale: "en",
+    tags: [
+      "pulley ratio, belt speed and open belt length calculator",
+      "pulley belt speed calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for pulley ratio, belt speed and open belt length calculator.",
+    bottomLine: "100 mm driving 200 mm at 1,200 RPM gives 600 driven RPM and approximately 6.2832 m/s belt speed. Equal 100 mm pulleys at 400 mm centers have length 1,114.1593 mm.",
+    tool: {
+      anchor: "nm-pulley-belt-speed-calculator",
+      type: "calculator",
+      name: "Pulley Ratio, Belt Speed and Open Belt Length Calculator",
+      description: "Estimate driven speed and ideal open-belt geometry from pitch diameters, shaft speed and center distance."
+    }
+  },
+  {
+    slug: "thermal-expansion-fit-calculator",
+    title: "Thermal Expansion and Fit Change Calculator",
+    description: "Estimate free linear dimensional change for two mating features using separate temperature changes and entered expansion coefficients.",
+    category: "Engineering",
+    href: "/guides/thermal-expansion-fit-calculator",
+    locale: "en",
+    tags: [
+      "thermal expansion and fit change calculator",
+      "thermal expansion fit calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for thermal expansion and fit change calculator.",
+    bottomLine: "A 50.02 mm opening and 50 mm mating part with coefficients 23 and 12 µm/(m·K) and +100 K change each grow by 0.115046 mm and 0.06 mm, respectively; final gap is 0.075046 mm.",
+    tool: {
+      anchor: "nm-thermal-expansion-fit-calculator",
+      type: "calculator",
+      name: "Thermal Expansion and Fit Change Calculator",
+      description: "Estimate free linear dimensional change for two mating features using separate temperature changes and entered expansion coefficients."
+    }
+  },
+  {
+    slug: "hole-pin-clearance-calculator",
+    title: "Hole and Pin Clearance Limit Calculator",
+    description: "Calculate exact diametral clearance or interference intervals from entered hole and pin limit dimensions.",
+    category: "Engineering",
+    href: "/guides/hole-pin-clearance-calculator",
+    locale: "en",
+    tags: [
+      "hole and pin clearance limit calculator",
+      "hole pin clearance calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for hole and pin clearance limit calculator.",
+    bottomLine: "Hole 10.02–10.05 mm with pin 9.98–10.00 mm gives diametral clearance 0.02–0.07 mm.",
+    tool: {
+      anchor: "nm-hole-pin-clearance-calculator",
+      type: "calculator",
+      name: "Hole and Pin Clearance Limit Calculator",
+      description: "Calculate exact diametral clearance or interference intervals from entered hole and pin limit dimensions."
+    }
+  },
+  {
+    slug: "machining-speed-feed-converter",
+    title: "Machining Surface Speed, RPM and Feed Converter",
+    description: "Convert a known cutting speed or spindle RPM and chip load to equivalent spindle speed, feed per revolution and table feed.",
+    category: "Engineering",
+    href: "/guides/machining-speed-feed-converter",
+    locale: "en",
+    tags: [
+      "machining surface speed, rpm and feed converter",
+      "machining speed feed converter",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for machining surface speed, rpm and feed converter.",
+    bottomLine: "10 mm cutter at 1,000 RPM, four effective teeth and 0.05 mm/tooth gives 31.4159 m/min and 200 mm/min table feed.",
+    tool: {
+      anchor: "nm-machining-speed-feed-converter",
+      type: "utility",
+      name: "Machining Surface Speed, RPM and Feed Converter",
+      description: "Convert a known cutting speed or spindle RPM and chip load to equivalent spindle speed, feed per revolution and table feed."
+    }
+  },
+  {
+    slug: "drill-point-length-calculator",
+    title: "Drill Point Length and Hole Depth Calculator",
+    description: "Convert between ideal conical drill-tip depth and full-diameter depth; compare the result with entered stock thickness.",
+    category: "Engineering",
+    href: "/guides/drill-point-length-calculator",
+    locale: "en",
+    tags: [
+      "drill point length and hole depth calculator",
+      "drill point length calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for drill point length and hole depth calculator.",
+    bottomLine: "10 mm diameter with a 90° included angle has 5 mm point length. A 20 mm full-diameter hole has an ideal tip depth of 25 mm.",
+    tool: {
+      anchor: "nm-drill-point-length-calculator",
+      type: "calculator",
+      name: "Drill Point Length and Hole Depth Calculator",
+      description: "Convert between ideal conical drill-tip depth and full-diameter depth; compare the result with entered stock thickness."
+    }
+  },
+  {
+    slug: "spring-rate-series-parallel-calculator",
+    title: "Spring Rate in Series and Parallel Calculator",
+    description: "Combine two or more known ideal linear spring rates and estimate incremental force or deflection for a selected arrangement.",
+    category: "Engineering",
+    href: "/guides/spring-rate-series-parallel-calculator",
+    locale: "en",
+    tags: [
+      "spring rate in series and parallel calculator",
+      "spring rate series parallel calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for spring rate in series and parallel calculator.",
+    bottomLine: "20 and 30 N/mm in series give 12 N/mm; at 120 N, the assembly deflects 10 mm. In parallel they give 50 N/mm and deflect 2.4 mm at the same force.",
+    tool: {
+      anchor: "nm-spring-rate-series-parallel-calculator",
+      type: "calculator",
+      name: "Spring Rate in Series and Parallel Calculator",
+      description: "Combine two or more known ideal linear spring rates and estimate incremental force or deflection for a selected arrangement."
+    }
+  },
+  {
+    slug: "motion-profile-time-distance-calculator",
+    title: "Triangular and Trapezoidal Motion Profile Calculator",
+    description: "Estimate ideal rest-to-rest move time, peak speed and phase distances under symmetric acceleration and a velocity limit, with a velocity plot.",
+    category: "Engineering",
+    href: "/guides/motion-profile-time-distance-calculator",
+    locale: "en",
+    tags: [
+      "triangular and trapezoidal motion profile calculator",
+      "motion profile time distance calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for triangular and trapezoidal motion profile calculator.",
+    bottomLine: "1,000 mm at 500 mm/s and 1,000 mm/s² requires two 0.5 s ramps and 1.5 s cruise, for 2.5 s total.",
+    tool: {
+      anchor: "nm-motion-profile-time-distance-calculator",
+      type: "calculator",
+      name: "Triangular and Trapezoidal Motion Profile Calculator",
+      description: "Estimate ideal rest-to-rest move time, peak speed and phase distances under symmetric acceleration and a velocity limit, with a velocity plot."
+    }
+  },
+  {
+    slug: "cycle-time-throughput-oee-calculator",
+    title: "Cycle Time, Throughput and OEE Calculator",
+    description: "Calculate OEE factors and observed production rates from planned production time, actual run time, ideal cycle time and first-pass counts.",
+    category: "Engineering",
+    href: "/guides/cycle-time-throughput-oee-calculator",
+    locale: "en",
+    tags: [
+      "cycle time, throughput and oee calculator",
+      "cycle time throughput oee calculator",
+      "industrial-productivity"
+    ],
+    published: true,
+    clusters: [
+      "industrial-productivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for cycle time, throughput and oee calculator.",
+    bottomLine: "480 planned minutes, 420 running, 30 s ideal cycle, 800 total and 760 good units: availability 87.5%, performance 95.2381%, quality 95%, OEE 79.1667%.",
+    tool: {
+      anchor: "nm-cycle-time-throughput-oee-calculator",
+      type: "calculator",
+      name: "Cycle Time, Throughput and OEE Calculator",
+      description: "Calculate OEE factors and observed production rates from planned production time, actual run time, ideal cycle time and first-pass counts."
+    }
+  },
+  {
+    slug: "production-line-bottleneck-calculator",
+    title: "Production Line Bottleneck and Capacity Calculator",
+    description: "Compare station capacities with parallel identical machines, cycle time, availability and a common planning window; identify limiting stages.",
+    category: "Engineering",
+    href: "/guides/production-line-bottleneck-calculator",
+    locale: "en",
+    tags: [
+      "production line bottleneck and capacity calculator",
+      "production line bottleneck calculator",
+      "industrial-productivity"
+    ],
+    published: true,
+    clusters: [
+      "industrial-productivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for production line bottleneck and capacity calculator.",
+    bottomLine: "Cutting at 108 units/h, two assembly stations at 96 units/h combined, and packing at 171 units/h yields a 96 units/h modeled bottleneck and 768 units over 8 hours.",
+    tool: {
+      anchor: "nm-production-line-bottleneck-calculator",
+      type: "calculator",
+      name: "Production Line Bottleneck and Capacity Calculator",
+      description: "Compare station capacities with parallel identical machines, cycle time, availability and a common planning window; identify limiting stages."
+    }
+  },
+  {
+    slug: "sensor-two-point-calibration-calculator",
+    title: "Two-Point Sensor Calibration and Correction Calculator",
+    description: "Fit a linear reference-to-indication mapping from two measured pairs, correct a new indication or calculate its expected value, and flag extrapolation.",
+    category: "Engineering",
+    href: "/guides/sensor-two-point-calibration-calculator",
+    locale: "en",
+    tags: [
+      "two-point sensor calibration and correction calculator",
+      "sensor two point calibration calculator",
+      "industrial-productivity"
+    ],
+    published: true,
+    clusters: [
+      "industrial-productivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for two-point sensor calibration and correction calculator.",
+    bottomLine: "Reference 0 reads 2 and reference 100 reads 102: slope 1, offset 2, and a new indication of 52 maps to reference 50.",
+    tool: {
+      anchor: "nm-sensor-two-point-calibration-calculator",
+      type: "calculator",
+      name: "Two-Point Sensor Calibration and Correction Calculator",
+      description: "Fit a linear reference-to-indication mapping from two measured pairs, correct a new indication or calculate its expected value, and flag extrapolation."
+    }
+  },
+  {
+    slug: "vfd-energy-savings-payback-calculator",
+    title: "VFD Energy Savings and Simple Payback Calculator",
+    description: "Compare matched operating profiles from entered measured input power and hours, or illustrate the ideal cubic speed relationship for a centrifugal load.",
+    category: "Engineering",
+    href: "/guides/vfd-energy-savings-payback-calculator",
+    locale: "en",
+    tags: [
+      "vfd energy savings and simple payback calculator",
+      "vfd energy savings payback calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for vfd energy savings and simple payback calculator.",
+    bottomLine: "15→10 kW for 2,000 h plus 5→3 kW for 1,000 h saves 12,000 kWh/year. At $0.12/kWh the energy savings are $1,440/year; a $5,000 installation has 3.4722 years simple payback if no extra recurring costs.",
+    tool: {
+      anchor: "nm-vfd-energy-savings-payback-calculator",
+      type: "decision-check",
+      name: "VFD Energy Savings and Simple Payback Calculator",
+      description: "Compare matched operating profiles from entered measured input power and hours, or illustrate the ideal cubic speed relationship for a centrifugal load."
+    }
+  },
+  {
+    slug: "motor-electricity-cost-calculator",
+    title: "Electric Motor Input Power and Electricity Cost Calculator",
+    description: "Estimate energy and cost from measured input kW or entered voltage, current and power factor for single-phase or balanced three-phase sinusoidal supply.",
+    category: "Engineering",
+    href: "/guides/motor-electricity-cost-calculator",
+    locale: "en",
+    tags: [
+      "electric motor input power and electricity cost calculator",
+      "motor electricity cost calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for electric motor input power and electricity cost calculator.",
+    bottomLine: "Measured running power of 7.5 kW for 2,000 h plus 0.5 kW for 500 idle hours consumes 15,250 kWh/year, costing $1,830 at $0.12/kWh.",
+    tool: {
+      anchor: "nm-motor-electricity-cost-calculator",
+      type: "calculator",
+      name: "Electric Motor Input Power and Electricity Cost Calculator",
+      description: "Estimate energy and cost from measured input kW or entered voltage, current and power factor for single-phase or balanced three-phase sinusoidal supply."
+    }
+  },
+  {
+    slug: "compressed-air-volume-cost-calculator",
+    title: "Compressed Air Cost per Standard Volume Calculator",
+    description: "Use measured compressor system power and delivered standard flow to allocate energy cost to a standard-volume demand or timed air-use event.",
+    category: "Engineering",
+    href: "/guides/compressed-air-volume-cost-calculator",
+    locale: "en",
+    tags: [
+      "compressed air cost per standard volume calculator",
+      "compressed air volume cost calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for compressed air cost per standard volume calculator.",
+    bottomLine: "20 kW delivering 100 scfm uses 3.3333 kWh per 1,000 scf. A 20 scfm use lasting 30 s is 10 scf; 100 events/day for 250 days allocate 833.3333 kWh/year or $100 at $0.12/kWh.",
+    tool: {
+      anchor: "nm-compressed-air-volume-cost-calculator",
+      type: "calculator",
+      name: "Compressed Air Cost per Standard Volume Calculator",
+      description: "Use measured compressor system power and delivered standard flow to allocate energy cost to a standard-volume demand or timed air-use event."
+    }
+  },
+  {
+    slug: "forklift-battery-charging-cost-calculator",
+    title: "Forklift Battery Charging Energy and Schedule Planner",
+    description: "Compare fleet charging electricity cost and average charger occupancy using metered energy or replenished battery energy, charger efficiency and time windows.",
+    category: "Engineering",
+    href: "/guides/forklift-battery-charging-cost-calculator",
+    locale: "en",
+    tags: [
+      "forklift battery charging energy and schedule planner",
+      "forklift battery charging cost calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for forklift battery charging energy and schedule planner.",
+    bottomLine: "Ten trucks each replenishing 20 kWh at 80% efficiency require 250 AC kWh/day. Four occupied hours each uses 40 charger-hours/day, equal to five chargers × eight hours. At 40% of energy on $0.20/kWh and 60% on $0.10/kWh for 250 days, annual energy cost is $8,750.",
+    tool: {
+      anchor: "nm-forklift-battery-charging-cost-calculator",
+      type: "calculator",
+      name: "Forklift Battery Charging Energy and Schedule Planner",
+      description: "Compare fleet charging electricity cost and average charger occupancy using metered energy or replenished battery energy, charger efficiency and time windows."
+    }
+  },
+  {
+    slug: "pallet-container-cube-utilization-calculator",
+    title: "Pallet and Container Cube Utilization Calculator",
+    description: "Compare six uniform orthogonal arrangements of identical boxes within a measured usable rectangular volume and estimate occupied cube.",
+    category: "Engineering",
+    href: "/guides/pallet-container-cube-utilization-calculator",
+    locale: "en",
+    tags: [
+      "pallet and container cube utilization calculator",
+      "pallet container cube utilization calculator",
+      "warehouse-planning"
+    ],
+    published: true,
+    clusters: [
+      "warehouse-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for pallet and container cube utilization calculator.",
+    bottomLine: "1,200×1,000×1,000 mm space with upright 400×250×200 mm boxes fits 3×4×5 = 60 boxes on a uniform grid. 50 boxes occupy 1 m³, or 83.3333% of 1.2 m³.",
+    tool: {
+      anchor: "nm-pallet-container-cube-utilization-calculator",
+      type: "calculator",
+      name: "Pallet and Container Cube Utilization Calculator",
+      description: "Compare six uniform orthogonal arrangements of identical boxes within a measured usable rectangular volume and estimate occupied cube."
+    }
+  },
+  {
+    slug: "warehouse-travel-distance-savings-calculator",
+    title: "Warehouse Route Travel Time and Labor Cost Calculator",
+    description: "Compare measured current and alternative round-trip routes with travel speed, handling time, trip count and labor rate; estimate time and theoretical throughput changes.",
+    category: "Engineering",
+    href: "/guides/warehouse-travel-distance-savings-calculator",
+    locale: "en",
+    tags: [
+      "warehouse route travel time and labor cost calculator",
+      "warehouse travel distance savings calculator",
+      "warehouse-planning"
+    ],
+    published: true,
+    clusters: [
+      "warehouse-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for warehouse route travel time and labor cost calculator.",
+    bottomLine: "120 m versus 90 m at 1.5 m/s with 60 s handling gives 140 versus 120 seconds per trip. At 100 trips/day and 250 days/year, the modeled saving is 138.8889 labor-hours/year, equivalent to $4,166.6667 at $30/h.",
+    tool: {
+      anchor: "nm-warehouse-travel-distance-savings-calculator",
+      type: "calculator",
+      name: "Warehouse Route Travel Time and Labor Cost Calculator",
+      description: "Compare measured current and alternative round-trip routes with travel speed, handling time, trip count and labor rate; estimate time and theoretical throughput changes."
+    }
+  },
+  {
     slug: "binary-hex-ieee754-inspector",
     title: "Binary, Hex and IEEE-754 Bit Inspector",
     description: "Decode and encode exact 8-, 16-, 32- or 64-bit patterns locally, including signed integers, endian byte order and IEEE-754 special values.",

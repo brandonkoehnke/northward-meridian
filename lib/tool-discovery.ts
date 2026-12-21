@@ -230,6 +230,59 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "uart-baud-rate-clock-tolerance-checker",
       "text-json-csv-byte-size-inspector"
     ]
+  },
+  {
+    "id": "mechanical-reference",
+    "label": "Check mechanical dimensions and fits",
+    "slugs": [
+      "thread-pitch-tpi-converter",
+      "tolerance-stackup-calculator",
+      "thermal-expansion-fit-calculator",
+      "hole-pin-clearance-calculator",
+      "machining-speed-feed-converter",
+      "drill-point-length-calculator",
+      "spring-rate-series-parallel-calculator"
+    ]
+  },
+  {
+    "id": "motion-and-drives",
+    "label": "Calculate mechanical motion and transmission",
+    "slugs": [
+      "lead-screw-step-resolution-calculator",
+      "compound-gear-ratio-calculator",
+      "pulley-belt-speed-calculator",
+      "motion-profile-time-distance-calculator",
+      "encoder-ppr-cpr-resolution-calculator"
+    ]
+  },
+  {
+    "id": "industrial-productivity",
+    "label": "Analyze production capacity and measurements",
+    "slugs": [
+      "cycle-time-throughput-oee-calculator",
+      "production-line-bottleneck-calculator",
+      "sensor-two-point-calibration-calculator",
+      "analog-signal-scaling-calculator"
+    ]
+  },
+  {
+    "id": "industrial-energy",
+    "label": "Estimate industrial equipment energy costs",
+    "slugs": [
+      "vfd-energy-savings-payback-calculator",
+      "motor-electricity-cost-calculator",
+      "compressed-air-volume-cost-calculator",
+      "forklift-battery-charging-cost-calculator"
+    ]
+  },
+  {
+    "id": "warehouse-planning",
+    "label": "Compare warehouse travel and space",
+    "slugs": [
+      "pallet-container-cube-utilization-calculator",
+      "warehouse-travel-distance-savings-calculator",
+      "shipping-box-fit-dim-optimizer"
+    ]
   }
 ];
 export function tasksForSlug(slug: string): string[] {

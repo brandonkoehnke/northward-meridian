@@ -331,5 +331,105 @@ export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
     "resistor-color-code-tolerance-visualizer",
     "smd-resistor-marking-decoder",
     "voltage-divider-loading-calculator"
+  ],
+  "thread-pitch-tpi-converter": [
+    "lead-screw-step-resolution-calculator",
+    "engineering-notation-prefix-parser",
+    "hole-pin-clearance-calculator"
+  ],
+  "tolerance-stackup-calculator": [
+    "hole-pin-clearance-calculator",
+    "thermal-expansion-fit-calculator",
+    "spring-rate-series-parallel-calculator"
+  ],
+  "lead-screw-step-resolution-calculator": [
+    "thread-pitch-tpi-converter",
+    "encoder-ppr-cpr-resolution-calculator",
+    "motion-profile-time-distance-calculator"
+  ],
+  "compound-gear-ratio-calculator": [
+    "pulley-belt-speed-calculator",
+    "lead-screw-step-resolution-calculator",
+    "motor-electricity-cost-calculator"
+  ],
+  "pulley-belt-speed-calculator": [
+    "compound-gear-ratio-calculator",
+    "motion-profile-time-distance-calculator",
+    "lead-screw-step-resolution-calculator"
+  ],
+  "thermal-expansion-fit-calculator": [
+    "hole-pin-clearance-calculator",
+    "tolerance-stackup-calculator",
+    "pt100-pt1000-rtd-temperature-calculator"
+  ],
+  "hole-pin-clearance-calculator": [
+    "thermal-expansion-fit-calculator",
+    "tolerance-stackup-calculator",
+    "thread-pitch-tpi-converter"
+  ],
+  "machining-speed-feed-converter": [
+    "drill-point-length-calculator",
+    "compound-gear-ratio-calculator",
+    "thread-pitch-tpi-converter"
+  ],
+  "drill-point-length-calculator": [
+    "machining-speed-feed-converter",
+    "hole-pin-clearance-calculator",
+    "thread-pitch-tpi-converter"
+  ],
+  "spring-rate-series-parallel-calculator": [
+    "tolerance-stackup-calculator",
+    "motion-profile-time-distance-calculator",
+    "thermal-expansion-fit-calculator"
+  ],
+  "motion-profile-time-distance-calculator": [
+    "lead-screw-step-resolution-calculator",
+    "encoder-ppr-cpr-resolution-calculator",
+    "warehouse-travel-distance-savings-calculator"
+  ],
+  "cycle-time-throughput-oee-calculator": [
+    "production-line-bottleneck-calculator",
+    "warehouse-travel-distance-savings-calculator",
+    "motion-profile-time-distance-calculator"
+  ],
+  "production-line-bottleneck-calculator": [
+    "cycle-time-throughput-oee-calculator",
+    "warehouse-travel-distance-savings-calculator",
+    "forklift-battery-charging-cost-calculator"
+  ],
+  "sensor-two-point-calibration-calculator": [
+    "analog-signal-scaling-calculator",
+    "pt100-pt1000-rtd-temperature-calculator",
+    "thermocouple-mv-temperature-calculator"
+  ],
+  "vfd-energy-savings-payback-calculator": [
+    "motor-electricity-cost-calculator",
+    "compressed-air-volume-cost-calculator",
+    "time-of-use-electricity-rate-plan-comparison"
+  ],
+  "motor-electricity-cost-calculator": [
+    "vfd-energy-savings-payback-calculator",
+    "compressed-air-volume-cost-calculator",
+    "forklift-battery-charging-cost-calculator"
+  ],
+  "compressed-air-volume-cost-calculator": [
+    "motor-electricity-cost-calculator",
+    "vfd-energy-savings-payback-calculator",
+    "cycle-time-throughput-oee-calculator"
+  ],
+  "forklift-battery-charging-cost-calculator": [
+    "motor-electricity-cost-calculator",
+    "warehouse-travel-distance-savings-calculator",
+    "production-line-bottleneck-calculator"
+  ],
+  "pallet-container-cube-utilization-calculator": [
+    "shipping-box-fit-dim-optimizer",
+    "will-furniture-fit-through-doorway",
+    "warehouse-travel-distance-savings-calculator"
+  ],
+  "warehouse-travel-distance-savings-calculator": [
+    "cycle-time-throughput-oee-calculator",
+    "production-line-bottleneck-calculator",
+    "forklift-battery-charging-cost-calculator"
   ]
 };
