@@ -382,6 +382,49 @@
         "video-recording-storage-bitrate-calculator",
         "audio-pcm-storage-calculator"
       ]
+    },
+    {
+      "id": "electronics-reference",
+      "label": "Decode components and check circuit assumptions",
+      "slugs": [
+        "engineering-notation-prefix-parser",
+        "digital-logic-level-compatibility-checker",
+        "voltage-divider-loading-calculator",
+        "rc-time-constant-settling-calculator",
+        "capacitor-code-value-decoder",
+        "smd-resistor-marking-decoder",
+        "inductor-reactance-marking-calculator",
+        "resistor-color-code-tolerance-visualizer",
+        "led-series-resistor-tolerance-check",
+        "can-this-op-amp-work-with-my-supply-voltage",
+        "i2c-pull-up-resistor-range-checker"
+      ]
+    },
+    {
+      "id": "instrumentation-measurement",
+      "label": "Plan measurements and signal scaling",
+      "slugs": [
+        "adc-resolution-range-calculator",
+        "oscilloscope-probe-loading-checker",
+        "sampling-aliasing-demonstrator",
+        "pt100-pt1000-rtd-temperature-calculator",
+        "thermocouple-mv-temperature-calculator",
+        "current-loop-compliance-voltage-calculator",
+        "analog-signal-scaling-calculator",
+        "encoder-ppr-cpr-resolution-calculator",
+        "daq-sample-rate-storage-calculator"
+      ]
+    },
+    {
+      "id": "technical-data",
+      "label": "Inspect register and digital signal representations",
+      "slugs": [
+        "binary-hex-ieee754-inspector",
+        "spi-transfer-time-calculator",
+        "modbus-register-float-decoder",
+        "uart-baud-rate-clock-tolerance-checker",
+        "text-json-csv-byte-size-inspector"
+      ]
     }
   ],
   "curatedRelated": {
@@ -675,6 +718,128 @@
       "should-i-buy-a-nas-or-use-cloud-storage",
       "cloud-backup-upload-time-calculator",
       "backup-restore-time-cost-calculator"
+    ],
+    "binary-hex-ieee754-inspector": [
+      "modbus-register-float-decoder",
+      "text-json-csv-byte-size-inspector",
+      "engineering-notation-prefix-parser"
+    ],
+    "engineering-notation-prefix-parser": [
+      "smd-resistor-marking-decoder",
+      "capacitor-code-value-decoder",
+      "inductor-reactance-marking-calculator"
+    ],
+    "adc-resolution-range-calculator": [
+      "can-this-op-amp-work-with-my-supply-voltage",
+      "voltage-divider-loading-calculator",
+      "sampling-aliasing-demonstrator",
+      "daq-sample-rate-storage-calculator"
+    ],
+    "digital-logic-level-compatibility-checker": [
+      "i2c-pull-up-resistor-range-checker",
+      "can-this-op-amp-work-with-my-supply-voltage",
+      "voltage-divider-loading-calculator"
+    ],
+    "voltage-divider-loading-calculator": [
+      "adc-resolution-range-calculator",
+      "led-series-resistor-tolerance-check",
+      "rc-time-constant-settling-calculator"
+    ],
+    "oscilloscope-probe-loading-checker": [
+      "adc-resolution-range-calculator",
+      "rc-time-constant-settling-calculator",
+      "voltage-divider-loading-calculator"
+    ],
+    "spi-transfer-time-calculator": [
+      "uart-baud-rate-clock-tolerance-checker",
+      "i2c-pull-up-resistor-range-checker",
+      "daq-sample-rate-storage-calculator"
+    ],
+    "rc-time-constant-settling-calculator": [
+      "voltage-divider-loading-calculator",
+      "oscilloscope-probe-loading-checker",
+      "capacitor-code-value-decoder"
+    ],
+    "capacitor-code-value-decoder": [
+      "engineering-notation-prefix-parser",
+      "rc-time-constant-settling-calculator",
+      "smd-resistor-marking-decoder"
+    ],
+    "smd-resistor-marking-decoder": [
+      "resistor-color-code-tolerance-visualizer",
+      "engineering-notation-prefix-parser",
+      "voltage-divider-loading-calculator"
+    ],
+    "inductor-reactance-marking-calculator": [
+      "engineering-notation-prefix-parser",
+      "rc-time-constant-settling-calculator",
+      "capacitor-code-value-decoder"
+    ],
+    "resistor-color-code-tolerance-visualizer": [
+      "smd-resistor-marking-decoder",
+      "voltage-divider-loading-calculator",
+      "engineering-notation-prefix-parser"
+    ],
+    "sampling-aliasing-demonstrator": [
+      "adc-resolution-range-calculator",
+      "daq-sample-rate-storage-calculator",
+      "oscilloscope-probe-loading-checker"
+    ],
+    "pt100-pt1000-rtd-temperature-calculator": [
+      "thermocouple-mv-temperature-calculator",
+      "analog-signal-scaling-calculator",
+      "adc-resolution-range-calculator"
+    ],
+    "thermocouple-mv-temperature-calculator": [
+      "pt100-pt1000-rtd-temperature-calculator",
+      "adc-resolution-range-calculator",
+      "analog-signal-scaling-calculator"
+    ],
+    "current-loop-compliance-voltage-calculator": [
+      "analog-signal-scaling-calculator",
+      "voltage-divider-loading-calculator",
+      "daq-sample-rate-storage-calculator"
+    ],
+    "modbus-register-float-decoder": [
+      "binary-hex-ieee754-inspector",
+      "spi-transfer-time-calculator",
+      "uart-baud-rate-clock-tolerance-checker"
+    ],
+    "analog-signal-scaling-calculator": [
+      "current-loop-compliance-voltage-calculator",
+      "adc-resolution-range-calculator",
+      "pt100-pt1000-rtd-temperature-calculator"
+    ],
+    "encoder-ppr-cpr-resolution-calculator": [
+      "analog-signal-scaling-calculator",
+      "sampling-aliasing-demonstrator",
+      "daq-sample-rate-storage-calculator"
+    ],
+    "daq-sample-rate-storage-calculator": [
+      "adc-resolution-range-calculator",
+      "sampling-aliasing-demonstrator",
+      "video-recording-storage-bitrate-calculator",
+      "backup-retention-storage-planner"
+    ],
+    "can-this-op-amp-work-with-my-supply-voltage": [
+      "digital-logic-level-compatibility-checker",
+      "voltage-divider-loading-calculator",
+      "adc-resolution-range-calculator"
+    ],
+    "i2c-pull-up-resistor-range-checker": [
+      "digital-logic-level-compatibility-checker",
+      "spi-transfer-time-calculator",
+      "modbus-register-float-decoder"
+    ],
+    "uart-baud-rate-clock-tolerance-checker": [
+      "spi-transfer-time-calculator",
+      "modbus-register-float-decoder",
+      "binary-hex-ieee754-inspector"
+    ],
+    "led-series-resistor-tolerance-check": [
+      "resistor-color-code-tolerance-visualizer",
+      "smd-resistor-marking-decoder",
+      "voltage-divider-loading-calculator"
     ]
   },
   "browserTests": [

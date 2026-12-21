@@ -187,6 +187,49 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "video-recording-storage-bitrate-calculator",
       "audio-pcm-storage-calculator"
     ]
+  },
+  {
+    "id": "electronics-reference",
+    "label": "Decode components and check circuit assumptions",
+    "slugs": [
+      "engineering-notation-prefix-parser",
+      "digital-logic-level-compatibility-checker",
+      "voltage-divider-loading-calculator",
+      "rc-time-constant-settling-calculator",
+      "capacitor-code-value-decoder",
+      "smd-resistor-marking-decoder",
+      "inductor-reactance-marking-calculator",
+      "resistor-color-code-tolerance-visualizer",
+      "led-series-resistor-tolerance-check",
+      "can-this-op-amp-work-with-my-supply-voltage",
+      "i2c-pull-up-resistor-range-checker"
+    ]
+  },
+  {
+    "id": "instrumentation-measurement",
+    "label": "Plan measurements and signal scaling",
+    "slugs": [
+      "adc-resolution-range-calculator",
+      "oscilloscope-probe-loading-checker",
+      "sampling-aliasing-demonstrator",
+      "pt100-pt1000-rtd-temperature-calculator",
+      "thermocouple-mv-temperature-calculator",
+      "current-loop-compliance-voltage-calculator",
+      "analog-signal-scaling-calculator",
+      "encoder-ppr-cpr-resolution-calculator",
+      "daq-sample-rate-storage-calculator"
+    ]
+  },
+  {
+    "id": "technical-data",
+    "label": "Inspect register and digital signal representations",
+    "slugs": [
+      "binary-hex-ieee754-inspector",
+      "spi-transfer-time-calculator",
+      "modbus-register-float-decoder",
+      "uart-baud-rate-clock-tolerance-checker",
+      "text-json-csv-byte-size-inspector"
+    ]
   }
 ];
 export function tasksForSlug(slug: string): string[] {

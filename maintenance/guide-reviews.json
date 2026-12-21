@@ -48,11 +48,27 @@
       "reviews": []
     },
     {
+      "slug": "adc-resolution-range-calculator",
+      "href": "/guides/adc-resolution-range-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "airline-24-hour-cancellation-rule-checker",
       "href": "/guides/airline-24-hour-cancellation-rule-checker",
       "locale": "en",
       "tier": "critical",
       "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "analog-signal-scaling-calculator",
+      "href": "/guides/analog-signal-scaling-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -120,6 +136,14 @@
       "reviews": []
     },
     {
+      "slug": "binary-hex-ieee754-inspector",
+      "href": "/guides/binary-hex-ieee754-inspector",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "camping-power-station-daily-energy-planner",
       "href": "/guides/camping-power-station-daily-energy-planner",
       "locale": "en",
@@ -149,6 +173,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "capacitor-code-value-decoder",
+      "href": "/guides/capacitor-code-value-decoder",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -256,6 +288,22 @@
       "reviews": []
     },
     {
+      "slug": "current-loop-compliance-voltage-calculator",
+      "href": "/guides/current-loop-compliance-voltage-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
+      "slug": "daq-sample-rate-storage-calculator",
+      "href": "/guides/daq-sample-rate-storage-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "dash-cam-sd-card-recording-time",
       "href": "/guides/dash-cam-sd-card-recording-time",
       "locale": "en",
@@ -277,6 +325,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "digital-logic-level-compatibility-checker",
+      "href": "/guides/digital-logic-level-compatibility-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -368,11 +424,27 @@
       "reviews": []
     },
     {
+      "slug": "encoder-ppr-cpr-resolution-calculator",
+      "href": "/guides/encoder-ppr-cpr-resolution-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "engine-braking-automatic-transmission",
       "href": "/guides/engine-braking-automatic-transmission",
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "engineering-notation-prefix-parser",
+      "href": "/guides/engineering-notation-prefix-parser",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -525,6 +597,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "inductor-reactance-marking-calculator",
+      "href": "/guides/inductor-reactance-marking-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -736,6 +816,14 @@
       "reviews": []
     },
     {
+      "slug": "modbus-register-float-decoder",
+      "href": "/guides/modbus-register-float-decoder",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "mortgage-cash-flow-calculator",
       "href": "/guides/mortgage-cash-flow-calculator",
       "locale": "en",
@@ -773,6 +861,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential financial assumptions: review primary sources, cash-flow and compounding conventions, inverse boundaries and model limitations.",
+      "reviews": []
+    },
+    {
+      "slug": "oscilloscope-probe-loading-checker",
+      "href": "/guides/oscilloscope-probe-loading-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -864,6 +960,14 @@
       "reviews": []
     },
     {
+      "slug": "pt100-pt1000-rtd-temperature-calculator",
+      "href": "/guides/pt100-pt1000-rtd-temperature-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "locale": "es",
@@ -877,6 +981,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "rc-time-constant-settling-calculator",
+      "href": "/guides/rc-time-constant-settling-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -936,6 +1048,14 @@
       "reviews": []
     },
     {
+      "slug": "resistor-color-code-tolerance-visualizer",
+      "href": "/guides/resistor-color-code-tolerance-visualizer",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "retirement-contribution-gap-calculator",
       "href": "/guides/retirement-contribution-gap-calculator",
       "locale": "en",
@@ -981,6 +1101,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "sampling-aliasing-demonstrator",
+      "href": "/guides/sampling-aliasing-demonstrator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -1040,6 +1168,22 @@
       "reviews": []
     },
     {
+      "slug": "smd-resistor-marking-decoder",
+      "href": "/guides/smd-resistor-marking-decoder",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
+      "slug": "spi-transfer-time-calculator",
+      "href": "/guides/spi-transfer-time-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
       "slug": "srt-webvtt-subtitle-preflight-checker",
       "href": "/guides/srt-webvtt-subtitle-preflight-checker",
       "locale": "en",
@@ -1077,6 +1221,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "thermocouple-mv-temperature-calculator",
+      "href": "/guides/thermocouple-mv-temperature-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {
@@ -1269,6 +1421,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "voltage-divider-loading-calculator",
+      "href": "/guides/voltage-divider-loading-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
       "reviews": []
     },
     {

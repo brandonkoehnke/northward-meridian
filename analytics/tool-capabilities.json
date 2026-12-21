@@ -64,6 +64,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "adc-resolution-range-calculator",
+      "href": "/guides/adc-resolution-range-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "airline-24-hour-cancellation-rule-checker",
       "href": "/guides/airline-24-hour-cancellation-rule-checker",
       "locale": "en",
@@ -74,6 +86,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "analog-signal-scaling-calculator",
+      "href": "/guides/analog-signal-scaling-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "android-phone-charges-but-no-usb-file-transfer",
@@ -172,6 +196,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "binary-hex-ieee754-inspector",
+      "href": "/guides/binary-hex-ieee754-inspector",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "camping-power-station-daily-energy-planner",
       "href": "/guides/camping-power-station-daily-energy-planner",
       "locale": "en",
@@ -218,6 +254,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "capacitor-code-value-decoder",
+      "href": "/guides/capacitor-code-value-decoder",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "car-insurance-pay-in-full-vs-monthly",
@@ -376,6 +424,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "current-loop-compliance-voltage-calculator",
+      "href": "/guides/current-loop-compliance-voltage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "daq-sample-rate-storage-calculator",
+      "href": "/guides/daq-sample-rate-storage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "dash-cam-sd-card-recording-time",
       "href": "/guides/dash-cam-sd-card-recording-time",
       "locale": "en",
@@ -410,6 +482,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "digital-logic-level-compatibility-checker",
+      "href": "/guides/digital-logic-level-compatibility-checker",
+      "locale": "en",
+      "toolType": "decision-check",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "dirty-engine-air-filter-gas-mileage",
@@ -532,6 +616,18 @@
       "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
+      "slug": "encoder-ppr-cpr-resolution-calculator",
+      "href": "/guides/encoder-ppr-cpr-resolution-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "engine-braking-automatic-transmission",
       "href": "/guides/engine-braking-automatic-transmission",
       "locale": "en",
@@ -542,6 +638,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "engineering-notation-prefix-parser",
+      "href": "/guides/engineering-notation-prefix-parser",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "ethernet-stuck-at-100-mbps",
@@ -770,6 +878,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "inductor-reactance-marking-calculator",
+      "href": "/guides/inductor-reactance-marking-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "inference-throughput-capacity-calculator",
@@ -1084,6 +1204,18 @@
       "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
+      "slug": "modbus-register-float-decoder",
+      "href": "/guides/modbus-register-float-decoder",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "mortgage-cash-flow-calculator",
       "href": "/guides/mortgage-cash-flow-calculator",
       "locale": "en",
@@ -1142,6 +1274,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-1D1-owner-qualification"
+    },
+    {
+      "slug": "oscilloscope-probe-loading-checker",
+      "href": "/guides/oscilloscope-probe-loading-checker",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "passport-arrival-before-trip-planner",
@@ -1276,6 +1420,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "pt100-pt1000-rtd-temperature-calculator",
+      "href": "/guides/pt100-pt1000-rtd-temperature-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "locale": "es",
@@ -1298,6 +1454,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "rc-time-constant-settling-calculator",
+      "href": "/guides/rc-time-constant-settling-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "real-return-purchasing-power-calculator",
@@ -1384,6 +1552,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "resistor-color-code-tolerance-visualizer",
+      "href": "/guides/resistor-color-code-tolerance-visualizer",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "retirement-contribution-gap-calculator",
       "href": "/guides/retirement-contribution-gap-calculator",
       "locale": "en",
@@ -1454,6 +1634,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "sampling-aliasing-demonstrator",
+      "href": "/guides/sampling-aliasing-demonstrator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "savings-goal-calculator",
@@ -1540,6 +1732,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "smd-resistor-marking-decoder",
+      "href": "/guides/smd-resistor-marking-decoder",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "spi-transfer-time-calculator",
+      "href": "/guides/spi-transfer-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "srt-webvtt-subtitle-preflight-checker",
       "href": "/guides/srt-webvtt-subtitle-preflight-checker",
       "locale": "en",
@@ -1598,6 +1814,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "thermocouple-mv-temperature-calculator",
+      "href": "/guides/thermocouple-mv-temperature-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "time-of-use-electricity-rate-plan-comparison",
@@ -1886,6 +2114,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "voltage-divider-loading-calculator",
+      "href": "/guides/voltage-divider-loading-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "wallpaper-pattern-repeat-roll-calculator",

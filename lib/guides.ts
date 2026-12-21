@@ -26,6 +26,566 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "binary-hex-ieee754-inspector",
+    title: "Binary, Hex and IEEE-754 Bit Inspector",
+    description: "Decode and encode exact 8-, 16-, 32- or 64-bit patterns locally, including signed integers, endian byte order and IEEE-754 special values.",
+    category: "Engineering",
+    href: "/guides/binary-hex-ieee754-inspector",
+    locale: "en",
+    tags: [
+      "binary, hex and ieee-754 bit inspector",
+      "binary hex ieee754 inspector",
+      "technical-data"
+    ],
+    published: true,
+    clusters: [
+      "technical-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for binary, hex and ieee-754 bit inspector.",
+    bottomLine: "Hex 3F 80 00 00 (big endian) represents unsigned 1065353216 and IEEE-754 binary32 1. Reversing the byte order changes the represented bits.",
+    tool: {
+      anchor: "nm-binary-hex-ieee754-inspector",
+      type: "utility",
+      name: "Binary, Hex and IEEE-754 Bit Inspector",
+      description: "Decode and encode exact 8-, 16-, 32- or 64-bit patterns locally, including signed integers, endian byte order and IEEE-754 special values."
+    }
+  },
+  {
+    slug: "engineering-notation-prefix-parser",
+    title: "Engineering Notation and SI Prefix Parser",
+    description: "Normalize SI-prefixed quantities and resistor-style decimal markings such as 4k7 while preserving case-sensitive meanings and rejecting ambiguous formats.",
+    category: "Engineering",
+    href: "/guides/engineering-notation-prefix-parser",
+    locale: "en",
+    tags: [
+      "engineering notation and si prefix parser",
+      "engineering notation prefix parser",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for engineering notation and si prefix parser.",
+    bottomLine: "4k7 means 4.7 × 1000 = 4700 Ω. In SI mode 3 M is 3,000,000 base units, whereas 3 m is 0.003.",
+    tool: {
+      anchor: "nm-engineering-notation-prefix-parser",
+      type: "utility",
+      name: "Engineering Notation and SI Prefix Parser",
+      description: "Normalize SI-prefixed quantities and resistor-style decimal markings such as 4k7 while preserving case-sensitive meanings and rejecting ambiguous formats."
+    }
+  },
+  {
+    slug: "adc-resolution-range-calculator",
+    title: "ADC Resolution, LSB Size and Input Range Calculator",
+    description: "Compare ideal ADC step size, endpoint spacing, quantization error and effective-resolution estimates from the actual input span and bit depth.",
+    category: "Engineering",
+    href: "/guides/adc-resolution-range-calculator",
+    locale: "en",
+    tags: [
+      "adc resolution, lsb size and input range calculator",
+      "adc resolution range calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for adc resolution, lsb size and input range calculator.",
+    bottomLine: "A 12-bit ADC over 0–10 V has 4096 codes and 2.44140625 mV per ideal bin. At 5 V the illustrated lower-edge bin index is 2048.",
+    tool: {
+      anchor: "nm-adc-resolution-range-calculator",
+      type: "calculator",
+      name: "ADC Resolution, LSB Size and Input Range Calculator",
+      description: "Compare ideal ADC step size, endpoint spacing, quantization error and effective-resolution estimates from the actual input span and bit depth."
+    }
+  },
+  {
+    slug: "digital-logic-level-compatibility-checker",
+    title: "Digital Logic-Level Compatibility and Noise Margin Checker",
+    description: "Compare guaranteed driver VOH/VOL and receiver VIH/VIL, then check separately supplied operating and absolute voltage limits.",
+    category: "Engineering",
+    href: "/guides/digital-logic-level-compatibility-checker",
+    locale: "en",
+    tags: [
+      "digital logic-level compatibility and noise margin checker",
+      "digital logic level compatibility checker",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for digital logic-level compatibility and noise margin checker.",
+    bottomLine: "VOH 2.9 V, VIH 2.0 V, VOL 0.4 V and VIL 0.8 V give margins 0.9 V high and 0.4 V low. A 0–3.3 V driver fits the entered 0–3.6 V operating range.",
+    tool: {
+      anchor: "nm-digital-logic-level-compatibility-checker",
+      type: "decision-check",
+      name: "Digital Logic-Level Compatibility and Noise Margin Checker",
+      description: "Compare guaranteed driver VOH/VOL and receiver VIH/VIL, then check separately supplied operating and absolute voltage limits."
+    }
+  },
+  {
+    slug: "voltage-divider-loading-calculator",
+    title: "Loaded Voltage Divider and Resistor Tolerance Calculator",
+    description: "Calculate a divider’s unloaded and loaded output, worst-case resistor tolerance corners, source current and output resistance.",
+    category: "Engineering",
+    href: "/guides/voltage-divider-loading-calculator",
+    locale: "en",
+    tags: [
+      "loaded voltage divider and resistor tolerance calculator",
+      "voltage divider loading calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for loaded voltage divider and resistor tolerance calculator.",
+    bottomLine: "5 V with two 10 kΩ resistors gives 2.5 V unloaded. A 10 kΩ load puts 5 kΩ in the lower leg, reducing output to 1.6667 V.",
+    tool: {
+      anchor: "nm-voltage-divider-loading-calculator",
+      type: "calculator",
+      name: "Loaded Voltage Divider and Resistor Tolerance Calculator",
+      description: "Calculate a divider’s unloaded and loaded output, worst-case resistor tolerance corners, source current and output resistance."
+    }
+  },
+  {
+    slug: "oscilloscope-probe-loading-checker",
+    title: "Oscilloscope Probe Loading and RC Bandwidth Checker",
+    description: "Estimate the amplitude reduction and first-order pole caused by source resistance and probe input resistance and capacitance.",
+    category: "Engineering",
+    href: "/guides/oscilloscope-probe-loading-checker",
+    locale: "en",
+    tags: [
+      "oscilloscope probe loading and rc bandwidth checker",
+      "oscilloscope probe loading checker",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for oscilloscope probe loading and rc bandwidth checker.",
+    bottomLine: "A 10 kΩ source, 10 MΩ probe and 15 pF input give DC gain about 0.999 and a loading pole near 1.062 MHz. At 1 MHz the ideal loading model predicts about 72.8% of the unloaded signal.",
+    tool: {
+      anchor: "nm-oscilloscope-probe-loading-checker",
+      type: "calculator",
+      name: "Oscilloscope Probe Loading and RC Bandwidth Checker",
+      description: "Estimate the amplitude reduction and first-order pole caused by source resistance and probe input resistance and capacitance."
+    }
+  },
+  {
+    slug: "spi-transfer-time-calculator",
+    title: "SPI Transfer Time and Payload Throughput Calculator",
+    description: "Estimate SPI transaction duration, clocked payload and command overhead using a user-entered clock rate and inter-transaction gap.",
+    category: "Engineering",
+    href: "/guides/spi-transfer-time-calculator",
+    locale: "en",
+    tags: [
+      "spi transfer time and payload throughput calculator",
+      "spi transfer time calculator",
+      "technical-data"
+    ],
+    published: true,
+    clusters: [
+      "technical-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for spi transfer time and payload throughput calculator.",
+    bottomLine: "At 8 MHz, 16 payload bytes plus 16 overhead bits take 18 µs. A hundred transactions with 99 gaps of 5 µs take 2.295 ms.",
+    tool: {
+      anchor: "nm-spi-transfer-time-calculator",
+      type: "calculator",
+      name: "SPI Transfer Time and Payload Throughput Calculator",
+      description: "Estimate SPI transaction duration, clocked payload and command overhead using a user-entered clock rate and inter-transaction gap."
+    }
+  },
+  {
+    slug: "rc-time-constant-settling-calculator",
+    title: "RC Time Constant, Cutoff and Settling Calculator",
+    description: "Calculate an ideal first-order RC pole, step-response voltage and settling time, with a plotted response for the entered initial and final voltages.",
+    category: "Engineering",
+    href: "/guides/rc-time-constant-settling-calculator",
+    locale: "en",
+    tags: [
+      "rc time constant, cutoff and settling calculator",
+      "rc time constant settling calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for rc time constant, cutoff and settling calculator.",
+    bottomLine: "10 kΩ and 0.1 µF produce τ = 1 ms and cutoff ≈159.15 Hz. Reaching 99% of the step takes 4.6052 ms.",
+    tool: {
+      anchor: "nm-rc-time-constant-settling-calculator",
+      type: "calculator",
+      name: "RC Time Constant, Cutoff and Settling Calculator",
+      description: "Calculate an ideal first-order RC pole, step-response voltage and settling time, with a plotted response for the entered initial and final voltages."
+    }
+  },
+  {
+    slug: "capacitor-code-value-decoder",
+    title: "Capacitor Code Decoder: pF, nF, µF and Tolerance",
+    description: "Decode common three-digit pF capacitor markings and documented J, K or M tolerance suffixes, with equivalent units and tolerance limits.",
+    category: "Engineering",
+    href: "/guides/capacitor-code-value-decoder",
+    locale: "en",
+    tags: [
+      "capacitor code decoder: pf, nf, µf and tolerance",
+      "capacitor code value decoder",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for capacitor code decoder: pf, nf, µf and tolerance.",
+    bottomLine: "104K = 10 × 10^4 pF = 100 nF = 0.1 µF, with 90–110 nF nominal tolerance limits.",
+    tool: {
+      anchor: "nm-capacitor-code-value-decoder",
+      type: "utility",
+      name: "Capacitor Code Decoder: pF, nF, µF and Tolerance",
+      description: "Decode common three-digit pF capacitor markings and documented J, K or M tolerance suffixes, with equivalent units and tolerance limits."
+    }
+  },
+  {
+    slug: "smd-resistor-marking-decoder",
+    title: "SMD Resistor Marking Decoder: Three, Four Digit and R Codes",
+    description: "Decode common SMD resistor value codes, decimal R markings and user-entered tolerance without guessing EIA-96 or proprietary identifiers.",
+    category: "Engineering",
+    href: "/guides/smd-resistor-marking-decoder",
+    locale: "en",
+    tags: [
+      "smd resistor marking decoder: three, four digit and r codes",
+      "smd resistor marking decoder",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for smd resistor marking decoder: three, four digit and r codes.",
+    bottomLine: "472 = 47 × 100 Ω = 4700 Ω. A 4R7 marking represents 4.7 Ω under the stated decimal scheme.",
+    tool: {
+      anchor: "nm-smd-resistor-marking-decoder",
+      type: "utility",
+      name: "SMD Resistor Marking Decoder: Three, Four Digit and R Codes",
+      description: "Decode common SMD resistor value codes, decimal R markings and user-entered tolerance without guessing EIA-96 or proprietary identifiers."
+    }
+  },
+  {
+    slug: "inductor-reactance-marking-calculator",
+    title: "Inductor Marking and Inductive Reactance Calculator",
+    description: "Decode the documented microhenry marking convention or enter inductance directly, then calculate ideal reactance and series R-L impedance.",
+    category: "Engineering",
+    href: "/guides/inductor-reactance-marking-calculator",
+    locale: "en",
+    tags: [
+      "inductor marking and inductive reactance calculator",
+      "inductor reactance marking calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for inductor marking and inductive reactance calculator.",
+    bottomLine: "100 = 10 µH in the TDK example convention. At 100 kHz, ideal reactance is 2π × 100000 × 0.000010 ≈ 6.2832 Ω.",
+    tool: {
+      anchor: "nm-inductor-reactance-marking-calculator",
+      type: "calculator",
+      name: "Inductor Marking and Inductive Reactance Calculator",
+      description: "Decode the documented microhenry marking convention or enter inductance directly, then calculate ideal reactance and series R-L impedance."
+    }
+  },
+  {
+    slug: "resistor-color-code-tolerance-visualizer",
+    title: "Resistor Color Code Calculator: 4- and 5-Band Tolerance",
+    description: "Decode and reverse-encode common four- and five-band resistor markings with labeled color bands and nominal tolerance limits.",
+    category: "Engineering",
+    href: "/guides/resistor-color-code-tolerance-visualizer",
+    locale: "en",
+    tags: [
+      "resistor color code calculator: 4- and 5-band tolerance",
+      "resistor color code tolerance visualizer",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for resistor color code calculator: 4- and 5-band tolerance.",
+    bottomLine: "Brown black red gold gives 10 × 100 = 1000 Ω, ±5%, or 950–1050 Ω. In reverse mode, a four-band representation needs two significant digits.",
+    tool: {
+      anchor: "nm-resistor-color-code-tolerance-visualizer",
+      type: "utility",
+      name: "Resistor Color Code Calculator: 4- and 5-Band Tolerance",
+      description: "Decode and reverse-encode common four- and five-band resistor markings with labeled color bands and nominal tolerance limits."
+    }
+  },
+  {
+    slug: "sampling-aliasing-demonstrator",
+    title: "Sampling and Aliasing Calculator with Interactive Waveform",
+    description: "Calculate Nyquist frequency and the folded alias of an ideal sine wave, then compare continuous signal and discrete sample positions.",
+    category: "Engineering",
+    href: "/guides/sampling-aliasing-demonstrator",
+    locale: "en",
+    tags: [
+      "sampling and aliasing calculator with interactive waveform",
+      "sampling aliasing demonstrator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for sampling and aliasing calculator with interactive waveform.",
+    bottomLine: "A 700 Hz tone sampled at 1000 samples/s folds to 300 Hz (signed −300 Hz). A 30° phase makes the equal sample values visible without implying reconstruction of the original tone.",
+    tool: {
+      anchor: "nm-sampling-aliasing-demonstrator",
+      type: "calculator",
+      name: "Sampling and Aliasing Calculator with Interactive Waveform",
+      description: "Calculate Nyquist frequency and the folded alias of an ideal sine wave, then compare continuous signal and discrete sample positions."
+    }
+  },
+  {
+    slug: "pt100-pt1000-rtd-temperature-calculator",
+    title: "Pt100 and Pt1000 RTD Temperature / Resistance Calculator",
+    description: "Convert nominal platinum RTD temperature and resistance using the 385-class Callendar–Van Dusen reference curve, with an explicit two-wire lead allowance.",
+    category: "Engineering",
+    href: "/guides/pt100-pt1000-rtd-temperature-calculator",
+    locale: "en",
+    tags: [
+      "pt100 and pt1000 rtd temperature / resistance calculator",
+      "pt100 pt1000 rtd temperature calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for pt100 and pt1000 rtd temperature / resistance calculator.",
+    bottomLine: "At 100 °C, a nominal Pt100 has 138.5055 Ω. Two ohms of total series lead resistance would give a measured 140.5055 Ω.",
+    tool: {
+      anchor: "nm-pt100-pt1000-rtd-temperature-calculator",
+      type: "calculator",
+      name: "Pt100 and Pt1000 RTD Temperature / Resistance Calculator",
+      description: "Convert nominal platinum RTD temperature and resistance using the 385-class Callendar–Van Dusen reference curve, with an explicit two-wire lead allowance."
+    }
+  },
+  {
+    slug: "thermocouple-mv-temperature-calculator",
+    title: "Type K and J Thermocouple mV / Temperature Calculator",
+    description: "Convert Type K or J reference temperatures and measured millivolts using bounded ITS-90 forward functions and cold-junction compensation.",
+    category: "Engineering",
+    href: "/guides/thermocouple-mv-temperature-calculator",
+    locale: "en",
+    tags: [
+      "type k and j thermocouple mv / temperature calculator",
+      "thermocouple mv temperature calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for type k and j thermocouple mv / temperature calculator.",
+    bottomLine: "With a 0 °C cold junction, 100 °C gives about 4.096 mV for Type K and 5.269 mV for Type J. At nonzero cold-junction temperature, subtract the reference EMF at that temperature.",
+    tool: {
+      anchor: "nm-thermocouple-mv-temperature-calculator",
+      type: "calculator",
+      name: "Type K and J Thermocouple mV / Temperature Calculator",
+      description: "Convert Type K or J reference temperatures and measured millivolts using bounded ITS-90 forward functions and cold-junction compensation."
+    }
+  },
+  {
+    slug: "current-loop-compliance-voltage-calculator",
+    title: "4–20 mA Current Loop Compliance Voltage Calculator",
+    description: "Budget a current loop using minimum supply voltage, transmitter requirement, receiver resistance, round-trip wire resistance and other series drops.",
+    category: "Engineering",
+    href: "/guides/current-loop-compliance-voltage-calculator",
+    locale: "en",
+    tags: [
+      "4–20 ma current loop compliance voltage calculator",
+      "current loop compliance voltage calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for 4–20 ma current loop compliance voltage calculator.",
+    bottomLine: "20 mA through 250 Ω and 50 Ω consumes 6 V. Add 12 V transmitter minimum and 1 V other drops: 19 V required, leaving 5 V at a 24 V supply.",
+    tool: {
+      anchor: "nm-current-loop-compliance-voltage-calculator",
+      type: "calculator",
+      name: "4–20 mA Current Loop Compliance Voltage Calculator",
+      description: "Budget a current loop using minimum supply voltage, transmitter requirement, receiver resistance, round-trip wire resistance and other series drops."
+    }
+  },
+  {
+    slug: "modbus-register-float-decoder",
+    title: "Modbus Register Decoder: Float, Integer, Word and Byte Order",
+    description: "Interpret two or four entered 16-bit registers as integers or IEEE-754 floats, compare order conventions and reverse-encode values locally.",
+    category: "Engineering",
+    href: "/guides/modbus-register-float-decoder",
+    locale: "en",
+    tags: [
+      "modbus register decoder: float, integer, word and byte order",
+      "modbus register float decoder",
+      "technical-data"
+    ],
+    published: true,
+    clusters: [
+      "technical-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for modbus register decoder: float, integer, word and byte order.",
+    bottomLine: "Registers 3F80 0000 in high-word/high-byte order represent binary32 1.0. The same words can represent other values under different order conventions.",
+    tool: {
+      anchor: "nm-modbus-register-float-decoder",
+      type: "utility",
+      name: "Modbus Register Decoder: Float, Integer, Word and Byte Order",
+      description: "Interpret two or four entered 16-bit registers as integers or IEEE-754 floats, compare order conventions and reverse-encode values locally."
+    }
+  },
+  {
+    slug: "analog-signal-scaling-calculator",
+    title: "Analog Signal Scaling Calculator: 4–20 mA, 0–10 V and Raw Counts",
+    description: "Map configurable signal, PLC raw count and engineering ranges in either direction, with reverse-acting spans and a five-point loop-check table.",
+    category: "Engineering",
+    href: "/guides/analog-signal-scaling-calculator",
+    locale: "en",
+    tags: [
+      "analog signal scaling calculator: 4–20 ma, 0–10 v and raw counts",
+      "analog signal scaling calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for analog signal scaling calculator: 4–20 ma, 0–10 v and raw counts.",
+    bottomLine: "With 4–20 mA, 0–27648 raw counts and 0–100 bar, 12 mA is 50%: 13824 counts and 50 bar. Reverse-acting engineering endpoints use the same equation.",
+    tool: {
+      anchor: "nm-analog-signal-scaling-calculator",
+      type: "calculator",
+      name: "Analog Signal Scaling Calculator: 4–20 mA, 0–10 V and Raw Counts",
+      description: "Map configurable signal, PLC raw count and engineering ranges in either direction, with reverse-acting spans and a five-point loop-check table."
+    }
+  },
+  {
+    slug: "encoder-ppr-cpr-resolution-calculator",
+    title: "Encoder PPR, CPR and Linear Resolution Calculator",
+    description: "Distinguish cycles per revolution from decoded counts, account for quadrature and gear ratio, then estimate travel increments and input frequency.",
+    category: "Engineering",
+    href: "/guides/encoder-ppr-cpr-resolution-calculator",
+    locale: "en",
+    tags: [
+      "encoder ppr, cpr and linear resolution calculator",
+      "encoder ppr cpr resolution calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for encoder ppr, cpr and linear resolution calculator.",
+    bottomLine: "1024 cycles, x4 decoding and two encoder revolutions per output revolution produce 8192 counts/output revolution. At 200 mm/revolution, nominal travel per count is 0.024414 mm.",
+    tool: {
+      anchor: "nm-encoder-ppr-cpr-resolution-calculator",
+      type: "calculator",
+      name: "Encoder PPR, CPR and Linear Resolution Calculator",
+      description: "Distinguish cycles per revolution from decoded counts, account for quadrature and gear ratio, then estimate travel increments and input frequency."
+    }
+  },
+  {
+    slug: "daq-sample-rate-storage-calculator",
+    title: "DAQ Sample Rate, Channel Count and Storage Calculator",
+    description: "Estimate uncompressed sampled-data throughput, frame and timestamp overhead, recording storage and duration at a given capacity budget.",
+    category: "Engineering",
+    href: "/guides/daq-sample-rate-storage-calculator",
+    locale: "en",
+    tags: [
+      "daq sample rate, channel count and storage calculator",
+      "daq sample rate storage calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for daq sample rate, channel count and storage calculator.",
+    bottomLine: "Eight channels at 10,000 samples/s each with packed 16-bit samples and an eight-byte timestamp per frame use 24 bytes/frame, 240,000 B/s and 0.864 GB/hour.",
+    tool: {
+      anchor: "nm-daq-sample-rate-storage-calculator",
+      type: "calculator",
+      name: "DAQ Sample Rate, Channel Count and Storage Calculator",
+      description: "Estimate uncompressed sampled-data throughput, frame and timestamp overhead, recording storage and duration at a given capacity budget."
+    }
+  },
+  {
     slug: "raid-zfs-usable-capacity-calculator",
     title: "RAID and ZFS Capacity Calculator: Compare Mirrors and RAIDZ",
     description: "Compare nominal RAID and ZFS capacity in TB and TiB, using equal-sized drives, spare disks and mirror or parity groups. See the protection tradeoff per group.",
