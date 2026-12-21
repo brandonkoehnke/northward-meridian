@@ -64,6 +64,14 @@
       "reviews": []
     },
     {
+      "slug": "api-pagination-call-time-calculator",
+      "href": "/guides/api-pagination-call-time-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "apy-apr-effective-rate-converter",
       "href": "/guides/apy-apr-effective-rate-converter",
       "locale": "en",
@@ -72,11 +80,35 @@
       "reviews": []
     },
     {
+      "slug": "audio-pcm-storage-calculator",
+      "href": "/guides/audio-pcm-storage-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "auto-loan-refinance-longer-term-cost",
       "href": "/guides/auto-loan-refinance-longer-term-cost",
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "backup-restore-time-cost-calculator",
+      "href": "/guides/backup-restore-time-cost-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "backup-retention-storage-planner",
+      "href": "/guides/backup-retention-storage-planner",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -149,6 +181,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "cloud-storage-cost-per-tb-year",
+      "href": "/guides/cloud-storage-cost-per-tb-year",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -256,6 +296,22 @@
       "reviews": []
     },
     {
+      "slug": "display-bandwidth-monitor-scaling-calculator",
+      "href": "/guides/display-bandwidth-monitor-scaling-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "dns-ttl-cache-expiry-calculator",
+      "href": "/guides/dns-ttl-cache-expiry-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
       "href": "/guides/do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
       "locale": "en",
@@ -301,6 +357,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "embedding-vector-storage-calculator",
+      "href": "/guides/embedding-vector-storage-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -461,6 +525,38 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "inference-throughput-capacity-calculator",
+      "href": "/guides/inference-throughput-capacity-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "internet-data-cap-planner",
+      "href": "/guides/internet-data-cap-planner",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "ipv4-subnet-vlsm-planner",
+      "href": "/guides/ipv4-subnet-vlsm-planner",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "ipv6-prefix-subnet-planner",
+      "href": "/guides/ipv6-prefix-subnet-planner",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -632,6 +728,14 @@
       "reviews": []
     },
     {
+      "slug": "local-llm-vram-context-calculator",
+      "href": "/guides/local-llm-vram-context-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "mortgage-cash-flow-calculator",
       "href": "/guides/mortgage-cash-flow-calculator",
       "locale": "en",
@@ -677,6 +781,14 @@
       "locale": "en",
       "tier": "critical",
       "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "pcie-lane-bandwidth-calculator",
+      "href": "/guides/pcie-lane-bandwidth-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -757,6 +869,14 @@
       "locale": "es",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "raid-zfs-usable-capacity-calculator",
+      "href": "/guides/raid-zfs-usable-capacity-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -848,6 +968,14 @@
       "reviews": []
     },
     {
+      "slug": "router-vs-internet-plan-upgrade",
+      "href": "/guides/router-vs-internet-plan-upgrade",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "rv-shore-power-load-checker",
       "href": "/guides/rv-shore-power-load-checker",
       "locale": "en",
@@ -920,6 +1048,14 @@
       "reviews": []
     },
     {
+      "slug": "ssd-endurance-tbw-dwpd-calculator",
+      "href": "/guides/ssd-endurance-tbw-dwpd-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "tengo-que-comprar-extras-concesionario",
       "href": "/es/guides/tengo-que-comprar-extras-concesionario",
       "locale": "es",
@@ -933,6 +1069,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "text-json-csv-byte-size-inspector",
+      "href": "/guides/text-json-csv-byte-size-inspector",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {
@@ -1120,6 +1264,14 @@
       "reviews": []
     },
     {
+      "slug": "video-recording-storage-bitrate-calculator",
+      "href": "/guides/video-recording-storage-bitrate-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
       "slug": "wallpaper-pattern-repeat-roll-calculator",
       "href": "/guides/wallpaper-pattern-repeat-roll-calculator",
       "locale": "en",
@@ -1173,6 +1325,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "wifi-link-rate-transfer-time-calculator",
+      "href": "/guides/wifi-link-rate-transfer-time-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
       "reviews": []
     },
     {

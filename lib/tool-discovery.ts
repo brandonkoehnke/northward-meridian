@@ -133,6 +133,60 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "effective-compensation-calculator",
       "retirement-contribution-gap-calculator"
     ]
+  },
+  {
+    "id": "storage-and-recovery",
+    "label": "Plan storage and recovery",
+    "slugs": [
+      "raid-zfs-usable-capacity-calculator",
+      "backup-retention-storage-planner",
+      "backup-restore-time-cost-calculator",
+      "ssd-endurance-tbw-dwpd-calculator",
+      "cloud-storage-cost-per-tb-year"
+    ]
+  },
+  {
+    "id": "network-planning",
+    "label": "Plan internet and network capacity",
+    "slugs": [
+      "router-vs-internet-plan-upgrade",
+      "internet-data-cap-planner",
+      "ipv4-subnet-vlsm-planner",
+      "ipv6-prefix-subnet-planner",
+      "dns-ttl-cache-expiry-calculator",
+      "wifi-link-rate-transfer-time-calculator"
+    ]
+  },
+  {
+    "id": "developer-data",
+    "label": "Inspect data and estimate API workload",
+    "slugs": [
+      "text-json-csv-byte-size-inspector",
+      "api-pagination-call-time-calculator",
+      "ipv4-subnet-vlsm-planner",
+      "ipv6-prefix-subnet-planner",
+      "dns-ttl-cache-expiry-calculator"
+    ]
+  },
+  {
+    "id": "ai-capacity",
+    "label": "Estimate AI infrastructure capacity",
+    "slugs": [
+      "local-llm-vram-context-calculator",
+      "embedding-vector-storage-calculator",
+      "inference-throughput-capacity-calculator",
+      "pcie-lane-bandwidth-calculator"
+    ]
+  },
+  {
+    "id": "display-and-media-capacity",
+    "label": "Plan displays and recording storage",
+    "slugs": [
+      "display-bandwidth-monitor-scaling-calculator",
+      "pcie-lane-bandwidth-calculator",
+      "video-recording-storage-bitrate-calculator",
+      "audio-pcm-storage-calculator"
+    ]
   }
 ];
 export function tasksForSlug(slug: string): string[] {

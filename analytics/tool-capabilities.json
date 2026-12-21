@@ -88,6 +88,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "api-pagination-call-time-calculator",
+      "href": "/guides/api-pagination-call-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "apy-apr-effective-rate-converter",
       "href": "/guides/apy-apr-effective-rate-converter",
       "locale": "en",
@@ -100,6 +112,18 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
+      "slug": "audio-pcm-storage-calculator",
+      "href": "/guides/audio-pcm-storage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "auto-loan-refinance-longer-term-cost",
       "href": "/guides/auto-loan-refinance-longer-term-cost",
       "locale": "en",
@@ -110,6 +134,30 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "backup-restore-time-cost-calculator",
+      "href": "/guides/backup-restore-time-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "backup-retention-storage-planner",
+      "href": "/guides/backup-retention-storage-planner",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "basic-economy-vs-main-cabin-real-cost",
@@ -218,6 +266,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "cloud-storage-cost-per-tb-year",
+      "href": "/guides/cloud-storage-cost-per-tb-year",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "college-meal-plan-cost-per-meal",
@@ -376,6 +436,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "display-bandwidth-monitor-scaling-calculator",
+      "href": "/guides/display-bandwidth-monitor-scaling-calculator",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "dns-ttl-cache-expiry-calculator",
+      "href": "/guides/dns-ttl-cache-expiry-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
       "href": "/guides/do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
       "locale": "en",
@@ -434,6 +518,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "embedding-vector-storage-calculator",
+      "href": "/guides/embedding-vector-storage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "engine-braking-automatic-transmission",
@@ -674,6 +770,54 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "inference-throughput-capacity-calculator",
+      "href": "/guides/inference-throughput-capacity-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "internet-data-cap-planner",
+      "href": "/guides/internet-data-cap-planner",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "ipv4-subnet-vlsm-planner",
+      "href": "/guides/ipv4-subnet-vlsm-planner",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "ipv6-prefix-subnet-planner",
+      "href": "/guides/ipv6-prefix-subnet-planner",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "is-a-heat-pump-dryer-worth-it",
@@ -928,6 +1072,18 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
     },
     {
+      "slug": "local-llm-vram-context-calculator",
+      "href": "/guides/local-llm-vram-context-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "mortgage-cash-flow-calculator",
       "href": "/guides/mortgage-cash-flow-calculator",
       "locale": "en",
@@ -998,6 +1154,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "pcie-lane-bandwidth-calculator",
+      "href": "/guides/pcie-lane-bandwidth-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "phone-trade-in-vs-private-sale",
@@ -1118,6 +1286,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "raid-zfs-usable-capacity-calculator",
+      "href": "/guides/raid-zfs-usable-capacity-calculator",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "real-return-purchasing-power-calculator",
@@ -1252,6 +1432,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "router-vs-internet-plan-upgrade",
+      "href": "/guides/router-vs-internet-plan-upgrade",
+      "locale": "en",
+      "toolType": "decision-check",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "rv-shore-power-load-checker",
       "href": "/guides/rv-shore-power-load-checker",
       "locale": "en",
@@ -1360,6 +1552,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "ssd-endurance-tbw-dwpd-calculator",
+      "href": "/guides/ssd-endurance-tbw-dwpd-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "tengo-que-comprar-extras-concesionario",
       "href": "/es/guides/tengo-que-comprar-extras-concesionario",
       "locale": "es",
@@ -1382,6 +1586,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "text-json-csv-byte-size-inspector",
+      "href": "/guides/text-json-csv-byte-size-inspector",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "time-of-use-electricity-rate-plan-comparison",
@@ -1660,6 +1876,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "video-recording-storage-bitrate-calculator",
+      "href": "/guides/video-recording-storage-bitrate-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "wallpaper-pattern-repeat-roll-calculator",
       "href": "/guides/wallpaper-pattern-repeat-roll-calculator",
       "locale": "en",
@@ -1742,6 +1970,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "wifi-link-rate-transfer-time-calculator",
+      "href": "/guides/wifi-link-rate-transfer-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "will-furniture-fit-through-doorway",

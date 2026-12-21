@@ -48,7 +48,7 @@ test('toolux1 library: cross-tab changes update existing directory without reloa
 });
 test('toolux1 library: blocked reads leave ordinary filtering available',async({page})=>{
  await page.addInitScript(k=>{const original=Storage.prototype.getItem;Storage.prototype.getItem=function(key){if(key===k)throw new Error('blocked');return original.call(this,key);};},LIBRARY_KEY);
- await page.goto('/tools');await expect(page.getByText('Browser storage is unavailable. Search and tools still work.',{exact:true})).toBeVisible();await expect(favorite(page,csv)).toBeDisabled();await expect(view(page)).toBeDisabled();await page.getByLabel('Search tools').fill('CSV');await expect(link(page,csv)).toBeVisible();await expect(links(page)).toHaveCount(1);
+ await page.goto('/tools');await expect(page.getByText('Browser storage is unavailable. Search and tools still work.',{exact:true})).toBeVisible();await expect(favorite(page,csv)).toBeDisabled();await expect(view(page)).toBeDisabled();await page.getByLabel('Search tools').fill('CSV');await expect(link(page,csv)).toBeVisible();await page.getByLabel('Search tools').fill('CSV Import Preflight');await expect(link(page,csv)).toBeVisible();await expect(links(page)).toHaveCount(1);await page.getByLabel('Search tools').fill('PRIVATE-SEARCH-NO-MATCH-SENTINEL');await expect(links(page)).toHaveCount(0);
 });
 test('toolux1 library: rejected writes do not show saved state or record history',async({page})=>{
  await page.addInitScript(k=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(key,value){if(key===k)throw new Error('quota');return original.call(this,key,value);};},LIBRARY_KEY);

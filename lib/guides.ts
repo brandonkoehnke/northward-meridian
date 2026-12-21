@@ -26,6 +26,616 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "raid-zfs-usable-capacity-calculator",
+    title: "RAID and ZFS Capacity Calculator: Compare Mirrors and RAIDZ",
+    description: "Compare nominal RAID and ZFS capacity in TB and TiB, using equal-sized drives, spare disks and mirror or parity groups. See the protection tradeoff per group.",
+    category: "Technology",
+    href: "/guides/raid-zfs-usable-capacity-calculator",
+    locale: "en",
+    tags: [
+      "raid and zfs usable capacity comparator",
+      "raid zfs usable capacity calculator",
+      "raid and zfs capacity calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating raid and zfs usable capacity comparator using their own measurements or specifications.",
+    bottomLine: "Eight 4 TB disks form two four-wide RAIDZ2 groups: 16 TB nominal data. Two-way mirrors also provide 16 TB. A 10% reserve leaves 14.4 TB in either layout.",
+    tool: {
+      anchor: "nm-raid-zfs-usable-capacity-calculator",
+      type: "utility",
+      name: "RAID and ZFS usable capacity comparator",
+      description: "Compare nominal RAID and ZFS capacity in TB and TiB, using equal-sized drives, spare disks and mirror or parity groups. See the protection tradeoff per group."
+    }
+  },
+  {
+    slug: "backup-retention-storage-planner",
+    title: "Backup Retention Storage Calculator: Full and Incremental Chains",
+    description: "Simulate daily backup chains, retained restore points and peak storage with scheduled full backups, changed data and a measured stored-size ratio.",
+    category: "Technology",
+    href: "/guides/backup-retention-storage-planner",
+    locale: "en",
+    tags: [
+      "backup retention and storage planner",
+      "backup retention storage planner",
+      "backup retention storage calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating backup retention and storage planner using their own measurements or specifications.",
+    bottomLine: "A 1,000 GB dataset stored at 80% yields 800 GB full backups and 40 GB daily increments at 5% change. With weekly fulls and seven daily points, creating day 14 requires 2,080 GB before removing days 1–7, leaving 1,040 GB.",
+    tool: {
+      anchor: "nm-backup-retention-storage-planner",
+      type: "utility",
+      name: "Backup retention and storage planner",
+      description: "Simulate daily backup chains, retained restore points and peak storage with scheduled full backups, changed data and a measured stored-size ratio."
+    }
+  },
+  {
+    slug: "backup-restore-time-cost-calculator",
+    title: "Backup Restore Time and Cost Calculator: Local vs. Cloud",
+    description: "Compare local and cloud restore time using measured payload throughput, available daily windows and entered retrieval and egress prices.",
+    category: "Technology",
+    href: "/guides/backup-restore-time-cost-calculator",
+    locale: "en",
+    tags: [
+      "cloud and local backup restore time and cost",
+      "backup restore time cost calculator",
+      "backup restore time and cost calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating cloud and local backup restore time and cost using their own measurements or specifications.",
+    bottomLine: "A 1,000 GB restore at 100 MB/s takes 2.78 hours locally. At 100 Mbps, the cloud transfer takes 22.22 hours and three eight-hour windows. The entered fees total $65.",
+    tool: {
+      anchor: "nm-backup-restore-time-cost-calculator",
+      type: "calculator",
+      name: "Cloud and local backup restore time and cost",
+      description: "Compare local and cloud restore time using measured payload throughput, available daily windows and entered retrieval and egress prices."
+    }
+  },
+  {
+    slug: "ssd-endurance-tbw-dwpd-calculator",
+    title: "SSD Endurance Calculator: TBW, DWPD and Daily Writes",
+    description: "Translate SSD endurance ratings into a daily write budget, rated drive writes per day and remaining workload allowance from measured host writes.",
+    category: "Technology",
+    href: "/guides/ssd-endurance-tbw-dwpd-calculator",
+    locale: "en",
+    tags: [
+      "ssd endurance tbw and dwpd planner",
+      "ssd endurance tbw dwpd calculator",
+      "ssd endurance calculator",
+      "data-storage-backup",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating ssd endurance tbw and dwpd planner using their own measurements or specifications.",
+    bottomLine: "A 2 TB drive rated 600 TBW over five years has a 328.77 GB/day rating budget. With 100 TB already written and 100 GB/day, the remaining 500 TB corresponds to about 13.70 years of writing, not an extended warranty.",
+    tool: {
+      anchor: "nm-ssd-endurance-tbw-dwpd-calculator",
+      type: "calculator",
+      name: "SSD endurance TBW and DWPD planner",
+      description: "Translate SSD endurance ratings into a daily write budget, rated drive writes per day and remaining workload allowance from measured host writes."
+    }
+  },
+  {
+    slug: "router-vs-internet-plan-upgrade",
+    title: "Replace Your Router or Upgrade Your Internet Plan?",
+    description: "Compare wired and Wi-Fi speed tests with simultaneous household demand, then compare the cost of an equipment purchase and a higher service tier.",
+    category: "Technology",
+    href: "/guides/router-vs-internet-plan-upgrade",
+    locale: "en",
+    tags: [
+      "replace router or upgrade internet plan?",
+      "router vs internet plan upgrade",
+      "replace your router or upgrade your internet plan?",
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating replace router or upgrade internet plan using their own measurements or specifications.",
+    bottomLine: "With wired 280 Mbps, Wi-Fi 80 Mbps and demand 150 Mbps, wired margin is +130 Mbps and Wi-Fi margin is −70 Mbps. A $180 equipment quote is less than 24 × $20 = $480 of added plan cost, but neither purchase is proven necessary.",
+    tool: {
+      anchor: "nm-router-vs-internet-plan-upgrade",
+      type: "decision-check",
+      name: "Replace router or upgrade internet plan?",
+      description: "Compare wired and Wi-Fi speed tests with simultaneous household demand, then compare the cost of an equipment purchase and a higher service tier."
+    }
+  },
+  {
+    slug: "display-bandwidth-monitor-scaling-calculator",
+    title: "Display Bandwidth and Monitor PPI Calculator: Compare Two Screens",
+    description: "Compare two monitors by pixel density, scaled UI size and uncompressed video payload. Test an entered effective transport budget without claiming link compatibility.",
+    category: "Technology",
+    href: "/guides/display-bandwidth-monitor-scaling-calculator",
+    locale: "en",
+    tags: [
+      "display bandwidth and monitor scaling comparator",
+      "display bandwidth monitor scaling calculator",
+      "display bandwidth and monitor ppi calculator",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating display bandwidth and monitor scaling comparator using their own measurements or specifications.",
+    bottomLine: "1080p60 RGB at 24 bits per pixel requires 2.985984 Gbps of active pixels; 4K60 requires 11.943936 Gbps. With 10% extra timing, their combined estimate is 16.422912 Gbps.",
+    tool: {
+      anchor: "nm-display-bandwidth-monitor-scaling-calculator",
+      type: "utility",
+      name: "Display bandwidth and monitor scaling comparator",
+      description: "Compare two monitors by pixel density, scaled UI size and uncompressed video payload. Test an entered effective transport budget without claiming link compatibility."
+    }
+  },
+  {
+    slug: "text-json-csv-byte-size-inspector",
+    title: "Text, JSON and CSV Byte Size Inspector — UTF-8, LF and CRLF",
+    description: "Inspect pasted text locally. Measure UTF-8 bytes, newline overhead, JSON whitespace savings and CSV record-size projections without uploading content.",
+    category: "Technology",
+    href: "/guides/text-json-csv-byte-size-inspector",
+    locale: "en",
+    tags: [
+      "text, json and csv byte-size inspector",
+      "text json csv byte size inspector",
+      "text, json and csv byte size inspector — utf-8, lf and crlf",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating text, json and csv byte-size inspector using their own measurements or specifications.",
+    bottomLine: "The example contains 21 UTF-8 bytes: header 9 bytes plus two 6-byte records, each including LF. A 1,000-record projection is 6,009 bytes with the header once.",
+    tool: {
+      anchor: "nm-text-json-csv-byte-size-inspector",
+      type: "utility",
+      name: "Text, JSON and CSV byte-size inspector",
+      description: "Inspect pasted text locally. Measure UTF-8 bytes, newline overhead, JSON whitespace savings and CSV record-size projections without uploading content."
+    }
+  },
+  {
+    slug: "internet-data-cap-planner",
+    title: "Home Internet Data Cap Calculator: Estimate Monthly Usage",
+    description: "Estimate household streaming, calls, gaming/download and backup data for a billing cycle. Compare a data allowance and entered overage terms.",
+    category: "Technology",
+    href: "/guides/internet-data-cap-planner",
+    locale: "en",
+    tags: [
+      "household internet data-cap planner",
+      "internet data cap planner",
+      "home internet data cap calculator",
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating household internet data-cap planner using their own measurements or specifications.",
+    bottomLine: "Six hours/day at 3 GB/h and two call hours/day at 1 GB/h produce 600 GB over 30 days. Adding 250 GB of other activities gives 850 GB, leaving 150 GB of a 1 TB allowance.",
+    tool: {
+      anchor: "nm-internet-data-cap-planner",
+      type: "calculator",
+      name: "Household internet data-cap planner",
+      description: "Estimate household streaming, calls, gaming/download and backup data for a billing cycle. Compare a data allowance and entered overage terms."
+    }
+  },
+  {
+    slug: "api-pagination-call-time-calculator",
+    title: "API Pagination Calculator: Request Count, Limits and Runtime",
+    description: "Estimate paginated API calls, serial and bounded-concurrency duration, remaining request budget and approximate payload volume using your endpoint settings.",
+    category: "Technology",
+    href: "/guides/api-pagination-call-time-calculator",
+    locale: "en",
+    tags: [
+      "api pagination call and duration estimator",
+      "api pagination call time calculator",
+      "api pagination calculator",
+      "data-storage-backup",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating api pagination call and duration estimator using their own measurements or specifications.",
+    bottomLine: "10,000 records at 100 per page means 100 calls. At 250 ms and four independent concurrent requests the no-pacing estimate is 6.25 seconds. At 60 calls/minute, reserve 100 seconds of rate budget.",
+    tool: {
+      anchor: "nm-api-pagination-call-time-calculator",
+      type: "calculator",
+      name: "API pagination call and duration estimator",
+      description: "Estimate paginated API calls, serial and bounded-concurrency duration, remaining request budget and approximate payload volume using your endpoint settings."
+    }
+  },
+  {
+    slug: "ipv4-subnet-vlsm-planner",
+    title: "IPv4 Subnet Calculator and VLSM Allocation Planner",
+    description: "Calculate an IPv4 network, mask, broadcast and host range, then allocate largest-first LAN subnet requests inside the selected CIDR block. No network scanning.",
+    category: "Technology",
+    href: "/guides/ipv4-subnet-vlsm-planner",
+    locale: "en",
+    tags: [
+      "ipv4 subnet and vlsm planner",
+      "ipv4 subnet vlsm planner",
+      "ipv4 subnet calculator and vlsm allocation planner",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating ipv4 subnet and vlsm planner using their own measurements or specifications.",
+    bottomLine: "192.0.2.42/24 has network 192.0.2.0, last address .255 and 254 traditional host addresses. LAN requests 100, 50 and 20 fit in /25, /26 and /27 blocks, leaving 32 parent addresses.",
+    tool: {
+      anchor: "nm-ipv4-subnet-vlsm-planner",
+      type: "utility",
+      name: "IPv4 subnet and VLSM planner",
+      description: "Calculate an IPv4 network, mask, broadcast and host range, then allocate largest-first LAN subnet requests inside the selected CIDR block. No network scanning."
+    }
+  },
+  {
+    slug: "ipv6-prefix-subnet-planner",
+    title: "IPv6 Prefix Calculator: Subnet Boundaries and Child Prefixes",
+    description: "Expand or compress IPv6 addresses, inspect prefix ranges and calculate exact child subnet counts without enumerating enormous address spaces.",
+    category: "Technology",
+    href: "/guides/ipv6-prefix-subnet-planner",
+    locale: "en",
+    tags: [
+      "ipv6 prefix and subnet planner",
+      "ipv6 prefix subnet planner",
+      "ipv6 prefix calculator",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating ipv6 prefix and subnet planner using their own measurements or specifications.",
+    bottomLine: "A /56 contains 256 /64 prefixes. For 2001:db8:abcd:1234::42/56, index 3 selects 2001:db8:abcd:1203::/64.",
+    tool: {
+      anchor: "nm-ipv6-prefix-subnet-planner",
+      type: "utility",
+      name: "IPv6 prefix and subnet planner",
+      description: "Expand or compress IPv6 addresses, inspect prefix ranges and calculate exact child subnet counts without enumerating enormous address spaces."
+    }
+  },
+  {
+    slug: "local-llm-vram-context-calculator",
+    title: "Local LLM VRAM Calculator: Model Weights, KV Cache and Context",
+    description: "Estimate decoder-model memory from parameter count, weight precision, layers, KV heads, context and concurrent sequences, with explicit runtime reserve.",
+    category: "Technology",
+    href: "/guides/local-llm-vram-context-calculator",
+    locale: "en",
+    tags: [
+      "local llm memory and context estimator",
+      "local llm vram context calculator",
+      "local llm vram calculator",
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    published: true,
+    clusters: [
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating local llm memory and context estimator using their own measurements or specifications.",
+    bottomLine: "An 8B model at 4 bits plus 10% weight overhead uses about 4.10 GiB. With 32 layers, 8 KV heads, 128 values/head and 8,192 tokens at 16-bit cache precision, KV uses exactly 1 GiB per sequence.",
+    tool: {
+      anchor: "nm-local-llm-vram-context-calculator",
+      type: "calculator",
+      name: "Local LLM memory and context estimator",
+      description: "Estimate decoder-model memory from parameter count, weight precision, layers, KV heads, context and concurrent sequences, with explicit runtime reserve."
+    }
+  },
+  {
+    slug: "embedding-vector-storage-calculator",
+    title: "Embedding Storage Calculator: Vector Dimensions, Index and Replicas",
+    description: "Estimate raw vector, metadata, index and replica storage in GB and GiB. Compare two component precisions using explicit overhead assumptions.",
+    category: "Technology",
+    href: "/guides/embedding-vector-storage-calculator",
+    locale: "en",
+    tags: [
+      "embedding and vector storage estimator",
+      "embedding vector storage calculator",
+      "embedding storage calculator",
+      "developer-data",
+      "ai-infrastructure",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "developer-data",
+      "ai-infrastructure",
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating embedding and vector storage estimator using their own measurements or specifications.",
+    bottomLine: "One million 1,536-dimensional float32 vectors require 6.144 GB raw. Add 0.2 GB metadata and 30% index allowance, then two copies: 16.3744 GB total.",
+    tool: {
+      anchor: "nm-embedding-vector-storage-calculator",
+      type: "calculator",
+      name: "Embedding and vector storage estimator",
+      description: "Estimate raw vector, metadata, index and replica storage in GB and GiB. Compare two component precisions using explicit overhead assumptions."
+    }
+  },
+  {
+    slug: "inference-throughput-capacity-calculator",
+    title: "LLM Inference Throughput Calculator: Request Capacity and GPU Hours",
+    description: "Estimate capacity from measured prefill and decode throughput, token counts, target request volume and utilization allowance. No hardware benchmark database.",
+    category: "Technology",
+    href: "/guides/inference-throughput-capacity-calculator",
+    locale: "en",
+    tags: [
+      "inference throughput and concurrency planner",
+      "inference throughput capacity calculator",
+      "llm inference throughput calculator",
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    published: true,
+    clusters: [
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating inference throughput and concurrency planner using their own measurements or specifications.",
+    bottomLine: "1,000 input tokens at 2,000/s plus 200 output tokens at 100/s occupy 2.5 serial-equivalent worker seconds. 10,000 requests consume about 6.94 worker-hours.",
+    tool: {
+      anchor: "nm-inference-throughput-capacity-calculator",
+      type: "calculator",
+      name: "Inference throughput and concurrency planner",
+      description: "Estimate capacity from measured prefill and decode throughput, token counts, target request volume and utilization allowance. No hardware benchmark database."
+    }
+  },
+  {
+    slug: "dns-ttl-cache-expiry-calculator",
+    title: "DNS TTL Calculator: Cached Record Expiry and Change Window",
+    description: "Compare remaining cached record lifetime, TTL reduction staging and old-answer exposure after a DNS record change. No live DNS requests.",
+    category: "Technology",
+    href: "/guides/dns-ttl-cache-expiry-calculator",
+    locale: "en",
+    tags: [
+      "dns ttl and cache expiry simulator",
+      "dns ttl cache expiry calculator",
+      "dns ttl calculator",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating dns ttl and cache expiry simulator using their own measurements or specifications.",
+    bottomLine: "With a one-hour original TTL and reduction to five minutes, wait a full original TTL before changing the record to exhaust older caches in the ordinary model. A resolver refreshing just before the change may still hold the old answer for the new five-minute TTL.",
+    tool: {
+      anchor: "nm-dns-ttl-cache-expiry-calculator",
+      type: "calculator",
+      name: "DNS TTL and cache expiry simulator",
+      description: "Compare remaining cached record lifetime, TTL reduction staging and old-answer exposure after a DNS record change. No live DNS requests."
+    }
+  },
+  {
+    slug: "pcie-lane-bandwidth-calculator",
+    title: "PCIe Bandwidth Calculator: Generation, Lanes and Negotiated Speed",
+    description: "Compare theoretical encoding-adjusted one-direction bandwidth for PCIe generations 1–5 and x1–x16 links. Compare a negotiated link with the expected link.",
+    category: "Technology",
+    href: "/guides/pcie-lane-bandwidth-calculator",
+    locale: "en",
+    tags: [
+      "pcie lane and generation bandwidth calculator",
+      "pcie lane bandwidth calculator",
+      "pcie bandwidth calculator",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating pcie lane and generation bandwidth calculator using their own measurements or specifications.",
+    bottomLine: "Gen 4 x4 has an encoding-adjusted ceiling of about 7.8769 GB/s one-way. Gen 3 x4 has half that, about 3.9385 GB/s before packet and workload overhead.",
+    tool: {
+      anchor: "nm-pcie-lane-bandwidth-calculator",
+      type: "calculator",
+      name: "PCIe lane and generation bandwidth calculator",
+      description: "Compare theoretical encoding-adjusted one-direction bandwidth for PCIe generations 1–5 and x1–x16 links. Compare a negotiated link with the expected link."
+    }
+  },
+  {
+    slug: "wifi-link-rate-transfer-time-calculator",
+    title: "Wi-Fi Link Rate to Real Transfer Time Calculator",
+    description: "Estimate payload throughput and transfer time from Wi-Fi PHY rate, measured efficiency, drive speeds and optional internet or wired bottlenecks.",
+    category: "Technology",
+    href: "/guides/wifi-link-rate-transfer-time-calculator",
+    locale: "en",
+    tags: [
+      "wi-fi link rate versus real transfer time",
+      "wifi link rate transfer time calculator",
+      "wi-fi link rate to real transfer time calculator",
+      "technology-connectivity",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating wi-fi link rate versus real transfer time using their own measurements or specifications.",
+    bottomLine: "An 866.7 Mbps link at 60% useful efficiency delivers an assumed 520.02 Mbps. A 25 GB transfer then takes about 6.41 minutes if the other components are faster.",
+    tool: {
+      anchor: "nm-wifi-link-rate-transfer-time-calculator",
+      type: "calculator",
+      name: "Wi-Fi link rate versus real transfer time",
+      description: "Estimate payload throughput and transfer time from Wi-Fi PHY rate, measured efficiency, drive speeds and optional internet or wired bottlenecks."
+    }
+  },
+  {
+    slug: "video-recording-storage-bitrate-calculator",
+    title: "Video Recording Storage Calculator: Bitrate, Cameras and Retention",
+    description: "Estimate storage for multiple continuous or scheduled recording streams from average video/audio bitrate, hours per day and retention. Compare storage budget with required capacity.",
+    category: "Technology",
+    href: "/guides/video-recording-storage-bitrate-calculator",
+    locale: "en",
+    tags: [
+      "video recording storage and bitrate planner",
+      "video recording storage bitrate calculator",
+      "video recording storage calculator",
+      "data-storage-backup",
+      "photo-media"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "photo-media"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating video recording storage and bitrate planner using their own measurements or specifications.",
+    bottomLine: "Four streams at 8 Mbps video plus 128 kbps audio, 12 hours per day, with 10% allowance require 193.12128 GB/day, or 5,793.6384 GB for 30 days.",
+    tool: {
+      anchor: "nm-video-recording-storage-bitrate-calculator",
+      type: "calculator",
+      name: "Video recording storage and bitrate planner",
+      description: "Estimate storage for multiple continuous or scheduled recording streams from average video/audio bitrate, hours per day and retention. Compare storage budget with required capacity."
+    }
+  },
+  {
+    slug: "audio-pcm-storage-calculator",
+    title: "PCM Audio Storage Calculator: Sample Rate, Channels and Bit Depth",
+    description: "Estimate uncompressed PCM recording bitrate, packed or padded sample storage, per-file overhead and hours available on a storage budget.",
+    category: "Technology",
+    href: "/guides/audio-pcm-storage-calculator",
+    locale: "en",
+    tags: [
+      "audio recording storage and pcm bitrate calculator",
+      "audio pcm storage calculator",
+      "pcm audio storage calculator",
+      "data-storage-backup",
+      "photo-media"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "photo-media"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating audio recording storage and pcm bitrate calculator using their own measurements or specifications.",
+    bottomLine: "48 kHz, stereo, packed 24-bit PCM uses 288,000 bytes per second. One hour requires 1,036.8 MB of payload; a 44-byte example header adds 44 bytes.",
+    tool: {
+      anchor: "nm-audio-pcm-storage-calculator",
+      type: "calculator",
+      name: "Audio recording storage and PCM bitrate calculator",
+      description: "Estimate uncompressed PCM recording bitrate, packed or padded sample storage, per-file overhead and hours available on a storage budget."
+    }
+  },
+  {
+    slug: "cloud-storage-cost-per-tb-year",
+    title: "Cloud Storage Cost per TB-Year Calculator: Compare Two Quotes",
+    description: "Compare two user-entered storage quotes including monthly cost, occupied capacity, setup, retrieval and transfer fees over a chosen horizon.",
+    category: "Technology",
+    href: "/guides/cloud-storage-cost-per-tb-year",
+    locale: "en",
+    tags: [
+      "cloud storage effective cost per tb-year",
+      "cloud storage cost per tb year",
+      "cloud storage cost per tb-year calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating cloud storage effective cost per tb-year using their own measurements or specifications.",
+    bottomLine: "Plan A at $10/month plus 50 GB/month at $0.09/GB costs $174 in a year. For 2 TB provisioned and 75% occupancy that is $87 per provisioned TB-year or $116 per occupied TB-year.",
+    tool: {
+      anchor: "nm-cloud-storage-cost-per-tb-year",
+      type: "calculator",
+      name: "Cloud storage effective cost per TB-year",
+      description: "Compare two user-entered storage quotes including monthly cost, occupied capacity, setup, retrieval and transfer fees over a chosen horizon."
+    }
+  },
+  {
     slug: "retirement-contribution-gap-calculator",
     title: "Retirement Savings Calculator: How Much More Should You Contribute?",
     description: "Estimate your retirement contribution gap using current savings, target balance or spending, employer contributions, capped matching, inflation and return scenarios.",
