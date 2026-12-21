@@ -531,5 +531,105 @@ export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
     "is-a-home-energy-audit-worth-it",
     "window-replacement-energy-payback",
     "hvac-repair-vs-replace-calculator"
+  ],
+  "air-purifier-annual-cost-calculator": [
+    "appliance-running-cost-calculator",
+    "refrigerator-replacement-energy-payback",
+    "time-of-use-electricity-rate-plan-comparison"
+  ],
+  "resistance-heater-vs-heat-pump-cost": [
+    "heat-pump-vs-gas-furnace-cost",
+    "propane-vs-electric-heating-cost",
+    "appliance-running-cost-calculator"
+  ],
+  "gas-vs-electric-water-heater-cost": [
+    "repair-or-replace-water-heater",
+    "propane-vs-electric-heating-cost",
+    "heat-pump-vs-gas-furnace-cost"
+  ],
+  "induction-vs-gas-cooking-cost": [
+    "appliance-running-cost-calculator",
+    "gas-vs-electric-water-heater-cost",
+    "time-of-use-electricity-rate-plan-comparison"
+  ],
+  "comfortable-home-affordability-calculator": [
+    "mortgage-cash-flow-calculator",
+    "mortgage-down-payment-vs-cash-calculator",
+    "emergency-fund-target-calculator"
+  ],
+  "mortgage-refinance-cost-calculator": [
+    "mortgage-cash-flow-calculator",
+    "15-vs-30-year-mortgage-calculator",
+    "loan-amortization-extra-payment-calculator"
+  ],
+  "emergency-fund-target-calculator": [
+    "savings-goal-calculator",
+    "emergency-fund-vs-debt-payoff",
+    "severance-runway-calculator"
+  ],
+  "emergency-fund-vs-debt-payoff": [
+    "emergency-fund-target-calculator",
+    "debt-payoff-strategy-calculator",
+    "savings-goal-calculator"
+  ],
+  "debt-consolidation-cost-calculator": [
+    "debt-payoff-strategy-calculator",
+    "balance-transfer-break-even-calculator",
+    "loan-amortization-extra-payment-calculator"
+  ],
+  "balance-transfer-break-even-calculator": [
+    "debt-consolidation-cost-calculator",
+    "credit-card-interest-after-paying-off-balance",
+    "debt-payoff-strategy-calculator"
+  ],
+  "mortgage-down-payment-vs-cash-calculator": [
+    "extra-principal-to-remove-pmi",
+    "comfortable-home-affordability-calculator",
+    "mortgage-cash-flow-calculator"
+  ],
+  "15-vs-30-year-mortgage-calculator": [
+    "loan-amortization-extra-payment-calculator",
+    "mortgage-refinance-cost-calculator",
+    "mortgage-cash-flow-calculator"
+  ],
+  "cd-early-withdrawal-break-even-calculator": [
+    "apy-apr-effective-rate-converter",
+    "savings-goal-calculator",
+    "opportunity-cost-calculator"
+  ],
+  "home-insurance-deductible-break-even": [
+    "home-insurance-claim-or-pay-out-of-pocket",
+    "emergency-fund-target-calculator",
+    "mortgage-cash-flow-calculator"
+  ],
+  "job-offer-total-compensation-calculator": [
+    "effective-compensation-calculator",
+    "relocation-package-value-calculator",
+    "hdhp-vs-ppo-cost-calculator"
+  ],
+  "hdhp-vs-ppo-cost-calculator": [
+    "job-offer-total-compensation-calculator",
+    "hsa-vs-fsa-comparison-calculator",
+    "emergency-fund-target-calculator"
+  ],
+  "hsa-vs-fsa-comparison-calculator": [
+    "hdhp-vs-ppo-cost-calculator",
+    "job-offer-total-compensation-calculator",
+    "effective-compensation-calculator"
+  ],
+  "severance-runway-calculator": [
+    "emergency-fund-target-calculator",
+    "job-offer-total-compensation-calculator",
+    "parental-leave-runway-calculator"
+  ],
+  "relocation-package-value-calculator": [
+    "job-offer-total-compensation-calculator",
+    "effective-compensation-calculator",
+    "emergency-fund-target-calculator"
+  ],
+  "parental-leave-runway-calculator": [
+    "emergency-fund-target-calculator",
+    "severance-runway-calculator",
+    "job-offer-total-compensation-calculator"
   ]
 };

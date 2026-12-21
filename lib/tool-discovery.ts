@@ -339,6 +339,68 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "is-a-home-battery-backup-worth-it",
       "is-a-whole-house-generator-worth-it"
     ]
+  },
+  {
+    "id": "compare-household-equipment-energy",
+    "label": "Compare household equipment operating costs",
+    "slugs": [
+      "air-purifier-annual-cost-calculator",
+      "resistance-heater-vs-heat-pump-cost",
+      "gas-vs-electric-water-heater-cost",
+      "induction-vs-gas-cooking-cost",
+      "appliance-running-cost-calculator"
+    ]
+  },
+  {
+    "id": "plan-home-mortgage-budget",
+    "label": "Compare mortgage quotes and housing budgets",
+    "slugs": [
+      "comfortable-home-affordability-calculator",
+      "mortgage-refinance-cost-calculator",
+      "mortgage-down-payment-vs-cash-calculator",
+      "15-vs-30-year-mortgage-calculator",
+      "mortgage-cash-flow-calculator"
+    ]
+  },
+  {
+    "id": "plan-household-reserves",
+    "label": "Plan cash reserves and compare household costs",
+    "slugs": [
+      "emergency-fund-target-calculator",
+      "emergency-fund-vs-debt-payoff",
+      "cd-early-withdrawal-break-even-calculator",
+      "home-insurance-deductible-break-even",
+      "savings-goal-calculator"
+    ]
+  },
+  {
+    "id": "compare-debt-repayment-offers",
+    "label": "Compare debt repayment and consolidation quotes",
+    "slugs": [
+      "debt-consolidation-cost-calculator",
+      "balance-transfer-break-even-calculator",
+      "debt-payoff-strategy-calculator"
+    ]
+  },
+  {
+    "id": "compare-job-offer-leave",
+    "label": "Compare job offers and employment transitions",
+    "slugs": [
+      "job-offer-total-compensation-calculator",
+      "severance-runway-calculator",
+      "relocation-package-value-calculator",
+      "parental-leave-runway-calculator",
+      "effective-compensation-calculator"
+    ]
+  },
+  {
+    "id": "compare-health-benefit-costs",
+    "label": "Compare health plan and account costs",
+    "slugs": [
+      "hdhp-vs-ppo-cost-calculator",
+      "hsa-vs-fsa-comparison-calculator",
+      "effective-compensation-calculator"
+    ]
   }
 ];
 export function tasksForSlug(slug: string): string[] {

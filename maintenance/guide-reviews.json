@@ -8,6 +8,14 @@
   },
   "guides": [
     {
+      "slug": "15-vs-30-year-mortgage-calculator",
+      "href": "/guides/15-vs-30-year-mortgage-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "3d-printing-filament-inventory-job-planner",
       "href": "/guides/3d-printing-filament-inventory-job-planner",
       "locale": "en",
@@ -53,6 +61,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
+      "slug": "air-purifier-annual-cost-calculator",
+      "href": "/guides/air-purifier-annual-cost-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -152,6 +168,14 @@
       "reviews": []
     },
     {
+      "slug": "balance-transfer-break-even-calculator",
+      "href": "/guides/balance-transfer-break-even-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "basic-economy-vs-main-cabin-real-cost",
       "href": "/guides/basic-economy-vs-main-cabin-real-cost",
       "locale": "en",
@@ -240,6 +264,14 @@
       "reviews": []
     },
     {
+      "slug": "cd-early-withdrawal-break-even-calculator",
+      "href": "/guides/cd-early-withdrawal-break-even-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "checked-baggage-vs-shipping-luggage",
       "href": "/guides/checked-baggage-vs-shipping-luggage",
       "locale": "en",
@@ -277,6 +309,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "comfortable-home-affordability-calculator",
+      "href": "/guides/comfortable-home-affordability-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -381,6 +421,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "debt-consolidation-cost-calculator",
+      "href": "/guides/debt-consolidation-cost-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -512,6 +560,22 @@
       "reviews": []
     },
     {
+      "slug": "emergency-fund-target-calculator",
+      "href": "/guides/emergency-fund-target-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "emergency-fund-vs-debt-payoff",
+      "href": "/guides/emergency-fund-vs-debt-payoff",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "encoder-ppr-cpr-resolution-calculator",
       "href": "/guides/encoder-ppr-cpr-resolution-calculator",
       "locale": "en",
@@ -616,11 +680,27 @@
       "reviews": []
     },
     {
+      "slug": "gas-vs-electric-water-heater-cost",
+      "href": "/guides/gas-vs-electric-water-heater-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "google-takeout-json-files-not-matching-photos",
       "href": "/guides/google-takeout-json-files-not-matching-photos",
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "hdhp-vs-ppo-cost-calculator",
+      "href": "/guides/hdhp-vs-ppo-cost-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -688,6 +768,14 @@
       "reviews": []
     },
     {
+      "slug": "home-insurance-deductible-break-even",
+      "href": "/guides/home-insurance-deductible-break-even",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "how-much-is-working-from-home-worth",
       "href": "/guides/how-much-is-working-from-home-worth",
       "locale": "en",
@@ -709,6 +797,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "hsa-vs-fsa-comparison-calculator",
+      "href": "/guides/hsa-vs-fsa-comparison-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -741,6 +837,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "induction-vs-gas-cooking-cost",
+      "href": "/guides/induction-vs-gas-cooking-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -912,6 +1016,14 @@
       "reviews": []
     },
     {
+      "slug": "job-offer-total-compensation-calculator",
+      "href": "/guides/job-offer-total-compensation-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "keep-downsize-or-empty-storage-unit",
       "href": "/guides/keep-downsize-or-empty-storage-unit",
       "locale": "en",
@@ -1016,11 +1128,27 @@
       "reviews": []
     },
     {
+      "slug": "mortgage-down-payment-vs-cash-calculator",
+      "href": "/guides/mortgage-down-payment-vs-cash-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "mortgage-escrow-shortage-payment-increase",
       "href": "/guides/mortgage-escrow-shortage-payment-increase",
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "mortgage-refinance-cost-calculator",
+      "href": "/guides/mortgage-refinance-cost-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -1077,6 +1205,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "parental-leave-runway-calculator",
+      "href": "/guides/parental-leave-runway-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -1240,6 +1376,14 @@
       "reviews": []
     },
     {
+      "slug": "relocation-package-value-calculator",
+      "href": "/guides/relocation-package-value-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "remove-underground-oil-tank-before-selling-house",
       "href": "/guides/remove-underground-oil-tank-before-selling-house",
       "locale": "en",
@@ -1293,6 +1437,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "resistance-heater-vs-heat-pump-cost",
+      "href": "/guides/resistance-heater-vs-heat-pump-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {
@@ -1381,6 +1533,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "severance-runway-calculator",
+      "href": "/guides/severance-runway-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
       "reviews": []
     },
     {

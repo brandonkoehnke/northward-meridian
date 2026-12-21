@@ -26,6 +26,564 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "air-purifier-annual-cost-calculator",
+    title: "Air Purifier Annual Operating Cost Calculator",
+    description: "Compare two air purifiers using actual average power, operating hours, filter cost and purchase prices.",
+    category: "Home",
+    href: "/guides/air-purifier-annual-cost-calculator",
+    locale: "en",
+    tags: [
+      "air purifier annual operating cost calculator",
+      "air purifier annual cost calculator",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "At 24 hours/day and $0.20/kWh, the 40 W example uses 350.4 kWh/year and costs $70.08 in electricity. Two $60 filters per year bring annual operating cost to $190.08.",
+    tool: {
+      anchor: "nm-air-purifier-annual-cost-calculator",
+      type: "calculator",
+      name: "Air Purifier Annual Operating Cost Calculator",
+      description: "Compare two air purifiers using actual average power, operating hours, filter cost and purchase prices."
+    }
+  },
+  {
+    slug: "resistance-heater-vs-heat-pump-cost",
+    title: "Electric Resistance vs Heat Pump Heating Cost Calculator",
+    description: "Compare delivered heating energy at entered resistance load, heat pump COP, backup share and electricity rates.",
+    category: "Home",
+    href: "/guides/resistance-heater-vs-heat-pump-cost",
+    locale: "en",
+    tags: [
+      "electric resistance vs heat pump heating cost calculator",
+      "resistance heater vs heat pump cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "6,000 kWh of delivered heat at COP 3 and 20% resistance backup requires 2,800 kWh of electricity, saving $640/year at equal $0.20/kWh rates.",
+    tool: {
+      anchor: "nm-resistance-heater-vs-heat-pump-cost",
+      type: "calculator",
+      name: "Electric Resistance vs Heat Pump Heating Cost Calculator",
+      description: "Compare delivered heating energy at entered resistance load, heat pump COP, backup share and electricity rates."
+    }
+  },
+  {
+    slug: "gas-vs-electric-water-heater-cost",
+    title: "Gas vs Electric Water Heater Cost Calculator",
+    description: "Compare gas and electric water heating using annual consumption or equal delivered heat and entered effective efficiency.",
+    category: "Home",
+    href: "/guides/gas-vs-electric-water-heater-cost",
+    locale: "en",
+    tags: [
+      "gas vs electric water heater cost calculator",
+      "gas vs electric water heater cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "At 30 MMBtu/year, gas ratio 0.65 and electricity ratio 0.95, annual gas use is about 461.54 therms and electric use about 9,255 kWh. Multiply each by its own tariff.",
+    tool: {
+      anchor: "nm-gas-vs-electric-water-heater-cost",
+      type: "calculator",
+      name: "Gas vs Electric Water Heater Cost Calculator",
+      description: "Compare gas and electric water heating using annual consumption or equal delivered heat and entered effective efficiency."
+    }
+  },
+  {
+    slug: "induction-vs-gas-cooking-cost",
+    title: "Induction vs Gas Cooking Cost Calculator",
+    description: "Compare measured or estimated fuel per cooking session, equipment quotes and avoidable gas service costs.",
+    category: "Home",
+    href: "/guides/induction-vs-gas-cooking-cost",
+    locale: "en",
+    tags: [
+      "induction vs gas cooking cost calculator",
+      "induction vs gas cooking cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "Seven sessions per week at 0.7 kWh or 0.05 therm each cost $50.96/year for induction at $0.20/kWh versus $29.12/year for gas at $1.60/therm, before any avoidable fixed charge.",
+    tool: {
+      anchor: "nm-induction-vs-gas-cooking-cost",
+      type: "calculator",
+      name: "Induction vs Gas Cooking Cost Calculator",
+      description: "Compare measured or estimated fuel per cooking session, equipment quotes and avoidable gas service costs."
+    }
+  },
+  {
+    slug: "comfortable-home-affordability-calculator",
+    title: "Comfortable Home Affordability Calculator",
+    description: "Find a budget-based home price ceiling using take-home income, expenses, cash reserves and quoted mortgage terms.",
+    category: "Personal Finance",
+    href: "/guides/comfortable-home-affordability-calculator",
+    locale: "en",
+    tags: [
+      "comfortable home affordability calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "With $2,500 of monthly housing room and $700 of other housing costs, $1,800 remains for principal and interest. At zero interest for 240 months, this finances $432,000; a $40,000 available down payment gives a $472,000 illustrative ceiling.",
+    tool: {
+      anchor: "nm-comfortable-home-affordability-calculator",
+      type: "calculator",
+      name: "Comfortable Home Affordability Calculator",
+      description: "Find a budget-based home price ceiling using take-home income, expenses, cash reserves and quoted mortgage terms."
+    }
+  },
+  {
+    slug: "mortgage-refinance-cost-calculator",
+    title: "Mortgage Refinance Cost and Break-Even Calculator",
+    description: "Compare a remaining fixed-term mortgage with a quoted refinance, including fees, remaining balances and borrowing cost over equal months.",
+    category: "Personal Finance",
+    href: "/guides/mortgage-refinance-cost-calculator",
+    locale: "en",
+    tags: [
+      "mortgage refinance cost and break-even calculator",
+      "mortgage refinance cost calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "For $200,000 outstanding, $3,000 cash fees and $2,000 rolled fees, the refinance starts with $202,000 principal and $5,000 total fees. Compare actual accrued interest and unpaid principal at the same horizon, not payment savings alone.",
+    tool: {
+      anchor: "nm-mortgage-refinance-cost-calculator",
+      type: "calculator",
+      name: "Mortgage Refinance Cost and Break-Even Calculator",
+      description: "Compare a remaining fixed-term mortgage with a quoted refinance, including fees, remaining balances and borrowing cost over equal months."
+    }
+  },
+  {
+    slug: "emergency-fund-target-calculator",
+    title: "Emergency Fund Target and Runway Calculator",
+    description: "Estimate liquid cash runway and reserve gaps under two user-defined income-loss scenarios.",
+    category: "Personal Finance",
+    href: "/guides/emergency-fund-target-calculator",
+    locale: "en",
+    tags: [
+      "emergency fund target and runway calculator",
+      "emergency fund target calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "At $3,000 of essential monthly costs, no continuing income and $2,000 reserved for a separate shock, a six-month target is $20,000. $12,000 in cash covers the shock reserve and about 3.33 months of ongoing expenses.",
+    tool: {
+      anchor: "nm-emergency-fund-target-calculator",
+      type: "calculator",
+      name: "Emergency Fund Target and Runway Calculator",
+      description: "Estimate liquid cash runway and reserve gaps under two user-defined income-loss scenarios."
+    }
+  },
+  {
+    slug: "emergency-fund-vs-debt-payoff",
+    title: "Emergency Fund vs Debt Payoff Calculator",
+    description: "Compare keeping cash with paying down debt above an entered cash reserve floor, under the same monthly budget.",
+    category: "Personal Finance",
+    href: "/guides/emergency-fund-vs-debt-payoff",
+    locale: "en",
+    tags: [
+      "emergency fund vs debt payoff calculator",
+      "emergency fund vs debt payoff",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "With $15,000 cash and a $10,000 reserve floor, at most $5,000 can be applied immediately to a $10,000 debt. Both scenarios allocate $800/month, including the $500 debt payment while owed.",
+    tool: {
+      anchor: "nm-emergency-fund-vs-debt-payoff",
+      type: "calculator",
+      name: "Emergency Fund vs Debt Payoff Calculator",
+      description: "Compare keeping cash with paying down debt above an entered cash reserve floor, under the same monthly budget."
+    }
+  },
+  {
+    slug: "debt-consolidation-cost-calculator",
+    title: "Debt Consolidation Cost Calculator",
+    description: "Compare two existing fixed-rate debts against a new consolidation loan with fees and optional continued payments.",
+    category: "Personal Finance",
+    href: "/guides/debt-consolidation-cost-calculator",
+    locale: "en",
+    tags: [
+      "debt consolidation cost calculator",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "Two existing debts totaling $10,000 and a new loan financing $200 of fees give $10,200 in new principal. Add $100 cash fees, then compare interest and balances through the same horizon.",
+    tool: {
+      anchor: "nm-debt-consolidation-cost-calculator",
+      type: "calculator",
+      name: "Debt Consolidation Cost Calculator",
+      description: "Compare two existing fixed-rate debts against a new consolidation loan with fees and optional continued payments."
+    }
+  },
+  {
+    slug: "balance-transfer-break-even-calculator",
+    title: "Balance Transfer Break-Even Calculator",
+    description: "Compare an existing revolving balance with a promotional transfer using an entered fee, duration, payments and post-promotion rate.",
+    category: "Personal Finance",
+    href: "/guides/balance-transfer-break-even-calculator",
+    locale: "en",
+    tags: [
+      "balance transfer break-even calculator",
+      "balance transfer break even calculator",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "A 3% fee on $6,000 is $180. At 0% for twelve months, $515/month clears $6,180 within the promotion; $500/month leaves $180 before the post-promotion rate begins.",
+    tool: {
+      anchor: "nm-balance-transfer-break-even-calculator",
+      type: "calculator",
+      name: "Balance Transfer Break-Even Calculator",
+      description: "Compare an existing revolving balance with a promotional transfer using an entered fee, duration, payments and post-promotion rate."
+    }
+  },
+  {
+    slug: "mortgage-down-payment-vs-cash-calculator",
+    title: "Mortgage Down Payment vs Keeping Cash Calculator",
+    description: "Compare two down payments with quoted rates, mortgage insurance, cash to close and retained reserves.",
+    category: "Personal Finance",
+    href: "/guides/mortgage-down-payment-vs-cash-calculator",
+    locale: "en",
+    tags: [
+      "mortgage down payment vs keeping cash calculator",
+      "mortgage down payment vs cash calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "On a $300,000 home, $30,000 and $60,000 down payments leave $52,000 and $22,000 of the entered cash after $8,000 closing costs each. The lower down payment retains $30,000 more liquid cash before financing effects.",
+    tool: {
+      anchor: "nm-mortgage-down-payment-vs-cash-calculator",
+      type: "calculator",
+      name: "Mortgage Down Payment vs Keeping Cash Calculator",
+      description: "Compare two down payments with quoted rates, mortgage insurance, cash to close and retained reserves."
+    }
+  },
+  {
+    slug: "15-vs-30-year-mortgage-calculator",
+    title: "15-Year vs 30-Year Mortgage Calculator",
+    description: "Compare quoted 15- and 30-year mortgage rates, required payments, lifetime interest and remaining balances with optional matched payments.",
+    category: "Personal Finance",
+    href: "/guides/15-vs-30-year-mortgage-calculator",
+    locale: "en",
+    tags: [
+      "15-year vs 30-year mortgage calculator",
+      "15 vs 30 year mortgage calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "At zero interest, a $240,000 mortgage has required payments of $1,333.33 over 15 years and $666.67 over 30 years. Matching the larger payment would clear either zero-rate loan in 180 months.",
+    tool: {
+      anchor: "nm-15-vs-30-year-mortgage-calculator",
+      type: "calculator",
+      name: "15-Year vs 30-Year Mortgage Calculator",
+      description: "Compare quoted 15- and 30-year mortgage rates, required payments, lifetime interest and remaining balances with optional matched payments."
+    }
+  },
+  {
+    slug: "cd-early-withdrawal-break-even-calculator",
+    title: "CD Early Withdrawal Break-Even Calculator",
+    description: "Compare keeping a certificate of deposit until maturity with withdrawing early and reinvesting net proceeds over the same remaining term.",
+    category: "Personal Finance",
+    href: "/guides/cd-early-withdrawal-break-even-calculator",
+    locale: "en",
+    tags: [
+      "cd early withdrawal break-even calculator",
+      "cd early withdrawal break even calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "A $20,000 CD earning 3% APY grows to $20,600 in one year. After a $300 early withdrawal penalty, $19,700 at 5% grows to $20,685, an $85 gross advantage.",
+    tool: {
+      anchor: "nm-cd-early-withdrawal-break-even-calculator",
+      type: "calculator",
+      name: "CD Early Withdrawal Break-Even Calculator",
+      description: "Compare keeping a certificate of deposit until maturity with withdrawing early and reinvesting net proceeds over the same remaining term."
+    }
+  },
+  {
+    slug: "home-insurance-deductible-break-even",
+    title: "Home Insurance Deductible Break-Even Calculator",
+    description: "Compare two homeowners insurance deductible and premium quotes, cash reserves and hypothetical covered-loss scenarios.",
+    category: "Personal Finance",
+    href: "/guides/home-insurance-deductible-break-even",
+    locale: "en",
+    tags: [
+      "home insurance deductible break-even calculator",
+      "home insurance deductible break even",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "A $300 annual premium reduction for increasing a deductible from $1,000 to $2,500 takes five claim-free years to accumulate the $1,500 difference. One covered loss of at least $2,500 uses that entire difference.",
+    tool: {
+      anchor: "nm-home-insurance-deductible-break-even",
+      type: "calculator",
+      name: "Home Insurance Deductible Break-Even Calculator",
+      description: "Compare two homeowners insurance deductible and premium quotes, cash reserves and hypothetical covered-loss scenarios."
+    }
+  },
+  {
+    slug: "job-offer-total-compensation-calculator",
+    title: "Job Offer Total Compensation Comparison Calculator",
+    description: "Compare two offers using salary or hourly pay, paid leave, bonuses, employer benefits, commuting and actual time.",
+    category: "Career",
+    href: "/guides/job-offer-total-compensation-calculator",
+    locale: "en",
+    tags: [
+      "job offer total compensation comparison calculator",
+      "job offer total compensation calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "An $85,000 salary with $5,000 bonus and $5,000 employer benefit value has $95,000 of modeled gross compensation before $3,000 in work expenses. Paid days off reduce time worked, not the salary again.",
+    tool: {
+      anchor: "nm-job-offer-total-compensation-calculator",
+      type: "calculator",
+      name: "Job Offer Total Compensation Comparison Calculator",
+      description: "Compare two offers using salary or hourly pay, paid leave, bonuses, employer benefits, commuting and actual time."
+    }
+  },
+  {
+    slug: "hdhp-vs-ppo-cost-calculator",
+    title: "HDHP vs PPO Annual Cost Calculator",
+    description: "Compare two entered health plans across low, selected and high covered in-network spending scenarios.",
+    category: "Career",
+    href: "/guides/hdhp-vs-ppo-cost-calculator",
+    locale: "en",
+    tags: [
+      "hdhp vs ppo annual cost calculator",
+      "hdhp vs ppo cost calculator",
+      "employee-benefits"
+    ],
+    published: true,
+    clusters: [
+      "employee-benefits"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "At $5,000 allowed charges, an entered $3,000 deductible and 20% coinsurance produce $3,400 member cost, before premiums and account funding. The PPO example with $750 deductible and 20% coinsurance produces $1,600.",
+    tool: {
+      anchor: "nm-hdhp-vs-ppo-cost-calculator",
+      type: "calculator",
+      name: "HDHP vs PPO Annual Cost Calculator",
+      description: "Compare two entered health plans across low, selected and high covered in-network spending scenarios."
+    }
+  },
+  {
+    slug: "hsa-vs-fsa-comparison-calculator",
+    title: "HSA vs FSA Contribution and Tax Savings Calculator",
+    description: "Compare verified health account contributions, eligible spending, entered tax rates, employer funding and unused balance treatment.",
+    category: "Career",
+    href: "/guides/hsa-vs-fsa-comparison-calculator",
+    locale: "en",
+    tags: [
+      "hsa vs fsa contribution and tax savings calculator",
+      "hsa vs fsa comparison calculator",
+      "employee-benefits"
+    ],
+    published: true,
+    clusters: [
+      "employee-benefits"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "With $2,000 spending, a $2,000 HSA employee contribution and $500 employer contribution, $500 remains in the HSA after reimbursement. At 25% entered tax savings, cash cost is $1,500 and modeled net economic cost is $1,000.",
+    tool: {
+      anchor: "nm-hsa-vs-fsa-comparison-calculator",
+      type: "calculator",
+      name: "HSA vs FSA Contribution and Tax Savings Calculator",
+      description: "Compare verified health account contributions, eligible spending, entered tax rates, employer funding and unused balance treatment."
+    }
+  },
+  {
+    slug: "severance-runway-calculator",
+    title: "Severance and Financial Runway Calculator",
+    description: "Estimate available cash runway after net severance, one-time transition costs, essential expenses and temporary or ongoing income.",
+    category: "Career",
+    href: "/guides/severance-runway-calculator",
+    locale: "en",
+    tags: [
+      "severance and financial runway calculator",
+      "severance runway calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "With $23,000 after severance and transition costs, $18,000 is above a $5,000 floor. Four months of $2,000 net burn use $8,000; the remaining $10,000 lasts about 3.33 months at $3,000 net burn.",
+    tool: {
+      anchor: "nm-severance-runway-calculator",
+      type: "calculator",
+      name: "Severance and Financial Runway Calculator",
+      description: "Estimate available cash runway after net severance, one-time transition costs, essential expenses and temporary or ongoing income."
+    }
+  },
+  {
+    slug: "relocation-package-value-calculator",
+    title: "Relocation Package Net Value Calculator",
+    description: "Compare moving costs, employer relocation payments, estimated tax impact, ongoing budget changes and hypothetical repayment exposure.",
+    category: "Career",
+    href: "/guides/relocation-package-value-calculator",
+    locale: "en",
+    tags: [
+      "relocation package net value calculator",
+      "relocation package value calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "A $10,000 taxable reimbursement with a 25% entered tax cost yields $7,500 before gross-up. Against $9,000 moving costs, upfront net cash is −$1,500; a $400 monthly surplus gives $3,300 at twelve months.",
+    tool: {
+      anchor: "nm-relocation-package-value-calculator",
+      type: "calculator",
+      name: "Relocation Package Net Value Calculator",
+      description: "Compare moving costs, employer relocation payments, estimated tax impact, ongoing budget changes and hypothetical repayment exposure."
+    }
+  },
+  {
+    slug: "parental-leave-runway-calculator",
+    title: "Parental Leave Cash Flow and Runway Calculator",
+    description: "Plan household cash through two consecutive leave periods with entered net pay, other income, expenses and cash reserves.",
+    category: "Career",
+    href: "/guides/parental-leave-runway-calculator",
+    locale: "en",
+    tags: [
+      "parental leave cash flow and runway calculator",
+      "parental leave runway calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "Six weeks at $600 net leave pay plus $500 other income meet $1,100 weekly expenses. Six further weeks with no leave pay draw $3,600. After a $1,500 initial cost, $10,000 starting cash ends at $4,900.",
+    tool: {
+      anchor: "nm-parental-leave-runway-calculator",
+      type: "calculator",
+      name: "Parental Leave Cash Flow and Runway Calculator",
+      description: "Plan household cash through two consecutive leave periods with entered net pay, other income, expenses and cash reserves."
+    }
+  },
+  {
     slug: "repair-or-replace-car-calculator",
     title: "Repair or Replace Your Car? Cost Calculator",
     description: "Compare a repair quote with a replacement purchase over the same months, including financing, running costs and resale.",
