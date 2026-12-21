@@ -56,6 +56,14 @@
       "reviews": []
     },
     {
+      "slug": "air-sealing-insulation-payback",
+      "href": "/guides/air-sealing-insulation-payback",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "airline-24-hour-cancellation-rule-checker",
       "href": "/guides/airline-24-hour-cancellation-rule-checker",
       "locale": "en",
@@ -88,6 +96,14 @@
       "reviews": []
     },
     {
+      "slug": "appliance-running-cost-calculator",
+      "href": "/guides/appliance-running-cost-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "apy-apr-effective-rate-converter",
       "href": "/guides/apy-apr-effective-rate-converter",
       "locale": "en",
@@ -109,6 +125,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "auto-loan-term-comparison-calculator",
+      "href": "/guides/auto-loan-term-comparison-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -184,11 +208,35 @@
       "reviews": []
     },
     {
+      "slug": "car-battery-parasitic-drain-calculator",
+      "href": "/guides/car-battery-parasitic-drain-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "car-down-payment-vs-cash-calculator",
+      "href": "/guides/car-down-payment-vs-cash-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "car-insurance-pay-in-full-vs-monthly",
       "href": "/guides/car-insurance-pay-in-full-vs-monthly",
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "cash-vs-finance-car-calculator",
+      "href": "/guides/cash-vs-finance-car-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -424,6 +472,14 @@
       "reviews": []
     },
     {
+      "slug": "drop-collision-comprehensive-calculator",
+      "href": "/guides/drop-collision-comprehensive-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "early-payment-discount-vs-keep-cash",
       "href": "/guides/early-payment-discount-vs-keep-cash",
       "locale": "en",
@@ -493,6 +549,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "ev-vs-gas-car-cost-calculator",
+      "href": "/guides/ev-vs-gas-car-cost-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -568,6 +632,14 @@
       "reviews": []
     },
     {
+      "slug": "heat-pump-vs-gas-furnace-cost",
+      "href": "/guides/heat-pump-vs-gas-furnace-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "higher-wattage-usb-c-laptop-charger",
       "href": "/guides/higher-wattage-usb-c-laptop-charger",
       "locale": "en",
@@ -589,6 +661,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "home-battery-vs-generator-calculator",
+      "href": "/guides/home-battery-vs-generator-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -629,6 +709,22 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "hvac-repair-vs-replace-calculator",
+      "href": "/guides/hvac-repair-vs-replace-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "hybrid-vs-gas-break-even-calculator",
+      "href": "/guides/hybrid-vs-gas-break-even-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -832,6 +928,22 @@
       "reviews": []
     },
     {
+      "slug": "lease-buyout-vs-return-calculator",
+      "href": "/guides/lease-buyout-vs-return-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "lease-vs-buy-car-calculator",
+      "href": "/guides/lease-vs-buy-car-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "leave-job-before-rsus-vest",
       "href": "/guides/leave-job-before-rsus-vest",
       "locale": "en",
@@ -933,6 +1045,14 @@
       "locale": "en",
       "tier": "critical",
       "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "new-vs-used-car-cost-calculator",
+      "href": "/guides/new-vs-used-car-cost-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -1056,6 +1176,14 @@
       "reviews": []
     },
     {
+      "slug": "propane-vs-electric-heating-cost",
+      "href": "/guides/propane-vs-electric-heating-cost",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "pt100-pt1000-rtd-temperature-calculator",
       "href": "/guides/pt100-pt1000-rtd-temperature-calculator",
       "locale": "en",
@@ -1104,6 +1232,14 @@
       "reviews": []
     },
     {
+      "slug": "refrigerator-replacement-energy-payback",
+      "href": "/guides/refrigerator-replacement-energy-payback",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
+      "reviews": []
+    },
+    {
       "slug": "remove-underground-oil-tank-before-selling-house",
       "href": "/guides/remove-underground-oil-tank-before-selling-house",
       "locale": "en",
@@ -1125,6 +1261,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "repair-or-replace-car-calculator",
+      "href": "/guides/repair-or-replace-car-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -1389,6 +1533,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "tire-diameter-speedometer-error-calculator",
+      "href": "/guides/tire-diameter-speedometer-error-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {
@@ -1669,6 +1821,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "window-replacement-energy-payback",
+      "href": "/guides/window-replacement-energy-payback",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review quoted cost inputs, current source support, calculation conventions and decision limits; no eligibility, equipment approval or safety certification.",
       "reviews": []
     },
     {

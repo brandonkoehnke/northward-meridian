@@ -283,6 +283,62 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "warehouse-travel-distance-savings-calculator",
       "shipping-box-fit-dim-optimizer"
     ]
+  },
+  {
+    "id": "compare-auto-buying-financing",
+    "label": "Compare vehicle ownership and financing costs",
+    "slugs": [
+      "repair-or-replace-car-calculator",
+      "lease-vs-buy-car-calculator",
+      "new-vs-used-car-cost-calculator",
+      "auto-loan-term-comparison-calculator",
+      "lease-buyout-vs-return-calculator",
+      "cash-vs-finance-car-calculator",
+      "car-down-payment-vs-cash-calculator",
+      "drop-collision-comprehensive-calculator",
+      "auto-loan-refinance-longer-term-cost"
+    ]
+  },
+  {
+    "id": "compare-automotive-efficiency",
+    "label": "Compare vehicle energy use and tire geometry",
+    "slugs": [
+      "ev-vs-gas-car-cost-calculator",
+      "hybrid-vs-gas-break-even-calculator",
+      "tire-diameter-speedometer-error-calculator",
+      "highway-speed-fuel-cost-time-savings"
+    ]
+  },
+  {
+    "id": "compare-automotive-maintenance",
+    "label": "Estimate vehicle maintenance and battery use",
+    "slugs": [
+      "car-battery-parasitic-drain-calculator",
+      "how-much-money-save-changing-your-own-oil"
+    ]
+  },
+  {
+    "id": "compare-home-energy",
+    "label": "Compare household energy and upgrade costs",
+    "slugs": [
+      "appliance-running-cost-calculator",
+      "refrigerator-replacement-energy-payback",
+      "window-replacement-energy-payback",
+      "hvac-repair-vs-replace-calculator",
+      "heat-pump-vs-gas-furnace-cost",
+      "propane-vs-electric-heating-cost",
+      "air-sealing-insulation-payback",
+      "time-of-use-electricity-rate-plan-comparison"
+    ]
+  },
+  {
+    "id": "compare-home-backup",
+    "label": "Compare outage energy and backup costs",
+    "slugs": [
+      "home-battery-vs-generator-calculator",
+      "is-a-home-battery-backup-worth-it",
+      "is-a-whole-house-generator-worth-it"
+    ]
   }
 ];
 export function tasksForSlug(slug: string): string[] {

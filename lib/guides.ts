@@ -26,6 +26,564 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "repair-or-replace-car-calculator",
+    title: "Repair or Replace Your Car? Cost Calculator",
+    description: "Compare a repair quote with a replacement purchase over the same months, including financing, running costs and resale.",
+    category: "Automotive",
+    href: "/guides/repair-or-replace-car-calculator",
+    locale: "en",
+    tags: [
+      "repair or replace your car? cost calculator",
+      "repair or replace car calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "At 36 months the illustrative repair costs are $8,500 to $11,500; replacing costs $9,000 at a zero note rate, before changing any quotes.",
+    tool: {
+      anchor: "nm-repair-or-replace-car-calculator",
+      type: "calculator",
+      name: "Repair or Replace Your Car? Cost Calculator",
+      description: "Compare a repair quote with a replacement purchase over the same months, including financing, running costs and resale."
+    }
+  },
+  {
+    slug: "lease-vs-buy-car-calculator",
+    title: "Lease vs Buy a Car Cost Calculator",
+    description: "Compare one full lease term with buying, including mileage overages, end fees, financing and resale equity.",
+    category: "Automotive",
+    href: "/guides/lease-vs-buy-car-calculator",
+    locale: "en",
+    tags: [
+      "lease vs buy a car cost calculator",
+      "lease vs buy car calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "36 payments of $350 plus $2,000 upfront, $1,500 mileage and $500 return fees give $16,600 before operating costs. The purchase example costs $10,000 before operating costs.",
+    tool: {
+      anchor: "nm-lease-vs-buy-car-calculator",
+      type: "calculator",
+      name: "Lease vs Buy a Car Cost Calculator",
+      description: "Compare one full lease term with buying, including mileage overages, end fees, financing and resale equity."
+    }
+  },
+  {
+    slug: "ev-vs-gas-car-cost-calculator",
+    title: "EV vs Gasoline Car Total Ownership Cost Calculator",
+    description: "Compare net purchase, home and public charging, gasoline, insurance, maintenance and resale over equal years.",
+    category: "Automotive",
+    href: "/guides/ev-vs-gas-car-cost-calculator",
+    locale: "en",
+    tags: [
+      "ev vs gasoline car total ownership cost calculator",
+      "ev vs gas car cost calculator",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "At 12,000 miles per year, 30 billed kWh/100 mi and a blended $0.20/kWh, annual EV energy costs $720. A 30-mpg gas car at $3.50/gal costs $1,400.",
+    tool: {
+      anchor: "nm-ev-vs-gas-car-cost-calculator",
+      type: "calculator",
+      name: "EV vs Gasoline Car Total Ownership Cost Calculator",
+      description: "Compare net purchase, home and public charging, gasoline, insurance, maintenance and resale over equal years."
+    }
+  },
+  {
+    slug: "new-vs-used-car-cost-calculator",
+    title: "New vs Used Car Ownership Cost Calculator",
+    description: "Compare new and used vehicle quotes, loans, repairs, running costs and resale on a common ownership horizon.",
+    category: "Automotive",
+    href: "/guides/new-vs-used-car-cost-calculator",
+    locale: "en",
+    tags: [
+      "new vs used car ownership cost calculator",
+      "new vs used car cost calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "With zero interest, the four-year example costs $21,000 new versus $20,600 used, even though the used purchase price is $12,000 lower.",
+    tool: {
+      anchor: "nm-new-vs-used-car-cost-calculator",
+      type: "calculator",
+      name: "New vs Used Car Ownership Cost Calculator",
+      description: "Compare new and used vehicle quotes, loans, repairs, running costs and resale on a common ownership horizon."
+    }
+  },
+  {
+    slug: "auto-loan-term-comparison-calculator",
+    title: "60 vs 72 vs 84 Month Auto Loan Comparison Calculator",
+    description: "Compare monthly payments, lifetime interest and remaining balances at a chosen sale month using three quoted note rates.",
+    category: "Automotive",
+    href: "/guides/auto-loan-term-comparison-calculator",
+    locale: "en",
+    tags: [
+      "60 vs 72 vs 84 month auto loan comparison calculator",
+      "auto loan term comparison calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "At a 6% annual note rate on $25,200, monthly payments are about $487.19, $417.64 and $368.14 for 60, 72 and 84 months. Lifetime interest rises from $4,031.20 to $5,723.39.",
+    tool: {
+      anchor: "nm-auto-loan-term-comparison-calculator",
+      type: "calculator",
+      name: "60 vs 72 vs 84 Month Auto Loan Comparison Calculator",
+      description: "Compare monthly payments, lifetime interest and remaining balances at a chosen sale month using three quoted note rates."
+    }
+  },
+  {
+    slug: "hybrid-vs-gas-break-even-calculator",
+    title: "Hybrid vs Gas Fuel Savings Break-Even Calculator",
+    description: "Compare gasoline consumption using city and highway mileage shares, purchase premiums and incremental annual costs.",
+    category: "Automotive",
+    href: "/guides/hybrid-vs-gas-break-even-calculator",
+    locale: "en",
+    tags: [
+      "hybrid vs gas fuel savings break-even calculator",
+      "hybrid vs gas break even calculator",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "6,000 city and 6,000 highway miles use 500 gallons at 20/30 MPG versus 300 at 40/40 MPG. At $4/gal, $800 annual fuel savings recover $3,000 in 3.75 years.",
+    tool: {
+      anchor: "nm-hybrid-vs-gas-break-even-calculator",
+      type: "calculator",
+      name: "Hybrid vs Gas Fuel Savings Break-Even Calculator",
+      description: "Compare gasoline consumption using city and highway mileage shares, purchase premiums and incremental annual costs."
+    }
+  },
+  {
+    slug: "lease-buyout-vs-return-calculator",
+    title: "Lease Buyout vs Return Calculator",
+    description: "Compare buying your leased car with returning it and acquiring a replacement, including return charges, loan costs and resale.",
+    category: "Automotive",
+    href: "/guides/lease-buyout-vs-return-calculator",
+    locale: "en",
+    tags: [
+      "lease buyout vs return calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A $19,000 residual plus $1,000 fees gives a $20,000 buyout. At 36 months the illustrative buyout costs $14,000 versus $15,600 for return and replacement.",
+    tool: {
+      anchor: "nm-lease-buyout-vs-return-calculator",
+      type: "calculator",
+      name: "Lease Buyout vs Return Calculator",
+      description: "Compare buying your leased car with returning it and acquiring a replacement, including return charges, loan costs and resale."
+    }
+  },
+  {
+    slug: "cash-vs-finance-car-calculator",
+    title: "Pay Cash or Finance a Car? Calculator",
+    description: "Compare cash purchase and financing using matched timing, a quoted note rate, finance fees and an entered after-tax return scenario.",
+    category: "Automotive",
+    href: "/guides/cash-vs-finance-car-calculator",
+    locale: "en",
+    tags: [
+      "pay cash or finance a car? calculator",
+      "cash vs finance car calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "With a $30,000 cash price, $10,000 down, a 6% note rate and zero assumed cash return, the 36-month financing scenario is about $2,643.69 more costly, including the remaining debt.",
+    tool: {
+      anchor: "nm-cash-vs-finance-car-calculator",
+      type: "calculator",
+      name: "Pay Cash or Finance a Car? Calculator",
+      description: "Compare cash purchase and financing using matched timing, a quoted note rate, finance fees and an entered after-tax return scenario."
+    }
+  },
+  {
+    slug: "car-down-payment-vs-cash-calculator",
+    title: "Car Down Payment vs Keeping Cash Calculator",
+    description: "Compare two down payments, loan payments and interest, cash reserves and reserve-floor gaps.",
+    category: "Automotive",
+    href: "/guides/car-down-payment-vs-cash-calculator",
+    locale: "en",
+    tags: [
+      "car down payment vs keeping cash calculator",
+      "car down payment vs cash calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "On a $30,000 car with $18,000 available, a $5,000 down payment leaves $13,000 cash; $12,000 down leaves $6,000, below a $10,000 reserve target. With the illustrative 6% and 5.5% note rates, lifetime interest is about $3,999 and $2,629 respectively.",
+    tool: {
+      anchor: "nm-car-down-payment-vs-cash-calculator",
+      type: "calculator",
+      name: "Car Down Payment vs Keeping Cash Calculator",
+      description: "Compare two down payments, loan payments and interest, cash reserves and reserve-floor gaps."
+    }
+  },
+  {
+    slug: "drop-collision-comprehensive-calculator",
+    title: "Collision or Comprehensive Coverage Cost Comparison",
+    description: "Estimate premium savings versus an entered covered loss and deductible, with a contract-requirement check.",
+    category: "Automotive",
+    href: "/guides/drop-collision-comprehensive-calculator",
+    locale: "en",
+    tags: [
+      "collision or comprehensive coverage cost comparison",
+      "drop collision comprehensive calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A $5,000 loss with $1,000 deductible and adequate vehicle value implies a $4,000 illustrative payment. Three years of $400 premiums save $1,200, leaving a $2,800 shortfall in that claim scenario.",
+    tool: {
+      anchor: "nm-drop-collision-comprehensive-calculator",
+      type: "calculator",
+      name: "Collision or Comprehensive Coverage Cost Comparison",
+      description: "Estimate premium savings versus an entered covered loss and deductible, with a contract-requirement check."
+    }
+  },
+  {
+    slug: "tire-diameter-speedometer-error-calculator",
+    title: "Tire Diameter and Speedometer Error Calculator",
+    description: "Compare two nominal metric radial tire sizes, diameter, circumference, revolutions and indicated-versus-modeled road speed.",
+    category: "Automotive",
+    href: "/guides/tire-diameter-speedometer-error-calculator",
+    locale: "en",
+    tags: [
+      "tire diameter and speedometer error calculator",
+      "tire diameter speedometer error calculator",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A 265/65R18 nominal diameter is 801.7 mm. A 275/70R18 is 842.2 mm; at indicated 60 mph the nominal speed estimate is about 63.03 mph.",
+    tool: {
+      anchor: "nm-tire-diameter-speedometer-error-calculator",
+      type: "calculator",
+      name: "Tire Diameter and Speedometer Error Calculator",
+      description: "Compare two nominal metric radial tire sizes, diameter, circumference, revolutions and indicated-versus-modeled road speed."
+    }
+  },
+  {
+    slug: "car-battery-parasitic-drain-calculator",
+    title: "Car Battery Parasitic Drain Time Estimator",
+    description: "Estimate amp-hours removed during parking and time to an entered usable capacity allowance using measured key-off current.",
+    category: "Automotive",
+    href: "/guides/car-battery-parasitic-drain-calculator",
+    locale: "en",
+    tags: [
+      "car battery parasitic drain time estimator",
+      "car battery parasitic drain calculator",
+      "automotive-maintenance"
+    ],
+    published: true,
+    clusters: [
+      "automotive-maintenance"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A 60 Ah battery with an entered 30% usable allowance has 18 Ah available. At 50 mA the allowance lasts 360 hours (15 days), and seven days remove 8.4 Ah.",
+    tool: {
+      anchor: "nm-car-battery-parasitic-drain-calculator",
+      type: "calculator",
+      name: "Car Battery Parasitic Drain Time Estimator",
+      description: "Estimate amp-hours removed during parking and time to an entered usable capacity allowance using measured key-off current."
+    }
+  },
+  {
+    slug: "appliance-running-cost-calculator",
+    title: "Appliance Running Cost Calculator",
+    description: "Estimate monthly and annual energy cost from power and duty cycle or measured kWh, with weighted electricity rates.",
+    category: "Home",
+    href: "/guides/appliance-running-cost-calculator",
+    locale: "en",
+    tags: [
+      "appliance running cost calculator",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "A 1,000 W appliance active half of a four-hour window uses 2 kWh/day. At 365 days and blended $0.18/kWh, annual cost is $131.40.",
+    tool: {
+      anchor: "nm-appliance-running-cost-calculator",
+      type: "calculator",
+      name: "Appliance Running Cost Calculator",
+      description: "Estimate monthly and annual energy cost from power and duty cycle or measured kWh, with weighted electricity rates."
+    }
+  },
+  {
+    slug: "home-battery-vs-generator-calculator",
+    title: "Home Battery vs Generator Outage Cost Calculator",
+    description: "Compare entered outage load, stored energy, fuel availability, runtime and costs; identify incomplete coverage in either scenario.",
+    category: "Home",
+    href: "/guides/home-battery-vs-generator-calculator",
+    locale: "en",
+    tags: [
+      "home battery vs generator outage cost calculator",
+      "home battery vs generator calculator",
+      "home-backup"
+    ],
+    published: true,
+    clusters: [
+      "home-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "A 10 kWh usable battery at 1 kW supplies 10 of 12 requested hours. A generator with 10 gallons and a 0.5 gal/h burn rate supplies all 12 under the entered model.",
+    tool: {
+      anchor: "nm-home-battery-vs-generator-calculator",
+      type: "calculator",
+      name: "Home Battery vs Generator Outage Cost Calculator",
+      description: "Compare entered outage load, stored energy, fuel availability, runtime and costs; identify incomplete coverage in either scenario."
+    }
+  },
+  {
+    slug: "refrigerator-replacement-energy-payback",
+    title: "Refrigerator or Freezer Replacement Energy Payback Calculator",
+    description: "Compare measured or label annual kWh, net replacement cost, energy savings and simple payback over a chosen horizon.",
+    category: "Home",
+    href: "/guides/refrigerator-replacement-energy-payback",
+    locale: "en",
+    tags: [
+      "refrigerator or freezer replacement energy payback calculator",
+      "refrigerator replacement energy payback",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "Replacing a 900 kWh/year appliance with a 400 kWh/year model saves 500 kWh, or $100 per year at $0.20/kWh. A $900 net outlay pays back in nine years.",
+    tool: {
+      anchor: "nm-refrigerator-replacement-energy-payback",
+      type: "calculator",
+      name: "Refrigerator or Freezer Replacement Energy Payback Calculator",
+      description: "Compare measured or label annual kWh, net replacement cost, energy savings and simple payback over a chosen horizon."
+    }
+  },
+  {
+    slug: "window-replacement-energy-payback",
+    title: "Window Repair vs Replacement Energy Payback Calculator",
+    description: "Compare repair and replacement quotes with low and high entered annual energy savings and a matching time horizon.",
+    category: "Home",
+    href: "/guides/window-replacement-energy-payback",
+    locale: "en",
+    tags: [
+      "window repair vs replacement energy payback calculator",
+      "window replacement energy payback",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "A $12,000 replacement compared with $2,000 repair has a $10,000 premium. At $150–$400 annual incremental savings, simple payback ranges from about 25 to 66.7 years.",
+    tool: {
+      anchor: "nm-window-replacement-energy-payback",
+      type: "calculator",
+      name: "Window Repair vs Replacement Energy Payback Calculator",
+      description: "Compare repair and replacement quotes with low and high entered annual energy savings and a matching time horizon."
+    }
+  },
+  {
+    slug: "hvac-repair-vs-replace-calculator",
+    title: "HVAC Repair vs Replace Cost Calculator",
+    description: "Compare HVAC repair and replacement quotes over equal years using entered energy and service-cost ranges.",
+    category: "Home",
+    href: "/guides/hvac-repair-vs-replace-calculator",
+    locale: "en",
+    tags: [
+      "hvac repair vs replace cost calculator",
+      "hvac repair vs replace calculator",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "Over eight years, the repair example totals $17,800 to $21,000; replacement totals $20,200 to $23,400. The ranges overlap.",
+    tool: {
+      anchor: "nm-hvac-repair-vs-replace-calculator",
+      type: "calculator",
+      name: "HVAC Repair vs Replace Cost Calculator",
+      description: "Compare HVAC repair and replacement quotes over equal years using entered energy and service-cost ranges."
+    }
+  },
+  {
+    slug: "heat-pump-vs-gas-furnace-cost",
+    title: "Heat Pump vs Gas Furnace Operating Cost Calculator",
+    description: "Compare delivered heating cost using two entered heat-pump COP conditions, furnace AFUE and marginal energy prices.",
+    category: "Home",
+    href: "/guides/heat-pump-vs-gas-furnace-cost",
+    locale: "en",
+    tags: [
+      "heat pump vs gas furnace operating cost calculator",
+      "heat pump vs gas furnace cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "For 60 MMBtu delivered heat, 60% at COP 3.5 and 40% at COP 2, heat pump consumption is about 6,531.6 kWh. At $0.20/kWh that is about $1,306; a 95% furnace at $1.50/therm costs about $947.",
+    tool: {
+      anchor: "nm-heat-pump-vs-gas-furnace-cost",
+      type: "calculator",
+      name: "Heat Pump vs Gas Furnace Operating Cost Calculator",
+      description: "Compare delivered heating cost using two entered heat-pump COP conditions, furnace AFUE and marginal energy prices."
+    }
+  },
+  {
+    slug: "propane-vs-electric-heating-cost",
+    title: "Propane vs Electric Heating Cost Calculator",
+    description: "Normalize propane and electric resistance or heat pump costs per delivered MMBtu using entered efficiencies and energy prices.",
+    category: "Home",
+    href: "/guides/propane-vs-electric-heating-cost",
+    locale: "en",
+    tags: [
+      "propane vs electric heating cost calculator",
+      "propane vs electric heating cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "At $2.50/gal, 91,452 Btu/gal and 90% efficiency, propane costs about $30.38 per delivered MMBtu. At $0.18/kWh, resistance costs $52.75 and a COP 3 heat pump costs $17.59.",
+    tool: {
+      anchor: "nm-propane-vs-electric-heating-cost",
+      type: "calculator",
+      name: "Propane vs Electric Heating Cost Calculator",
+      description: "Normalize propane and electric resistance or heat pump costs per delivered MMBtu using entered efficiencies and energy prices."
+    }
+  },
+  {
+    slug: "air-sealing-insulation-payback",
+    title: "Air Sealing and Insulation Payback Calculator",
+    description: "Compare air sealing, insulation and a combined quote with independently entered annual savings and horizon economics.",
+    category: "Home",
+    href: "/guides/air-sealing-insulation-payback",
+    locale: "en",
+    tags: [
+      "air sealing and insulation payback calculator",
+      "air sealing insulation payback",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "At $1,200 cost and $180/year savings, air sealing pays back in about 6.67 years. A combined $4,300 quote with $450/year savings pays back in about 9.56 years, not the sum of standalone paybacks.",
+    tool: {
+      anchor: "nm-air-sealing-insulation-payback",
+      type: "calculator",
+      name: "Air Sealing and Insulation Payback Calculator",
+      description: "Compare air sealing, insulation and a combined quote with independently entered annual savings and horizon economics."
+    }
+  },
+  {
     slug: "thread-pitch-tpi-converter",
     title: "Thread Pitch, TPI and Lead Converter",
     description: "Convert millimeter thread pitch, threads per inch and multi-start screw lead; estimate pitch from measured crest intervals.",

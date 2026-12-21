@@ -431,5 +431,105 @@ export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
     "cycle-time-throughput-oee-calculator",
     "production-line-bottleneck-calculator",
     "forklift-battery-charging-cost-calculator"
+  ],
+  "repair-or-replace-car-calculator": [
+    "auto-loan-refinance-longer-term-cost",
+    "new-vs-used-car-cost-calculator",
+    "loan-amortization-extra-payment-calculator"
+  ],
+  "lease-vs-buy-car-calculator": [
+    "prepay-lease-miles-vs-overage",
+    "lease-buyout-vs-return-calculator",
+    "auto-loan-term-comparison-calculator"
+  ],
+  "ev-vs-gas-car-cost-calculator": [
+    "is-a-level-2-home-ev-charger-worth-it",
+    "hybrid-vs-gas-break-even-calculator",
+    "new-vs-used-car-cost-calculator"
+  ],
+  "new-vs-used-car-cost-calculator": [
+    "repair-or-replace-car-calculator",
+    "auto-loan-term-comparison-calculator",
+    "cash-vs-finance-car-calculator"
+  ],
+  "auto-loan-term-comparison-calculator": [
+    "loan-amortization-extra-payment-calculator",
+    "car-down-payment-vs-cash-calculator",
+    "lease-vs-buy-car-calculator"
+  ],
+  "hybrid-vs-gas-break-even-calculator": [
+    "ev-vs-gas-car-cost-calculator",
+    "highway-speed-fuel-cost-time-savings",
+    "new-vs-used-car-cost-calculator"
+  ],
+  "lease-buyout-vs-return-calculator": [
+    "prepay-lease-miles-vs-overage",
+    "lease-vs-buy-car-calculator",
+    "repair-or-replace-car-calculator"
+  ],
+  "cash-vs-finance-car-calculator": [
+    "zero-percent-financing-vs-cash",
+    "opportunity-cost-calculator",
+    "car-down-payment-vs-cash-calculator"
+  ],
+  "car-down-payment-vs-cash-calculator": [
+    "is-gap-insurance-worth-it",
+    "auto-loan-term-comparison-calculator",
+    "cash-vs-finance-car-calculator"
+  ],
+  "drop-collision-comprehensive-calculator": [
+    "car-insurance-pay-in-full-vs-monthly",
+    "is-gap-insurance-worth-it",
+    "repair-or-replace-car-calculator"
+  ],
+  "tire-diameter-speedometer-error-calculator": [
+    "winter-tires-second-set-cost-comparison",
+    "is-tire-road-hazard-protection-worth-it",
+    "highway-speed-fuel-cost-time-savings"
+  ],
+  "car-battery-parasitic-drain-calculator": [
+    "idle-or-turn-car-off-fuel-efficiency",
+    "how-much-money-save-changing-your-own-oil",
+    "portable-power-station-shuts-off-with-battery-left"
+  ],
+  "appliance-running-cost-calculator": [
+    "time-of-use-electricity-rate-plan-comparison",
+    "refrigerator-replacement-energy-payback",
+    "motor-electricity-cost-calculator"
+  ],
+  "home-battery-vs-generator-calculator": [
+    "is-a-home-battery-backup-worth-it",
+    "is-a-whole-house-generator-worth-it",
+    "camping-power-station-daily-energy-planner"
+  ],
+  "refrigerator-replacement-energy-payback": [
+    "can-chest-freezer-save-money",
+    "appliance-running-cost-calculator",
+    "dehumidifier-replacement-energy-payback"
+  ],
+  "window-replacement-energy-payback": [
+    "is-a-home-energy-audit-worth-it",
+    "air-sealing-insulation-payback",
+    "hvac-repair-vs-replace-calculator"
+  ],
+  "hvac-repair-vs-replace-calculator": [
+    "is-a-home-energy-audit-worth-it",
+    "heat-pump-vs-gas-furnace-cost",
+    "window-replacement-energy-payback"
+  ],
+  "heat-pump-vs-gas-furnace-cost": [
+    "heat-pump-auxiliary-heat-cost",
+    "propane-vs-electric-heating-cost",
+    "hvac-repair-vs-replace-calculator"
+  ],
+  "propane-vs-electric-heating-cost": [
+    "heat-pump-vs-gas-furnace-cost",
+    "heat-pump-auxiliary-heat-cost",
+    "air-sealing-insulation-payback"
+  ],
+  "air-sealing-insulation-payback": [
+    "is-a-home-energy-audit-worth-it",
+    "window-replacement-energy-payback",
+    "hvac-repair-vs-replace-calculator"
   ]
 };
