@@ -1,5 +1,9 @@
 # Northward Meridian — Chat Handoff
 
+## Current handoff — GSC-2E (December 22, 2026)
+
+D accepted at `1022e7ec8946bf59d795588b59959f3efa094ca2` (tree `0d8e74530e1dc5e26064f7146797a3e7e07e04f7`), 77 applicable Windows passes, eight raw snapshots preserved, 272 guides evaluated, 132 findings: 0 critical, 1 high, 5 optimization, 18 watch, 107 monitor, 1 maintenance. Owner reports rerequesting indexing for the dirty-engine-air-filter guide; request is not evidence of restored indexing. E candidate `npm run gsc:dashboard -- --run ID` generates a standalone offline dashboard. `npm run qa:gsc:dashboard` runs synthetic file-navigation browser qualification with the installed Playwright browsers. See `GSC2_CHECKPOINT_E.md`. Owner-local actual data and native browser qualification pending. F follows accepted E; keep raw evidence ignored and do not submit indexing or edit production automatically. Distribution and January 10 review remain priorities.
+
 ## Current handoff — GSC-2D (December 22, 2026)
 
 C accepted and committed at `714511143b5cde8119c06f92de232e757864a4a6` (tree `1b1242251335193fcd151f26041df682b0b5aa8b`). Windows 63 applicable passes, native DPAPI passed, both actual lifecycle runs succeeded and eight raw files preserved. Targeted consolidated latest known 272/272, 164 PASS without reported mismatch; CONTENT-9 21/120 PASS, cumulative 76 discovery and 23 crawl timestamp evidence; one older historical PASS loss, details require owner-local data. D candidate `npm run gsc:findings -- --run ID` generates evidence-ranked technical, indexing, refresh, growth and maintenance review queue offline; see `GSC2_CHECKPOINT_D.md` for explicit thresholds and acceptance. No extra API calls or public runtime changes. Continue E–F after owner qualification, alongside distribution and January 10 review. Earlier handoffs are historical.
