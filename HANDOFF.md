@@ -1,5 +1,9 @@
 # Northward Meridian — Chat Handoff
 
+## Current handoff — GSC-2B (December 22, 2026)
+
+Owner GSC-2A Windows tests passed (41 applicable, one non-Windows skip); real full baseline `20261222T154121553Z-fec0db8f`: 272 fresh, 164 PASS without reported mismatch, 168 crawl timestamps; CONTENT-9 120 fresh, 21 PASS, 23 crawl timestamps. Search performance window ends Dec 19 before CONTENT-9 release. Preserve baseline and local credential protection. B candidate implements exact targeted release/cohort selection and resume, new optional sitemap/referrer/crawler evidence, scoped reports; see `GSC2_CHECKPOINT_B.md`. B requires owner-local qualification, then C–F. A commit SHA not yet supplied. No public runtime changes, no indexing requests. Distribution and January 10 review remain priorities. Older handoffs below are historical.
+
 ## Current handoff — GSC-2A (December 22, 2026)
 
 CONTENT-9 released on `main` at `747e75a101806a3ae9e37935a287e19f0a342074`, tree `057708aa94b19416f36ffccdd27617b8275dc566`; 272 guides/271 tools, 286 sitemap URLs, 123 production route checks and IndexNow acceptances, both feature branches deleted. Post-CSS-fix full local QA and required CI passed; Firefox/WebKit targeted regression passed. Owner approved GSC-2 after release. Read `GSC2_CHECKPOINT_A.md`: existing GSC-1 already collects full URL Inspection snapshots. Capture first fresh 272-guide observation, then install/qualify the offline cohort report candidate. No live data or credentials in archive, no observed individual CONTENT-9 indexing count yet. Continue B–F in a bounded local-only initiative, in parallel with DISTRIBUTION-1 and Jan 10 review; no automatic external action or new canonical routes. Older handoffs below are historical.

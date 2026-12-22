@@ -1,5 +1,6 @@
 // Offline cohort reporting over immutable GSC-1 observations. No provider calls.
-import { CANONICAL, analyze, combine, csv, dateShift } from './gsc-report-core.mjs';
+import { CANONICAL, analyze, combine, csv, dateShift, inspectionScope } from './gsc-report-core.mjs';
+import { GscError } from './gsc-auth.mjs';
 
 const DAY = 86400000;
 const routePattern = /^\/(?:es\/)?guides\/[a-z0-9-]+$/;
@@ -30,6 +31,14 @@ export function cohortMap(manifest) {
     }
   }
   return routes;
+}
+// A selector matches an exact release ID or cohort ID, never a prefix or regex.
+export function selectCohort(inventory,manifest,selector) {
+  const mapping=cohortMap(manifest);
+  if(typeof selector!=='string'||!idPattern.test(selector)||selector.length>128) throw new GscError('Invalid cohort selector.');
+  const urls=inventory.filter(g=>{const group=mapping.get(g.url);return group&&(group.id===selector||group.release===selector);}).map(g=>g.url);
+  if(!urls.length||new Set(urls).size!==urls.length) throw new GscError('Cohort has no unique published targets. Check the release manifest.');
+  return {selector,urls};
 }
 const unassigned = Object.freeze({id:'UNASSIGNED',release:'UNASSIGNED',label:'Unassigned release',releaseDate:null});
 
@@ -67,6 +76,13 @@ function toGuide(g, group, snapshot) {
     googleCanonical:g.inspection?.googleCanonical ?? null, userCanonical:g.inspection?.userCanonical ?? null,
     lastCrawl:g.inspection?.lastCrawl ?? null, robots:g.inspection?.robots ?? null,
     indexingState:g.inspection?.indexingState ?? null, fetchState:g.inspection?.fetchState ?? null,
+    selectedForInspection:!snapshot.inspectionSelection||snapshot.inspectionSelection.urls.includes(g.url),
+    crawledAs:g.inspection?.crawledAs??null,
+    sitemapLinkCount:g.inspection?.sitemaps?.urls.length??null,
+    sitemapLinksOmitted:g.inspection?.sitemaps?.omitted??null,
+    canonicalSitemapReported:g.inspection?.canonicalSitemapReported??null,
+    referringLinkCount:g.inspection?.referrers?.urls.length??null,
+    referringLinksOmitted:g.inspection?.referrers?.omitted??null,
     crawlOnOrAfterReleaseDate:group.releaseDate && evidence.crawl==='reported' ? day(g.inspection.lastCrawl)>=group.releaseDate : null,
     performanceWindowRelation:windowRelation(group.releaseDate,snapshot.periods['28d-current'].range),
     pageMetrics:g.current, // raw page-aggregated 28-day rows; not matched-age performance
@@ -88,6 +104,14 @@ function summarize(members, dimension, key) {
   return {
     dimension,key,guides:members.length,fresh:fresh.length,carried:carried.length,
     uninspected:members.length-fresh.length-carried.length,
+    selected:members.filter(g=>g.selectedForInspection).length,
+    outsideSelection:members.filter(g=>!g.selectedForInspection).length,
+    freshCanonicalSitemapReported:freshCount(g=>g.canonicalSitemapReported===true),
+    freshSitemapEvidenceAvailable:freshCount(g=>g.canonicalSitemapReported!==null),
+    freshReferrerEvidenceAvailable:freshCount(g=>g.referringLinkCount!==null),
+    freshMobileCrawler:freshCount(g=>g.crawledAs==='MOBILE'),
+    freshDesktopCrawler:freshCount(g=>g.crawledAs==='DESKTOP'),
+    freshOtherOrUnreportedCrawler:freshCount(g=>!['MOBILE','DESKTOP'].includes(g.crawledAs)),
     freshPassNoMismatch:freshPass,
     freshSelfCanonical:freshCount(g=>g.state==='pass-self-canonical'),
     freshCanonicalUnreported:freshCount(g=>g.state==='pass-canonical-unreported'),
@@ -123,7 +147,7 @@ function analyzeRun(snapshot, inspection, mapping) {
   }
   return {id:snapshot.id,capturedAt:snapshot.capturedAt,performanceWindow:snapshot.periods['28d-current'].range,
     pageRowCapReached:snapshot.periods['28d-current'].pages.capReached,
-    sitemap:snapshot.sitemap,groups,guides};
+    sitemap:snapshot.sitemap,inspectionScope:inspectionScope(snapshot,inspection),groups,guides};
 }
 export function buildIntelligence(snapshot, inspection, history, manifest) {
   const mapping=cohortMap(manifest);
@@ -142,6 +166,7 @@ export function buildIntelligence(snapshot, inspection, history, manifest) {
     notes:['Inspection is Google\'s stored index view, not a live fetch. Fresh means collected in the selected run, not current at report generation.',
       'Carried and uninspected observations are excluded from fresh rates; unknown provider verdicts are retained separately.',
       'Discovery counts are conservative positive evidence, not complete discovery counts. No reported successful crawl is not proof of no crawl attempt.',
+      'A targeted run selects exact published URLs; outside-selection URLs are not negative verdicts. Reported sitemap/referrer arrays may be incomplete; counts are distinct redacted links. Missing fields remain unknown; omitted entries include duplicates and invalid links. Raw referring links are not exported in intelligence reports.',
       'Release dates are calendar dates, not deployment timestamps. Historical editorial dates are not used as release dates.',
       'Search metrics are returned page-aggregated rows over the same final-data-requested 28-day window, not matched-age or post-release totals. Missing rows are not measured zero. Cluster membership overlaps.',
       'Historical summaries use their own saved inventories and fresh observations; partial or missing runs are not interpolated.']};
@@ -149,22 +174,27 @@ export function buildIntelligence(snapshot, inspection, history, manifest) {
 const pct=value=>value===null?'—':`${(value*100).toFixed(1)}%`;
 const n=value=>value??'—';
 const md=value=>String(n(value)).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replace(/[\\|`*_[\]~]/g,'\\$&').replace(/[\r\n]/g,' ');
-const groupHeaders=['dimension','group','guides','fresh','carried','uninspected','fresh_pass_no_mismatch','fresh_self_canonical','fresh_canonical_unreported','fresh_canonical_mismatch','fresh_not_confirmed','fresh_unknown_verdict','fresh_inspection_coverage','fresh_pass_rate','fresh_discovery_evidence','fresh_reported_unknown_url','fresh_discovery_unresolved','fresh_crawl_reported','fresh_crawl_timestamp_invalid','fresh_release_dated','fresh_crawl_on_or_after_release_date','fresh_observed_from','fresh_observed_through','returned_page_rows','returned_page_clicks','returned_page_impressions','returned_page_ctr','returned_page_position','performance_window_relations'];
-const groupValues=g=>[g.dimension,g.key,g.guides,g.fresh,g.carried,g.uninspected,g.freshPassNoMismatch,g.freshSelfCanonical,g.freshCanonicalUnreported,g.freshCanonicalMismatch,g.freshNotConfirmed,g.freshUnknownVerdict,g.freshInspectionCoverage,g.freshPassRate,g.freshDiscoveryEvidence,g.freshReportedUnknownUrl,g.freshDiscoveryUnresolved,g.freshCrawlReported,g.freshCrawlTimestampInvalid,g.freshReleaseDated,g.freshCrawlOnOrAfterReleaseDate,g.freshObservedFrom,g.freshObservedThrough,g.pageRows,g.returnedPageMetrics?.clicks,g.returnedPageMetrics?.impressions,g.returnedPageMetrics?.ctr,g.returnedPageMetrics?.position,g.performanceWindowRelations.join(';')];
+const groupHeaders=['dimension','group','guides','fresh','carried','uninspected','fresh_pass_no_mismatch','fresh_self_canonical','fresh_canonical_unreported','fresh_canonical_mismatch','fresh_not_confirmed','fresh_unknown_verdict','fresh_inspection_coverage','fresh_pass_rate','fresh_discovery_evidence','fresh_reported_unknown_url','fresh_discovery_unresolved','fresh_crawl_reported','fresh_crawl_timestamp_invalid','fresh_release_dated','fresh_crawl_on_or_after_release_date','fresh_observed_from','fresh_observed_through','returned_page_rows','returned_page_clicks','returned_page_impressions','returned_page_ctr','returned_page_position','performance_window_relations','selected','outside_selection','fresh_canonical_sitemap_reported','fresh_sitemap_evidence_available','fresh_referrer_evidence_available','fresh_mobile_crawler','fresh_desktop_crawler','fresh_other_or_unreported_crawler'];
+const groupValues=g=>[g.dimension,g.key,g.guides,g.fresh,g.carried,g.uninspected,g.freshPassNoMismatch,g.freshSelfCanonical,g.freshCanonicalUnreported,g.freshCanonicalMismatch,g.freshNotConfirmed,g.freshUnknownVerdict,g.freshInspectionCoverage,g.freshPassRate,g.freshDiscoveryEvidence,g.freshReportedUnknownUrl,g.freshDiscoveryUnresolved,g.freshCrawlReported,g.freshCrawlTimestampInvalid,g.freshReleaseDated,g.freshCrawlOnOrAfterReleaseDate,g.freshObservedFrom,g.freshObservedThrough,g.pageRows,g.returnedPageMetrics?.clicks,g.returnedPageMetrics?.impressions,g.returnedPageMetrics?.ctr,g.returnedPageMetrics?.position,g.performanceWindowRelations.join(';'),g.selected,g.outsideSelection,g.freshCanonicalSitemapReported,g.freshSitemapEvidenceAvailable,g.freshReferrerEvidenceAvailable,g.freshMobileCrawler,g.freshDesktopCrawler,g.freshOtherOrUnreportedCrawler];
 export function intelligenceFiles(report) {
   const {current,history}=report;
   const table=current.groups.filter(g=>g.dimension!=='cluster');
   const lines=['# GSC-2 — Release cohort intelligence','',`Run: ${md(current.id)} | Performance snapshot: ${md(current.capturedAt)}`,
     `28-day Search Analytics window: ${md(current.performanceWindow.startDate)} through ${md(current.performanceWindow.endDate)} (Pacific; final data requested).`,
+    `Inspection scope: ${md(current.inspectionScope.mode)}${current.inspectionScope.selector?' / '+md(current.inspectionScope.selector):''}; ${current.inspectionScope.observed}/${current.inspectionScope.selected} selected observations, ${current.inspectionScope.pending} pending, ${current.inspectionScope.outsideSelection} outside selection.`,
     `Page-row cap reached: ${current.pageRowCapReached?'yes':'no (not proof of complete provider data)'}.`,'',
     '| Dimension / group | Guides | Fresh | Carried | Uninspected | Fresh PASS, no mismatch | Fresh mismatch | Fresh not confirmed | Fresh unknown verdict | PASS / fresh | Crawl timestamp reported |',
     '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
     ...table.map(g=>`| ${md(g.dimension)} / ${md(g.key)} | ${g.guides} | ${g.fresh} | ${g.carried} | ${g.uninspected} | ${g.freshPassNoMismatch} | ${g.freshCanonicalMismatch} | ${g.freshNotConfirmed} | ${g.freshUnknownVerdict} | ${pct(g.freshPassRate)} | ${g.freshCrawlReported} |`),
+    '', '## Fresh inspection coverage reasons', '', '| Group | Provider coverage reason | Count |', '|---|---|---:|',
+    ...table.filter(g=>g.dimension==='release').flatMap(g=>g.freshCoverageReasons.map(r=>`| ${md(g.key)} | ${md(r.reason)} | ${r.count} |`)),
+    '', '## Fresh crawler and sitemap evidence', '', '| Group | Sitemap listed / evidence available | Mobile | Desktop | Other or unreported | Referrer evidence available |', '|---|---:|---:|---:|---:|---:|',
+    ...table.filter(g=>g.dimension==='release').map(g=>`| ${md(g.key)} | ${g.freshCanonicalSitemapReported}/${g.freshSitemapEvidenceAvailable} | ${g.freshMobileCrawler} | ${g.freshDesktopCrawler} | ${g.freshOtherOrUnreportedCrawler} | ${g.freshReferrerEvidenceAvailable} |`),
     '', '## Returned page metrics (not matched publication age)', '',
     '| Group | Returned rows | Clicks | Impressions | Window relative to release |', '|---|---:|---:|---:|---|',
     ...table.filter(g=>['release','cohort'].includes(g.dimension)).map(g=>`| ${md(g.key)} | ${g.pageRows} | ${n(g.returnedPageMetrics?.clicks)} | ${n(g.returnedPageMetrics?.impressions)} | ${md(g.performanceWindowRelations.join('; '))} |`),
     '',`Historical runs included: ${history.length}. See cohort-history.csv for each run; no trend is asserted without comparable fresh coverage.`,'', '## Interpretation', '',...report.notes.map(v=>`- ${v}`),''];
-  const guideHeaders=['url','locale','cohort','release','releaseDate','editorialPublished','editorialRevised','dateConflict','observationSource','observedAt','observationAgeFromReleaseDays','state','verdict','coverage','discovery','crawl','lastCrawl','crawlOnOrAfterReleaseDate','googleCanonical','userCanonical','robots','indexingState','fetchState','performanceWindowRelation'];
+  const guideHeaders=['url','locale','cohort','release','releaseDate','editorialPublished','editorialRevised','dateConflict','observationSource','observedAt','observationAgeFromReleaseDays','state','verdict','coverage','discovery','crawl','lastCrawl','crawlOnOrAfterReleaseDate','googleCanonical','userCanonical','robots','indexingState','fetchState','performanceWindowRelation','selectedForInspection','crawledAs','sitemapLinkCount','sitemapLinksOmitted','canonicalSitemapReported','referringLinkCount','referringLinksOmitted'];
   return {
     'intelligence.md':lines.join('\n'),
     'cohorts.csv':csv(groupHeaders,current.groups.map(groupValues)),

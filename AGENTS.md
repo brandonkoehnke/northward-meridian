@@ -8,9 +8,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-## GSC-2A and CONTENT-9 release handoff
+## GSC-2 and CONTENT-9 release handoff
 
-CONTENT-9 is released at `747e75a` (272 guides/271 tools); see `GSC2_CHECKPOINT_A.md` for actual production receipt and qualification reconciliation. Preserve all 12 reciprocal translation pairs, shared calculation engines, DEV-2 full fallback and CI/production verification gates. Owner approved a bounded GSC-2 extension of existing GSC-1; keep raw reports ignored, credentials outside Git, read-only provider access, no production runtime changes or automatic indexing. Distinguish observed timestamps, editorial dates, release cohorts, fresh/carried/unknown states and missing performance rows. Active DISTRIBUTION-1 and January 10 review remain priorities; external actions require owner authorization.
+CONTENT-9 is released at `747e75a` (272 guides/271 tools); see `GSC2_CHECKPOINT_A.md` for actual production receipt and qualification reconciliation. Preserve all 12 reciprocal translation pairs, shared calculation engines, DEV-2 full fallback and CI/production verification gates. Owner approved a bounded GSC-2 extension of existing GSC-1; keep raw reports ignored, credentials outside Git, read-only provider access, no production runtime changes or automatic indexing. Distinguish observed timestamps, editorial dates, release cohorts, fresh/carried/unknown states and missing performance rows. Active DISTRIBUTION-1 and January 10 review remain priorities; external actions require owner authorization. GSC-2A owner baseline is accepted; see `GSC2_CHECKPOINT_B.md`. Targeted runs freeze exact selection in the saved snapshot, retain full-portfolio completeness semantics and never overwrite old raw observations. Do not treat outside-selection or missing provider evidence as an indexing failure.
 
 ## Northward Meridian repository guidance (maintained)
 

@@ -27,7 +27,7 @@
     "qa:growth2:visual": "playwright test --config=playwright.growth2-visual.config.mjs",
     "maintenance:report": "node --experimental-strip-types scripts/maintenance-report.mjs",
     "test:locale": "node --experimental-strip-types --test tests/unit/locale1.mjs",
-    "test:gsc": "node --experimental-strip-types --test tests/unit/gsc1-auth.mjs tests/unit/gsc1-report.mjs tests/unit/gsc2-intelligence.mjs",
+    "test:gsc": "node --experimental-strip-types --test tests/unit/gsc1-auth.mjs tests/unit/gsc1-report.mjs tests/unit/gsc2-intelligence.mjs tests/unit/gsc2-targeted.mjs",
     "gsc:fetch": "node --experimental-strip-types scripts/gsc-report.mjs fetch",
     "gsc:inspect": "node --experimental-strip-types scripts/gsc-report.mjs inspect",
     "gsc:report": "node --experimental-strip-types scripts/gsc-report.mjs report",
