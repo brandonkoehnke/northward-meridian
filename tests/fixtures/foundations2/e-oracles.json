@@ -1,0 +1,3070 @@
+{
+  "method": "Python Decimal, independent energy, momentum, Poiseuille and wall-shear balances",
+  "cases": [
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=0.125, dt=-30",
+      "overrides": {
+        "mass": "0.125",
+        "c": "4180",
+        "dt": "-30",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": -15675.0,
+        "Signed heat transfer (kJ)": -15.675,
+        "Energy magnitude": 0.004354166666666667,
+        "Energy direction": "Out of material",
+        "Ideal duration": 15.675,
+        "Ideal duration (minutes)": 0.26125
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=0.125, dt=0",
+      "overrides": {
+        "mass": "0.125",
+        "c": "4180",
+        "dt": "0",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 0.0,
+        "Signed heat transfer (kJ)": 0.0,
+        "Energy magnitude": 0.0,
+        "Energy direction": "No net heat transfer",
+        "Ideal duration": 0.0,
+        "Ideal duration (minutes)": 0.0
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=0.125, dt=10",
+      "overrides": {
+        "mass": "0.125",
+        "c": "4180",
+        "dt": "10",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 5225.0,
+        "Signed heat transfer (kJ)": 5.225,
+        "Energy magnitude": 0.0014513888888888888,
+        "Energy direction": "Into material",
+        "Ideal duration": 5.225,
+        "Ideal duration (minutes)": 0.08708333333333333
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=0.125, dt=100",
+      "overrides": {
+        "mass": "0.125",
+        "c": "4180",
+        "dt": "100",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 52250.0,
+        "Signed heat transfer (kJ)": 52.25,
+        "Energy magnitude": 0.014513888888888889,
+        "Energy direction": "Into material",
+        "Ideal duration": 52.25,
+        "Ideal duration (minutes)": 0.8708333333333333
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=2, dt=-30",
+      "overrides": {
+        "mass": "2",
+        "c": "4180",
+        "dt": "-30",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": -250800.0,
+        "Signed heat transfer (kJ)": -250.8,
+        "Energy magnitude": 0.06966666666666667,
+        "Energy direction": "Out of material",
+        "Ideal duration": 250.8,
+        "Ideal duration (minutes)": 4.18
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=2, dt=0",
+      "overrides": {
+        "mass": "2",
+        "c": "4180",
+        "dt": "0",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 0.0,
+        "Signed heat transfer (kJ)": 0.0,
+        "Energy magnitude": 0.0,
+        "Energy direction": "No net heat transfer",
+        "Ideal duration": 0.0,
+        "Ideal duration (minutes)": 0.0
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=2, dt=10",
+      "overrides": {
+        "mass": "2",
+        "c": "4180",
+        "dt": "10",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 83600.0,
+        "Signed heat transfer (kJ)": 83.6,
+        "Energy magnitude": 0.02322222222222222,
+        "Energy direction": "Into material",
+        "Ideal duration": 83.6,
+        "Ideal duration (minutes)": 1.3933333333333333
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=2, dt=100",
+      "overrides": {
+        "mass": "2",
+        "c": "4180",
+        "dt": "100",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 836000.0,
+        "Signed heat transfer (kJ)": 836.0,
+        "Energy magnitude": 0.23222222222222222,
+        "Energy direction": "Into material",
+        "Ideal duration": 836.0,
+        "Ideal duration (minutes)": 13.933333333333334
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=1500, dt=-30",
+      "overrides": {
+        "mass": "1500",
+        "c": "4180",
+        "dt": "-30",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": -188100000.0,
+        "Signed heat transfer (kJ)": -188100.0,
+        "Energy magnitude": 52.25,
+        "Energy direction": "Out of material",
+        "Ideal duration": 188100.0,
+        "Ideal duration (minutes)": 3135.0
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=1500, dt=0",
+      "overrides": {
+        "mass": "1500",
+        "c": "4180",
+        "dt": "0",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 0.0,
+        "Signed heat transfer (kJ)": 0.0,
+        "Energy magnitude": 0.0,
+        "Energy direction": "No net heat transfer",
+        "Ideal duration": 0.0,
+        "Ideal duration (minutes)": 0.0
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=1500, dt=10",
+      "overrides": {
+        "mass": "1500",
+        "c": "4180",
+        "dt": "10",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 62700000.0,
+        "Signed heat transfer (kJ)": 62700.0,
+        "Energy magnitude": 17.416666666666668,
+        "Energy direction": "Into material",
+        "Ideal duration": 62700.0,
+        "Ideal duration (minutes)": 1045.0
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "sensible m=1500, dt=100",
+      "overrides": {
+        "mass": "1500",
+        "c": "4180",
+        "dt": "100",
+        "mode": "sensible",
+        "duration": "yes",
+        "power": "1000"
+      },
+      "expected": {
+        "Signed heat transfer": 627000000.0,
+        "Signed heat transfer (kJ)": 627000.0,
+        "Energy magnitude": 174.16666666666666,
+        "Energy direction": "Into material",
+        "Ideal duration": 627000.0,
+        "Ideal duration (minutes)": 10450.0
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "energy only, different material",
+      "overrides": {
+        "mass": "4",
+        "c": "897",
+        "dt": "-12.5",
+        "mode": "sensible",
+        "duration": "no"
+      },
+      "expected": {
+        "Signed heat transfer": -44850.0,
+        "Signed heat transfer (kJ)": -44.85,
+        "Energy magnitude": 0.012458333333333333,
+        "Energy direction": "Out of material"
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "latent 333, add",
+      "overrides": {
+        "mass": "2",
+        "latent": "333",
+        "direction": "add",
+        "mode": "latent",
+        "duration": "yes",
+        "power": "250"
+      },
+      "expected": {
+        "Signed heat transfer": 666000.0,
+        "Signed heat transfer (kJ)": 666.0,
+        "Energy magnitude": 0.185,
+        "Energy direction": "Into material",
+        "Ideal duration": 2664.0,
+        "Ideal duration (minutes)": 44.4
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "latent 333, remove",
+      "overrides": {
+        "mass": "2",
+        "latent": "333",
+        "direction": "remove",
+        "mode": "latent",
+        "duration": "yes",
+        "power": "250"
+      },
+      "expected": {
+        "Signed heat transfer": -666000.0,
+        "Signed heat transfer (kJ)": -666.0,
+        "Energy magnitude": 0.185,
+        "Energy direction": "Out of material",
+        "Ideal duration": 2664.0,
+        "Ideal duration (minutes)": 44.4
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "latent 2256, add",
+      "overrides": {
+        "mass": "2",
+        "latent": "2256",
+        "direction": "add",
+        "mode": "latent",
+        "duration": "yes",
+        "power": "250"
+      },
+      "expected": {
+        "Signed heat transfer": 4512000.0,
+        "Signed heat transfer (kJ)": 4512.0,
+        "Energy magnitude": 1.2533333333333334,
+        "Energy direction": "Into material",
+        "Ideal duration": 18048.0,
+        "Ideal duration (minutes)": 300.8
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "latent 2256, remove",
+      "overrides": {
+        "mass": "2",
+        "latent": "2256",
+        "direction": "remove",
+        "mode": "latent",
+        "duration": "yes",
+        "power": "250"
+      },
+      "expected": {
+        "Signed heat transfer": -4512000.0,
+        "Signed heat transfer (kJ)": -4512.0,
+        "Energy magnitude": 1.2533333333333334,
+        "Energy direction": "Out of material",
+        "Ideal duration": 18048.0,
+        "Ideal duration (minutes)": 300.8
+      }
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "zero mass",
+      "overrides": {
+        "mass": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "negative c",
+      "overrides": {
+        "c": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "zero power",
+      "overrides": {
+        "power": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "negative latent",
+      "overrides": {
+        "mode": "latent",
+        "latent": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "unknown direction",
+      "overrides": {
+        "mode": "latent",
+        "direction": "unknown"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "name": "empty",
+      "overrides": {
+        "dt": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=0.25, 30 to 10",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "0.25",
+        "t1": "30",
+        "t2": "10"
+      },
+      "expected": {
+        "Total thermal resistance": 8.0,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": 2.5,
+        "Signed heat flux": 10.0,
+        "Heat flow direction": "Side 1 to side 2"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=0.25, 10 to 30",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "0.25",
+        "t1": "10",
+        "t2": "30"
+      },
+      "expected": {
+        "Total thermal resistance": 8.0,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": -2.5,
+        "Signed heat flux": -10.0,
+        "Heat flow direction": "Side 2 to side 1"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=0.25, 20 to 20",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "0.25",
+        "t1": "20",
+        "t2": "20"
+      },
+      "expected": {
+        "Total thermal resistance": 8.0,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": 0.0,
+        "Signed heat flux": 0.0,
+        "Heat flow direction": "No net conduction"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=2, 30 to 10",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "2",
+        "t1": "30",
+        "t2": "10"
+      },
+      "expected": {
+        "Total thermal resistance": 1.0,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": 20.0,
+        "Signed heat flux": 10.0,
+        "Heat flow direction": "Side 1 to side 2"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=2, 10 to 30",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "2",
+        "t1": "10",
+        "t2": "30"
+      },
+      "expected": {
+        "Total thermal resistance": 1.0,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": -20.0,
+        "Signed heat flux": -10.0,
+        "Heat flow direction": "Side 2 to side 1"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=2, 20 to 20",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "2",
+        "t1": "20",
+        "t2": "20"
+      },
+      "expected": {
+        "Total thermal resistance": 1.0,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": 0.0,
+        "Signed heat flux": 0.0,
+        "Heat flow direction": "No net conduction"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=5, 30 to 10",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "5",
+        "t1": "30",
+        "t2": "10"
+      },
+      "expected": {
+        "Total thermal resistance": 0.4,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": 50.0,
+        "Signed heat flux": 10.0,
+        "Heat flow direction": "Side 1 to side 2"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=5, 10 to 30",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "5",
+        "t1": "10",
+        "t2": "30"
+      },
+      "expected": {
+        "Total thermal resistance": 0.4,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": -50.0,
+        "Signed heat flux": -10.0,
+        "Heat flow direction": "Side 2 to side 1"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "single layer area=5, 20 to 20",
+      "overrides": {
+        "thickness": "0.1",
+        "conductivity": "0.05",
+        "area": "5",
+        "t1": "20",
+        "t2": "20"
+      },
+      "expected": {
+        "Total thermal resistance": 0.4,
+        "Area-normalized resistance": 2.0,
+        "Conduction-only U-value": 0.5,
+        "Signed heat transfer rate": 0.0,
+        "Signed heat flux": 0.0,
+        "Heat flow direction": "No net conduction"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "2 layers",
+      "overrides": {
+        "thickness": "0.1,0.025",
+        "conductivity": "0.05,0.2",
+        "area": "3",
+        "t1": "45",
+        "t2": "-5"
+      },
+      "expected": {
+        "Total thermal resistance": 0.7083333333333334,
+        "Area-normalized resistance": 2.125,
+        "Conduction-only U-value": 0.47058823529411764,
+        "Signed heat transfer rate": 70.58823529411765,
+        "Signed heat flux": 23.529411764705884,
+        "Heat flow direction": "Side 1 to side 2"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "2 layers reversed",
+      "overrides": {
+        "thickness": "0.025,0.1",
+        "conductivity": "0.2,0.05",
+        "area": "3",
+        "t1": "-5",
+        "t2": "45"
+      },
+      "expected": {
+        "Total thermal resistance": 0.7083333333333334,
+        "Area-normalized resistance": 2.125,
+        "Conduction-only U-value": 0.47058823529411764,
+        "Signed heat transfer rate": -70.58823529411765,
+        "Signed heat flux": -23.529411764705884,
+        "Heat flow direction": "Side 2 to side 1"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "3 layers",
+      "overrides": {
+        "thickness": "0.015,0.035,0.12",
+        "conductivity": "0.12,0.03,1.2",
+        "area": "3",
+        "t1": "45",
+        "t2": "-5"
+      },
+      "expected": {
+        "Total thermal resistance": 0.4638888888888889,
+        "Area-normalized resistance": 1.3916666666666666,
+        "Conduction-only U-value": 0.718562874251497,
+        "Signed heat transfer rate": 107.78443113772455,
+        "Signed heat flux": 35.92814371257485,
+        "Heat flow direction": "Side 1 to side 2"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "3 layers reversed",
+      "overrides": {
+        "thickness": "0.12,0.035,0.015",
+        "conductivity": "1.2,0.03,0.12",
+        "area": "3",
+        "t1": "-5",
+        "t2": "45"
+      },
+      "expected": {
+        "Total thermal resistance": 0.4638888888888889,
+        "Area-normalized resistance": 1.3916666666666666,
+        "Conduction-only U-value": 0.718562874251497,
+        "Signed heat transfer rate": -107.78443113772455,
+        "Signed heat flux": -35.92814371257485,
+        "Heat flow direction": "Side 2 to side 1"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "20 layers",
+      "overrides": {
+        "thickness": "0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001",
+        "conductivity": "0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1",
+        "area": "3",
+        "t1": "45",
+        "t2": "-5"
+      },
+      "expected": {
+        "Total thermal resistance": 6.666666666666667e-05,
+        "Area-normalized resistance": 0.0002,
+        "Conduction-only U-value": 5000.0,
+        "Signed heat transfer rate": 750000.0,
+        "Signed heat flux": 250000.0,
+        "Heat flow direction": "Side 1 to side 2"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "20 layers reversed",
+      "overrides": {
+        "thickness": "0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001,0.000001",
+        "conductivity": "0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1",
+        "area": "3",
+        "t1": "-5",
+        "t2": "45"
+      },
+      "expected": {
+        "Total thermal resistance": 6.666666666666667e-05,
+        "Area-normalized resistance": 0.0002,
+        "Conduction-only U-value": 5000.0,
+        "Signed heat transfer rate": -750000.0,
+        "Signed heat flux": -250000.0,
+        "Heat flow direction": "Side 2 to side 1"
+      }
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "zero area",
+      "overrides": {
+        "area": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "mismatch",
+      "overrides": {
+        "thickness": "0.1,0.2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "zero thickness",
+      "overrides": {
+        "thickness": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "negative conductivity",
+      "overrides": {
+        "conductivity": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "too many layers",
+      "overrides": {
+        "thickness": "1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1",
+        "conductivity": "1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "invalid list",
+      "overrides": {
+        "conductivity": "1,,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "below absolute zero",
+      "overrides": {
+        "t1": "-274"
+      },
+      "expected": null
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "name": "empty",
+      "overrides": {
+        "thickness": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=0, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "0",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=0, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "0",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=0, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "0",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=0, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "0",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=0.001, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "0.001",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 50.0,
+        "Indicative flow regime": "Laminar range",
+        "Mean flow velocity": 0.001,
+        "Volumetric flow rate": 0.11780972450961724,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=0.001, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "0.001",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 50.0,
+        "Indicative flow regime": "Laminar range",
+        "Mean flow velocity": 0.001,
+        "Volumetric flow rate": 0.11780972450961724,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=0.001, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "0.001",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 500.0,
+        "Indicative flow regime": "Laminar range",
+        "Mean flow velocity": 0.001,
+        "Volumetric flow rate": 11.780972450961725,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=0.001, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "0.001",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 500.0,
+        "Indicative flow regime": "Laminar range",
+        "Mean flow velocity": 0.001,
+        "Volumetric flow rate": 11.780972450961725,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=0.2, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "0.2",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 10000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 23.56194490192345,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=0.2, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "0.2",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 10000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 23.56194490192345,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=0.2, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "0.2",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 2356.194490192345,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=0.2, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "0.2",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 2356.194490192345,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=2, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "2",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.61944901923448,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=2, D=0.05",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "2",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.61944901923448,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "dynamic v=2, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "2",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 1000000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 23561.94490192345,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "kinematic v=2, D=0.5",
+      "overrides": {
+        "diameter": "0.5",
+        "mode": "velocity",
+        "viscosity": "kinematic",
+        "velocity": "2",
+        "nu": "0.000001"
+      },
+      "expected": {
+        "Reynolds number": 1000000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 23561.94490192345,
+        "Internal flow area": 0.19634954084936207,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "exact threshold 2299",
+      "overrides": {
+        "diameter": "1",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "2299",
+        "density": "1",
+        "mu": "1"
+      },
+      "expected": {
+        "Reynolds number": 2299.0,
+        "Indicative flow regime": "Laminar range",
+        "Mean flow velocity": 2299.0,
+        "Volumetric flow rate": 108337822.65904401,
+        "Internal flow area": 0.7853981633974483,
+        "Kinematic viscosity": 1.0
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "exact threshold 2300",
+      "overrides": {
+        "diameter": "1",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "2300",
+        "density": "1",
+        "mu": "1"
+      },
+      "expected": {
+        "Reynolds number": 2300.0,
+        "Indicative flow regime": "Transitional range",
+        "Mean flow velocity": 2300.0,
+        "Volumetric flow rate": 108384946.54884787,
+        "Internal flow area": 0.7853981633974483,
+        "Kinematic viscosity": 1.0
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "exact threshold 3999",
+      "overrides": {
+        "diameter": "1",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "3999",
+        "density": "1",
+        "mu": "1"
+      },
+      "expected": {
+        "Reynolds number": 3999.0,
+        "Indicative flow regime": "Transitional range",
+        "Mean flow velocity": 3999.0,
+        "Volumetric flow rate": 188448435.32558376,
+        "Internal flow area": 0.7853981633974483,
+        "Kinematic viscosity": 1.0
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "exact threshold 4000",
+      "overrides": {
+        "diameter": "1",
+        "mode": "velocity",
+        "viscosity": "dynamic",
+        "velocity": "4000",
+        "density": "1",
+        "mu": "1"
+      },
+      "expected": {
+        "Reynolds number": 4000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 4000.0,
+        "Volumetric flow rate": 188495559.21538758,
+        "Internal flow area": 0.7853981633974483,
+        "Kinematic viscosity": 1.0
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "flow 0",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "flow",
+        "viscosity": "dynamic",
+        "flow": "0",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "flow 0.01",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "flow",
+        "viscosity": "dynamic",
+        "flow": "0.01",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 4.244131815783875,
+        "Indicative flow regime": "Laminar range",
+        "Mean flow velocity": 8.488263631567751e-05,
+        "Volumetric flow rate": 0.01,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "flow 60",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "flow",
+        "viscosity": "dynamic",
+        "flow": "60",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 25464.790894703252,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 0.5092958178940651,
+        "Volumetric flow rate": 60.0,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "flow 235.6194490192345",
+      "overrides": {
+        "diameter": "0.05",
+        "mode": "flow",
+        "viscosity": "dynamic",
+        "flow": "235.6194490192345",
+        "density": "1000",
+        "mu": "0.001"
+      },
+      "expected": {
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.6194490192345,
+        "Internal flow area": 0.001963495408493621,
+        "Kinematic viscosity": 1e-06
+      }
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "zero diameter",
+      "overrides": {
+        "diameter": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "negative speed",
+      "overrides": {
+        "velocity": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "zero viscosity",
+      "overrides": {
+        "mu": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "negative flow",
+      "overrides": {
+        "mode": "flow",
+        "flow": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "zero kinematic viscosity",
+      "overrides": {
+        "viscosity": "kinematic",
+        "nu": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "zero density",
+      "overrides": {
+        "density": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "name": "empty",
+      "overrides": {
+        "velocity": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=0, z=-2",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "0",
+        "z2": "-2"
+      },
+      "expected": {
+        "Point 2 pressure": 120.1133,
+        "Point 2 speed": 0.0,
+        "Point 2 elevation": -2.0,
+        "Pressure change (point 2 minus 1)": 20.1133,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=0, z=0",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "0",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 100.5,
+        "Point 2 speed": 0.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": 0.5,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=0, z=4",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "0",
+        "z2": "4"
+      },
+      "expected": {
+        "Point 2 pressure": 61.2734,
+        "Point 2 speed": 0.0,
+        "Point 2 elevation": 4.0,
+        "Pressure change (point 2 minus 1)": -38.7266,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=1, z=-2",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "1",
+        "z2": "-2"
+      },
+      "expected": {
+        "Point 2 pressure": 119.6133,
+        "Point 2 speed": 1.0,
+        "Point 2 elevation": -2.0,
+        "Pressure change (point 2 minus 1)": 19.6133,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=1, z=0",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "1",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 100.0,
+        "Point 2 speed": 1.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": 0.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=1, z=4",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "1",
+        "z2": "4"
+      },
+      "expected": {
+        "Point 2 pressure": 60.7734,
+        "Point 2 speed": 1.0,
+        "Point 2 elevation": 4.0,
+        "Pressure change (point 2 minus 1)": -39.2266,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=3, z=-2",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "3",
+        "z2": "-2"
+      },
+      "expected": {
+        "Point 2 pressure": 115.6133,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": -2.0,
+        "Pressure change (point 2 minus 1)": 15.6133,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=3, z=0",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "3",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 96.0,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": -4.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=3, z=4",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "3",
+        "z2": "4"
+      },
+      "expected": {
+        "Point 2 pressure": 56.7734,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 4.0,
+        "Pressure change (point 2 minus 1)": -43.2266,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=5, z=-2",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "5",
+        "z2": "-2"
+      },
+      "expected": {
+        "Point 2 pressure": 107.6133,
+        "Point 2 speed": 5.0,
+        "Point 2 elevation": -2.0,
+        "Pressure change (point 2 minus 1)": 7.6133,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=5, z=0",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "5",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 88.0,
+        "Point 2 speed": 5.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": -12.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "pressure v=5, z=4",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "5",
+        "z2": "4"
+      },
+      "expected": {
+        "Point 2 pressure": 48.7734,
+        "Point 2 speed": 5.0,
+        "Point 2 elevation": 4.0,
+        "Pressure change (point 2 minus 1)": -51.2266,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "velocity p2=100.5",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "velocity",
+        "basis": "gauge",
+        "p2": "100.5",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 100.5,
+        "Point 2 speed": 0.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": 0.5,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "velocity p2=100",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "velocity",
+        "basis": "gauge",
+        "p2": "100",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 100.0,
+        "Point 2 speed": 1.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": 0.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "velocity p2=96",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "velocity",
+        "basis": "gauge",
+        "p2": "96",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 96.0,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": -4.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "velocity p2=80",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "velocity",
+        "basis": "gauge",
+        "p2": "80",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": 80.0,
+        "Point 2 speed": 6.4031242374328485,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": -20.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "velocity p2=101",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "velocity",
+        "basis": "gauge",
+        "p2": "101",
+        "z2": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "elevation p2=80",
+      "overrides": {
+        "density": "850",
+        "p1": "100",
+        "v1": "2",
+        "z1": "10",
+        "mode": "elevation",
+        "basis": "gauge",
+        "p2": "80",
+        "v2": "3"
+      },
+      "expected": {
+        "Point 2 pressure": 80.0,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 12.144403212585937,
+        "Pressure change (point 2 minus 1)": -20.0,
+        "Point 1 total head": 22.200604571747682,
+        "Point 2 total head": 22.200604571747682
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "elevation p2=100",
+      "overrides": {
+        "density": "850",
+        "p1": "100",
+        "v1": "2",
+        "z1": "10",
+        "mode": "elevation",
+        "basis": "gauge",
+        "p2": "100",
+        "v2": "3"
+      },
+      "expected": {
+        "Point 2 pressure": 100.0,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 9.745070946755519,
+        "Pressure change (point 2 minus 1)": 0.0,
+        "Point 1 total head": 22.200604571747682,
+        "Point 2 total head": 22.200604571747682
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "elevation p2=105",
+      "overrides": {
+        "density": "850",
+        "p1": "100",
+        "v1": "2",
+        "z1": "10",
+        "mode": "elevation",
+        "basis": "gauge",
+        "p2": "105",
+        "v2": "3"
+      },
+      "expected": {
+        "Point 2 pressure": 105.0,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 9.145237880297913,
+        "Pressure change (point 2 minus 1)": 5.0,
+        "Point 1 total head": 22.200604571747682,
+        "Point 2 total head": 22.200604571747682
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "continuity D2=0.03",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "continuity",
+        "basis": "gauge",
+        "z2": "0",
+        "d1": "0.06",
+        "d2": "0.03"
+      },
+      "expected": {
+        "Point 2 pressure": 92.5,
+        "Point 2 speed": 4.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": -7.5,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818,
+        "Conserved volumetric flow": 169.64600329384882
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "continuity D2=0.06",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "continuity",
+        "basis": "gauge",
+        "z2": "0",
+        "d1": "0.06",
+        "d2": "0.06"
+      },
+      "expected": {
+        "Point 2 pressure": 100.0,
+        "Point 2 speed": 1.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": 0.0,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818,
+        "Conserved volumetric flow": 169.64600329384882
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "continuity D2=0.12",
+      "overrides": {
+        "density": "1000",
+        "p1": "100",
+        "v1": "1",
+        "z1": "0",
+        "mode": "continuity",
+        "basis": "gauge",
+        "z2": "0",
+        "d1": "0.06",
+        "d2": "0.12"
+      },
+      "expected": {
+        "Point 2 pressure": 100.46875,
+        "Point 2 speed": 0.25,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": 0.46875,
+        "Point 1 total head": 10.24814794042818,
+        "Point 2 total head": 10.24814794042818,
+        "Conserved volumetric flow": 169.64600329384882
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "gauge negative permitted",
+      "overrides": {
+        "density": "1000",
+        "p1": "1",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "gauge",
+        "v2": "3",
+        "z2": "0"
+      },
+      "expected": {
+        "Point 2 pressure": -3.0,
+        "Point 2 speed": 3.0,
+        "Point 2 elevation": 0.0,
+        "Pressure change (point 2 minus 1)": -4.0,
+        "Point 1 total head": 0.15295743194668923,
+        "Point 2 total head": 0.15295743194668923
+      }
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "absolute negative rejected",
+      "overrides": {
+        "density": "1000",
+        "p1": "1",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "absolute",
+        "v2": "3",
+        "z2": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "absolute input negative rejected",
+      "overrides": {
+        "density": "1000",
+        "p1": "-1",
+        "v1": "1",
+        "z1": "0",
+        "mode": "pressure",
+        "basis": "absolute",
+        "v2": "0",
+        "z2": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "zero density",
+      "overrides": {
+        "density": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "negative speed",
+      "overrides": {
+        "v1": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "bad reference",
+      "overrides": {
+        "basis": "other"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "zero diameter",
+      "overrides": {
+        "mode": "continuity",
+        "d2": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "negative known absolute",
+      "overrides": {
+        "basis": "absolute",
+        "mode": "velocity",
+        "p2": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "name": "empty",
+      "overrides": {
+        "p1": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0, K=0",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "0",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.0,
+        "Total pressure-equivalent loss (kPa)": 0.0,
+        "Major friction loss": 0.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.0,
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Hydraulic power dissipated": 0.0
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0, K=1",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.0,
+        "Total pressure-equivalent loss (kPa)": 0.0,
+        "Major friction loss": 0.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.0,
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Hydraulic power dissipated": 0.0
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0, K=4.5",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "4.5",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.0,
+        "Total pressure-equivalent loss (kPa)": 0.0,
+        "Major friction loss": 0.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.0,
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Hydraulic power dissipated": 0.0
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0.02, K=0",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "0",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0.02",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.8,
+        "Total pressure-equivalent loss (kPa)": 0.0008,
+        "Major friction loss": 0.8,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 8.157729703823425e-05,
+        "Reynolds number": 1000.0,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.02,
+        "Volumetric flow rate": 2.356194490192345,
+        "Hydraulic power dissipated": 3.1415926535897935e-05
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0.02, K=1",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0.02",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 1.0,
+        "Total pressure-equivalent loss (kPa)": 0.001,
+        "Major friction loss": 0.8,
+        "Minor fitting loss": 0.2,
+        "Total head loss": 0.00010197162129779283,
+        "Reynolds number": 1000.0,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.02,
+        "Volumetric flow rate": 2.356194490192345,
+        "Hydraulic power dissipated": 3.9269908169872414e-05
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0.02, K=4.5",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "4.5",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0.02",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 1.7,
+        "Total pressure-equivalent loss (kPa)": 0.0017,
+        "Major friction loss": 0.8,
+        "Minor fitting loss": 0.9,
+        "Total head loss": 0.0001733517562062478,
+        "Reynolds number": 1000.0,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.02,
+        "Volumetric flow rate": 2.356194490192345,
+        "Hydraulic power dissipated": 6.675884388878311e-05
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0.2, K=0",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "0",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0.2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 80.0,
+        "Total pressure-equivalent loss (kPa)": 0.08,
+        "Major friction loss": 80.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.008157729703823426,
+        "Reynolds number": 10000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 23.56194490192345,
+        "Hydraulic power dissipated": 0.031415926535897934
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0.2, K=1",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0.2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 100.0,
+        "Total pressure-equivalent loss (kPa)": 0.1,
+        "Major friction loss": 80.0,
+        "Minor fitting loss": 20.0,
+        "Total head loss": 0.010197162129779282,
+        "Reynolds number": 10000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 23.56194490192345,
+        "Hydraulic power dissipated": 0.039269908169872414
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=0.2, K=4.5",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "4.5",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "0.2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 170.0,
+        "Total pressure-equivalent loss (kPa)": 0.17,
+        "Major friction loss": 80.0,
+        "Minor fitting loss": 90.0,
+        "Total head loss": 0.01733517562062478,
+        "Reynolds number": 10000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.2,
+        "Volumetric flow rate": 23.56194490192345,
+        "Hydraulic power dissipated": 0.0667588438887831
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=2, K=0",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "0",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 8000.0,
+        "Total pressure-equivalent loss (kPa)": 8.0,
+        "Major friction loss": 8000.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.8157729703823426,
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.61944901923448,
+        "Hydraulic power dissipated": 31.41592653589793
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=2, K=1",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 10000.0,
+        "Total pressure-equivalent loss (kPa)": 10.0,
+        "Major friction loss": 8000.0,
+        "Minor fitting loss": 2000.0,
+        "Total head loss": 1.0197162129779282,
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.61944901923448,
+        "Hydraulic power dissipated": 39.269908169872416
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "entered v=2, K=4.5",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "4.5",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 17000.0,
+        "Total pressure-equivalent loss (kPa)": 17.0,
+        "Major friction loss": 8000.0,
+        "Minor fitting loss": 9000.0,
+        "Total head loss": 1.733517562062478,
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.61944901923448,
+        "Hydraulic power dissipated": 66.7588438887831
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "laminar v=0",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "laminar",
+        "mode": "velocity",
+        "velocity": "0"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.0,
+        "Total pressure-equivalent loss (kPa)": 0.0,
+        "Major friction loss": 0.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.0,
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Darcy friction factor": "Undefined at rest",
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Hydraulic power dissipated": 0.0
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "laminar v=0.001",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "laminar",
+        "mode": "velocity",
+        "velocity": "0.001"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.1285,
+        "Total pressure-equivalent loss (kPa)": 0.0001285,
+        "Major friction loss": 0.128,
+        "Minor fitting loss": 0.0005,
+        "Total head loss": 1.3103353336766378e-05,
+        "Reynolds number": 50.0,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 1.28,
+        "Mean flow velocity": 0.001,
+        "Volumetric flow rate": 0.11780972450961724,
+        "Hydraulic power dissipated": 2.523091599914303e-07
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "laminar v=0.02",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "laminar",
+        "mode": "velocity",
+        "velocity": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 2.76,
+        "Total pressure-equivalent loss (kPa)": 0.00276,
+        "Major friction loss": 2.56,
+        "Minor fitting loss": 0.2,
+        "Total head loss": 0.0002814416747819082,
+        "Reynolds number": 1000.0,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.064,
+        "Mean flow velocity": 0.02,
+        "Volumetric flow rate": 2.356194490192345,
+        "Hydraulic power dissipated": 0.00010838494654884787
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "laminar v=0.04",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "laminar",
+        "mode": "velocity",
+        "velocity": "0.04"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 5.92,
+        "Total pressure-equivalent loss (kPa)": 0.00592,
+        "Major friction loss": 5.12,
+        "Minor fitting loss": 0.8,
+        "Total head loss": 0.0006036719980829335,
+        "Reynolds number": 2000.0,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.032,
+        "Mean flow velocity": 0.04,
+        "Volumetric flow rate": 4.71238898038469,
+        "Hydraulic power dissipated": 0.0004649557127312894
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "laminar v=2",
+      "overrides": {
+        "length": "10",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "laminar",
+        "mode": "velocity",
+        "velocity": "2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "flow 0",
+      "overrides": {
+        "length": "30",
+        "diameter": "0.1",
+        "density": "900",
+        "mu": "0.02",
+        "k": "2",
+        "factor": "entered",
+        "mode": "flow",
+        "flow": "0",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.0,
+        "Total pressure-equivalent loss (kPa)": 0.0,
+        "Major friction loss": 0.0,
+        "Minor fitting loss": 0.0,
+        "Total head loss": 0.0,
+        "Reynolds number": 0.0,
+        "Indicative flow regime": "At rest",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.0,
+        "Volumetric flow rate": 0.0,
+        "Hydraulic power dissipated": 0.0
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "flow 1",
+      "overrides": {
+        "length": "30",
+        "diameter": "0.1",
+        "density": "900",
+        "mu": "0.02",
+        "k": "2",
+        "factor": "entered",
+        "mode": "flow",
+        "flow": "1",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 0.016211389382774045,
+        "Total pressure-equivalent loss (kPa)": 1.6211389382774045e-05,
+        "Major friction loss": 0.012158542037080533,
+        "Minor fitting loss": 0.004052847345693511,
+        "Total head loss": 1.8367796209458824e-06,
+        "Reynolds number": 9.54929658551372,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.0021220659078919376,
+        "Volumetric flow rate": 1.0,
+        "Hydraulic power dissipated": 2.701898230462341e-07
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "flow 10",
+      "overrides": {
+        "length": "30",
+        "diameter": "0.1",
+        "density": "900",
+        "mu": "0.02",
+        "k": "2",
+        "factor": "entered",
+        "mode": "flow",
+        "flow": "10",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 1.6211389382774044,
+        "Total pressure-equivalent loss (kPa)": 0.0016211389382774044,
+        "Major friction loss": 1.2158542037080533,
+        "Minor fitting loss": 0.4052847345693511,
+        "Total head loss": 0.00018367796209458823,
+        "Reynolds number": 95.4929658551372,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.021220659078919377,
+        "Volumetric flow rate": 10.0,
+        "Hydraulic power dissipated": 0.0002701898230462341
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "flow 60",
+      "overrides": {
+        "length": "30",
+        "diameter": "0.1",
+        "density": "900",
+        "mu": "0.02",
+        "k": "2",
+        "factor": "entered",
+        "mode": "flow",
+        "flow": "60",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 58.36100177798656,
+        "Total pressure-equivalent loss (kPa)": 0.05836100177798656,
+        "Major friction loss": 43.77075133348992,
+        "Minor fitting loss": 14.59025044449664,
+        "Total head loss": 0.006612406635405177,
+        "Reynolds number": 572.9577951308232,
+        "Indicative flow regime": "Laminar range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 0.12732395447351627,
+        "Volumetric flow rate": 60.0,
+        "Hydraulic power dissipated": 0.05836100177798656
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "zero straight length, fittings only",
+      "overrides": {
+        "length": "0",
+        "diameter": "0.05",
+        "density": "1000",
+        "mu": "0.001",
+        "k": "1",
+        "factor": "entered",
+        "mode": "velocity",
+        "velocity": "2",
+        "f": "0.02"
+      },
+      "expected": {
+        "Total pressure-equivalent loss": 2000.0,
+        "Total pressure-equivalent loss (kPa)": 2.0,
+        "Major friction loss": 0.0,
+        "Minor fitting loss": 2000.0,
+        "Total head loss": 0.20394324259558566,
+        "Reynolds number": 100000.0,
+        "Indicative flow regime": "Turbulent range",
+        "Darcy friction factor": 0.02,
+        "Mean flow velocity": 2.0,
+        "Volumetric flow rate": 235.61944901923448,
+        "Hydraulic power dissipated": 7.853981633974483
+      }
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "exact laminar cutoff rejected",
+      "overrides": {
+        "length": "1",
+        "diameter": "1",
+        "density": "1",
+        "mu": "1",
+        "k": "0",
+        "factor": "laminar",
+        "mode": "velocity",
+        "velocity": "2300"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "zero diameter",
+      "overrides": {
+        "diameter": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "negative length",
+      "overrides": {
+        "length": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "negative K",
+      "overrides": {
+        "k": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "zero entered Darcy",
+      "overrides": {
+        "f": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "zero viscosity",
+      "overrides": {
+        "mu": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "zero density",
+      "overrides": {
+        "density": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "negative speed",
+      "overrides": {
+        "velocity": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pipe-pressure-loss-calculator",
+      "name": "empty",
+      "overrides": {
+        "length": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.001, efficiency=25",
+      "overrides": {
+        "flow": "0.001",
+        "density": "1000",
+        "pump": "25",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 100.0,
+        "Pump shaft input power": 400.0,
+        "Pump shaft input power (hp)": 0.5364088358380111,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 60.0,
+        "Modeled pump losses": 300.0,
+        "Estimated motor electrical input": 444.44444444444446,
+        "Modeled motor losses": 44.44444444444444,
+        "Combined pump and motor efficiency": 22.5
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.001, efficiency=25",
+      "overrides": {
+        "flow": "0.001",
+        "density": "850",
+        "pump": "25",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 129.20261375,
+        "Pump shaft input power": 516.810455,
+        "Pump shaft input power (hp)": 0.6930542362886571,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 60.0,
+        "Modeled pump losses": 387.60784125
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.001, efficiency=80",
+      "overrides": {
+        "flow": "0.001",
+        "density": "1000",
+        "pump": "80",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 100.0,
+        "Pump shaft input power": 125.0,
+        "Pump shaft input power (hp)": 0.1676277611993785,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 60.0,
+        "Modeled pump losses": 25.0,
+        "Estimated motor electrical input": 138.88888888888889,
+        "Modeled motor losses": 13.88888888888889,
+        "Combined pump and motor efficiency": 72.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.001, efficiency=80",
+      "overrides": {
+        "flow": "0.001",
+        "density": "850",
+        "pump": "80",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 129.20261375,
+        "Pump shaft input power": 161.5032671875,
+        "Pump shaft input power (hp)": 0.21657944884020536,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 60.0,
+        "Modeled pump losses": 32.3006534375
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.001, efficiency=100",
+      "overrides": {
+        "flow": "0.001",
+        "density": "1000",
+        "pump": "100",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 100.0,
+        "Pump shaft input power": 100.0,
+        "Pump shaft input power (hp)": 0.13410220895950278,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 60.0,
+        "Modeled pump losses": 0.0,
+        "Estimated motor electrical input": 111.11111111111111,
+        "Modeled motor losses": 11.11111111111111,
+        "Combined pump and motor efficiency": 90.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.001, efficiency=100",
+      "overrides": {
+        "flow": "0.001",
+        "density": "850",
+        "pump": "100",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 129.20261375,
+        "Pump shaft input power": 129.20261375,
+        "Pump shaft input power (hp)": 0.17326355907216429,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 60.0,
+        "Modeled pump losses": 0.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.01, efficiency=25",
+      "overrides": {
+        "flow": "0.01",
+        "density": "1000",
+        "pump": "25",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 1000.0,
+        "Pump shaft input power": 4000.0,
+        "Pump shaft input power (hp)": 5.364088358380112,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 3000.0,
+        "Estimated motor electrical input": 4444.444444444444,
+        "Modeled motor losses": 444.44444444444446,
+        "Combined pump and motor efficiency": 22.5
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.01, efficiency=25",
+      "overrides": {
+        "flow": "0.01",
+        "density": "850",
+        "pump": "25",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 1292.0261375,
+        "Pump shaft input power": 5168.10455,
+        "Pump shaft input power (hp)": 6.930542362886571,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 3876.0784125
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.01, efficiency=80",
+      "overrides": {
+        "flow": "0.01",
+        "density": "1000",
+        "pump": "80",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 1000.0,
+        "Pump shaft input power": 1250.0,
+        "Pump shaft input power (hp)": 1.676277611993785,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 250.0,
+        "Estimated motor electrical input": 1388.888888888889,
+        "Modeled motor losses": 138.88888888888889,
+        "Combined pump and motor efficiency": 72.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.01, efficiency=80",
+      "overrides": {
+        "flow": "0.01",
+        "density": "850",
+        "pump": "80",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 1292.0261375,
+        "Pump shaft input power": 1615.032671875,
+        "Pump shaft input power (hp)": 2.1657944884020535,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 323.006534375
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.01, efficiency=100",
+      "overrides": {
+        "flow": "0.01",
+        "density": "1000",
+        "pump": "100",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 1000.0,
+        "Pump shaft input power": 1000.0,
+        "Pump shaft input power (hp)": 1.341022089595028,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 0.0,
+        "Estimated motor electrical input": 1111.111111111111,
+        "Modeled motor losses": 111.11111111111111,
+        "Combined pump and motor efficiency": 90.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.01, efficiency=100",
+      "overrides": {
+        "flow": "0.01",
+        "density": "850",
+        "pump": "100",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 1292.0261375,
+        "Pump shaft input power": 1292.0261375,
+        "Pump shaft input power (hp)": 1.7326355907216429,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 0.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.1, efficiency=25",
+      "overrides": {
+        "flow": "0.1",
+        "density": "1000",
+        "pump": "25",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 10000.0,
+        "Pump shaft input power": 40000.0,
+        "Pump shaft input power (hp)": 53.64088358380112,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 6000.0,
+        "Modeled pump losses": 30000.0,
+        "Estimated motor electrical input": 44444.444444444445,
+        "Modeled motor losses": 4444.444444444444,
+        "Combined pump and motor efficiency": 22.5
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.1, efficiency=25",
+      "overrides": {
+        "flow": "0.1",
+        "density": "850",
+        "pump": "25",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 12920.261375,
+        "Pump shaft input power": 51681.0455,
+        "Pump shaft input power (hp)": 69.30542362886571,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 6000.0,
+        "Modeled pump losses": 38760.784125
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.1, efficiency=80",
+      "overrides": {
+        "flow": "0.1",
+        "density": "1000",
+        "pump": "80",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 10000.0,
+        "Pump shaft input power": 12500.0,
+        "Pump shaft input power (hp)": 16.76277611993785,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 6000.0,
+        "Modeled pump losses": 2500.0,
+        "Estimated motor electrical input": 13888.888888888889,
+        "Modeled motor losses": 1388.888888888889,
+        "Combined pump and motor efficiency": 72.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.1, efficiency=80",
+      "overrides": {
+        "flow": "0.1",
+        "density": "850",
+        "pump": "80",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 12920.261375,
+        "Pump shaft input power": 16150.32671875,
+        "Pump shaft input power (hp)": 21.657944884020537,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 6000.0,
+        "Modeled pump losses": 3230.06534375
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "pressure Q=0.1, efficiency=100",
+      "overrides": {
+        "flow": "0.1",
+        "density": "1000",
+        "pump": "100",
+        "basis": "pressure",
+        "motorMode": "yes",
+        "pressure": "100",
+        "motor": "90"
+      },
+      "expected": {
+        "Hydraulic power": 10000.0,
+        "Pump shaft input power": 10000.0,
+        "Pump shaft input power (hp)": 13.41022089595028,
+        "Total pump head": 10.197162129779283,
+        "Total pressure-equivalent rise": 100.0,
+        "Volumetric flow rate": 6000.0,
+        "Modeled pump losses": 0.0,
+        "Estimated motor electrical input": 11111.111111111111,
+        "Modeled motor losses": 1111.111111111111,
+        "Combined pump and motor efficiency": 90.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "head Q=0.1, efficiency=100",
+      "overrides": {
+        "flow": "0.1",
+        "density": "850",
+        "pump": "100",
+        "basis": "head",
+        "motorMode": "no",
+        "head": "15.5"
+      },
+      "expected": {
+        "Hydraulic power": 12920.261375,
+        "Pump shaft input power": 12920.261375,
+        "Pump shaft input power (hp)": 17.326355907216428,
+        "Total pump head": 15.5,
+        "Total pressure-equivalent rise": 129.20261375,
+        "Volumetric flow rate": 6000.0,
+        "Modeled pump losses": 0.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "ideal combined efficiency",
+      "overrides": {
+        "flow": "0.01",
+        "density": "1000",
+        "pump": "100",
+        "basis": "head",
+        "motorMode": "yes",
+        "head": "10",
+        "motor": "100"
+      },
+      "expected": {
+        "Hydraulic power": 980.665,
+        "Pump shaft input power": 980.665,
+        "Pump shaft input power (hp)": 1.315093427492708,
+        "Total pump head": 10.0,
+        "Total pressure-equivalent rise": 98.0665,
+        "Volumetric flow rate": 600.0,
+        "Modeled pump losses": 0.0,
+        "Estimated motor electrical input": 980.665,
+        "Modeled motor losses": 0.0,
+        "Combined pump and motor efficiency": 100.0
+      }
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "zero flow",
+      "overrides": {
+        "flow": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "zero head",
+      "overrides": {
+        "basis": "head",
+        "head": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "zero pressure",
+      "overrides": {
+        "pressure": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "negative pressure",
+      "overrides": {
+        "pressure": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "zero pump efficiency",
+      "overrides": {
+        "pump": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "efficiency over 100",
+      "overrides": {
+        "pump": "101"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "motor efficiency over 100",
+      "overrides": {
+        "motor": "101"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "motor efficiency zero",
+      "overrides": {
+        "motor": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "name": "empty",
+      "overrides": {
+        "flow": ""
+      },
+      "expected": null
+    }
+  ]
+}

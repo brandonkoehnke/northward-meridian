@@ -364,6 +364,18 @@
       "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "href": "/guides/bernoulli-pressure-velocity-head-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
       "slug": "binary-hex-ieee754-inspector",
       "href": "/guides/binary-hex-ieee754-inspector",
       "locale": "en",
@@ -2260,6 +2272,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "pipe-pressure-loss-calculator",
+      "href": "/guides/pipe-pressure-loss-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
       "slug": "portable-power-station-shuts-off-with-battery-left",
       "href": "/guides/portable-power-station-shuts-off-with-battery-left",
       "locale": "en",
@@ -2414,6 +2438,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "href": "/guides/pump-hydraulic-power-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
     },
     {
       "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
@@ -2680,6 +2716,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "href": "/guides/reynolds-number-flow-regime-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
       "slug": "rms-peak-peak-to-peak-calculator",
       "href": "/guides/rms-peak-peak-to-peak-calculator",
       "locale": "en",
@@ -2762,6 +2810,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "href": "/guides/sensible-latent-heat-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
     },
     {
       "slug": "sensor-two-point-calibration-calculator",
@@ -3062,6 +3122,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "href": "/guides/thermal-resistance-conduction-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
     },
     {
       "slug": "thermocouple-mv-temperature-calculator",

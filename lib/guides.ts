@@ -26,6 +26,174 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "sensible-latent-heat-calculator",
+    title: "Sensible and Latent Heat Energy Calculator",
+    description: "Calculate sensible or latent heat, signed energy transfer and ideal time at a specified net heating or cooling power.",
+    category: "Engineering",
+    href: "/guides/sensible-latent-heat-calculator",
+    locale: "en",
+    tags: [
+      "sensible latent heat calculator",
+      "sensible and latent heat energy calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "For 2 kg with c = 4,180 J/(kg·K) and ΔT = 10 K, the energy is 83,600 J (83.6 kJ). At 1,000 W net thermal power, the ideal duration is 83.6 s.",
+    tool: {
+      anchor: "nm-sensible-latent-heat-calculator",
+      type: "calculator",
+      name: "Sensible and Latent Heat Energy Calculator",
+      description: "Calculate sensible or latent heat, signed energy transfer and ideal time at a specified net heating or cooling power."
+    }
+  },
+  {
+    slug: "thermal-resistance-conduction-calculator",
+    title: "Thermal Resistance and Steady Conduction Calculator",
+    description: "Estimate steady conduction through one or more equal-area planar layers, including interface temperatures and heat flux.",
+    category: "Engineering",
+    href: "/guides/thermal-resistance-conduction-calculator",
+    locale: "en",
+    tags: [
+      "thermal resistance conduction calculator",
+      "thermal resistance and steady conduction calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "A 0.1 m layer at k = 0.05 W/(m·K) has area-normalized resistance 2 m²·K/W. With area 2 m² and 20 K surface difference, Rtotal = 1 K/W and heat flow = 20 W.",
+    tool: {
+      anchor: "nm-thermal-resistance-conduction-calculator",
+      type: "calculator",
+      name: "Thermal Resistance and Steady Conduction Calculator",
+      description: "Estimate steady conduction through one or more equal-area planar layers, including interface temperatures and heat flux."
+    }
+  },
+  {
+    slug: "reynolds-number-flow-regime-calculator",
+    title: "Reynolds Number and Pipe Flow Regime Calculator",
+    description: "Calculate the dimensionless Reynolds number from mean velocity or flow and dynamic or kinematic viscosity, with indicative circular-pipe regimes.",
+    category: "Engineering",
+    href: "/guides/reynolds-number-flow-regime-calculator",
+    locale: "en",
+    tags: [
+      "reynolds number flow regime calculator",
+      "reynolds number and pipe flow regime calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "At density 1,000 kg/m³, mean speed 0.2 m/s, internal diameter 0.05 m and dynamic viscosity 0.001 Pa·s, Re = 10,000 (turbulent range).",
+    tool: {
+      anchor: "nm-reynolds-number-flow-regime-calculator",
+      type: "calculator",
+      name: "Reynolds Number and Pipe Flow Regime Calculator",
+      description: "Calculate the dimensionless Reynolds number from mean velocity or flow and dynamic or kinematic viscosity, with indicative circular-pipe regimes."
+    }
+  },
+  {
+    slug: "bernoulli-pressure-velocity-head-calculator",
+    title: "Bernoulli Pressure, Velocity and Elevation Calculator",
+    description: "Solve ideal point-2 pressure, speed or elevation from Bernoulli’s equation, with an optional circular-pipe continuity mode.",
+    category: "Engineering",
+    href: "/guides/bernoulli-pressure-velocity-head-calculator",
+    locale: "en",
+    tags: [
+      "bernoulli pressure velocity head calculator",
+      "bernoulli pressure, velocity and elevation calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "At equal elevations, density 1,000 kg/m³ and speeds 1 and 3 m/s, the ideal pressure change is −4 kPa. An initial 100 kPa gauge pressure becomes 96 kPa gauge.",
+    tool: {
+      anchor: "nm-bernoulli-pressure-velocity-head-calculator",
+      type: "calculator",
+      name: "Bernoulli Pressure, Velocity and Elevation Calculator",
+      description: "Solve ideal point-2 pressure, speed or elevation from Bernoulli’s equation, with an optional circular-pipe continuity mode."
+    }
+  },
+  {
+    slug: "pipe-pressure-loss-calculator",
+    title: "Pipe Pressure Loss and Head Loss Calculator",
+    description: "Estimate straight-pipe friction and fitting losses with an entered Darcy factor or the developed laminar circular-pipe relation.",
+    category: "Engineering",
+    href: "/guides/pipe-pressure-loss-calculator",
+    locale: "en",
+    tags: [
+      "pipe pressure loss calculator",
+      "pipe pressure loss and head loss calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "With Darcy f = 0.02, length 10 m, diameter 0.05 m, density 1,000 kg/m³, speed 2 m/s and ΣK = 1, major loss is 8,000 Pa, fitting loss is 2,000 Pa and total loss is 10,000 Pa.",
+    tool: {
+      anchor: "nm-pipe-pressure-loss-calculator",
+      type: "calculator",
+      name: "Pipe Pressure Loss and Head Loss Calculator",
+      description: "Estimate straight-pipe friction and fitting losses with an entered Darcy factor or the developed laminar circular-pipe relation."
+    }
+  },
+  {
+    slug: "pump-hydraulic-power-calculator",
+    title: "Pump Hydraulic Power, Head and Efficiency Calculator",
+    description: "Convert positive pump flow and total head or pressure-equivalent rise into hydraulic, shaft and optional motor electrical input power.",
+    category: "Engineering",
+    href: "/guides/pump-hydraulic-power-calculator",
+    locale: "en",
+    tags: [
+      "pump hydraulic power calculator",
+      "pump hydraulic power, head and efficiency calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "With 0.01 m³/s flow and a 100 kPa total pressure-equivalent rise, hydraulic power is 1,000 W. At 80% pump efficiency, shaft power is 1,250 W. At 90% motor efficiency, electrical input is about 1,388.89 W.",
+    tool: {
+      anchor: "nm-pump-hydraulic-power-calculator",
+      type: "calculator",
+      name: "Pump Hydraulic Power, Head and Efficiency Calculator",
+      description: "Convert positive pump flow and total head or pressure-equivalent rise into hydraulic, shaft and optional motor electrical input power."
+    }
+  },
+  {
     slug: "ohms-law-power-calculator",
     title: "Ohm's Law and DC Power Calculator",
     description: "Solve voltage, current, resistance and dissipated DC power from any of six supported known pairs for a positive ideal resistance.",

@@ -248,6 +248,14 @@
       "reviews": []
     },
     {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "href": "/guides/bernoulli-pressure-velocity-head-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "binary-hex-ieee754-inspector",
       "href": "/guides/binary-hex-ieee754-inspector",
       "locale": "en",
@@ -1520,6 +1528,14 @@
       "reviews": []
     },
     {
+      "slug": "pipe-pressure-loss-calculator",
+      "href": "/guides/pipe-pressure-loss-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "portable-power-station-shuts-off-with-battery-left",
       "href": "/guides/portable-power-station-shuts-off-with-battery-left",
       "locale": "en",
@@ -1621,6 +1637,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "pump-hydraulic-power-calculator",
+      "href": "/guides/pump-hydraulic-power-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
       "reviews": []
     },
     {
@@ -1800,6 +1824,14 @@
       "reviews": []
     },
     {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "href": "/guides/reynolds-number-flow-regime-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "rms-peak-peak-to-peak-calculator",
       "href": "/guides/rms-peak-peak-to-peak-calculator",
       "locale": "en",
@@ -1853,6 +1885,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
+      "reviews": []
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "href": "/guides/sensible-latent-heat-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
       "reviews": []
     },
     {
@@ -2053,6 +2093,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "href": "/guides/thermal-resistance-conduction-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
       "reviews": []
     },
     {

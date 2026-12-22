@@ -1,5 +1,11 @@
 /** Ordered, bounded workflows; deliberately do not fill these with generic cluster entries. */
 export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
+  "sensible-latent-heat-calculator": ["thermal-resistance-conduction-calculator", "gas-vs-electric-water-heater-cost", "heat-pump-vs-gas-furnace-cost"],
+  "thermal-resistance-conduction-calculator": ["sensible-latent-heat-calculator", "reynolds-number-flow-regime-calculator", "air-sealing-insulation-payback", "window-replacement-energy-payback", "area-volume-surface-area-calculator"],
+  "reynolds-number-flow-regime-calculator": ["pipe-pressure-loss-calculator", "bernoulli-pressure-velocity-head-calculator", "pump-hydraulic-power-calculator", "compressed-air-volume-cost-calculator", "water-meter-leak-cost-calculator", "area-volume-surface-area-calculator"],
+  "bernoulli-pressure-velocity-head-calculator": ["reynolds-number-flow-regime-calculator", "pipe-pressure-loss-calculator", "pump-hydraulic-power-calculator", "water-meter-leak-cost-calculator", "compressed-air-volume-cost-calculator"],
+  "pipe-pressure-loss-calculator": ["reynolds-number-flow-regime-calculator", "bernoulli-pressure-velocity-head-calculator", "pump-hydraulic-power-calculator", "compressed-air-volume-cost-calculator", "water-meter-leak-cost-calculator"],
+  "pump-hydraulic-power-calculator": ["pipe-pressure-loss-calculator", "bernoulli-pressure-velocity-head-calculator", "sensible-latent-heat-calculator", "motor-electricity-cost-calculator", "vfd-energy-savings-payback-calculator", "mechanical-power-torque-rpm-calculator"],
   "ohms-law-power-calculator": ["series-parallel-resistance-calculator", "ac-single-three-phase-power-calculator", "dc-ac-voltage-drop-calculator", "led-series-resistor-tolerance-check", "voltage-divider-loading-calculator"],
   "series-parallel-resistance-calculator": ["ohms-law-power-calculator", "series-parallel-capacitance-calculator", "dc-ac-voltage-drop-calculator", "voltage-divider-loading-calculator", "resistor-color-code-tolerance-visualizer"],
   "series-parallel-capacitance-calculator": ["series-parallel-resistance-calculator", "series-rlc-impedance-resonance-calculator", "power-factor-correction-calculator", "capacitor-code-value-decoder", "rc-time-constant-settling-calculator"],

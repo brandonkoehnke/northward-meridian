@@ -31,3 +31,7 @@ All physical limits are explicit. Do not interpret numeric bounds, power or impe
 ## Owner gate
 
 On clean `content/foundations-2` at `a20cd6c` install the exact D patch; run D model tests, GROWTH-2 and capability audit. Run `npm run qa:affected -- --base HEAD --links` (conservative full fallback expected); require 306/306 structural and 305/305 functional coverage, zero unexpected failures (expected 925 required browser passes/306 optional skips, verify actual collection). Then run `npx playwright test --config=playwright.foundations2.config.mjs regular-foundations2-d.spec.mjs --workers=4 --retries=0` with `NM_POPULATED_SCREENSHOTS=1`, removing it afterward. Any application source correction requires a production rebuild before focused tests. Review links, screenshots, assumptions and native print manually; record acceptance before committing D. E thermal/fluid follows. No publishing until G; resume DISTRIBUTION-1 December 23 independent of unfinished development.
+
+## Owner acceptance
+
+December 22: owner full ordinary QA passed (925 required browser passes, 306 optional skips; 306/306 structural and 305/305 functional coverage); focused Chromium/Firefox/WebKit passed 33/33. Owner manually opened the intended All About Circuits RMS article after automated HTTP 403; accepted source access. Explicit manual visual, editorial, source and print acceptance YES. Committed `83880c0677e6a994313ec0a67f81871c76e7b59d`, tree `24c72863fa172e595b93e145a445bfa9eacc2037`, clean feature branch. No corrective patch required. Earlier pending statements are historical.

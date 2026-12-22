@@ -1,8 +1,8 @@
 # Northward Meridian — Automated QA
 
-## Current qualification — FOUNDATIONS-2D (December 22, 2026)
+## Current qualification — FOUNDATIONS-2E (December 22, 2026)
 
-C owner accepted and committed `a20cd6c`, tree `ca5a03ed645ac4c40c8b0dfca407812e5c44c015`: 904 required browser passes/296 optional skips, full 296/295 structural/functional coverage, 33/33 focused cross-engine passes. D candidate 306/305; see `FOUNDATIONS2_CHECKPOINT_D.md`. Run D model tests, integrated affected gate with links, and 33 focused cross-engine cases. Expected ordinary gate 925 passes/306 optional skips, verify actual collection. Rebuild production before focused tests after any application source change. Owner visual/editorial and source review pending; full G release gate still required. GSC-2 already merged PR #25; earlier dated candidate statements below are historical.
+D owner accepted and committed `83880c0`, tree `24c72863fa172e595b93e145a445bfa9eacc2037`: 925 required browser passes/306 optional skips, 306/305 full structural/functional coverage, 33/33 focused cross-engine passes and manual source/visual/print acceptance. E candidate 312/311; see `FOUNDATIONS2_CHECKPOINT_E.md`. Owner explicitly chose to defer the full ordinary gate between E and F to avoid repeated long runs. For E run its 175 model tests, guide/tool validators, GROWTH-2/capability audit, changed-route source links and lint, fresh production build, 21 focused cross-engine cases and manual visual/editorial/source/print review. Do not call the deferred full gate passed. Focused browser configuration uses `npm run start`; rebuild after every source change. Run the combined full E+F gate after F installation and qualify all required F browser cases. Preserve mandatory full final G release gate, complete coverage and hosted CI; a previous combined full run applies only to its exact qualified candidate. GSC-2 already merged PR #25; earlier dated candidate statements below are historical.
 
 ## Historical qualification — GSC-2F (December 22, 2026)
 
