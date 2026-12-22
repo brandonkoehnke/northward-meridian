@@ -1,5 +1,9 @@
 # Northward Meridian — Chat Handoff
 
+## Current handoff — GSC-2C (December 22, 2026)
+
+B accepted and committed `6c3f8881dfd339bf76a10fb7634897b51492ee3f` (tree `ae0a0407cc74e4b4bb97dd6c2572d52996de824b`), 51 Windows passes, native DPAPI success, one expected skip. Actual target run `20261222T173937308Z-1bdd6d3b` has 12 fresh Spanish guides: 1 indexed, 6 discovered not indexed, 5 unknown to Google; 260 outside selection, original full baseline preserved. C candidate `npm run gsc:lifecycle -- --run ID` reconstructs mixed-date latest known observations, earliest available positive events, transitions and exact-day/cumulative publication-age evidence. See `GSC2_CHECKPOINT_C.md` for semantics, tests and acceptance. Run offline for both actual Dec 22 snapshots; do not recollect just to qualify C. Actual per-guide lifecycle not yet reviewed. Continue D–F and DISTRIBUTION-1; no raw data sharing or indexing requests. Older handoffs below are historical.
+
 ## Current handoff — GSC-2B (December 22, 2026)
 
 Owner GSC-2A Windows tests passed (41 applicable, one non-Windows skip); real full baseline `20261222T154121553Z-fec0db8f`: 272 fresh, 164 PASS without reported mismatch, 168 crawl timestamps; CONTENT-9 120 fresh, 21 PASS, 23 crawl timestamps. Search performance window ends Dec 19 before CONTENT-9 release. Preserve baseline and local credential protection. B candidate implements exact targeted release/cohort selection and resume, new optional sitemap/referrer/crawler evidence, scoped reports; see `GSC2_CHECKPOINT_B.md`. B requires owner-local qualification, then C–F. A commit SHA not yet supplied. No public runtime changes, no indexing requests. Distribution and January 10 review remain priorities. Older handoffs below are historical.
