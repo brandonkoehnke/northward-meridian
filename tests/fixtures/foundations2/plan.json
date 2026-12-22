@@ -1,0 +1,2717 @@
+{
+  "schema": 1,
+  "initiative": "FOUNDATIONS-2",
+  "baselineCommit": "01ff550ca66b914d51eb70f9f23628ccd1e6687b",
+  "baselineTree": "d3d0c9eb26671ede31e834f3cdbe06cf5e427ed2",
+  "baselineGuides": 272,
+  "baselineTools": 271,
+  "locale": "en",
+  "baselineRoutes": [
+    {
+      "slug": "aumento-pago-hipoteca-deficit-escrow",
+      "href": "/es/guides/aumento-pago-hipoteca-deficit-escrow",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "comparar-ofertas-trabajo-compensacion-total",
+      "href": "/es/guides/comparar-ofertas-trabajo-compensacion-total",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "comparar-plan-salud-hdhp-ppo",
+      "href": "/es/guides/comparar-plan-salud-hdhp-ppo",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "comprar-carro-arrendado-o-devolver",
+      "href": "/es/guides/comprar-carro-arrendado-o-devolver",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "costo-aire-acondicionado-ventana-vs-portatil",
+      "href": "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "costo-fuga-agua-medidor",
+      "href": "/es/guides/costo-fuga-agua-medidor",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "cuanto-aumento-sueldo-cambiar-trabajo",
+      "href": "/es/guides/cuanto-aumento-sueldo-cambiar-trabajo",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "hibrido-vs-gasolina-punto-equilibrio",
+      "href": "/es/guides/hibrido-vs-gasolina-punto-equilibrio",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "mejorar-router-o-plan-internet",
+      "href": "/es/guides/mejorar-router-o-plan-internet",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "meta-fondo-emergencia-calculadora",
+      "href": "/es/guides/meta-fondo-emergencia-calculadora",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "precheck-global-entry-nexus-clear-comparacion",
+      "href": "/es/guides/precheck-global-entry-nexus-clear-comparacion",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
+      "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "refinanciar-hipoteca-punto-equilibrio",
+      "href": "/es/guides/refinanciar-hipoteca-punto-equilibrio",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "reparar-o-reemplazar-carro",
+      "href": "/es/guides/reparar-o-reemplazar-carro",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "revisar-csv-delimitador-codificacion-filas",
+      "href": "/es/guides/revisar-csv-delimitador-codificacion-filas",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "revisar-metadatos-exif-gps-fotos",
+      "href": "/es/guides/revisar-metadatos-exif-gps-fotos",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "tengo-que-comprar-extras-concesionario",
+      "href": "/es/guides/tengo-que-comprar-extras-concesionario",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "transferencia-saldo-tarjeta-punto-equilibrio",
+      "href": "/es/guides/transferencia-saldo-tarjeta-punto-equilibrio",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "usps-en-transito-llegando-tarde",
+      "href": "/es/guides/usps-en-transito-llegando-tarde",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "usps-entregado-a-agente-no-recibi-paquete",
+      "href": "/es/guides/usps-entregado-a-agente-no-recibi-paquete",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "usps-paquete-casillero-sin-llave",
+      "href": "/es/guides/usps-paquete-casillero-sin-llave",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "vale-la-pena-comprar-gap-para-mi-carro",
+      "href": "/es/guides/vale-la-pena-comprar-gap-para-mi-carro",
+      "locale": "es",
+      "tool": true
+    },
+    {
+      "slug": "15-vs-30-year-mortgage-calculator",
+      "href": "/guides/15-vs-30-year-mortgage-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "3d-printing-filament-inventory-job-planner",
+      "href": "/guides/3d-printing-filament-inventory-job-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "401k-direct-indirect-rollover-withholding",
+      "href": "/guides/401k-direct-indirect-rollover-withholding",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "401k-employer-match-vesting-leaving-job",
+      "href": "/guides/401k-employer-match-vesting-leaving-job",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "401k-loan-after-leaving-job-offset",
+      "href": "/guides/401k-loan-after-leaving-job-offset",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "401k-max-out-early-miss-employer-match",
+      "href": "/guides/401k-max-out-early-miss-employer-match",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "adc-resolution-range-calculator",
+      "href": "/guides/adc-resolution-range-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "air-purifier-annual-cost-calculator",
+      "href": "/guides/air-purifier-annual-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "air-sealing-insulation-payback",
+      "href": "/guides/air-sealing-insulation-payback",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "airline-24-hour-cancellation-rule-checker",
+      "href": "/guides/airline-24-hour-cancellation-rule-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "airport-parking-vs-rideshare-cost",
+      "href": "/guides/airport-parking-vs-rideshare-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "analog-signal-scaling-calculator",
+      "href": "/guides/analog-signal-scaling-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "android-phone-charges-but-no-usb-file-transfer",
+      "href": "/guides/android-phone-charges-but-no-usb-file-transfer",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "api-pagination-call-time-calculator",
+      "href": "/guides/api-pagination-call-time-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "appliance-running-cost-calculator",
+      "href": "/guides/appliance-running-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "apy-apr-effective-rate-converter",
+      "href": "/guides/apy-apr-effective-rate-converter",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "audio-pcm-storage-calculator",
+      "href": "/guides/audio-pcm-storage-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "auto-loan-refinance-longer-term-cost",
+      "href": "/guides/auto-loan-refinance-longer-term-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "auto-loan-term-comparison-calculator",
+      "href": "/guides/auto-loan-term-comparison-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "backup-restore-time-cost-calculator",
+      "href": "/guides/backup-restore-time-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "backup-retention-storage-planner",
+      "href": "/guides/backup-retention-storage-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "balance-transfer-break-even-calculator",
+      "href": "/guides/balance-transfer-break-even-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "basic-economy-vs-main-cabin-real-cost",
+      "href": "/guides/basic-economy-vs-main-cabin-real-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "binary-hex-ieee754-inspector",
+      "href": "/guides/binary-hex-ieee754-inspector",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "bulk-buying-spoilage-break-even",
+      "href": "/guides/bulk-buying-spoilage-break-even",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "camping-power-station-daily-energy-planner",
+      "href": "/guides/camping-power-station-daily-energy-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "can-chest-freezer-save-money",
+      "href": "/guides/can-chest-freezer-save-money",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "can-i-use-ai-for-my-college-assignment",
+      "href": "/guides/can-i-use-ai-for-my-college-assignment",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "can-this-op-amp-work-with-my-supply-voltage",
+      "href": "/guides/can-this-op-amp-work-with-my-supply-voltage",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "capacitor-code-value-decoder",
+      "href": "/guides/capacitor-code-value-decoder",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "car-battery-parasitic-drain-calculator",
+      "href": "/guides/car-battery-parasitic-drain-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "car-down-payment-vs-cash-calculator",
+      "href": "/guides/car-down-payment-vs-cash-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "car-insurance-pay-in-full-vs-monthly",
+      "href": "/guides/car-insurance-pay-in-full-vs-monthly",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "cash-vs-finance-car-calculator",
+      "href": "/guides/cash-vs-finance-car-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "cd-early-withdrawal-break-even-calculator",
+      "href": "/guides/cd-early-withdrawal-break-even-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "checked-baggage-vs-shipping-luggage",
+      "href": "/guides/checked-baggage-vs-shipping-luggage",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "closing-vents-unused-rooms-save-energy",
+      "href": "/guides/closing-vents-unused-rooms-save-energy",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "cloud-backup-upload-time-calculator",
+      "href": "/guides/cloud-backup-upload-time-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "cloud-storage-cost-per-tb-year",
+      "href": "/guides/cloud-storage-cost-per-tb-year",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "college-meal-plan-cost-per-meal",
+      "href": "/guides/college-meal-plan-cost-per-meal",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "comfortable-home-affordability-calculator",
+      "href": "/guides/comfortable-home-affordability-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "compare-college-financial-aid-offers",
+      "href": "/guides/compare-college-financial-aid-offers",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "compare-commute-costs",
+      "href": "/guides/compare-commute-costs",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "compare-two-folders-backup-checker",
+      "href": "/guides/compare-two-folders-backup-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "compare-usps-postage-shipping-cost",
+      "href": "/guides/compare-usps-postage-shipping-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "compound-gear-ratio-calculator",
+      "href": "/guides/compound-gear-ratio-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "compressed-air-volume-cost-calculator",
+      "href": "/guides/compressed-air-volume-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "concentrated-product-dilution-cost",
+      "href": "/guides/concentrated-product-dilution-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "credit-card-interest-after-paying-off-balance",
+      "href": "/guides/credit-card-interest-after-paying-off-balance",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "cross-platform-file-name-path-compatibility-checker",
+      "href": "/guides/cross-platform-file-name-path-compatibility-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "csv-import-preflight-checker",
+      "href": "/guides/csv-import-preflight-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "current-loop-compliance-voltage-calculator",
+      "href": "/guides/current-loop-compliance-voltage-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "cycle-time-throughput-oee-calculator",
+      "href": "/guides/cycle-time-throughput-oee-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "daq-sample-rate-storage-calculator",
+      "href": "/guides/daq-sample-rate-storage-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "dash-cam-sd-card-recording-time",
+      "href": "/guides/dash-cam-sd-card-recording-time",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "debt-consolidation-cost-calculator",
+      "href": "/guides/debt-consolidation-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "debt-payoff-strategy-calculator",
+      "href": "/guides/debt-payoff-strategy-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "dehumidifier-replacement-energy-payback",
+      "href": "/guides/dehumidifier-replacement-energy-payback",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "digital-logic-level-compatibility-checker",
+      "href": "/guides/digital-logic-level-compatibility-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "dirty-engine-air-filter-gas-mileage",
+      "href": "/guides/dirty-engine-air-filter-gas-mileage",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "dishwasher-vs-hand-washing-cost",
+      "href": "/guides/dishwasher-vs-hand-washing-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "display-bandwidth-monitor-scaling-calculator",
+      "href": "/guides/display-bandwidth-monitor-scaling-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "dns-ttl-cache-expiry-calculator",
+      "href": "/guides/dns-ttl-cache-expiry-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "href": "/guides/do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "does-a-heat-pump-dryer-need-a-drain",
+      "href": "/guides/does-a-heat-pump-dryer-need-a-drain",
+      "locale": "en",
+      "tool": false
+    },
+    {
+      "slug": "does-turning-the-thermostat-down-at-night-save-money",
+      "href": "/guides/does-turning-the-thermostat-down-at-night-save-money",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "drill-point-length-calculator",
+      "href": "/guides/drill-point-length-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "drop-collision-comprehensive-calculator",
+      "href": "/guides/drop-collision-comprehensive-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "early-payment-discount-vs-keep-cash",
+      "href": "/guides/early-payment-discount-vs-keep-cash",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "effective-compensation-calculator",
+      "href": "/guides/effective-compensation-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "email-attachment-smaller-than-message-size-limit",
+      "href": "/guides/email-attachment-smaller-than-message-size-limit",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "embedding-vector-storage-calculator",
+      "href": "/guides/embedding-vector-storage-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "emergency-fund-target-calculator",
+      "href": "/guides/emergency-fund-target-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "emergency-fund-vs-debt-payoff",
+      "href": "/guides/emergency-fund-vs-debt-payoff",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "encoder-ppr-cpr-resolution-calculator",
+      "href": "/guides/encoder-ppr-cpr-resolution-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "engine-braking-automatic-transmission",
+      "href": "/guides/engine-braking-automatic-transmission",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "engineering-notation-prefix-parser",
+      "href": "/guides/engineering-notation-prefix-parser",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ethernet-stuck-at-100-mbps",
+      "href": "/guides/ethernet-stuck-at-100-mbps",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ev-charging-per-minute-vs-kwh",
+      "href": "/guides/ev-charging-per-minute-vs-kwh",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ev-vs-gas-car-cost-calculator",
+      "href": "/guides/ev-vs-gas-car-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "exif-gps-privacy-checker",
+      "href": "/guides/exif-gps-privacy-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "extra-mortgage-payment-vs-invest",
+      "href": "/guides/extra-mortgage-payment-vs-invest",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "extra-principal-to-remove-pmi",
+      "href": "/guides/extra-principal-to-remove-pmi",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "extract-multiple-google-takeout-zip-files",
+      "href": "/guides/extract-multiple-google-takeout-zip-files",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "file-too-large-for-fat32",
+      "href": "/guides/file-too-large-for-fat32",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "find-duplicate-files-different-names",
+      "href": "/guides/find-duplicate-files-different-names",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "foreign-transaction-atm-fee-comparison",
+      "href": "/guides/foreign-transaction-atm-fee-comparison",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "forklift-battery-charging-cost-calculator",
+      "href": "/guides/forklift-battery-charging-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "gas-vs-electric-water-heater-cost",
+      "href": "/guides/gas-vs-electric-water-heater-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "google-takeout-json-files-not-matching-photos",
+      "href": "/guides/google-takeout-json-files-not-matching-photos",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "hdhp-vs-ppo-cost-calculator",
+      "href": "/guides/hdhp-vs-ppo-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "heat-pump-auxiliary-heat-cost",
+      "href": "/guides/heat-pump-auxiliary-heat-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "heat-pump-vs-gas-furnace-cost",
+      "href": "/guides/heat-pump-vs-gas-furnace-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "higher-wattage-usb-c-laptop-charger",
+      "href": "/guides/higher-wattage-usb-c-laptop-charger",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "highway-speed-fuel-cost-time-savings",
+      "href": "/guides/highway-speed-fuel-cost-time-savings",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "hole-pin-clearance-calculator",
+      "href": "/guides/hole-pin-clearance-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "home-battery-vs-generator-calculator",
+      "href": "/guides/home-battery-vs-generator-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "home-inspection-before-selling-house",
+      "href": "/guides/home-inspection-before-selling-house",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "home-insurance-claim-or-pay-out-of-pocket",
+      "href": "/guides/home-insurance-claim-or-pay-out-of-pocket",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "home-insurance-deductible-break-even",
+      "href": "/guides/home-insurance-deductible-break-even",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "how-much-is-working-from-home-worth",
+      "href": "/guides/how-much-is-working-from-home-worth",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "how-much-money-save-changing-your-own-oil",
+      "href": "/guides/how-much-money-save-changing-your-own-oil",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "how-much-raise-changing-jobs-worth-it",
+      "href": "/guides/how-much-raise-changing-jobs-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "hsa-vs-fsa-comparison-calculator",
+      "href": "/guides/hsa-vs-fsa-comparison-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "hvac-repair-vs-replace-calculator",
+      "href": "/guides/hvac-repair-vs-replace-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "hybrid-vs-gas-break-even-calculator",
+      "href": "/guides/hybrid-vs-gas-break-even-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "i2c-pull-up-resistor-range-checker",
+      "href": "/guides/i2c-pull-up-resistor-range-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "idle-or-turn-car-off-fuel-efficiency",
+      "href": "/guides/idle-or-turn-car-off-fuel-efficiency",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "induction-vs-gas-cooking-cost",
+      "href": "/guides/induction-vs-gas-cooking-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "inductor-reactance-marking-calculator",
+      "href": "/guides/inductor-reactance-marking-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "inference-throughput-capacity-calculator",
+      "href": "/guides/inference-throughput-capacity-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "internet-data-cap-planner",
+      "href": "/guides/internet-data-cap-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ipv4-subnet-vlsm-planner",
+      "href": "/guides/ipv4-subnet-vlsm-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ipv6-prefix-subnet-planner",
+      "href": "/guides/ipv6-prefix-subnet-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-heat-pump-dryer-worth-it",
+      "href": "/guides/is-a-heat-pump-dryer-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-heat-pump-water-heater-worth-it",
+      "href": "/guides/is-a-heat-pump-water-heater-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-home-battery-backup-worth-it",
+      "href": "/guides/is-a-home-battery-backup-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-home-energy-audit-worth-it",
+      "href": "/guides/is-a-home-energy-audit-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-level-2-home-ev-charger-worth-it",
+      "href": "/guides/is-a-level-2-home-ev-charger-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-professional-certification-worth-it",
+      "href": "/guides/is-a-professional-certification-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-water-softener-worth-it",
+      "href": "/guides/is-a-water-softener-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-a-whole-house-generator-worth-it",
+      "href": "/guides/is-a-whole-house-generator-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-all-wheel-drive-worth-it",
+      "href": "/guides/is-all-wheel-drive-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-an-extended-warranty-worth-it",
+      "href": "/guides/is-an-extended-warranty-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-gap-insurance-worth-it",
+      "href": "/guides/is-gap-insurance-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-gigabit-internet-worth-it",
+      "href": "/guides/is-gigabit-internet-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-service-line-coverage-worth-it",
+      "href": "/guides/is-service-line-coverage-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-tire-road-hazard-protection-worth-it",
+      "href": "/guides/is-tire-road-hazard-protection-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-travel-insurance-worth-it",
+      "href": "/guides/is-travel-insurance-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "is-unlimited-pto-better-than-fixed-pto",
+      "href": "/guides/is-unlimited-pto-better-than-fixed-pto",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "job-offer-total-compensation-calculator",
+      "href": "/guides/job-offer-total-compensation-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "keep-downsize-or-empty-storage-unit",
+      "href": "/guides/keep-downsize-or-empty-storage-unit",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "lead-screw-step-resolution-calculator",
+      "href": "/guides/lead-screw-step-resolution-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "lease-buyout-vs-return-calculator",
+      "href": "/guides/lease-buyout-vs-return-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "lease-vs-buy-car-calculator",
+      "href": "/guides/lease-vs-buy-car-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "leave-job-before-rsus-vest",
+      "href": "/guides/leave-job-before-rsus-vest",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "leave-job-repay-tuition-reimbursement",
+      "href": "/guides/leave-job-repay-tuition-reimbursement",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "led-series-resistor-tolerance-check",
+      "href": "/guides/led-series-resistor-tolerance-check",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "loan-amortization-extra-payment-calculator",
+      "href": "/guides/loan-amortization-extra-payment-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "local-llm-vram-context-calculator",
+      "href": "/guides/local-llm-vram-context-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "machining-speed-feed-converter",
+      "href": "/guides/machining-speed-feed-converter",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "modbus-register-float-decoder",
+      "href": "/guides/modbus-register-float-decoder",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "mortgage-cash-flow-calculator",
+      "href": "/guides/mortgage-cash-flow-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "mortgage-discount-points-break-even",
+      "href": "/guides/mortgage-discount-points-break-even",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "mortgage-down-payment-vs-cash-calculator",
+      "href": "/guides/mortgage-down-payment-vs-cash-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "mortgage-escrow-shortage-payment-increase",
+      "href": "/guides/mortgage-escrow-shortage-payment-increase",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "mortgage-refinance-cost-calculator",
+      "href": "/guides/mortgage-refinance-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "motion-profile-time-distance-calculator",
+      "href": "/guides/motion-profile-time-distance-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "motor-electricity-cost-calculator",
+      "href": "/guides/motor-electricity-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "national-park-annual-pass-cost-comparison",
+      "href": "/guides/national-park-annual-pass-cost-comparison",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "new-vs-used-car-cost-calculator",
+      "href": "/guides/new-vs-used-car-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "opportunity-cost-calculator",
+      "href": "/guides/opportunity-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "oscilloscope-probe-loading-checker",
+      "href": "/guides/oscilloscope-probe-loading-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "pallet-container-cube-utilization-calculator",
+      "href": "/guides/pallet-container-cube-utilization-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "parental-leave-runway-calculator",
+      "href": "/guides/parental-leave-runway-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "passport-arrival-before-trip-planner",
+      "href": "/guides/passport-arrival-before-trip-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "pcie-lane-bandwidth-calculator",
+      "href": "/guides/pcie-lane-bandwidth-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "phone-trade-in-vs-private-sale",
+      "href": "/guides/phone-trade-in-vs-private-sale",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "photo-date-checker",
+      "href": "/guides/photo-date-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "photo-print-resolution-crop-planner",
+      "href": "/guides/photo-print-resolution-crop-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "portable-power-station-shuts-off-with-battery-left",
+      "href": "/guides/portable-power-station-shuts-off-with-battery-left",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "power-bank-wh-airplane-carry-on-checker",
+      "href": "/guides/power-bank-wh-airplane-carry-on-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "precheck-global-entry-nexus-clear-comparison",
+      "href": "/guides/precheck-global-entry-nexus-clear-comparison",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "premium-credit-card-annual-fee",
+      "href": "/guides/premium-credit-card-annual-fee",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "prepay-lease-miles-vs-overage",
+      "href": "/guides/prepay-lease-miles-vs-overage",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "printer-subscription-vs-cartridge-cost",
+      "href": "/guides/printer-subscription-vs-cartridge-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "production-line-bottleneck-calculator",
+      "href": "/guides/production-line-bottleneck-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "propane-vs-electric-heating-cost",
+      "href": "/guides/propane-vs-electric-heating-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "pt100-pt1000-rtd-temperature-calculator",
+      "href": "/guides/pt100-pt1000-rtd-temperature-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "pulley-belt-speed-calculator",
+      "href": "/guides/pulley-belt-speed-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "raid-zfs-usable-capacity-calculator",
+      "href": "/guides/raid-zfs-usable-capacity-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "rc-time-constant-settling-calculator",
+      "href": "/guides/rc-time-constant-settling-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "real-return-purchasing-power-calculator",
+      "href": "/guides/real-return-purchasing-power-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "refrigerator-replacement-energy-payback",
+      "href": "/guides/refrigerator-replacement-energy-payback",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "relocation-package-value-calculator",
+      "href": "/guides/relocation-package-value-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "remove-underground-oil-tank-before-selling-house",
+      "href": "/guides/remove-underground-oil-tank-before-selling-house",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "rent-vs-buy-camera-gear",
+      "href": "/guides/rent-vs-buy-camera-gear",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "rental-car-prepaid-fuel-comparison",
+      "href": "/guides/rental-car-prepaid-fuel-comparison",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "rental-car-toll-plan-worth-it",
+      "href": "/guides/rental-car-toll-plan-worth-it",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "repair-or-replace-car-calculator",
+      "href": "/guides/repair-or-replace-car-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "repair-or-replace-water-heater",
+      "href": "/guides/repair-or-replace-water-heater",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "replace-galvanized-plumbing-before-selling-house",
+      "href": "/guides/replace-galvanized-plumbing-before-selling-house",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "replace-roof-before-selling-house",
+      "href": "/guides/replace-roof-before-selling-house",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "resistance-heater-vs-heat-pump-cost",
+      "href": "/guides/resistance-heater-vs-heat-pump-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "resistor-color-code-tolerance-visualizer",
+      "href": "/guides/resistor-color-code-tolerance-visualizer",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "retirement-contribution-gap-calculator",
+      "href": "/guides/retirement-contribution-gap-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "roof-rack-gas-mileage-cost",
+      "href": "/guides/roof-rack-gas-mileage-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "router-vs-internet-plan-upgrade",
+      "href": "/guides/router-vs-internet-plan-upgrade",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "rv-shore-power-load-checker",
+      "href": "/guides/rv-shore-power-load-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "sampling-aliasing-demonstrator",
+      "href": "/guides/sampling-aliasing-demonstrator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "savings-goal-calculator",
+      "href": "/guides/savings-goal-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "sensor-two-point-calibration-calculator",
+      "href": "/guides/sensor-two-point-calibration-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "septic-inspection-before-selling-house",
+      "href": "/guides/septic-inspection-before-selling-house",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "severance-runway-calculator",
+      "href": "/guides/severance-runway-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "shipping-box-fit-dim-optimizer",
+      "href": "/guides/shipping-box-fit-dim-optimizer",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "should-i-buy-a-nas-or-use-cloud-storage",
+      "href": "/guides/should-i-buy-a-nas-or-use-cloud-storage",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "should-i-buy-a-timeshare-resale",
+      "href": "/guides/should-i-buy-a-timeshare-resale",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "sign-on-bonus-repayment-calculator",
+      "href": "/guides/sign-on-bonus-repayment-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "size-on-disk-larger-than-file-size",
+      "href": "/guides/size-on-disk-larger-than-file-size",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "smd-resistor-marking-decoder",
+      "href": "/guides/smd-resistor-marking-decoder",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "software-subscription-seat-utilization",
+      "href": "/guides/software-subscription-seat-utilization",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "spi-transfer-time-calculator",
+      "href": "/guides/spi-transfer-time-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "spring-rate-series-parallel-calculator",
+      "href": "/guides/spring-rate-series-parallel-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "srt-webvtt-subtitle-preflight-checker",
+      "href": "/guides/srt-webvtt-subtitle-preflight-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ssd-endurance-tbw-dwpd-calculator",
+      "href": "/guides/ssd-endurance-tbw-dwpd-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "text-encoding-line-ending-checker",
+      "href": "/guides/text-encoding-line-ending-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "text-json-csv-byte-size-inspector",
+      "href": "/guides/text-json-csv-byte-size-inspector",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "thermal-expansion-fit-calculator",
+      "href": "/guides/thermal-expansion-fit-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "thermocouple-mv-temperature-calculator",
+      "href": "/guides/thermocouple-mv-temperature-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "thread-pitch-tpi-converter",
+      "href": "/guides/thread-pitch-tpi-converter",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "time-of-use-electricity-rate-plan-comparison",
+      "href": "/guides/time-of-use-electricity-rate-plan-comparison",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "time-value-of-money-calculator",
+      "href": "/guides/time-value-of-money-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "timelapse-camera-storage-battery-planner",
+      "href": "/guides/timelapse-camera-storage-battery-planner",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "tire-diameter-speedometer-error-calculator",
+      "href": "/guides/tire-diameter-speedometer-error-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "tolerance-stackup-calculator",
+      "href": "/guides/tolerance-stackup-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "tonneau-cover-gas-savings-payback",
+      "href": "/guides/tonneau-cover-gas-savings-payback",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "uart-baud-rate-clock-tolerance-checker",
+      "href": "/guides/uart-baud-rate-clock-tolerance-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "ups-watts-va-capacity-check",
+      "href": "/guides/ups-watts-va-capacity-check",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usb-c-dock-only-one-monitor",
+      "href": "/guides/usb-c-dock-only-one-monitor",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usb-c-monitor-not-working",
+      "href": "/guides/usb-c-monitor-not-working",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usb-drive-smaller-than-advertised-capacity-checker",
+      "href": "/guides/usb-drive-smaller-than-advertised-capacity-checker",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-available-for-pickup-no-notice",
+      "href": "/guides/usps-available-for-pickup-no-notice",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-awaiting-delivery-scan",
+      "href": "/guides/usps-awaiting-delivery-scan",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-delivered-to-agent-no-package",
+      "href": "/guides/usps-delivered-to-agent-no-package",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-delivered-to-parcel-locker-no-key",
+      "href": "/guides/usps-delivered-to-parcel-locker-no-key",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-in-transit-next-facility-arriving-late",
+      "href": "/guides/usps-in-transit-next-facility-arriving-late",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-insufficient-address-no-such-number",
+      "href": "/guides/usps-insufficient-address-no-such-number",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-no-access-to-delivery-location",
+      "href": "/guides/usps-no-access-to-delivery-location",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-shipping-label-created-awaiting-item",
+      "href": "/guides/usps-shipping-label-created-awaiting-item",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "usps-shipping-partner-awaiting-item",
+      "href": "/guides/usps-shipping-partner-awaiting-item",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "verify-sha256-checksum",
+      "href": "/guides/verify-sha256-checksum",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "vfd-energy-savings-payback-calculator",
+      "href": "/guides/vfd-energy-savings-payback-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "video-recording-storage-bitrate-calculator",
+      "href": "/guides/video-recording-storage-bitrate-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "voltage-divider-loading-calculator",
+      "href": "/guides/voltage-divider-loading-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "wallpaper-pattern-repeat-roll-calculator",
+      "href": "/guides/wallpaper-pattern-repeat-roll-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "warehouse-travel-distance-savings-calculator",
+      "href": "/guides/warehouse-travel-distance-savings-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "water-meter-leak-cost-calculator",
+      "href": "/guides/water-meter-leak-cost-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "what-freelance-hourly-rate-equals-my-salary",
+      "href": "/guides/what-freelance-hourly-rate-equals-my-salary",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "what-happens-to-files-when-you-cancel-cloud-storage",
+      "href": "/guides/what-happens-to-files-when-you-cancel-cloud-storage",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "which-google-takeout-files-can-i-delete",
+      "href": "/guides/which-google-takeout-files-can-i-delete",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "why-do-my-photos-show-todays-date",
+      "href": "/guides/why-do-my-photos-show-todays-date",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "why-is-my-external-ssd-so-slow",
+      "href": "/guides/why-is-my-external-ssd-so-slow",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "wifi-link-rate-transfer-time-calculator",
+      "href": "/guides/wifi-link-rate-transfer-time-calculator",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "will-furniture-fit-through-doorway",
+      "href": "/guides/will-furniture-fit-through-doorway",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "window-ac-vs-portable-ac-running-cost",
+      "href": "/guides/window-ac-vs-portable-ac-running-cost",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "window-replacement-energy-payback",
+      "href": "/guides/window-replacement-energy-payback",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "windows-zip-destination-path-too-long",
+      "href": "/guides/windows-zip-destination-path-too-long",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "winter-tires-second-set-cost-comparison",
+      "href": "/guides/winter-tires-second-set-cost-comparison",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "zero-percent-financing-vs-cash",
+      "href": "/guides/zero-percent-financing-vs-cash",
+      "locale": "en",
+      "tool": true
+    },
+    {
+      "slug": "zip-extraction-disk-space-needed",
+      "href": "/guides/zip-extraction-disk-space-needed",
+      "locale": "en",
+      "tool": true
+    }
+  ],
+  "sourceCandidates": {
+    "percent": {
+      "url": "https://openstax.org/books/prealgebra/pages/6-key-concepts",
+      "review": "Percent and proportion reference; weighted-average extension requires product-level source review."
+    },
+    "geometry": {
+      "url": "https://openstax.org/books/prealgebra/pages/9-introduction",
+      "review": "Geometry chapter outline; select precise sections for each formula before build."
+    },
+    "algebra": {
+      "url": "https://openstax.org/books/precalculus/pages/preface",
+      "review": "Textbook starting point for trigonometry, linear functions and systems; locate exact sections, including bilinear interpolation and conditioning, before implementation."
+    },
+    "stats": {
+      "url": "https://itl.nist.gov/div898/handbook/quantgal.htm",
+      "review": "NIST statistical methods index; locate exact sections and independent numeric references."
+    },
+    "ci": {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "review": "t interval for mean; independent critical-value oracles required."
+    },
+    "proportion": {
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+      "review": "Proportion intervals; verify Wilson formula and endpoints."
+    },
+    "capability": {
+      "url": "https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm",
+      "review": "Process capability and assumptions; verify within vs overall sigma conventions."
+    },
+    "uncertainty": {
+      "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty",
+      "review": "First-order uncertainty propagation including covariance; tool deliberately limits to independent terms."
+    },
+    "mechanics": {
+      "url": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion",
+      "review": "Beam, buckling and torsion; verify each supported loading formula and axial-stress reference."
+    },
+    "statics": {
+      "url": "https://engineeringstatics.org/preface.html",
+      "review": "Statics reference starting point; exact geometry/friction sections required."
+    },
+    "physics1": {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/preface",
+      "review": "Mechanics chapter map; exact relevant equations required."
+    },
+    "fasteners": {
+      "url": "https://engineeringlibrary.org/reference/fastener-torque-nasa-design-manual",
+      "review": "NASA RP-1228 fastener torque section (HTML reproduction); NASA catalog https://ntrs.nasa.gov/search?q=19900009424. Verify the entered nut-factor model, effective torque, variability and limits at C; never prescribe an installation setting."
+    },
+    "bearing": {
+      "url": "https://www.skf.com/ro/products/super-precision-bearings/principles/bearing-selection-process/bearing-size",
+      "review": "Basic L10 and conversion to hours; not adjusted service life."
+    },
+    "dc": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-key-equations",
+      "review": "DC resistive relationships."
+    },
+    "circuits": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/10-key-equations",
+      "review": "DC circuit relationships; pack-specific assumptions require separate source."
+    },
+    "cap": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/8-2-capacitors-in-series-and-in-parallel",
+      "review": "Ideal capacitor combinations."
+    },
+    "ac": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/15-key-equations",
+      "review": "AC/RLC/RMS starting equations; separate primary references for three-phase, power factor correction, voltage drop and waveform-specific formulas required."
+    },
+    "heat": {
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-summary",
+      "review": "Heat transfer overview; confirm sensible/latent and conduction equations by exact section."
+    },
+    "fluid": {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/14-key-equations",
+      "review": "Continuity, fluid energy and pressure; verify Reynolds regime and pump formulas separately."
+    },
+    "pipe": {
+      "url": "https://engineeringlibrary.org/reference/head-loss-fluid-flow-doe-handbook",
+      "review": "DOE-HDBK-1012/3-92 head-loss chapter (HTML reproduction); verify Darcy convention, laminar 64/Re and minor loss applicability. Pump power needs separate specific reference before E."
+    },
+    "fees": {
+      "url": "https://www.investor.gov/additional-resources/information/older-investors",
+      "review": "SEC fee impact context; exact fee convention is an illustrative NM model and needs primary fee disclosure reference."
+    },
+    "finance": {
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+      "review": "Accumulation context only; obtain specific return and distribution references before F."
+    },
+    "npv": {
+      "url": "https://openstax.org/books/principles-finance/pages/16-summary",
+      "review": "NPV and payback reference; explicit discounted payback convention requires detailed source."
+    },
+    "rebalance": {
+      "url": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+      "review": "Rebalancing context; model only entered weights."
+    },
+    "bond": {
+      "url": "https://openstax.org/books/principles-finance-2e/pages/10-2-bond-valuation",
+      "review": "Fixed coupon price and yield reference."
+    },
+    "units": {
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+      "review": "Conversion factors; use exact defined factors where available, distinguish delta temperature, physical dimensions and quantity kinds."
+    },
+    "calendar": {
+      "url": "https://aa.usno.navy.mil/faq/leap_years",
+      "review": "Gregorian leap-year rule; test ordinal calculations independently."
+    }
+  },
+  "products": [
+    {
+      "id": "F2-01",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "percentage-change-difference-calculator",
+      "href": "/guides/percentage-change-difference-calculator",
+      "title": "Percentage Change, Difference and Percentage Points",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Change = 100(new-old)/old for positive baseline; symmetric difference = 200 abs(a-b)/(abs(a)+abs(b)); percentage-point difference and reverse increase/decrease modes.",
+      "example": "80 to 100: +25%; 80 vs 100: 22.222222%; 20% to 25%: +5 percentage points.",
+      "limits": "Zero baseline undefined; negative baseline not interpreted as conventional growth; both zero difference reported undefined; reverse -100% nonunique/impossible.",
+      "baselineRelated": [
+        "how-much-raise-changing-jobs-worth-it",
+        "real-return-purchasing-power-calculator"
+      ],
+      "sourceKeys": [
+        "percent"
+      ]
+    },
+    {
+      "id": "F2-02",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "ratio-proportion-calculator",
+      "href": "/guides/ratio-proportion-calculator",
+      "title": "Ratio, Proportion and Scale Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Reduce bounded integer ratios by gcd; solve a/b=c/d for one unknown; allocate total by nonnegative weights; scale drawings.",
+      "example": "Reduce 18:24 to 3:4; allocate 70 at 3:4 -> 30 and 40.",
+      "limits": "Zero denominator and all-zero weights invalid; do not silently round noninteger allocations; distinct exact integer vs approximate decimal modes.",
+      "baselineRelated": [
+        "concentrated-product-dilution-cost",
+        "photo-print-resolution-crop-planner"
+      ],
+      "sourceKeys": [
+        "percent"
+      ]
+    },
+    {
+      "id": "F2-03",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "weighted-average-calculator",
+      "href": "/guides/weighted-average-calculator",
+      "title": "Weighted Average and Weighted Grade Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Mean = sum(w*x)/sum(w), normalized weights, contributions, optional missing-grade target with declared remaining weight.",
+      "example": "Scores 70,90 with weights 1,3 -> 85.",
+      "limits": "Weights nonnegative, total positive; explicit zero weight; target feasibility vs range; no implicit equal weighting or grading policy.",
+      "baselineRelated": [
+        "effective-compensation-calculator",
+        "job-offer-total-compensation-calculator"
+      ],
+      "sourceKeys": [
+        "stats",
+        "percent"
+      ]
+    },
+    {
+      "id": "F2-04",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "linear-bilinear-interpolation-calculator",
+      "href": "/guides/linear-bilinear-interpolation-calculator",
+      "title": "Linear and Bilinear Interpolation Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Two point y=y0+t(y1-y0); rectangular-grid bilinear blend with four corners and independent normalized x,y coordinates.",
+      "example": "Corners 0,10,20,30 at (0.25,0.5) on unit square -> 12.5.",
+      "limits": "Reject coincident coordinates; explicit extrapolation opt-in and warning; no irregular grids or claim of calibration accuracy.",
+      "baselineRelated": [
+        "sensor-two-point-calibration-calculator",
+        "pt100-pt1000-rtd-temperature-calculator"
+      ],
+      "sourceKeys": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "F2-05",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "significant-figures-rounding-calculator",
+      "href": "/guides/significant-figures-rounding-calculator",
+      "title": "Significant Figures and Scientific Notation Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Decimal-string significance count and rounding to n significant digits; scientific representation preserves stated precision; explicit half-away-from-zero rule.",
+      "example": "0.004560 has four significant figures; to three -> 0.00456; 9.995 to three -> 10.0.",
+      "limits": "Bare trailing integer zeros ambiguous; use explicit decimal/scientific input; do not infer measurement uncertainty; no SI-prefix decoding duplication.",
+      "baselineRelated": [
+        "engineering-notation-prefix-parser",
+        "adc-resolution-range-calculator"
+      ],
+      "sourceKeys": [
+        "units"
+      ]
+    },
+    {
+      "id": "F2-06",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "triangle-geometry-calculator",
+      "href": "/guides/triangle-geometry-calculator",
+      "title": "Triangle Geometry: Side, Angle and Area Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "SSS, SAS, ASA/AAS and right triangle modes; law of cosines/sines, Heron area; diagram with angle units.",
+      "example": "3,4,5 sides -> area 6, right angle opposite 5.",
+      "limits": "Triangle inequality strict; reject degenerate and ill-conditioned triangles; SSA ambiguous case excluded initially.",
+      "baselineRelated": [
+        "drill-point-length-calculator",
+        "will-furniture-fit-through-doorway"
+      ],
+      "sourceKeys": [
+        "geometry",
+        "algebra"
+      ]
+    },
+    {
+      "id": "F2-07",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "area-volume-surface-area-calculator",
+      "href": "/guides/area-volume-surface-area-calculator",
+      "title": "Area, Volume and Surface Area Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Rectangle, circle, box, cylinder, sphere and cone; explicit inside dimensions, closed/open surface choices and unit power conversion.",
+      "example": "Cylinder r=2,h=3 -> volume 12pi, closed surface 20pi.",
+      "limits": "Positive finite geometry; no implicit waste, wall thickness, pressure capacity or irregular packing.",
+      "baselineRelated": [
+        "pallet-container-cube-utilization-calculator",
+        "shipping-box-fit-dim-optimizer"
+      ],
+      "sourceKeys": [
+        "geometry",
+        "units"
+      ]
+    },
+    {
+      "id": "F2-08",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "linear-equation-system-solver",
+      "href": "/guides/linear-equation-system-solver",
+      "title": "Two- and Three-Variable Linear Equation Solver",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Pivoted scaled elimination, residual verification, rank classification; simple 2x2 and 3x3 systems.",
+      "example": "2x+y=7 and x-y=2 -> x=3,y=1.",
+      "limits": "Detect inconsistent, nonunique and ill-conditioned cases; no fake solution on near singular matrix; no arbitrary expression evaluation.",
+      "baselineRelated": [
+        "sensor-two-point-calibration-calculator",
+        "analog-signal-scaling-calculator"
+      ],
+      "sourceKeys": [
+        "algebra"
+      ]
+    },
+    {
+      "id": "F2-09",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "descriptive-statistics-calculator",
+      "href": "/guides/descriptive-statistics-calculator",
+      "title": "Descriptive Statistics, Variance and Standard Deviation",
+      "category": "Education",
+      "cluster": "statistics-reference",
+      "model": "Bounded list of finite values; count, mean, median, min/max, range, variance, SD, quartiles with documented type-7 interpolation; explicit sample n-1/population n.",
+      "example": "1,2,3,4 -> mean 2.5, population variance 1.25, sample variance 5/3.",
+      "limits": "Reject invalid tokens rather than skip; sample n<2 undefined; scaled/centered computation and stable summation; no inference of distribution.",
+      "baselineRelated": [
+        "tolerance-stackup-calculator",
+        "sensor-two-point-calibration-calculator"
+      ],
+      "sourceKeys": [
+        "stats"
+      ]
+    },
+    {
+      "id": "F2-10",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "process-capability-cp-cpk-calculator",
+      "href": "/guides/process-capability-cp-cpk-calculator",
+      "title": "Process Capability: Cp, Cpk, Pp and Ppk Calculator",
+      "category": "Engineering",
+      "cluster": "statistics-reference",
+      "model": "Cp=(USL-LSL)/(6 within sigma); Cpk=min(USL-mean,mean-LSL)/(3 within sigma); separate overall sigma Pp/Ppk; entered estimates only.",
+      "example": "LSL 90, USL 110, mean 102, sigma 2 -> Cp 1.666667, Cpk 1.333333.",
+      "limits": "Reject sigma<=0 and reversed limits; negative Cpk valid outside spec; require stable process and appropriate distribution before interpretation; no automatic acceptance or defect-rate prediction.",
+      "baselineRelated": [
+        "tolerance-stackup-calculator",
+        "cycle-time-throughput-oee-calculator"
+      ],
+      "sourceKeys": [
+        "capability"
+      ]
+    },
+    {
+      "id": "F2-11",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "confidence-interval-calculator",
+      "href": "/guides/confidence-interval-calculator",
+      "title": "Confidence Interval Calculator for Mean and Proportion",
+      "category": "Education",
+      "cluster": "statistics-reference",
+      "model": "Mean t interval (unknown sigma) or z (known sigma), Wilson proportion interval; confidence 90/95/99%, critical values validated against independent reference.",
+      "example": "Mean 10, s=2, n=25, 95% t interval approximately [9.17444,10.82556].",
+      "limits": "Independent representative observations; small-n t assumptions; proportion count integer 0..n, Wilson not Wald; no interpretation as posterior probability.",
+      "baselineRelated": [
+        "sensor-two-point-calibration-calculator",
+        "tolerance-stackup-calculator"
+      ],
+      "sourceKeys": [
+        "ci",
+        "proportion"
+      ]
+    },
+    {
+      "id": "F2-12",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "sample-size-margin-of-error-calculator",
+      "href": "/guides/sample-size-margin-of-error-calculator",
+      "title": "Sample Size and Margin of Error Calculator",
+      "category": "Education",
+      "cluster": "statistics-reference",
+      "model": "Simple random sample planning normal approximation for proportion (p=0.5 conservative) and mean with planning sigma; optional finite population correction; round up.",
+      "example": "95%, p=.5, margin .05 -> 385 before finite population correction.",
+      "limits": "Positive margin and sigma, integer population; design effect/nonresponse not automatic; no hypothesis-test power claims.",
+      "baselineRelated": [
+        "cycle-time-throughput-oee-calculator",
+        "production-line-bottleneck-calculator"
+      ],
+      "sourceKeys": [
+        "stats",
+        "ci"
+      ]
+    },
+    {
+      "id": "F2-13",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "linear-regression-correlation-calculator",
+      "href": "/guides/linear-regression-correlation-calculator",
+      "title": "Linear Regression and Correlation Calculator",
+      "category": "Education",
+      "cluster": "statistics-reference",
+      "model": "Paired list, OLS slope Sxy/Sxx, intercept, Pearson r, R-squared, residuals and scatter line; predicted y with extrapolation warning.",
+      "example": "(1,2),(2,4),(3,6) -> slope 2, intercept 0, r=1.",
+      "limits": "Require distinct x for slope; constant y correlation/R2 undefined; reject mismatched pairs; no causation or unsupported interval inference.",
+      "baselineRelated": [
+        "sensor-two-point-calibration-calculator",
+        "analog-signal-scaling-calculator"
+      ],
+      "sourceKeys": [
+        "stats"
+      ]
+    },
+    {
+      "id": "F2-14",
+      "checkpoint": "FOUNDATIONS-2B",
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "href": "/guides/measurement-uncertainty-propagation-calculator",
+      "title": "Measurement Uncertainty Propagation Calculator",
+      "category": "Engineering",
+      "cluster": "instrumentation-measurement",
+      "model": "First-order uncertainty with entered sensitivity coefficients and independent standard uncertainties; RSS; separate explicit coverage factor for expanded uncertainty.",
+      "example": "Sensitivity-weighted components 3 and 4 units -> combined 5; k=2 -> expanded 10.",
+      "limits": "No correlation silently assumed for correlated quantities; warn first-order model/local linearization; k is not automatic confidence; no certification.",
+      "baselineRelated": [
+        "adc-resolution-range-calculator",
+        "tolerance-stackup-calculator"
+      ],
+      "sourceKeys": [
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "F2-15",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "href": "/guides/stress-strain-youngs-modulus-calculator",
+      "title": "Axial Stress, Strain and Young's Modulus Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Uniform uniaxial nominal stress F/A, strain delta/L, Hooke sigma=E epsilon; solve one variable per consistent mode.",
+      "example": "F=1000 N,A=100 mm^2,E=200 GPa,L=1000 mm -> 10 MPa, 50 microstrain, 0.05 mm extension.",
+      "limits": "Sign tension/compression explicit; linear elastic small strain, no stress concentrations, buckling or allowable load approval.",
+      "baselineRelated": [
+        "thermal-expansion-fit-calculator",
+        "hole-pin-clearance-calculator"
+      ],
+      "sourceKeys": [
+        "mechanics",
+        "physics1"
+      ]
+    },
+    {
+      "id": "F2-16",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "beam-deflection-bending-stress-calculator",
+      "href": "/guides/beam-deflection-bending-stress-calculator",
+      "title": "Beam Deflection and Bending Stress Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Euler-Bernoulli simply supported midspan point or full UDL, cantilever end point or full UDL; max M, stress Mc/I, deflection, reactions and diagram.",
+      "example": "Simply supported L=2m,P=1000N,E=200GPa,I=1e-6m^4,c=.05m -> 0.833333 mm, 25 MPa.",
+      "limits": "Uniform prismatic elastic small deflection; no shear deformation, combined loading, connections, code checks or structural approval.",
+      "baselineRelated": [
+        "spring-rate-series-parallel-calculator",
+        "thermal-expansion-fit-calculator"
+      ],
+      "sourceKeys": [
+        "mechanics"
+      ]
+    },
+    {
+      "id": "F2-17",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "area-moment-of-inertia-calculator",
+      "href": "/guides/area-moment-of-inertia-calculator",
+      "title": "Area Moment of Inertia and Section Modulus Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Centroidal rectangle, solid circle, annulus, rectangular tube; I_x/I_y, section modulus, parallel-axis theorem.",
+      "example": "Rectangle b=20,h=40 mm -> Ix=106666.6667 mm^4, Sx=5333.3333 mm^3.",
+      "limits": "Distinguish mass inertia from area inertia; inner dimensions smaller; no stress/section rating.",
+      "baselineRelated": [
+        "hole-pin-clearance-calculator",
+        "thermal-expansion-fit-calculator"
+      ],
+      "sourceKeys": [
+        "statics",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "F2-18",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "shaft-torsion-calculator",
+      "href": "/guides/shaft-torsion-calculator",
+      "title": "Circular Shaft Torsion and Twist Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Solid/hollow circular J=pi(Do^4-Di^4)/32, tau=T r/J, twist=T L/(G J); SI normalization.",
+      "example": "Solid d=40 mm,T=100 Nm,L=1m,G=80GPa -> tau=7.957747 MPa, twist=0.004973592 rad.",
+      "limits": "Uniform circular shaft, linear elasticity; no keyways, fatigue, critical speed or shaft selection approval.",
+      "baselineRelated": [
+        "compound-gear-ratio-calculator",
+        "machining-speed-feed-converter"
+      ],
+      "sourceKeys": [
+        "mechanics"
+      ]
+    },
+    {
+      "id": "F2-19",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "static-kinetic-friction-calculator",
+      "href": "/guides/static-kinetic-friction-calculator",
+      "title": "Static and Kinetic Friction Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Given normal load, static bound mu_s N and kinetic magnitude mu_k N; optional horizontal applied-force equilibrium with correct friction direction.",
+      "example": "N=100 N, mu_s=.4, applied=25 N -> static friction 25 N; limit 40 N.",
+      "limits": "Static not always max; coefficients entered not defaults for materials; no brake, grip or load securement rating.",
+      "baselineRelated": [
+        "motion-profile-time-distance-calculator",
+        "compound-gear-ratio-calculator"
+      ],
+      "sourceKeys": [
+        "physics1",
+        "statics"
+      ]
+    },
+    {
+      "id": "F2-20",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "bolt-preload-torque-estimator",
+      "href": "/guides/bolt-preload-torque-estimator",
+      "title": "Bolt Torque and Preload Sensitivity Estimator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Illustrative T=K F d using explicitly supplied nut factor; estimate sensitivity over user range; reverse only with positive K,d.",
+      "example": "K=.2,F=10000N,d=.01m -> 20 Nm modeled torque.",
+      "limits": "No prescribed tightening torque or safe preload; friction scatter, proof load, joint geometry and manufacturer procedure outside scope; require source before build.",
+      "baselineRelated": [
+        "thread-pitch-tpi-converter",
+        "tolerance-stackup-calculator"
+      ],
+      "sourceKeys": [
+        "fasteners"
+      ]
+    },
+    {
+      "id": "F2-21",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "bearing-l10-life-calculator",
+      "href": "/guides/bearing-l10-life-calculator",
+      "title": "Bearing L10 Basic Rating Life Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "L10=(C/P)^p million revolutions; p=3 ball,10/3 roller; hours using constant rpm.",
+      "example": "Ball C=20kN,P=10kN,n=1000rpm -> 8 million rev, 133.3333 h.",
+      "limits": "C,P from manufacturer, equal units; no P=0/infinite life or static rating, lubrication, reliability modification or service-life guarantee.",
+      "baselineRelated": [
+        "machining-speed-feed-converter",
+        "motor-electricity-cost-calculator"
+      ],
+      "sourceKeys": [
+        "bearing"
+      ]
+    },
+    {
+      "id": "F2-22",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "euler-column-buckling-calculator",
+      "href": "/guides/euler-column-buckling-calculator",
+      "title": "Euler Column Buckling and Slenderness Calculator",
+      "category": "Engineering",
+      "cluster": "mechanical-reference",
+      "model": "Pcr=pi^2 E I/(K L)^2, slenderness K L/sqrt(I/A); entered ideal effective length factor; compare elastic critical stress to entered yield only as warning.",
+      "example": "Pinned K=1,L=2m,E=200GPa,I=1e-6m^4 -> Pcr=493480.22 N.",
+      "limits": "Ideal straight slender elastic member, weak axis, no eccentricity/inelastic/code rating; not safe working load.",
+      "baselineRelated": [
+        "spring-rate-series-parallel-calculator",
+        "thermal-expansion-fit-calculator"
+      ],
+      "sourceKeys": [
+        "mechanics"
+      ]
+    },
+    {
+      "id": "F2-23",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "href": "/guides/mechanical-power-torque-rpm-calculator",
+      "title": "Mechanical Power, Torque and RPM Calculator",
+      "category": "Engineering",
+      "cluster": "motion-and-drives",
+      "model": "P=T*2pi*n/60; solve power, torque or speed; mechanical horsepower and kW; motor efficiency separate link.",
+      "example": "10 Nm, 3000 rpm -> 3141.592654 W.",
+      "limits": "Zero-speed inverse undefined, signs documented; no motor torque rating, peak duty or electrical input implied.",
+      "baselineRelated": [
+        "motor-electricity-cost-calculator",
+        "compound-gear-ratio-calculator"
+      ],
+      "sourceKeys": [
+        "physics1",
+        "units"
+      ]
+    },
+    {
+      "id": "F2-24",
+      "checkpoint": "FOUNDATIONS-2C",
+      "slug": "mass-moment-of-inertia-calculator",
+      "href": "/guides/mass-moment-of-inertia-calculator",
+      "title": "Mass Moment of Inertia and Rotational Energy Calculator",
+      "category": "Engineering",
+      "cluster": "motion-and-drives",
+      "model": "Uniform disk/cylinder, ring, sphere, rod about specified axes; parallel-axis shift, E=I omega^2/2; distinguish area inertia.",
+      "example": "Solid disk m=10kg,r=.2m -> I=.2 kg m^2; omega=10 rad/s -> 10 J.",
+      "limits": "Positive dimensions; named axis and mass distribution; no arbitrary CAD geometry or balancing/speed rating.",
+      "baselineRelated": [
+        "motion-profile-time-distance-calculator",
+        "lead-screw-step-resolution-calculator"
+      ],
+      "sourceKeys": [
+        "physics1"
+      ]
+    },
+    {
+      "id": "F2-25",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "ohms-law-power-calculator",
+      "href": "/guides/ohms-law-power-calculator",
+      "title": "Ohm's Law and DC Power Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "Solve resistive V,I,R,P from a consistent supported pair, show units and relationships; nonnegative magnitudes.",
+      "example": "12 V,6 ohm -> 2 A,24 W.",
+      "limits": "R>0 for division; zero inputs and degenerate/inconsistent modes explicit; no circuit safety or resistor wattage selection without derating.",
+      "baselineRelated": [
+        "led-series-resistor-tolerance-check",
+        "voltage-divider-loading-calculator"
+      ],
+      "sourceKeys": [
+        "dc"
+      ]
+    },
+    {
+      "id": "F2-26",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "series-parallel-resistance-calculator",
+      "href": "/guides/series-parallel-resistance-calculator",
+      "title": "Series and Parallel Resistor Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "List positive resistances; series sum, parallel reciprocal sum, voltage/current split for entered source; optional ideal open/short modeled explicitly or excluded.",
+      "example": "100 and 200 ohm -> series 300, parallel 66.666667 ohm.",
+      "limits": "No zero-division; finite list bound; not arbitrary network; no resistor safe rating.",
+      "baselineRelated": [
+        "voltage-divider-loading-calculator",
+        "resistor-color-code-tolerance-visualizer"
+      ],
+      "sourceKeys": [
+        "circuits"
+      ]
+    },
+    {
+      "id": "F2-27",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "series-parallel-capacitance-calculator",
+      "href": "/guides/series-parallel-capacitance-calculator",
+      "title": "Series and Parallel Capacitance Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "Positive capacitance list, equivalent reciprocal sum in series, sum in parallel; charge and ideal voltage split if source entered.",
+      "example": "10 and 20 microF -> series 6.666667 microF, parallel 30 microF.",
+      "limits": "Ideal capacitors only; no balancing guarantee, voltage rating, ESR, tolerance or discharge safety.",
+      "baselineRelated": [
+        "capacitor-code-value-decoder",
+        "rc-time-constant-settling-calculator"
+      ],
+      "sourceKeys": [
+        "cap"
+      ]
+    },
+    {
+      "id": "F2-28",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "ac-single-three-phase-power-calculator",
+      "href": "/guides/ac-single-three-phase-power-calculator",
+      "title": "Single- and Three-Phase AC Power Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "Sinusoidal RMS apparent S=V I (1ph) or sqrt(3)V_LL I_L (balanced 3ph); P=S PF, Q signed for leading/lagging.",
+      "example": "400 V line-line,10 A,PF=.8 lagging -> S=6928.203 VA,P=5542.563 W,Q=4156.922 var.",
+      "limits": "Explicit line-line vs phase convention; 0..1 PF, no unbalanced/distorted load estimate; no wiring approval.",
+      "baselineRelated": [
+        "motor-electricity-cost-calculator",
+        "ups-watts-va-capacity-check"
+      ],
+      "sourceKeys": [
+        "ac"
+      ]
+    },
+    {
+      "id": "F2-29",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "power-factor-correction-calculator",
+      "href": "/guides/power-factor-correction-calculator",
+      "title": "Power Factor Correction and Reactive Power Calculator",
+      "category": "Engineering",
+      "cluster": "industrial-energy",
+      "model": "For lagging sinusoidal loads Qc=P(tan acos PF1 - tan acos PF2); optional ideal single-phase capacitor or balanced wye/delta per-phase using explicit voltage and frequency.",
+      "example": "10 kW, PF .8 -> 1.0 gives 7.5 kvar ideal compensation.",
+      "limits": "PF1>0, target>=initial; no capacitor bank recommendation, resonance, inrush, harmonics or energized work; verify source for connection formulas.",
+      "baselineRelated": [
+        "motor-electricity-cost-calculator",
+        "vfd-energy-savings-payback-calculator"
+      ],
+      "sourceKeys": [
+        "ac"
+      ]
+    },
+    {
+      "id": "F2-30",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "dc-ac-voltage-drop-calculator",
+      "href": "/guides/dc-ac-voltage-drop-calculator",
+      "title": "DC and AC Conductor Voltage Drop Estimator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "DC 2LI R' round trip; balanced 3ph approximate sqrt(3) LI(R' cosphi+X' sinphi), single phase 2 multiplier; explicit per-conductor impedance and signed leading/lagging.",
+      "example": "DC L=10m one way,I=5A,R'=.02 ohm/m -> 2V drop.",
+      "limits": "Entered resistance at operating temp; no ampacity/code/wire selection, source fault or large-drop phasor accuracy; flag nonphysical delivered estimate.",
+      "baselineRelated": [
+        "current-loop-compliance-voltage-calculator",
+        "rv-shore-power-load-checker"
+      ],
+      "sourceKeys": [
+        "dc",
+        "ac"
+      ]
+    },
+    {
+      "id": "F2-31",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "href": "/guides/series-rlc-impedance-resonance-calculator",
+      "title": "Series RLC Impedance and Resonance Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "Xl=2pi f L, Xc=1/(2pi f C), Z=hypot(R,Xl-Xc), atan2 phase, f0=1/(2pi sqrt(LC)); impedance vs frequency.",
+      "example": "L=.01H,C=1e-6F -> f0=1591.549431Hz; at f0 and R=10 ohm -> Z=10 ohm.",
+      "limits": "Positive frequency,L,C and R; no zero impedance infinite current; series ideal components only; no arbitrary filters or mains safety.",
+      "baselineRelated": [
+        "inductor-reactance-marking-calculator",
+        "rc-time-constant-settling-calculator"
+      ],
+      "sourceKeys": [
+        "ac"
+      ]
+    },
+    {
+      "id": "F2-32",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "transformer-turns-ratio-calculator",
+      "href": "/guides/transformer-turns-ratio-calculator",
+      "title": "Ideal Transformer Turns Ratio Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "Vp/Vs=Np/Ns=Is/Ip, ideal VA conservation and reflected impedance for entered load.",
+      "example": "Np=1000,Ns=100,Vp=120Vrms,Is=2A -> Vs=12V,Ip=.2A.",
+      "limits": "Positive turns and voltage; ideal AC only, no DC, losses, insulation, isolation or transformer suitability.",
+      "baselineRelated": [
+        "ups-watts-va-capacity-check",
+        "can-this-op-amp-work-with-my-supply-voltage"
+      ],
+      "sourceKeys": [
+        "ac"
+      ]
+    },
+    {
+      "id": "F2-33",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "battery-series-parallel-calculator",
+      "href": "/guides/battery-series-parallel-calculator",
+      "title": "Battery Series and Parallel Configuration Calculator",
+      "category": "Engineering",
+      "cluster": "electronics-reference",
+      "model": "Identical cells Ns,Np positive integers; nominal V=Ns*Vcell, Ah=Np*Ahcell, Wh product; optional ideal runtime at entered load.",
+      "example": "4S2P,3.6V,2.5Ah cells -> 14.4V,5Ah,72Wh.",
+      "limits": "Arithmetic only; no wiring/build instruction, charging/BMS, mixing cells, current capability or pack safety rating; use certified designs.",
+      "baselineRelated": [
+        "power-bank-wh-airplane-carry-on-checker",
+        "forklift-battery-charging-cost-calculator"
+      ],
+      "sourceKeys": [
+        "dc",
+        "circuits"
+      ]
+    },
+    {
+      "id": "F2-34",
+      "checkpoint": "FOUNDATIONS-2D",
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "href": "/guides/rms-peak-peak-to-peak-calculator",
+      "title": "RMS, Peak and Peak-to-Peak Waveform Calculator",
+      "category": "Engineering",
+      "cluster": "instrumentation-measurement",
+      "model": "Zero-centered sine (Vrms=Vp/sqrt2), square (Vp), symmetric triangle (Vp/sqrt3); optional explicit DC offset handled by mean-square addition.",
+      "example": "Sine 10 V peak -> 20 Vpp,7.071068 Vrms.",
+      "limits": "Named ideal wave shapes, nonnegative amplitude; no conversion from arbitrary waveform using sine multiplier; no meter safety rating.",
+      "baselineRelated": [
+        "sampling-aliasing-demonstrator",
+        "oscilloscope-probe-loading-checker"
+      ],
+      "sourceKeys": [
+        "ac"
+      ]
+    },
+    {
+      "id": "F2-35",
+      "checkpoint": "FOUNDATIONS-2E",
+      "slug": "sensible-latent-heat-calculator",
+      "href": "/guides/sensible-latent-heat-calculator",
+      "title": "Sensible and Latent Heat Energy Calculator",
+      "category": "Engineering",
+      "cluster": "thermal-fluid-reference",
+      "model": "Q=mc deltaT or m latent heat; separate signed energy and positive supplied power duration for ideal heat transfer.",
+      "example": "2kg water, c=4180 J/kgK, deltaT=10K -> 83600J.",
+      "limits": "Entered material properties, temperature range and phase explicit; no simultaneous transition extrapolation or equipment sizing.",
+      "baselineRelated": [
+        "gas-vs-electric-water-heater-cost",
+        "heat-pump-vs-gas-furnace-cost"
+      ],
+      "sourceKeys": [
+        "heat"
+      ]
+    },
+    {
+      "id": "F2-36",
+      "checkpoint": "FOUNDATIONS-2E",
+      "slug": "thermal-resistance-conduction-calculator",
+      "href": "/guides/thermal-resistance-conduction-calculator",
+      "title": "Thermal Resistance and Steady Conduction Calculator",
+      "category": "Engineering",
+      "cluster": "thermal-fluid-reference",
+      "model": "Planar layers R=L/(kA), series R sum, heat rate=deltaT/Rtotal; area-normalized R separate from K/W.",
+      "example": "L=.1m,k=.05W/mK,A=2m^2,deltaT=20K -> R=1K/W,20W.",
+      "limits": "Steady 1D uniform layers, entered conductivity; no air leakage, bridges, condensation or code compliance.",
+      "baselineRelated": [
+        "air-sealing-insulation-payback",
+        "window-replacement-energy-payback"
+      ],
+      "sourceKeys": [
+        "heat"
+      ]
+    },
+    {
+      "id": "F2-37",
+      "checkpoint": "FOUNDATIONS-2E",
+      "slug": "reynolds-number-flow-regime-calculator",
+      "href": "/guides/reynolds-number-flow-regime-calculator",
+      "title": "Reynolds Number and Pipe Flow Regime Calculator",
+      "category": "Engineering",
+      "cluster": "thermal-fluid-reference",
+      "model": "Re=rho v D/mu=vD/nu, velocity from Q/A for circular pipe; descriptive regimes for internal round pipe.",
+      "example": "rho=1000kg/m^3,v=.2m/s,D=.05m,mu=.001Pa s -> Re=10000.",
+      "limits": "Positive properties; rest Re=0; approximate transition bands not universal; no compressible/non-Newtonian assumptions.",
+      "baselineRelated": [
+        "compressed-air-volume-cost-calculator",
+        "water-meter-leak-cost-calculator"
+      ],
+      "sourceKeys": [
+        "fluid"
+      ]
+    },
+    {
+      "id": "F2-38",
+      "checkpoint": "FOUNDATIONS-2E",
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "href": "/guides/bernoulli-pressure-velocity-head-calculator",
+      "title": "Bernoulli Pressure, Velocity and Elevation Calculator",
+      "category": "Engineering",
+      "cluster": "thermal-fluid-reference",
+      "model": "Ideal steady incompressible same-streamline energy p+rho v^2/2+rho gz; continuity as separate option; solve one unknown, show energy terms.",
+      "example": "rho=1000,v1=1,v2=3 m/s,equal elevations -> p2-p1=-4000Pa.",
+      "limits": "No friction/pump/turbine, cavitation or compressibility; reject negative squared speed; gauge/absolute consistent.",
+      "baselineRelated": [
+        "water-meter-leak-cost-calculator",
+        "compressed-air-volume-cost-calculator"
+      ],
+      "sourceKeys": [
+        "fluid"
+      ]
+    },
+    {
+      "id": "F2-39",
+      "checkpoint": "FOUNDATIONS-2E",
+      "slug": "pipe-pressure-loss-calculator",
+      "href": "/guides/pipe-pressure-loss-calculator",
+      "title": "Pipe Pressure Loss and Head Loss Calculator",
+      "category": "Engineering",
+      "cluster": "thermal-fluid-reference",
+      "model": "Darcy-Weisbach deltaP=(f L/D+sum K) rho v^2/2; use user-entered Darcy f, optional laminar 64/Re in fully developed circular flow.",
+      "example": "f=.02,L=10m,D=.05m,rho=1000,v=2m/s,K=1 -> 10000Pa loss.",
+      "limits": "Darcy vs Fanning explicit, positive geometry; zero flow special case; no automatic transition or turbulent factor, compressible flow or pipe rating.",
+      "baselineRelated": [
+        "compressed-air-volume-cost-calculator",
+        "water-meter-leak-cost-calculator"
+      ],
+      "sourceKeys": [
+        "pipe"
+      ]
+    },
+    {
+      "id": "F2-40",
+      "checkpoint": "FOUNDATIONS-2E",
+      "slug": "pump-hydraulic-power-calculator",
+      "href": "/guides/pump-hydraulic-power-calculator",
+      "title": "Pump Hydraulic Power, Head and Efficiency Calculator",
+      "category": "Engineering",
+      "cluster": "thermal-fluid-reference",
+      "model": "Hydraulic P=rho g Q H=Q deltaP, shaft P=P_h/eta_p, electrical P=Pshaft/eta_m if separately entered.",
+      "example": "Q=.01m^3/s,deltaP=100000Pa,eta=.8 -> 1000W hydraulic,1250W shaft.",
+      "limits": "Efficiency (0,1], distinguish head from elevation, no pump curve, NPSH, pressure rating, motor sizing or cavitation approval.",
+      "baselineRelated": [
+        "motor-electricity-cost-calculator",
+        "vfd-energy-savings-payback-calculator"
+      ],
+      "sourceKeys": [
+        "fluid",
+        "pipe"
+      ]
+    },
+    {
+      "id": "F2-41",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "investment-fee-impact-calculator",
+      "href": "/guides/investment-fee-impact-calculator",
+      "title": "Investment Fee Impact and Expense Ratio Calculator",
+      "category": "Personal Finance",
+      "cluster": "financial-planning",
+      "model": "Equal initial balance/deposits/return scenarios with entered annual fee drag using explicit annual end-period multiplier; track fees and foregone growth separately.",
+      "example": "10000 initial,10% annual gross,1% fee applied after growth,1yr -> 10890 vs 11000 no fee; fee 110.",
+      "limits": "No fee schedule assumption or tax/return prediction; constant scenarios, no product recommendation, compare actual disclosures.",
+      "baselineRelated": [
+        "savings-goal-calculator",
+        "retirement-contribution-gap-calculator"
+      ],
+      "sourceKeys": [
+        "fees"
+      ]
+    },
+    {
+      "id": "F2-42",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "annualized-investment-return-calculator",
+      "href": "/guides/annualized-investment-return-calculator",
+      "title": "Annualized Return and CAGR Calculator",
+      "category": "Personal Finance",
+      "cluster": "financial-planning",
+      "model": "CAGR=expm1(log(end/start)/years), total return from endpoints, optional inverse value or years where unique.",
+      "example": "1000 to 1210 in 2yr -> CAGR 10%, total 21%.",
+      "limits": "Positive initial and final values (zero final separately total loss), years>0; no external cash flows, volatility or future return prediction.",
+      "baselineRelated": [
+        "real-return-purchasing-power-calculator",
+        "time-value-of-money-calculator"
+      ],
+      "sourceKeys": [
+        "finance"
+      ]
+    },
+    {
+      "id": "F2-43",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "dividend-reinvestment-calculator",
+      "href": "/guides/dividend-reinvestment-calculator",
+      "title": "Dividend Reinvestment and Share Count Calculator",
+      "category": "Personal Finance",
+      "cluster": "financial-planning",
+      "model": "Discrete entered per-share distributions and reinvestment price per event; fractional shares or whole-share with cash retained; compare cash distribution path.",
+      "example": "100 shares, $1/share distribution, $20 reinvest price -> 105 shares vs 100 shares and $100 cash.",
+      "limits": "Prices positive; use same event price path, no double-counted total return, tax, dividend guarantee or broker terms.",
+      "baselineRelated": [
+        "savings-goal-calculator",
+        "retirement-contribution-gap-calculator"
+      ],
+      "sourceKeys": [
+        "finance"
+      ]
+    },
+    {
+      "id": "F2-44",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "net-present-value-payback-calculator",
+      "href": "/guides/net-present-value-payback-calculator",
+      "title": "Net Present Value and Discounted Payback Calculator",
+      "category": "Personal Finance",
+      "cluster": "financial-planning",
+      "model": "Uneven signed periodic cash flows incl t=0, NPV=sum CF_t/(1+r)^t, first nonnegative cumulative discounted balance, no fractional period interpolation.",
+      "example": "-100,60,60 at 10% per period -> NPV 4.1322314, payback period 2.",
+      "limits": "r>-1, no invented terminal values, distinguish temporary crossing vs later negative; no IRR or investment recommendation.",
+      "baselineRelated": [
+        "time-value-of-money-calculator",
+        "opportunity-cost-calculator"
+      ],
+      "sourceKeys": [
+        "npv"
+      ]
+    },
+    {
+      "id": "F2-45",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "href": "/guides/portfolio-allocation-rebalance-calculator",
+      "title": "Portfolio Allocation and Rebalancing Calculator",
+      "category": "Personal Finance",
+      "cluster": "financial-planning",
+      "model": "Entered current amounts and target weights summing to 100%; with entered added cash, target dollar amounts and signed trade deltas; no trade execution.",
+      "example": "800/200 balances, target 60/40%, no new cash -> -200,+200.",
+      "limits": "Nonnegative balances/weights, total positive, rounding conservation; no recommended allocation, taxes, order/transaction advice.",
+      "baselineRelated": [
+        "retirement-contribution-gap-calculator",
+        "opportunity-cost-calculator"
+      ],
+      "sourceKeys": [
+        "rebalance"
+      ]
+    },
+    {
+      "id": "F2-46",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "href": "/guides/fixed-rate-bond-price-yield-calculator",
+      "title": "Fixed-Rate Bond Price and Yield to Maturity Calculator",
+      "category": "Personal Finance",
+      "cluster": "financial-planning",
+      "model": "At coupon date, regular fixed coupon and principal PV; annual nominal yield compounded at coupon frequency; bounded monotonic inverse price solve.",
+      "example": "1000 face, 5% annual coupon, 5% yield, annual periods 3 -> price 1000.",
+      "limits": "Plain noncallable positive cash flows; integer periods, no accrual, default, yield to call, reinvestment guarantee or trade advice.",
+      "baselineRelated": [
+        "time-value-of-money-calculator",
+        "apy-apr-effective-rate-converter"
+      ],
+      "sourceKeys": [
+        "bond"
+      ]
+    },
+    {
+      "id": "F2-47",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "engineering-unit-conversion-workbench",
+      "href": "/guides/engineering-unit-conversion-workbench",
+      "title": "Engineering Unit Conversion Workbench",
+      "category": "Engineering",
+      "cluster": "measurement-reference",
+      "model": "Curated same-dimension SI/US units via canonical factors; affine absolute temp separate from temp differences; area/volume, pressure, force, energy, power, torque, flow.",
+      "example": "1 inch=25.4mm; 1 ft^2=.09290304m^2; 32F=0C; delta 18F=10K.",
+      "limits": "Explicit US/Imperial where applicable; no torque-energy or mass-force mixing despite dimensional similarities; no arbitrary unit parser or external rates.",
+      "baselineRelated": [
+        "engineering-notation-prefix-parser",
+        "thread-pitch-tpi-converter"
+      ],
+      "sourceKeys": [
+        "units"
+      ]
+    },
+    {
+      "id": "F2-48",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "dimensional-analysis-checker",
+      "href": "/guides/dimensional-analysis-checker",
+      "title": "Dimensional Analysis and Unit Consistency Checker",
+      "category": "Engineering",
+      "cluster": "measurement-reference",
+      "model": "Structured factors with SI base dimension exponent vectors; multiply/divide integer powers, compare dimensions of two expressions; no eval.",
+      "example": "kg*m/s^2 matches N; kg*m^2/s^2 does not match N.",
+      "limits": "Bound factors and exponents; absolute affine temps excluded; dimensional consistency necessary not sufficient, angle and torque/energy semantic distinctions.",
+      "baselineRelated": [
+        "engineering-notation-prefix-parser",
+        "analog-signal-scaling-calculator"
+      ],
+      "sourceKeys": [
+        "units"
+      ]
+    },
+    {
+      "id": "F2-49",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "date-elapsed-time-calculator",
+      "href": "/guides/date-elapsed-time-calculator",
+      "title": "Date Difference and Elapsed Days Calculator",
+      "category": "Education",
+      "cluster": "foundational-math",
+      "model": "Proleptic Gregorian civil date difference, add/subtract integer days, explicit inclusive vs exclusive; ISO date only, UTC-safe calendar ordinal.",
+      "example": "2024-02-28 to 2024-03-01 -> 2 elapsed days, 3 inclusive.",
+      "limits": "Valid dates/year range; no local DST, business-day holidays, legal deadline or timezone conversions; signed direction clear.",
+      "baselineRelated": [
+        "passport-arrival-before-trip-planner",
+        "airline-24-hour-cancellation-rule-checker"
+      ],
+      "sourceKeys": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "F2-50",
+      "checkpoint": "FOUNDATIONS-2F",
+      "slug": "fuel-economy-consumption-converter",
+      "href": "/guides/fuel-economy-consumption-converter",
+      "title": "Fuel Economy and Consumption Converter",
+      "category": "Automotive",
+      "cluster": "automotive-efficiency",
+      "model": "mpg US/Imperial, km/L, L/100km reciprocal conversions from explicit gallon constants; trip fuel from distance.",
+      "example": "25 US mpg -> 9.408583 L/100km (exact constants), 100mi -> 4 US gal.",
+      "limits": "Positive economy; zero/infinite cases explicit, no fuel price assumption or EV equivalence; aggregate using total distance/fuel not mean mpg.",
+      "baselineRelated": [
+        "hybrid-vs-gas-break-even-calculator",
+        "highway-speed-fuel-cost-time-savings"
+      ],
+      "sourceKeys": [
+        "units"
+      ]
+    }
+  ]
+}

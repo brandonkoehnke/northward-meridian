@@ -1,6 +1,12 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — GSC-2F candidate (December 22, 2026)
+## Current handoff — FOUNDATIONS-2A (December 22, 2026)
+
+GSC-2 completed and merged PR #25 at `01ff550ca66b914d51eb70f9f23628ccd1e6687b`, tree `d3d0c9eb26671ede31e834f3cdbe06cf5e427ed2`; owner local main clean and synchronized, local/remote feature branches deleted, post-merge review passed. See final acceptance in `GSC2_CHECKPOINT_F.md`. Production inventory remains 272 guides/271 tools (250/249 EN, 22/22 ES), 286 sitemap URLs. Vercel status for GSC-2 not independently confirmed. CONTENT-9 release receipt unchanged. Owner elected bounded FOUNDATIONS-2 development today before starting DISTRIBUTION-1 tomorrow, December 23; distribution must not be delayed by completion of the entire initiative. January 10, 2027 review unchanged.
+
+A proposes 50 distinct English reference products, no runtime changes: B math/statistics 14, C mechanical 10, D electrical 10, E thermal/fluid 6, F finance/reference 10; G integrated qualification and publication. Read `FOUNDATIONS2_CHECKPOINT_A.md` and `tests/fixtures/foundations2/plan.json` for the source/duplicate audit, exact route contract, examples and limits. A acceptance does not qualify any calculation. Extend GSC release registry at G without rewriting historical cohorts; record actual UTC publication date after verified deployment. Use DEV-2 local checkpoint/one release gates, no new infrastructure or dependencies. Existing distribution pilot, five optimization candidates, owner-local analytics, current privacy and QA requirements remain intact.
+
+## Historical handoff — GSC-2F candidate (December 22, 2026)
 
 Production/main recovery reference `747e75a101806a3ae9e37935a287e19f0a342074` (tree `057708aa94b19416f36ffccdd27617b8275dc566`), 272 guides / 271 tools, 286 sitemap URLs. CONTENT-9 complete; receipt in `CONTENT9_CHECKPOINT_H.md`. Owner E commit `4b453d3b4c4ec1d51bb353436628329cd9dcf2e7`, tree `8515dc9e80ca50dc5fa6c5f418ae5914ffc1db2a`: 84 Windows tests passed, one expected non-Windows skip, native Chromium/Firefox/WebKit file render at four widths passed; actual dashboards reconcile, all eight raw files preserved, owner visual acceptance. Owner PDF exposed print overlap and missing names; F corrects print, adds offline review and consolidates documentation. Final F Windows tests, print acceptance, full QA, PR/CI and merge remain pending; see `GSC2_CHECKPOINT_F.md`. No public runtime changes, new URLs or IndexNow. Do not treat this candidate as merged.
 
