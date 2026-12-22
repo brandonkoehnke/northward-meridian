@@ -8,9 +8,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-## CONTENT-9H release handoff
+## GSC-2A and CONTENT-9 release handoff
 
-Read `CONTENT9_CHECKPOINT_H.md` for the current qualified application tree and release gates. All 120 additions are committed; integrated full and three-engine qualification passed. H4 is documentation-only; do not equate acceptance with deployment. Preserve all 12 reciprocal translation pairs, shared English calculation engines and DEV-2 full fallback. Keep CI and production verification intact. No new feature work before release. After H6, prioritize acquisition and measurement; external actions require owner authorization.
+CONTENT-9 is released at `747e75a` (272 guides/271 tools); see `GSC2_CHECKPOINT_A.md` for actual production receipt and qualification reconciliation. Preserve all 12 reciprocal translation pairs, shared calculation engines, DEV-2 full fallback and CI/production verification gates. Owner approved a bounded GSC-2 extension of existing GSC-1; keep raw reports ignored, credentials outside Git, read-only provider access, no production runtime changes or automatic indexing. Distinguish observed timestamps, editorial dates, release cohorts, fresh/carried/unknown states and missing performance rows. Active DISTRIBUTION-1 and January 10 review remain priorities; external actions require owner authorization.
 
 ## Northward Meridian repository guidance (maintained)
 

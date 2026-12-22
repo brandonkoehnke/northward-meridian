@@ -9,13 +9,15 @@ import { GscError, parseClient, readRecord, exchangeToken, saveRecord } from './
 import { PROPERTY, credentialDirectory } from './gsc-connect.mjs';
 import { SCHEMA, inventoryFrom, verifyProperty, fetchPerformance, inspectGuide, analyze, reportFiles, thresholdsFrom } from './gsc-report-core.mjs';
 
+import { buildIntelligence, intelligenceFiles } from './gsc-intelligence-core.mjs';
+
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const ROOT = path.join(REPO,'analytics','gsc');
 const ID = /^\d{8}T\d{9}Z-[a-f0-9]{8}$/;
 const error = message => { throw new GscError(message); };
 export function parseArgs(args) {
   const [command,...options]=args;
-  if (!['fetch','inspect','report','weekly'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly [--run ID] [--limit N] [--full (weekly only)]');
+  if (!['fetch','inspect','report','weekly','intelligence'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly|intelligence [--run ID] [--limit N] [--full (weekly only)]');
   let run=null, limit=200, full=false;
   const seen=new Set();
   for(let i=0;i<options.length;) {
@@ -23,7 +25,7 @@ export function parseArgs(args) {
     if(seen.has(key)) error('Duplicate option.'); seen.add(key);
     if(key==='--full'&&command==='weekly') {full=true;continue;}
     const value=options[i++];
-    if(key==='--run' && ['inspect','report'].includes(command) && ID.test(value??'')) run=value;
+    if(key==='--run' && ['inspect','report','intelligence'].includes(command) && ID.test(value??'')) run=value;
     else if(key==='--limit' && ['inspect','weekly'].includes(command) && /^\d+$/.test(value??'') && +value>=1 && +value<=200) limit=+value;
     else error('Invalid command option.');
   }
@@ -60,7 +62,7 @@ async function resolveRun(id) {
   analyze(snapshot); // reject mismatched schema/property before using any URLs
   return {dir,snapshot};
 }
-async function historyFor(snapshot) {
+async function historyFor(snapshot,{all=false}={}) {
   const dirs=(await readdir(ROOT,{withFileTypes:true})).filter(d=>d.isDirectory()&&ID.test(d.name)&&d.name<snapshot.id).map(d=>d.name).sort().reverse();
   const history=[];
   for(const id of dirs) {
@@ -68,11 +70,11 @@ async function historyFor(snapshot) {
     if(path.relative(dir,await realpath(dir))!=='') error('Historical snapshot directory must not be redirected.');
     const performance=await readJson(path.join(dir,'performance.json'),true);
     const index=await readJson(path.join(dir,'index.json'),true);
-    if(!performance||!index) continue;
+    if(!performance||(!index&&!all)) continue;
     if(performance.id!==id) error('Historical snapshot ID mismatch.');
     analyze(performance,index);
     history.push({snapshot:performance,index});
-    if(index.complete&&index.rows.length===performance.inventory.length&&(index.mode??'full')==='full') break;
+    if(!all&&index.complete&&index.rows.length===performance.inventory.length&&(index.mode??'full')==='full') break;
   }
   return history;
 }
@@ -175,10 +177,21 @@ async function report(run) {
   console.log(`PASS reports generated: ${path.relative(REPO,dir)} (${Object.keys(files).length+2} report files).`);
   console.log('Owner-local data; do not commit or publish raw search queries.');
 }
+async function intelligence(run) {
+  const {dir,snapshot}=run;
+  const inspection=await readJson(path.join(dir,'index.json'),true);
+  const manifest=await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json'));
+  const result=buildIntelligence(snapshot,inspection,await historyFor(snapshot,{all:true}),manifest);
+  for(const [name,content] of Object.entries(intelligenceFiles(result))) await atomic(path.join(dir,name),content);
+  const release=result.current.groups.find(g=>g.dimension==='release'&&g.key==='CONTENT-9');
+  if(release) console.log(`CONTENT-9: ${release.guides} guides; ${release.fresh} fresh, ${release.carried} carried, ${release.uninspected} uninspected; ${release.freshPassNoMismatch} fresh PASS without reported mismatch; ${release.freshCrawlReported} fresh reported crawl timestamps.`);
+  console.log(`PASS cohort intelligence generated: ${path.relative(REPO,dir)}; ${result.history.length} earlier snapshots. Offline; no API or indexing request.`);
+}
 async function main() {
   const {command,run,limit,full}=parseArgs(process.argv.slice(2));
   await checkedRoot();
   if(command==='report') { await report(await resolveRun(run)); return; }
+  if(command==='intelligence') { await intelligence(await resolveRun(run)); return; }
   const access=await localAccess();
   if(command==='inspect') { await inspectRun(access,await resolveRun(run),limit); return; }
   const snapshot=await collect(access);
