@@ -1,14 +1,18 @@
 # Northward Meridian — Automated QA
 
-## Current CONTENT-9H qualification (December 21, 2026)
+## Current qualification — GSC-2F (December 22, 2026)
+
+CONTENT-9 production release complete at `747e75a`; post-overflow-correction owner-local full QA 854 required Chromium passes / 272 optional skips, full 272/271 coverage; required hosted checks and targeted Firefox/WebKit correction regression passed. GSC-2E owner-local accepted: 84 applicable tests, one expected non-Windows DPAPI skip, Chromium/Firefox/WebKit synthetic file-navigation at 320/390/768/1440 px; actual dashboard and eight preserved raw files reconciled. F adds print regression and offline review CLI. Run `npm run test:gsc` (expected 85 applicable Windows passes, one expected skip), `npm run qa:gsc:dashboard` (all three engines, print-media geometry/labels/context and Chromium PDF generation), `npm run gsc:review -- --run ID` offline against saved data, owner visual print acceptance, and full `npm run qa` with analytics off before PR. Retain existing 854/272 application-browser expectation, verify actual collection and coverage; no weakened gate or production application changes. See `GSC2_CHECKPOINT_F.md` for pending gates and evidence. Historical QA sections below do not establish current qualification.
+
+## Historical CONTENT-9H qualification (December 21, 2026)
 
 Qualified application tree `b89ccf04f5ba9443c98e4dc7e98339b454f4d1e3` against original production `18626ab`: DEV-2 full fallback, ordinary gate 241.2 s (browser 171.8 s), 854 Chromium required passes / 272 optional skips, full 272/271 coverage. Separate Firefox/WebKit matrix 1,708 passed / 544 skipped, zero unexpected/flaky, 334.1 s. Preserve local evidence outside Git, analytics off, CI unchanged. Source sweep 124 URLs: 99 OK, 18 HTTP 403, 5 HTTP 429, 2 HTTP 503; provisional exceptions recorded in H. Owner acceptance of remaining manual items is not independently verified execution. H4 changes documentation only; no additional local full browser rerun required for unchanged application, but required CI on the release branch remains mandatory. Production verification is separate. See `CONTENT9_CHECKPOINT_H.md`.
 
-## Current DEV-2 workflow (December 18, 2026)
+## Historical DEV-2 workflow (December 18, 2026)
 
 Wave 3 owner qualified 571 required Chromium tests / 152 optional screenshots. DEV-2 adds one required inexpensive sitemap/declared-metadata test; expected ordinary gate 572 passes / 152 optional skips, 152/152 structure and 151/151 function. Actual owner-local collection/run pending. Full rendered metadata check, full unit regression, 8 local/2 CI workers and GitHub Actions gate retained. `npm run qa:affected -- --plan` inspects staged changes and actual collection; `npm run qa:affected -- --links` executes quick checks and selected browser/visual checks. Unknown/shared changes use ordinary full QA or block; run relevant separate matrices for shared changes. Selected evidence is separate and never full release acceptance. Use new unique `regular-<batch>.test.mjs` and `regular-<batch>.spec.mjs` files; see `DEV2_IMPLEMENTATION.md`. For 100+ guide branches use local checkpoints and full `npm run qa` once before the production PR. Bulk verification/submission via `release:batch` only on synchronized main after deployment; no auto-submit. Earlier QA statuses below are historical.
 
-## Current FOUNDATIONS-1 B1 qualification (December 17, 2026)
+## Historical FOUNDATIONS-1 B1 qualification (December 17, 2026)
 
 Qualified parent A: `96c4618`, owner full QA 408 passes / 141 optional skips, 141/141 structural and 140/140 functional. B1 candidate adds two products; its expected final gate is 431 passes / 143 optional skips, 143/143 structural and 142/142 functional. The new focused suite has 21 authored tests (two exact functional titles), three-engine expected total 63. These are source-registration expectations, not executed Playwright results. `FOUNDATIONS1_CHECKPOINT_B1.md` separates the executed pure-model/regression evidence from pending application/browser/native PowerShell qualification.
 

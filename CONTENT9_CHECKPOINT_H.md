@@ -1,5 +1,9 @@
 # CONTENT-9H — Integrated release qualification and closeout
 
+## Final production closeout — December 22, 2026
+
+H5/H6 completed. PR #24 merged to main at `747e75a101806a3ae9e37935a287e19f0a342074`, tree `057708aa94b19416f36ffccdd27617b8275dc566`. CI identified a 320px IPv6 guide overflow; diagnostics `fc69968` and wrapping fix `dbc6777` corrected shared DecisionSnapshot/KeyTakeaways. Post-correction local full QA 854 required Chromium passes / 272 skips, 272/272 structural and 271/271 functional, 249.8 s; targeted Firefox/WebKit regression 2/2; required hosted checks passed. Earlier complete 1,708-case Firefox/WebKit matrix preceded the correction. Owner explicitly accepted production deployment and representative interactive smoke; no independent claim of all manual tests. Initial read-only verification stopped at old 166-URL sitemap; subsequent verification passed new 286-URL sitemap, robots, 14 static and 123 selected guide routes (120 new, three revised). Owner-authorized `release:batch -- --base 18626abb22e44f9e4d6a88cbb4ac723834c5c939 --submit --ack-shared` passed; 100 + 23 IndexNow URLs accepted HTTP 200, not indexed. Receipt `qa-reports/dev2/production/747e75a101806a3ae9e37935a287e19f0a342074.json` stays ignored. Both feature branches deleted, synchronized main clean per owner. 25 provisional source warnings remain maintenance. Owner later reported 286 discovered sitemap URLs; GSC-2 full baseline establishes actual stored observations separately. Historical H5/H6 instructions below are preserved; do not repeat release or submission.
+
 December 21, 2026. H1–H3 completed; H4 documentation-only release preparation. H5/H6 remain pending. No production publication is claimed.
 
 ## Qualified application identity

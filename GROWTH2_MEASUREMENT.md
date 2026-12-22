@@ -1,5 +1,7 @@
 # GROWTH-2 measurement and privacy runbook
 
+**December 22, 2026 update:** GROWTH-2 is merged; owner reported live consent-gated GA4 testing, but do not infer every event ingested or every tool instrumented. Historical 140-tool inventory and candidate activation notes below describe their original scope. Keep consent/privacy gates, verify current registry and capabilities before claiming coverage, and separate owner/testing activity. GSC-2 is separate read-only owner-local search intelligence, not GA4 or user engagement evidence. Earlier dated candidate text below is retained as historical evidence.
+
 ## December 11 controlled probe and administration update
 
 The owner-local controlled probe passed 13/13 checks after setting both `NEXT_PUBLIC_GA_MEASUREMENT_ID` and `NEXT_PUBLIC_NM_ANALYTICS_READY=1` in the local build shell. The first attempt failed to activate because the configuration was incomplete. Captured attempted page_view, tool_start and tool_result requests contained public route/tool identifiers and ordinary GA browser/session metadata; no synthetic private canaries or calculated hash were observed. Collector requests, fallback requests and tag diagnostics were blocked; only the exact loader GET was permitted. No ingestion or real-tag tool_export verification occurred. No requests observed before consent, after decline or after withdrawal in the tested scenarios. This is representative evidence, not exhaustive clearance.

@@ -8,9 +8,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
-## CONTENT-9H release handoff
+## GSC-2 and CONTENT-9 release handoff
 
-Read `CONTENT9_CHECKPOINT_H.md` for the current qualified application tree and release gates. All 120 additions are committed; integrated full and three-engine qualification passed. H4 is documentation-only; do not equate acceptance with deployment. Preserve all 12 reciprocal translation pairs, shared English calculation engines and DEV-2 full fallback. Keep CI and production verification intact. No new feature work before release. After H6, prioritize acquisition and measurement; external actions require owner authorization.
+CONTENT-9 released at `747e75a` (272 guides/271 tools, 286 sitemap URLs); see `CONTENT9_CHECKPOINT_H.md` for production receipt and qualification reconciliation. Preserve reciprocal translation pairs, shared calculation engines, DEV-2 full fallback and CI/production verification gates. GSC-2 A–E are owner-accepted; F is the bounded closeout candidate. `GSC2_CHECKPOINT_F.md` is the current operational reference, not older checkpoint candidate statuses. Run `npm run gsc:review` for offline cohort, lifecycle, findings and dashboard reports; `-- --run ID` selects a saved run. Keep raw reports ignored, credentials outside Git, read-only provider access, no production runtime changes or automatic indexing. Targeted runs freeze exact selection and preserve full-scan semantics and prior observations. Distinguish observed timestamps, editorial dates, release cohorts, fresh/carried/unknown states, missing performance rows and overlapping windows. Priorities are review heuristics, not automatic edits. Keep guide-filtered measures separate from property totals and portfolio-wide views; no raw queries, non-guide canonical targets or referrer URLs in the dashboard. Preserve no-network CSP, print flow, visible guide labels and filter context. Final local full QA and hosted CI are mandatory; GSC-2 changes no public URL, so no IndexNow. DISTRIBUTION-1 follows without another broad infrastructure initiative; January 10 review remains fixed; external actions require owner authorization.
 
 ## Northward Meridian repository guidance (maintained)
 

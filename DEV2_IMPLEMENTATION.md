@@ -1,5 +1,7 @@
 # DEV-2 — Change-aware QA and bulk publication
 
+**December 22, 2026 update:** DEV-2 is merged and was used for CONTENT-9. Production `747e75a` contains 272/271; final corrected full QA 854 required passes/272 optional skips; 286 sitemap URLs, 123 verified/IndexNow-accepted routes. Original 152-guide qualification expectations below are historical. See `CONTENT9_CHECKPOINT_H.md` and `QA_SETUP.md`; full QA/CI still required. Earlier dated candidate text below is retained as historical evidence.
+
 Status: implementation candidate, owner-local acceptance pending (2026-12-18).
 Recovery tree: `a821f75481bedc1fed73231f6905e2bb7b3abf87` (728 entries, final Wave 3 commit tree). Owner confirmed the live 166-URL sitemap, five HTTP 200/canonical/sitemap matches and five accepted IndexNow submissions. Actual merge SHA, deployed calculation smoke and real GA ingestion were not supplied. No indexing guarantee.
 

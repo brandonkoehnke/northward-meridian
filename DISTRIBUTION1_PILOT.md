@@ -1,5 +1,9 @@
 # DISTRIBUTION-1 — owner-reviewed pilot kit
 
+## Current pilot disposition — December 22, 2026
+
+CONTENT-9 is live; GSC-2 closeout is the last bounded measurement step. Execute the existing six-product pilot next without adding infrastructure scope. No external contributions are evidenced by the supplied records; the log remains a template until actual activity is recorded. Reconfirm routes/anchors, available demo controls and each community's current rules before outreach. The photo-date troubleshooting guide returned 718 impressions / 2 clicks (Nov 22–Dec 19); this is adjacent demand, not usage of Photo Date Checker. Start with small owner-approved contributions, and distinguish GSC from consented GA4 and referral evidence. Retain January 10 review and assess 14/28-day pilot windows as available.
+
 **Prepared by GROWTH-2; not sent or published externally.** The original five CONTENT-8 tools were chosen for task-specific utility, repeat-use and referral potential, not demonstrated popularity; they were too new for the December 7 Search Console cutoff. The owner-approved sixth is Photo Date Checker, connected to demonstrated adjacent photo-date search visibility. Do not attribute that adjacent guide traffic directly to this checker. Run GSC-1 and distribution in parallel after release, not as sequential infrastructure gates. Start only after production qualification and measurement/privacy clearance. No automated posting, unsolicited bulk outreach, paid placements, synthetic reviews or link exchanges. Check each community's current rules, disclose the founder affiliation, contribute useful answers first, and share a canonical link only where permitted. Do not collect audience files or ask users to share private metadata. No arbitrary UTM/query strings; use the offline pilot log and aggregate referral channels.
 
 ## Six product briefs

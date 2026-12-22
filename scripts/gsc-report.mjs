@@ -7,7 +7,12 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { guides } from '../lib/guides.ts';
 import { GscError, parseClient, readRecord, exchangeToken, saveRecord } from './gsc-auth.mjs';
 import { PROPERTY, credentialDirectory } from './gsc-connect.mjs';
-import { SCHEMA, inventoryFrom, verifyProperty, fetchPerformance, inspectGuide, analyze, reportFiles, thresholdsFrom } from './gsc-report-core.mjs';
+import { SCHEMA, inventoryFrom, verifyProperty, fetchPerformance, inspectGuide, analyze, reportFiles, thresholdsFrom, inspectionTargets, inspectionScope, validInspectionRow, validateInspectionEvidence } from './gsc-report-core.mjs';
+
+import { buildIntelligence, intelligenceFiles, selectCohort } from './gsc-intelligence-core.mjs';
+import { buildLifecycle, lifecycleFiles } from './gsc-lifecycle-core.mjs';
+import { buildFindings, findingsFiles } from './gsc-findings-core.mjs';
+import { dashboardData, dashboardHtml } from './gsc-dashboard-core.mjs';
 
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const ROOT = path.join(REPO,'analytics','gsc');
@@ -15,19 +20,21 @@ const ID = /^\d{8}T\d{9}Z-[a-f0-9]{8}$/;
 const error = message => { throw new GscError(message); };
 export function parseArgs(args) {
   const [command,...options]=args;
-  if (!['fetch','inspect','report','weekly'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly [--run ID] [--limit N] [--full (weekly only)]');
-  let run=null, limit=200, full=false;
+  if (!['fetch','inspect','report','weekly','intelligence','lifecycle','findings','dashboard','review'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly|intelligence|lifecycle|findings|dashboard|review [--run ID] [--limit N] [--full | --cohort ID (weekly only)]');
+  let run=null, limit=200, full=false, cohort=null;
   const seen=new Set();
   for(let i=0;i<options.length;) {
     const key=options[i++];
     if(seen.has(key)) error('Duplicate option.'); seen.add(key);
     if(key==='--full'&&command==='weekly') {full=true;continue;}
     const value=options[i++];
-    if(key==='--run' && ['inspect','report'].includes(command) && ID.test(value??'')) run=value;
+    if(key==='--run' && ['inspect','report','intelligence','lifecycle','findings','dashboard','review'].includes(command) && ID.test(value??'')) run=value;
     else if(key==='--limit' && ['inspect','weekly'].includes(command) && /^\d+$/.test(value??'') && +value>=1 && +value<=200) limit=+value;
+    else if(key==='--cohort' && command==='weekly' && /^[A-Z0-9][A-Z0-9-]{0,127}$/.test(value??'')) cohort=value;
     else error('Invalid command option.');
   }
-  return {command,run,limit,full};
+  if(full&&cohort) error('Full and cohort inspection modes are mutually exclusive.');
+  return {command,run,limit,full,...(cohort?{cohort}:{})};
 }
 export function runId(now=new Date()) { return now.toISOString().replaceAll('-','').replaceAll(':','').replace('.','')+'-'+randomBytes(4).toString('hex'); }
 async function atomic(file, text) {
@@ -60,7 +67,7 @@ async function resolveRun(id) {
   analyze(snapshot); // reject mismatched schema/property before using any URLs
   return {dir,snapshot};
 }
-async function historyFor(snapshot) {
+async function historyFor(snapshot,{all=false}={}) {
   const dirs=(await readdir(ROOT,{withFileTypes:true})).filter(d=>d.isDirectory()&&ID.test(d.name)&&d.name<snapshot.id).map(d=>d.name).sort().reverse();
   const history=[];
   for(const id of dirs) {
@@ -68,11 +75,11 @@ async function historyFor(snapshot) {
     if(path.relative(dir,await realpath(dir))!=='') error('Historical snapshot directory must not be redirected.');
     const performance=await readJson(path.join(dir,'performance.json'),true);
     const index=await readJson(path.join(dir,'index.json'),true);
-    if(!performance||!index) continue;
+    if(!performance||(!index&&!all)) continue;
     if(performance.id!==id) error('Historical snapshot ID mismatch.');
     analyze(performance,index);
     history.push({snapshot:performance,index});
-    if(index.complete&&index.rows.length===performance.inventory.length&&(index.mode??'full')==='full') break;
+    if(!all&&index.complete&&index.rows.length===performance.inventory.length&&(index.mode??'full')==='full') break;
   }
   return history;
 }
@@ -82,6 +89,10 @@ const DAY=86400000;
 export function planInspection(snapshot,history=[],forceFull=false,now=new Date()) {
   analyze(snapshot);
   const prior=history[0];
+  if(snapshot.inspectionSelection) {
+    if(forceFull) error('Cannot expand a frozen targeted run. Create a new full snapshot.');
+    return {schema:SCHEMA,property:PROPERTY,performanceId:snapshot.id,rows:[],complete:false,mode:'targeted',carriedUrls:[],baselineId:prior?.snapshot.id??null};
+  }
   const fullScan=history.find(h=>h.index.complete&&h.index.rows.length===h.snapshot.inventory.length&&(h.index.mode??'full')==='full');
   const fullAge=fullScan?(now-Date.parse(fullScan.snapshot.capturedAt))/DAY:Infinity;
   const full=forceFull||!fullScan||fullAge<0||fullAge>=30;
@@ -106,11 +117,12 @@ async function localAccess() {
   await saveRecord(file,client.id,tokens.record);
   return tokens.access;
 }
-async function collect(token) {
-  const inventory=inventoryFrom(guides,href=>readFileSync(path.join(REPO,'app',href.slice(1),'page.tsx'),'utf8'));
+function currentInventory() {return inventoryFrom(guides,href=>readFileSync(path.join(REPO,'app',href.slice(1),'page.tsx'),'utf8'));}
+async function collect(token, inventory=currentInventory(), selection=null) {
   if(!inventory.length) error('No published guides found.');
   const now=new Date(), id=runId(now);
-  const snapshot={id,...await fetchPerformance(token,inventory,{now,log:console.log})};
+  const snapshot={id,...await fetchPerformance(token,inventory,{now,log:console.log}),...(selection?{inspectionSelection:selection}:{})};
+  analyze(snapshot);
   const dir=path.join(ROOT,id);
   await mkdir(dir,{mode:0o700});
   await json(path.join(dir,'performance.json'),snapshot);
@@ -122,11 +134,12 @@ async function collect(token) {
 export async function inspectRemaining(snapshot, prior, limit, token, {inspect=inspectGuide, persist=async()=>{}, pause=()=>delay(250), retryPause=()=>delay(1500), log=()=>{}, clock=()=>Date.now()}={}) {
   analyze(snapshot,prior);
   if(!Number.isInteger(limit)||limit<1||limit>200) error('Inspection limit must be 1–200.');
-  const result=prior??{schema:SCHEMA,property:PROPERTY,performanceId:snapshot.id,rows:[],complete:false};
-  const pending=snapshot.inventory.filter(g=>!result.rows.some(r=>r.url===g.url));
+  const result=prior??(snapshot.inspectionSelection?planInspection(snapshot):{schema:SCHEMA,property:PROPERTY,performanceId:snapshot.id,rows:[],complete:false});
+  const targets=new Set(inspectionTargets(snapshot));
+  const pending=snapshot.inventory.filter(g=>targets.has(g.url)&&!result.rows.some(r=>r.url===g.url));
   const batch=pending.slice(0,limit), started=clock();
   let done=0;
-  log(`Inspection ${result.mode??'full'}: ${result.rows.length}/${snapshot.inventory.length} have observations; ${result.carriedUrls?.length??0} carried; ${batch.length} fresh requests planned (${pending.length} pending).`);
+  log(`Inspection ${result.mode??'full'}: ${result.rows.length}/${targets.size} selected have observations; ${snapshot.inventory.length-targets.size} outside selection; ${result.carriedUrls?.length??0} carried; ${batch.length} fresh URLs planned (${pending.length} pending).`);
   await persist(result);
   for(const guide of batch) {
     log(`Inspecting ${done+1}/${batch.length} (portfolio ${result.rows.length}/${snapshot.inventory.length}): ${guide.slug}; request timeout 30s.`);
@@ -138,7 +151,8 @@ export async function inspectRemaining(snapshot, prior, limit, token, {inspect=i
       log('Transient inspection failure; retrying once after backoff.');
       await retryPause(); observation=await inspect(token,guide);
     }
-    if(observation.url!==guide.url) error('Inspection response URL mismatch.');
+    if(!validInspectionRow(observation)||observation.url!==guide.url) error('Invalid or mismatched inspection response.');
+    validateInspectionEvidence(observation);
     result.rows.push(observation);
     result.complete=result.rows.length===snapshot.inventory.length;
     await persist(result);
@@ -155,7 +169,8 @@ async function inspectRun(token, run, limit, full=false) {
   const {dir,snapshot}=run, file=path.join(dir,'index.json');
   const prior=await readJson(file,true)??planInspection(snapshot,await historyFor(snapshot),full);
   const result=await inspectRemaining(snapshot,prior,limit,token,{persist:value=>json(file,value),log:console.log});
-  console.log(`${result.complete?'PASS':'PARTIAL'} inspection: ${result.rows.length}/${snapshot.inventory.length} with observations (${result.carriedUrls?.length??0} carried); remaining URLs are not inspected, not unindexed.`);
+  const scope=inspectionScope(snapshot,result);
+  console.log(`${scope.selectedComplete?'PASS':'PARTIAL'} ${scope.mode} inspection: ${scope.observed}/${scope.selected} selected with observations (${result.carriedUrls?.length??0} carried); ${scope.pending} pending, ${scope.outsideSelection} outside selection. Remaining URLs are not inspected, not unindexed.`);
   return result;
 }
 async function report(run) {
@@ -175,13 +190,61 @@ async function report(run) {
   console.log(`PASS reports generated: ${path.relative(REPO,dir)} (${Object.keys(files).length+2} report files).`);
   console.log('Owner-local data; do not commit or publish raw search queries.');
 }
+async function intelligence(run) {
+  const {dir,snapshot}=run;
+  const inspection=await readJson(path.join(dir,'index.json'),true);
+  const manifest=await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json'));
+  const result=buildIntelligence(snapshot,inspection,await historyFor(snapshot,{all:true}),manifest);
+  for(const [name,content] of Object.entries(intelligenceFiles(result))) await atomic(path.join(dir,name),content);
+  const release=result.current.groups.find(g=>g.dimension==='release'&&g.key==='CONTENT-9');
+  if(release) console.log(`CONTENT-9: ${release.guides} guides; ${release.fresh} fresh, ${release.carried} carried, ${release.uninspected} uninspected; ${release.freshPassNoMismatch} fresh PASS without reported mismatch; ${release.freshCrawlReported} fresh reported crawl timestamps.`);
+  console.log(`PASS cohort intelligence generated: ${path.relative(REPO,dir)}; ${result.history.length} earlier snapshots. Offline; no API or indexing request.`);
+}
+async function lifecycle(run) {
+  const {dir,snapshot}=run;
+  const inspection=await readJson(path.join(dir,'index.json'),true);
+  const manifest=await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json'));
+  const result=buildLifecycle(snapshot,inspection,await historyFor(snapshot,{all:true}),manifest);
+  for(const [name,content] of Object.entries(lifecycleFiles(result))) await atomic(path.join(dir,name),content);
+  const all=result.groups.find(g=>g.dimension==='portfolio');
+  const release=result.groups.find(g=>g.dimension==='release'&&g.key==='CONTENT-9');
+  for(const g of [all,release].filter(Boolean)) console.log(`${g.key}: ${g.observed}/${g.guides} latest known; ${g.selectedFresh} fresh in selected run; ${g.knownPass} latest PASS without reported mismatch; ${g.unobserved} unobserved (mixed dates).`);
+  console.log(`PASS lifecycle generated: ${path.relative(REPO,dir)}; ${result.runsIncluded.length} saved runs. Offline; no API or indexing request.`);
+}
+async function findings(run) {
+  const {dir,snapshot}=run;
+  const inspection=await readJson(path.join(dir,'index.json'),true);
+  const manifest=await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json'));
+  const config=await readJson(path.join(ROOT,'findings-thresholds.json'),true)??{};
+  const result=buildFindings(snapshot,inspection,await historyFor(snapshot,{all:true}),manifest,config);
+  for(const [name,content] of Object.entries(findingsFiles(result))) await atomic(path.join(dir,name),content);
+  console.log(`PASS findings generated: ${path.relative(REPO,dir)}; ${result.guideCount} guides, ${result.counts.findings} findings, ${result.counts.affectedGuides} affected guides. Offline; no API or indexing request.`);
+}
+async function dashboard(run) {
+  const {dir,snapshot}=run;
+  const inspection=await readJson(path.join(dir,'index.json'),true);
+  const manifest=await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json'));
+  const config=await readJson(path.join(ROOT,'findings-thresholds.json'),true)??{};
+  const result=dashboardData(snapshot,inspection,await historyFor(snapshot,{all:true}),manifest,config);
+  await atomic(path.join(dir,'dashboard.html'),dashboardHtml(result));
+  console.log(`PASS dashboard generated: ${path.relative(REPO,path.join(dir,'dashboard.html'))}; ${result.guides.length} guides, ${result.findings.length} findings, ${result.runs.length} saved runs. Offline; no API or indexing request.`);
+}
 async function main() {
-  const {command,run,limit,full}=parseArgs(process.argv.slice(2));
+  const {command,run,limit,full,cohort}=parseArgs(process.argv.slice(2));
   await checkedRoot();
   if(command==='report') { await report(await resolveRun(run)); return; }
+  if(command==='intelligence') { await intelligence(await resolveRun(run)); return; }
+  if(command==='lifecycle') { await lifecycle(await resolveRun(run)); return; }
+  if(command==='findings') { await findings(await resolveRun(run)); return; }
+  if(command==='dashboard') { await dashboard(await resolveRun(run)); return; }
+  if(command==='review') { const selected=await resolveRun(run); await intelligence(selected); await lifecycle(selected); await findings(selected); await dashboard(selected); console.log('PASS review generated: four offline report families; no API or indexing request.'); return; }
+  // Resolve and validate a cohort before acquiring credentials or querying Google.
+  const inventory=cohort?currentInventory():undefined;
+  const selection=cohort?selectCohort(inventory,await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json')),cohort):null;
+  const resume=command==='inspect'?await resolveRun(run):null;
   const access=await localAccess();
-  if(command==='inspect') { await inspectRun(access,await resolveRun(run),limit); return; }
-  const snapshot=await collect(access);
+  if(resume) { await inspectRun(access,resume,limit); return; }
+  const snapshot=await collect(access,inventory,selection);
   if(command==='weekly') {
     // Even when inspection fails, retain the performance data and completed inspections.
     try { await inspectRun(access,snapshot,limit,full); }
