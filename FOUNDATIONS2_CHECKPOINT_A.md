@@ -115,3 +115,5 @@ A development qualification: exact archive tree and blob verification passed; al
 Owner A acceptance (December 22, 2026): installed on `content/foundations-2`; three plan tests, registry and tool validation (272/271), 85 applicable GSC tests and native DPAPI passed, one expected platform skip. All nine intended files staged; A commit to be established before B installation. Staged tree guard `5c56ea5f080504134d14839ea61e1d11dbda1e94` remains mandatory for that commit.
 
 A committed by owner at `0e8b6fe`; B accepted at tree `691ada401acccd7dcb70bca6a5a449cc01b0ecbb`. C candidate adds ten mechanical tools; see `FOUNDATIONS2_CHECKPOINT_C.md`. Earlier pending statements remain historical.
+
+C owner accepted and committed `a20cd6c`; B commit `e03ca41`. D candidate adds ten electrical reference tools; see `FOUNDATIONS2_CHECKPOINT_D.md`.

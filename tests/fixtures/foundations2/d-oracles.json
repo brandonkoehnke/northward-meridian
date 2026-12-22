@@ -1,0 +1,6384 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vr V=12 R=6",
+      "overrides": {
+        "pair": "vr",
+        "v": "12",
+        "r": "6"
+      },
+      "expected": {
+        "Voltage": 12.0,
+        "Current": 2.0,
+        "Resistance": 6.0,
+        "Dissipated power": 24.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "ir V=12 R=6",
+      "overrides": {
+        "pair": "ir",
+        "i": "2",
+        "r": "6"
+      },
+      "expected": {
+        "Voltage": 12.0,
+        "Current": 2.0,
+        "Resistance": 6.0,
+        "Dissipated power": 24.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vi V=12 R=6",
+      "overrides": {
+        "pair": "vi",
+        "v": "12",
+        "i": "2"
+      },
+      "expected": {
+        "Voltage": 12.0,
+        "Current": 2.0,
+        "Resistance": 6.0,
+        "Dissipated power": 24.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pr V=12 R=6",
+      "overrides": {
+        "pair": "pr",
+        "p": "24",
+        "r": "6"
+      },
+      "expected": {
+        "Voltage": 12.0,
+        "Current": 2.0,
+        "Resistance": 6.0,
+        "Dissipated power": 24.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pv V=12 R=6",
+      "overrides": {
+        "pair": "pv",
+        "p": "24",
+        "v": "12"
+      },
+      "expected": {
+        "Voltage": 12.0,
+        "Current": 2.0,
+        "Resistance": 6.0,
+        "Dissipated power": 24.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pi V=12 R=6",
+      "overrides": {
+        "pair": "pi",
+        "p": "24",
+        "i": "2"
+      },
+      "expected": {
+        "Voltage": 12.0,
+        "Current": 2.0,
+        "Resistance": 6.0,
+        "Dissipated power": 24.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vr V=9 R=3",
+      "overrides": {
+        "pair": "vr",
+        "v": "9",
+        "r": "3"
+      },
+      "expected": {
+        "Voltage": 9.0,
+        "Current": 3.0,
+        "Resistance": 3.0,
+        "Dissipated power": 27.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "ir V=9 R=3",
+      "overrides": {
+        "pair": "ir",
+        "i": "3",
+        "r": "3"
+      },
+      "expected": {
+        "Voltage": 9.0,
+        "Current": 3.0,
+        "Resistance": 3.0,
+        "Dissipated power": 27.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vi V=9 R=3",
+      "overrides": {
+        "pair": "vi",
+        "v": "9",
+        "i": "3"
+      },
+      "expected": {
+        "Voltage": 9.0,
+        "Current": 3.0,
+        "Resistance": 3.0,
+        "Dissipated power": 27.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pr V=9 R=3",
+      "overrides": {
+        "pair": "pr",
+        "p": "27",
+        "r": "3"
+      },
+      "expected": {
+        "Voltage": 9.0,
+        "Current": 3.0,
+        "Resistance": 3.0,
+        "Dissipated power": 27.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pv V=9 R=3",
+      "overrides": {
+        "pair": "pv",
+        "p": "27",
+        "v": "9"
+      },
+      "expected": {
+        "Voltage": 9.0,
+        "Current": 3.0,
+        "Resistance": 3.0,
+        "Dissipated power": 27.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pi V=9 R=3",
+      "overrides": {
+        "pair": "pi",
+        "p": "27",
+        "i": "3"
+      },
+      "expected": {
+        "Voltage": 9.0,
+        "Current": 3.0,
+        "Resistance": 3.0,
+        "Dissipated power": 27.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vr V=0.125 R=250",
+      "overrides": {
+        "pair": "vr",
+        "v": "0.125",
+        "r": "250"
+      },
+      "expected": {
+        "Voltage": 0.125,
+        "Current": 0.0005,
+        "Resistance": 250.0,
+        "Dissipated power": 6.25e-05
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "ir V=0.125 R=250",
+      "overrides": {
+        "pair": "ir",
+        "i": "0.0005",
+        "r": "250"
+      },
+      "expected": {
+        "Voltage": 0.125,
+        "Current": 0.0005,
+        "Resistance": 250.0,
+        "Dissipated power": 6.25e-05
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vi V=0.125 R=250",
+      "overrides": {
+        "pair": "vi",
+        "v": "0.125",
+        "i": "0.0005"
+      },
+      "expected": {
+        "Voltage": 0.125,
+        "Current": 0.0005,
+        "Resistance": 250.0,
+        "Dissipated power": 6.25e-05
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pr V=0.125 R=250",
+      "overrides": {
+        "pair": "pr",
+        "p": "0.0000625",
+        "r": "250"
+      },
+      "expected": {
+        "Voltage": 0.125,
+        "Current": 0.0005,
+        "Resistance": 250.0,
+        "Dissipated power": 6.25e-05
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pv V=0.125 R=250",
+      "overrides": {
+        "pair": "pv",
+        "p": "0.0000625",
+        "v": "0.125"
+      },
+      "expected": {
+        "Voltage": 0.125,
+        "Current": 0.0005,
+        "Resistance": 250.0,
+        "Dissipated power": 6.25e-05
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pi V=0.125 R=250",
+      "overrides": {
+        "pair": "pi",
+        "p": "0.0000625",
+        "i": "0.0005"
+      },
+      "expected": {
+        "Voltage": 0.125,
+        "Current": 0.0005,
+        "Resistance": 250.0,
+        "Dissipated power": 6.25e-05
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vr V=0.001 R=1000000.0",
+      "overrides": {
+        "pair": "vr",
+        "v": "0.001",
+        "r": "1000000.0"
+      },
+      "expected": {
+        "Voltage": 0.001,
+        "Current": 1e-09,
+        "Resistance": 1000000.0,
+        "Dissipated power": 1e-12
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "ir V=0.001 R=1000000.0",
+      "overrides": {
+        "pair": "ir",
+        "i": "1E-9",
+        "r": "1000000.0"
+      },
+      "expected": {
+        "Voltage": 0.001,
+        "Current": 1e-09,
+        "Resistance": 1000000.0,
+        "Dissipated power": 1e-12
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "vi V=0.001 R=1000000.0",
+      "overrides": {
+        "pair": "vi",
+        "v": "0.001",
+        "i": "1E-9"
+      },
+      "expected": {
+        "Voltage": 0.001,
+        "Current": 1e-09,
+        "Resistance": 1000000.0,
+        "Dissipated power": 1e-12
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pr V=0.001 R=1000000.0",
+      "overrides": {
+        "pair": "pr",
+        "p": "1E-12",
+        "r": "1000000.0"
+      },
+      "expected": {
+        "Voltage": 0.001,
+        "Current": 1e-09,
+        "Resistance": 1000000.0,
+        "Dissipated power": 1e-12
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pv V=0.001 R=1000000.0",
+      "overrides": {
+        "pair": "pv",
+        "p": "1E-12",
+        "v": "0.001"
+      },
+      "expected": {
+        "Voltage": 0.001,
+        "Current": 1e-09,
+        "Resistance": 1000000.0,
+        "Dissipated power": 1e-12
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "pi V=0.001 R=1000000.0",
+      "overrides": {
+        "pair": "pi",
+        "p": "1E-12",
+        "i": "1E-9"
+      },
+      "expected": {
+        "Voltage": 0.001,
+        "Current": 1e-09,
+        "Resistance": 1000000.0,
+        "Dissipated power": 1e-12
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "zero with known resistance vr",
+      "overrides": {
+        "pair": "vr",
+        "v": "0",
+        "r": "6"
+      },
+      "expected": {
+        "Voltage": 0.0,
+        "Current": 0.0,
+        "Resistance": 6.0,
+        "Dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "zero with known resistance ir",
+      "overrides": {
+        "pair": "ir",
+        "i": "0",
+        "r": "6"
+      },
+      "expected": {
+        "Voltage": 0.0,
+        "Current": 0.0,
+        "Resistance": 6.0,
+        "Dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "zero with known resistance pr",
+      "overrides": {
+        "pair": "pr",
+        "p": "0",
+        "r": "6"
+      },
+      "expected": {
+        "Voltage": 0.0,
+        "Current": 0.0,
+        "Resistance": 6.0,
+        "Dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "zero_r",
+      "overrides": {
+        "r": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "negative_r",
+      "overrides": {
+        "r": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "underdetermined_vi",
+      "overrides": {
+        "pair": "vi",
+        "v": "0",
+        "i": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "inconsistent_vi",
+      "overrides": {
+        "pair": "vi",
+        "v": "1",
+        "i": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "degenerate_pv",
+      "overrides": {
+        "pair": "pv",
+        "v": "0",
+        "p": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "inconsistent_pi",
+      "overrides": {
+        "pair": "pi",
+        "i": "0",
+        "p": "1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "negative_v",
+      "overrides": {
+        "v": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ohms-law-power-calculator",
+      "name": "empty",
+      "overrides": {
+        "v": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [100, 200] ohm 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "100, 200",
+        "unit": "ohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 300.0,
+        "Series equivalent": 300.0,
+        "Parallel equivalent": 66.66666666666667,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [100, 200] ohm 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "100, 200",
+        "unit": "ohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 300.0,
+        "Series equivalent": 300.0,
+        "Parallel equivalent": 66.66666666666667,
+        "Source current": 0.04,
+        "Total dissipated power": 0.48
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [100, 200] ohm 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "100, 200",
+        "unit": "ohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 66.66666666666667,
+        "Series equivalent": 300.0,
+        "Parallel equivalent": 66.66666666666667,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [100, 200] ohm 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "100, 200",
+        "unit": "ohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 66.66666666666667,
+        "Series equivalent": 300.0,
+        "Parallel equivalent": 66.66666666666667,
+        "Source current": 0.18,
+        "Total dissipated power": 2.16
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [1, 2, 3] kohm 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1, 2, 3",
+        "unit": "kohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 6000.0,
+        "Series equivalent": 6000.0,
+        "Parallel equivalent": 545.4545454545455,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [1, 2, 3] kohm 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1, 2, 3",
+        "unit": "kohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 6000.0,
+        "Series equivalent": 6000.0,
+        "Parallel equivalent": 545.4545454545455,
+        "Source current": 0.002,
+        "Total dissipated power": 0.024
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [1, 2, 3] kohm 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1, 2, 3",
+        "unit": "kohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 545.4545454545455,
+        "Series equivalent": 6000.0,
+        "Parallel equivalent": 545.4545454545455,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [1, 2, 3] kohm 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1, 2, 3",
+        "unit": "kohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 545.4545454545455,
+        "Series equivalent": 6000.0,
+        "Parallel equivalent": 545.4545454545455,
+        "Source current": 0.022,
+        "Total dissipated power": 0.264
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [0.125, 3.5] mohm 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "0.125, 3.5",
+        "unit": "mohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 3625000.0,
+        "Series equivalent": 3625000.0,
+        "Parallel equivalent": 120689.6551724138,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [0.125, 3.5] mohm 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "0.125, 3.5",
+        "unit": "mohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 3625000.0,
+        "Series equivalent": 3625000.0,
+        "Parallel equivalent": 120689.6551724138,
+        "Source current": 3.310344827586207e-06,
+        "Total dissipated power": 3.972413793103448e-05
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [0.125, 3.5] mohm 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "0.125, 3.5",
+        "unit": "mohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 120689.6551724138,
+        "Series equivalent": 3625000.0,
+        "Parallel equivalent": 120689.6551724138,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [0.125, 3.5] mohm 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "0.125, 3.5",
+        "unit": "mohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 120689.6551724138,
+        "Series equivalent": 3625000.0,
+        "Parallel equivalent": 120689.6551724138,
+        "Source current": 9.942857142857142e-05,
+        "Total dissipated power": 0.0011931428571428572
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [3] ohm 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "3",
+        "unit": "ohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 3.0,
+        "Series equivalent": 3.0,
+        "Parallel equivalent": 3.0,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [3] ohm 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "3",
+        "unit": "ohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 3.0,
+        "Series equivalent": 3.0,
+        "Parallel equivalent": 3.0,
+        "Source current": 4.0,
+        "Total dissipated power": 48.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [3] ohm 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "3",
+        "unit": "ohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 3.0,
+        "Series equivalent": 3.0,
+        "Parallel equivalent": 3.0,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [3] ohm 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "3",
+        "unit": "ohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 3.0,
+        "Series equivalent": 3.0,
+        "Parallel equivalent": 3.0,
+        "Source current": 4.0,
+        "Total dissipated power": 48.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [1e-08, 100000000.0] ohm 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1e-08, 100000000.0",
+        "unit": "ohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 100000000.00000001,
+        "Series equivalent": 100000000.00000001,
+        "Parallel equivalent": 9.999999999999999e-09,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "series [1e-08, 100000000.0] ohm 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1e-08, 100000000.0",
+        "unit": "ohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 100000000.00000001,
+        "Series equivalent": 100000000.00000001,
+        "Parallel equivalent": 9.999999999999999e-09,
+        "Source current": 1.2e-07,
+        "Total dissipated power": 1.4399999999999998e-06
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [1e-08, 100000000.0] ohm 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1e-08, 100000000.0",
+        "unit": "ohm",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent resistance": 9.999999999999999e-09,
+        "Series equivalent": 100000000.00000001,
+        "Parallel equivalent": 9.999999999999999e-09,
+        "Source current": 0.0,
+        "Total dissipated power": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "parallel [1e-08, 100000000.0] ohm 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1e-08, 100000000.0",
+        "unit": "ohm",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent resistance": 9.999999999999999e-09,
+        "Series equivalent": 100000000.00000001,
+        "Parallel equivalent": 9.999999999999999e-09,
+        "Source current": 1200000000.0000002,
+        "Total dissipated power": 14400000000.000002
+      }
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "zero",
+      "overrides": {
+        "values": "0, 10"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "negative",
+      "overrides": {
+        "values": "-1, 10"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "bad_list",
+      "overrides": {
+        "values": "1,,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "too_many",
+      "overrides": {
+        "values": "1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "empty",
+      "overrides": {
+        "values": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "bad_unit",
+      "overrides": {
+        "unit": "unknown"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "name": "negative_voltage",
+      "overrides": {
+        "v": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [10, 20] uf 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "10, 20",
+        "unit": "uf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 6.666666666666667,
+        "Series equivalent": 6.666666666666667,
+        "Parallel equivalent": 30.0,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [10, 20] uf 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "10, 20",
+        "unit": "uf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 6.666666666666667,
+        "Series equivalent": 6.666666666666667,
+        "Parallel equivalent": 30.0,
+        "Source charge magnitude": 80.0,
+        "Stored energy": 0.00048
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [10, 20] uf 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "10, 20",
+        "unit": "uf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 30.0,
+        "Series equivalent": 6.666666666666667,
+        "Parallel equivalent": 30.0,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [10, 20] uf 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "10, 20",
+        "unit": "uf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 30.0,
+        "Series equivalent": 6.666666666666667,
+        "Parallel equivalent": 30.0,
+        "Source charge magnitude": 360.0,
+        "Stored energy": 0.00216
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [1, 2, 3] nf 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1, 2, 3",
+        "unit": "nf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 0.0005454545454545455,
+        "Series equivalent": 0.0005454545454545455,
+        "Parallel equivalent": 0.006,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [1, 2, 3] nf 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1, 2, 3",
+        "unit": "nf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 0.0005454545454545455,
+        "Series equivalent": 0.0005454545454545455,
+        "Parallel equivalent": 0.006,
+        "Source charge magnitude": 0.006545454545454545,
+        "Stored energy": 3.927272727272727e-08
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [1, 2, 3] nf 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1, 2, 3",
+        "unit": "nf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 0.006,
+        "Series equivalent": 0.0005454545454545455,
+        "Parallel equivalent": 0.006,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [1, 2, 3] nf 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1, 2, 3",
+        "unit": "nf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 0.006,
+        "Series equivalent": 0.0005454545454545455,
+        "Parallel equivalent": 0.006,
+        "Source charge magnitude": 0.072,
+        "Stored energy": 4.32e-07
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [3] pf 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "3",
+        "unit": "pf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 3e-06,
+        "Series equivalent": 3e-06,
+        "Parallel equivalent": 3e-06,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [3] pf 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "3",
+        "unit": "pf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 3e-06,
+        "Series equivalent": 3e-06,
+        "Parallel equivalent": 3e-06,
+        "Source charge magnitude": 3.6e-05,
+        "Stored energy": 2.16e-10
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [3] pf 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "3",
+        "unit": "pf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 3e-06,
+        "Series equivalent": 3e-06,
+        "Parallel equivalent": 3e-06,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [3] pf 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "3",
+        "unit": "pf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 3e-06,
+        "Series equivalent": 3e-06,
+        "Parallel equivalent": 3e-06,
+        "Source charge magnitude": 3.6e-05,
+        "Stored energy": 2.16e-10
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [0.125, 3.5] mf 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "0.125, 3.5",
+        "unit": "mf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 120.6896551724138,
+        "Series equivalent": 120.6896551724138,
+        "Parallel equivalent": 3625.0,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [0.125, 3.5] mf 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "0.125, 3.5",
+        "unit": "mf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 120.6896551724138,
+        "Series equivalent": 120.6896551724138,
+        "Parallel equivalent": 3625.0,
+        "Source charge magnitude": 1448.2758620689656,
+        "Stored energy": 0.008689655172413793
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [0.125, 3.5] mf 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "0.125, 3.5",
+        "unit": "mf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 3625.0,
+        "Series equivalent": 120.6896551724138,
+        "Parallel equivalent": 3625.0,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [0.125, 3.5] mf 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "0.125, 3.5",
+        "unit": "mf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 3625.0,
+        "Series equivalent": 120.6896551724138,
+        "Parallel equivalent": 3625.0,
+        "Source charge magnitude": 43500.0,
+        "Stored energy": 0.261
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [1e-05, 10000.0] uf 0 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1e-05, 10000.0",
+        "unit": "uf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 9.99999999e-06,
+        "Series equivalent": 9.99999999e-06,
+        "Parallel equivalent": 10000.00001,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "series [1e-05, 10000.0] uf 12 V",
+      "overrides": {
+        "topology": "series",
+        "values": "1e-05, 10000.0",
+        "unit": "uf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 9.99999999e-06,
+        "Series equivalent": 9.99999999e-06,
+        "Parallel equivalent": 10000.00001,
+        "Source charge magnitude": 0.00011999999988,
+        "Stored energy": 7.1999999928e-10
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [1e-05, 10000.0] uf 0 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1e-05, 10000.0",
+        "unit": "uf",
+        "v": "0"
+      },
+      "expected": {
+        "Equivalent capacitance": 10000.00001,
+        "Series equivalent": 9.99999999e-06,
+        "Parallel equivalent": 10000.00001,
+        "Source charge magnitude": 0.0,
+        "Stored energy": 0.0
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "parallel [1e-05, 10000.0] uf 12 V",
+      "overrides": {
+        "topology": "parallel",
+        "values": "1e-05, 10000.0",
+        "unit": "uf",
+        "v": "12"
+      },
+      "expected": {
+        "Equivalent capacitance": 10000.00001,
+        "Series equivalent": 9.99999999e-06,
+        "Parallel equivalent": 10000.00001,
+        "Source charge magnitude": 120000.00012,
+        "Stored energy": 0.72000000072
+      }
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "zero",
+      "overrides": {
+        "values": "0, 10"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "negative",
+      "overrides": {
+        "values": "-1, 10"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "bad_list",
+      "overrides": {
+        "values": "1,,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "too_many",
+      "overrides": {
+        "values": "1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "empty",
+      "overrides": {
+        "values": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "bad_unit",
+      "overrides": {
+        "unit": "unknown"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "name": "negative_voltage",
+      "overrides": {
+        "v": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 0 lead",
+      "overrides": {
+        "phase": "single",
+        "pf": "0",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 0.0,
+        "Apparent power": 4000.0,
+        "Reactive power": -4000.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -90.0,
+        "Power factor": 0.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 0 lag",
+      "overrides": {
+        "phase": "single",
+        "pf": "0",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 0.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 4000.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 90.0,
+        "Power factor": 0.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 0.6 lead",
+      "overrides": {
+        "phase": "single",
+        "pf": "0.6",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 2400.0,
+        "Apparent power": 4000.0,
+        "Reactive power": -3200.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse single 0.6 lead",
+      "overrides": {
+        "phase": "single",
+        "mode": "current",
+        "kw": "2.4",
+        "pf": "0.6",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 2400.0,
+        "Apparent power": 4000.0,
+        "Reactive power": -3200.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 0.6 lag",
+      "overrides": {
+        "phase": "single",
+        "pf": "0.6",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 2400.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 3200.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse single 0.6 lag",
+      "overrides": {
+        "phase": "single",
+        "mode": "current",
+        "kw": "2.4",
+        "pf": "0.6",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 2400.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 3200.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 0.8 lead",
+      "overrides": {
+        "phase": "single",
+        "pf": "0.8",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 3200.0,
+        "Apparent power": 3999.9999999999995,
+        "Reactive power": -2399.999999999999,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse single 0.8 lead",
+      "overrides": {
+        "phase": "single",
+        "mode": "current",
+        "kw": "3.2",
+        "pf": "0.8",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 3200.0,
+        "Apparent power": 3999.9999999999995,
+        "Reactive power": -2399.999999999999,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 0.8 lag",
+      "overrides": {
+        "phase": "single",
+        "pf": "0.8",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 3200.0,
+        "Apparent power": 3999.9999999999995,
+        "Reactive power": 2399.999999999999,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse single 0.8 lag",
+      "overrides": {
+        "phase": "single",
+        "mode": "current",
+        "kw": "3.2",
+        "pf": "0.8",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 3200.0,
+        "Apparent power": 3999.9999999999995,
+        "Reactive power": 2399.999999999999,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 1 lead",
+      "overrides": {
+        "phase": "single",
+        "pf": "1",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 4000.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse single 1 lead",
+      "overrides": {
+        "phase": "single",
+        "mode": "current",
+        "kw": "4.0",
+        "pf": "1",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 4000.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "single 1 lag",
+      "overrides": {
+        "phase": "single",
+        "pf": "1",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 4000.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse single 1 lag",
+      "overrides": {
+        "phase": "single",
+        "mode": "current",
+        "kw": "4.0",
+        "pf": "1",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 4000.0,
+        "Apparent power": 4000.0,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 0 lead",
+      "overrides": {
+        "phase": "three",
+        "pf": "0",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 0.0,
+        "Apparent power": 6928.203230275511,
+        "Reactive power": -6928.203230275511,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -90.0,
+        "Power factor": 0.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 0 lag",
+      "overrides": {
+        "phase": "three",
+        "pf": "0",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 0.0,
+        "Apparent power": 6928.203230275511,
+        "Reactive power": 6928.203230275511,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 90.0,
+        "Power factor": 0.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 0.6 lead",
+      "overrides": {
+        "phase": "three",
+        "pf": "0.6",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 4156.921938165306,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": -5542.562584220408,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse three 0.6 lead",
+      "overrides": {
+        "phase": "three",
+        "mode": "current",
+        "kw": "4.156921938165306",
+        "pf": "0.6",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 4156.921938165306,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": -5542.562584220408,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 0.6 lag",
+      "overrides": {
+        "phase": "three",
+        "pf": "0.6",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 4156.921938165306,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": 5542.562584220408,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse three 0.6 lag",
+      "overrides": {
+        "phase": "three",
+        "mode": "current",
+        "kw": "4.156921938165306",
+        "pf": "0.6",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 4156.921938165306,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": 5542.562584220408,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 53.13010235415599,
+        "Power factor": 0.6
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 0.8 lead",
+      "overrides": {
+        "phase": "three",
+        "pf": "0.8",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 5542.562584220408,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": -4156.921938165305,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse three 0.8 lead",
+      "overrides": {
+        "phase": "three",
+        "mode": "current",
+        "kw": "5.542562584220408",
+        "pf": "0.8",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 5542.562584220408,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": -4156.921938165305,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 0.8 lag",
+      "overrides": {
+        "phase": "three",
+        "pf": "0.8",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 5542.562584220408,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": 4156.921938165305,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse three 0.8 lag",
+      "overrides": {
+        "phase": "three",
+        "mode": "current",
+        "kw": "5.542562584220408",
+        "pf": "0.8",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 5542.562584220408,
+        "Apparent power": 6928.20323027551,
+        "Reactive power": 4156.921938165305,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 36.86989764584401,
+        "Power factor": 0.8
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 1 lead",
+      "overrides": {
+        "phase": "three",
+        "pf": "1",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 6928.203230275511,
+        "Apparent power": 6928.203230275511,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse three 1 lead",
+      "overrides": {
+        "phase": "three",
+        "mode": "current",
+        "kw": "6.9282032302755105",
+        "pf": "1",
+        "direction": "lead"
+      },
+      "expected": {
+        "Real power": 6928.203230275511,
+        "Apparent power": 6928.203230275511,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": -0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "three 1 lag",
+      "overrides": {
+        "phase": "three",
+        "pf": "1",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 6928.203230275511,
+        "Apparent power": 6928.203230275511,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "inverse three 1 lag",
+      "overrides": {
+        "phase": "three",
+        "mode": "current",
+        "kw": "6.9282032302755105",
+        "pf": "1",
+        "direction": "lag"
+      },
+      "expected": {
+        "Real power": 6928.203230275511,
+        "Apparent power": 6928.203230275511,
+        "Reactive power": 0.0,
+        "RMS line current": 10.0,
+        "Phase angle (voltage minus current)": 0.0,
+        "Power factor": 1.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "zero current",
+      "overrides": {
+        "a": "0"
+      },
+      "expected": {
+        "Real power": 0.0,
+        "Apparent power": 0.0,
+        "Reactive power": 0.0,
+        "RMS line current": 0.0
+      }
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "zero_v",
+      "overrides": {
+        "v": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "over_pf",
+      "overrides": {
+        "pf": "1.01"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "negative_pf",
+      "overrides": {
+        "pf": "-0.1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "undefined_current",
+      "overrides": {
+        "mode": "current",
+        "pf": "0",
+        "kw": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "negative_current",
+      "overrides": {
+        "a": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "name": "empty",
+      "overrides": {
+        "a": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "none 10 0.8 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "1",
+        "topology": "none"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 7.5,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 10.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "single 10 0.8 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "1",
+        "topology": "single"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 7.5,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 10.0,
+        "Ideal capacitance per branch": 149.20775914865186,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "wye 10 0.8 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "1",
+        "topology": "wye"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 7.5,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 10.0,
+        "Ideal capacitance per branch": 149.20775914865186,
+        "RMS voltage per branch": 230.94010767585033
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "delta 10 0.8 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "1",
+        "topology": "delta"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 7.5,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 10.0,
+        "Ideal capacitance per branch": 49.73591971621729,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "none 100 0.75 0.93",
+      "overrides": {
+        "kw": "100",
+        "initial": "0.75",
+        "target": "0.93",
+        "topology": "none"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 48.669181445187235,
+        "Initial reactive power": 88.1917103688197,
+        "Target reactive power": 39.522528923632464,
+        "Initial apparent power": 133.33333333333334,
+        "Target apparent power": 107.5268817204301
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "single 100 0.75 0.93",
+      "overrides": {
+        "kw": "100",
+        "initial": "0.75",
+        "target": "0.93",
+        "topology": "single"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 48.669181445187235,
+        "Initial reactive power": 88.1917103688197,
+        "Target reactive power": 39.522528923632464,
+        "Initial apparent power": 133.33333333333334,
+        "Target apparent power": 107.5268817204301,
+        "Ideal capacitance per branch": 968.2426004047379,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "wye 100 0.75 0.93",
+      "overrides": {
+        "kw": "100",
+        "initial": "0.75",
+        "target": "0.93",
+        "topology": "wye"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 48.669181445187235,
+        "Initial reactive power": 88.1917103688197,
+        "Target reactive power": 39.522528923632464,
+        "Initial apparent power": 133.33333333333334,
+        "Target apparent power": 107.5268817204301,
+        "Ideal capacitance per branch": 968.2426004047378,
+        "RMS voltage per branch": 230.94010767585033
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "delta 100 0.75 0.93",
+      "overrides": {
+        "kw": "100",
+        "initial": "0.75",
+        "target": "0.93",
+        "topology": "delta"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 48.669181445187235,
+        "Initial reactive power": 88.1917103688197,
+        "Target reactive power": 39.522528923632464,
+        "Initial apparent power": 133.33333333333334,
+        "Target apparent power": 107.5268817204301,
+        "Ideal capacitance per branch": 322.74753346824593,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "none 2 0.6 0.8",
+      "overrides": {
+        "kw": "2",
+        "initial": "0.6",
+        "target": "0.8",
+        "topology": "none"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 1.166666666666667,
+        "Initial reactive power": 2.666666666666667,
+        "Target reactive power": 1.5,
+        "Initial apparent power": 3.3333333333333335,
+        "Target apparent power": 2.5
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "single 2 0.6 0.8",
+      "overrides": {
+        "kw": "2",
+        "initial": "0.6",
+        "target": "0.8",
+        "topology": "single"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 1.166666666666667,
+        "Initial reactive power": 2.666666666666667,
+        "Target reactive power": 1.5,
+        "Initial apparent power": 3.3333333333333335,
+        "Target apparent power": 2.5,
+        "Ideal capacitance per branch": 23.210095867568075,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "wye 2 0.6 0.8",
+      "overrides": {
+        "kw": "2",
+        "initial": "0.6",
+        "target": "0.8",
+        "topology": "wye"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 1.166666666666667,
+        "Initial reactive power": 2.666666666666667,
+        "Target reactive power": 1.5,
+        "Initial apparent power": 3.3333333333333335,
+        "Target apparent power": 2.5,
+        "Ideal capacitance per branch": 23.21009586756807,
+        "RMS voltage per branch": 230.94010767585033
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "delta 2 0.6 0.8",
+      "overrides": {
+        "kw": "2",
+        "initial": "0.6",
+        "target": "0.8",
+        "topology": "delta"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 1.166666666666667,
+        "Initial reactive power": 2.666666666666667,
+        "Target reactive power": 1.5,
+        "Initial apparent power": 3.3333333333333335,
+        "Target apparent power": 2.5,
+        "Ideal capacitance per branch": 7.736698622522692,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "none 10 1 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "1",
+        "target": "1",
+        "topology": "none"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 10.0,
+        "Target apparent power": 10.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "single 10 1 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "1",
+        "target": "1",
+        "topology": "single"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 10.0,
+        "Target apparent power": 10.0,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "wye 10 1 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "1",
+        "target": "1",
+        "topology": "wye"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 10.0,
+        "Target apparent power": 10.0,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 230.94010767585033
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "delta 10 1 1",
+      "overrides": {
+        "kw": "10",
+        "initial": "1",
+        "target": "1",
+        "topology": "delta"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 10.0,
+        "Target apparent power": 10.0,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "none 0 0.8 0.9",
+      "overrides": {
+        "kw": "0",
+        "initial": "0.8",
+        "target": "0.9",
+        "topology": "none"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 0.0,
+        "Target apparent power": 0.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "single 0 0.8 0.9",
+      "overrides": {
+        "kw": "0",
+        "initial": "0.8",
+        "target": "0.9",
+        "topology": "single"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 0.0,
+        "Target apparent power": 0.0,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "wye 0 0.8 0.9",
+      "overrides": {
+        "kw": "0",
+        "initial": "0.8",
+        "target": "0.9",
+        "topology": "wye"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 0.0,
+        "Target apparent power": 0.0,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 230.94010767585033
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "delta 0 0.8 0.9",
+      "overrides": {
+        "kw": "0",
+        "initial": "0.8",
+        "target": "0.9",
+        "topology": "delta"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 0.0,
+        "Target reactive power": 0.0,
+        "Initial apparent power": 0.0,
+        "Target apparent power": 0.0,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "none 10 0.8 0.8",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "0.8",
+        "topology": "none"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 7.5,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 12.5
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "single 10 0.8 0.8",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "0.8",
+        "topology": "single"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 7.5,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 12.5,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "wye 10 0.8 0.8",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "0.8",
+        "topology": "wye"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 7.5,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 12.5,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 230.94010767585033
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "delta 10 0.8 0.8",
+      "overrides": {
+        "kw": "10",
+        "initial": "0.8",
+        "target": "0.8",
+        "topology": "delta"
+      },
+      "expected": {
+        "Ideal compensation magnitude": 0.0,
+        "Initial reactive power": 7.5,
+        "Target reactive power": 7.5,
+        "Initial apparent power": 12.5,
+        "Target apparent power": 12.5,
+        "Ideal capacitance per branch": 0.0,
+        "RMS voltage per branch": 400.0
+      }
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "lower_target",
+      "overrides": {
+        "initial": "0.9",
+        "target": "0.8"
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "zero_initial",
+      "overrides": {
+        "initial": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "over_target",
+      "overrides": {
+        "target": "1.01"
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "negative_power",
+      "overrides": {
+        "kw": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "zero_freq",
+      "overrides": {
+        "topology": "wye",
+        "hz": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "zero_voltage",
+      "overrides": {
+        "topology": "delta",
+        "v": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "name": "empty",
+      "overrides": {
+        "initial": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lag R=0.02 L=10 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 2.0,
+        "Signed voltage drop percent": 8.333333333333334,
+        "Conductor resistive loss": 10.0,
+        "Estimated receiving voltage": 22.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lag R=0.001 L=10 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lag",
+        "r": "0.001",
+        "x": "0.03",
+        "pf": "0.6",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.1,
+        "Signed voltage drop percent": 0.4166666666666667,
+        "Conductor resistive loss": 0.5,
+        "Estimated receiving voltage": 23.9
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lag R=0.02 L=0 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "1",
+        "length": "0",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lag R=0.02 L=10 I=0",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "0",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lag R=0.2 L=100 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lag",
+        "r": "0.2",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "100",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 200.0,
+        "Signed voltage drop percent": 833.3333333333334,
+        "Conductor resistive loss": 1000.0,
+        "Estimated receiving voltage": "Outside model range"
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lead R=0.02 L=10 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 2.0,
+        "Signed voltage drop percent": 8.333333333333334,
+        "Conductor resistive loss": 10.0,
+        "Estimated receiving voltage": 22.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lead R=0.001 L=10 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lead",
+        "r": "0.001",
+        "x": "0.03",
+        "pf": "0.6",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.1,
+        "Signed voltage drop percent": 0.4166666666666667,
+        "Conductor resistive loss": 0.5,
+        "Estimated receiving voltage": 23.9
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lead R=0.02 L=0 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "1",
+        "length": "0",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lead R=0.02 L=10 I=0",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "0",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "dc lead R=0.2 L=100 I=5",
+      "overrides": {
+        "circuit": "dc",
+        "direction": "lead",
+        "r": "0.2",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "100",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 200.0,
+        "Signed voltage drop percent": 833.3333333333334,
+        "Conductor resistive loss": 1000.0,
+        "Estimated receiving voltage": "Outside model range"
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lag R=0.02 L=10 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 1.9,
+        "Signed voltage drop percent": 7.916666666666667,
+        "Conductor resistive loss": 10.0,
+        "Estimated receiving voltage": 22.1
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lag R=0.001 L=10 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lag",
+        "r": "0.001",
+        "x": "0.03",
+        "pf": "0.6",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 2.46,
+        "Signed voltage drop percent": 10.25,
+        "Conductor resistive loss": 0.5,
+        "Estimated receiving voltage": 21.54
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lag R=0.02 L=0 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "1",
+        "length": "0",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lag R=0.02 L=10 I=0",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "0",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lag R=0.2 L=100 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lag",
+        "r": "0.2",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "100",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 163.0,
+        "Signed voltage drop percent": 679.1666666666666,
+        "Conductor resistive loss": 1000.0,
+        "Estimated receiving voltage": "Outside model range"
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lead R=0.02 L=10 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 1.3000000000000003,
+        "Signed voltage drop percent": 5.416666666666668,
+        "Conductor resistive loss": 10.0,
+        "Estimated receiving voltage": 22.7
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lead R=0.001 L=10 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lead",
+        "r": "0.001",
+        "x": "0.03",
+        "pf": "0.6",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": -2.34,
+        "Signed voltage drop percent": -9.75,
+        "Conductor resistive loss": 0.5,
+        "Estimated receiving voltage": 26.34
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lead R=0.02 L=0 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "1",
+        "length": "0",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lead R=0.02 L=10 I=0",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "0",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "single lead R=0.2 L=100 I=5",
+      "overrides": {
+        "circuit": "single",
+        "direction": "lead",
+        "r": "0.2",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "100",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 157.0,
+        "Signed voltage drop percent": 654.1666666666666,
+        "Conductor resistive loss": 1000.0,
+        "Estimated receiving voltage": "Outside model range"
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lag R=0.02 L=10 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 1.6454482671904334,
+        "Signed voltage drop percent": 6.856034446626805,
+        "Conductor resistive loss": 15.0,
+        "Estimated receiving voltage": 22.35455173280957
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lag R=0.001 L=10 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lag",
+        "r": "0.001",
+        "x": "0.03",
+        "pf": "0.6",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 2.130422493309719,
+        "Signed voltage drop percent": 8.876760388790496,
+        "Conductor resistive loss": 0.75,
+        "Estimated receiving voltage": 21.86957750669028
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lag R=0.02 L=0 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "1",
+        "length": "0",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lag R=0.02 L=10 I=0",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lag",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "0",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lag R=0.2 L=100 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lag",
+        "r": "0.2",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "100",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 141.16214081686348,
+        "Signed voltage drop percent": 588.1755867369312,
+        "Conductor resistive loss": 1500.0000000000002,
+        "Estimated receiving voltage": "Outside model range"
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lead R=0.02 L=10 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 1.1258330249197703,
+        "Signed voltage drop percent": 4.69097093716571,
+        "Conductor resistive loss": 15.0,
+        "Estimated receiving voltage": 22.87416697508023
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lead R=0.001 L=10 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lead",
+        "r": "0.001",
+        "x": "0.03",
+        "pf": "0.6",
+        "length": "10",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": -2.026499444855586,
+        "Signed voltage drop percent": -8.443747686898275,
+        "Conductor resistive loss": 0.75,
+        "Estimated receiving voltage": 26.026499444855585
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lead R=0.02 L=0 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "1",
+        "length": "0",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lead R=0.02 L=10 I=0",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lead",
+        "r": "0.02",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "10",
+        "a": "0",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 0.0,
+        "Signed voltage drop percent": 0.0,
+        "Conductor resistive loss": 0.0,
+        "Estimated receiving voltage": 24.0
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "three lead R=0.2 L=100 I=5",
+      "overrides": {
+        "circuit": "three",
+        "direction": "lead",
+        "r": "0.2",
+        "x": "0.005",
+        "pf": "0.8",
+        "length": "100",
+        "a": "5",
+        "v": "24"
+      },
+      "expected": {
+        "Estimated signed voltage drop": 135.96598839415685,
+        "Signed voltage drop percent": 566.5249516423202,
+        "Conductor resistive loss": 1500.0000000000002,
+        "Estimated receiving voltage": "Outside model range"
+      }
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "zero_supply",
+      "overrides": {
+        "v": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "negative_length",
+      "overrides": {
+        "length": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "negative_r",
+      "overrides": {
+        "r": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "bad_pf",
+      "overrides": {
+        "circuit": "single",
+        "pf": "1.1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "negative_x",
+      "overrides": {
+        "circuit": "three",
+        "x": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "name": "empty",
+      "overrides": {
+        "a": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=10 L=10 C=1 f=1000",
+      "overrides": {
+        "r": "10",
+        "l": "10",
+        "c": "1",
+        "hz": "1000",
+        "v": "1"
+      },
+      "expected": {
+        "Impedance magnitude": 96.84078516317487,
+        "Net reactance": -96.32309002009949,
+        "Impedance phase angle": -84.07294186830961,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.010326227718156345,
+        "Real power": 0.0010663097888722038,
+        "Series quality factor": 10.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          9999.005000498799
+        ],
+        [
+          28.3021958306234,
+          5621.643866696062
+        ],
+        [
+          50.329212104487034,
+          3159.1312096840807
+        ],
+        [
+          89.49940160889103,
+          1772.6842028249084
+        ],
+        [
+          159.15494309189535,
+          990.050503762308
+        ],
+        [
+          283.021958306234,
+          544.6503408452571
+        ],
+        [
+          503.2921210448704,
+          284.7806173179628
+        ],
+        [
+          894.9940160889103,
+          122.00432066878685
+        ],
+        [
+          1591.5494309189535,
+          10.0
+        ],
+        [
+          2830.21958306234,
+          122.00432066878689
+        ],
+        [
+          5032.921210448704,
+          284.7806173179628
+        ],
+        [
+          8949.940160889102,
+          544.6503408452572
+        ],
+        [
+          15915.494309189535,
+          990.050503762308
+        ],
+        [
+          28302.1958306234,
+          1772.6842028249087
+        ],
+        [
+          50329.21210448704,
+          3159.1312096840797
+        ],
+        [
+          89499.40160889103,
+          5621.643866696063
+        ],
+        [
+          159154.94309189534,
+          9999.005000498799
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=10 L=10 C=1 f=1591.5494309189535",
+      "overrides": {
+        "r": "10",
+        "l": "10",
+        "c": "1",
+        "hz": "1591.5494309189535",
+        "v": "1"
+      },
+      "expected": {
+        "Impedance magnitude": 10.0,
+        "Net reactance": 0.0,
+        "Impedance phase angle": 0.0,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.1,
+        "Real power": 0.1,
+        "Series quality factor": 10.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          9999.005000498799
+        ],
+        [
+          28.3021958306234,
+          5621.643866696062
+        ],
+        [
+          50.329212104487034,
+          3159.1312096840807
+        ],
+        [
+          89.49940160889103,
+          1772.6842028249084
+        ],
+        [
+          159.15494309189535,
+          990.050503762308
+        ],
+        [
+          283.021958306234,
+          544.6503408452571
+        ],
+        [
+          503.2921210448704,
+          284.7806173179628
+        ],
+        [
+          894.9940160889103,
+          122.00432066878685
+        ],
+        [
+          1591.5494309189535,
+          10.0
+        ],
+        [
+          2830.21958306234,
+          122.00432066878689
+        ],
+        [
+          5032.921210448704,
+          284.7806173179628
+        ],
+        [
+          8949.940160889102,
+          544.6503408452572
+        ],
+        [
+          15915.494309189535,
+          990.050503762308
+        ],
+        [
+          28302.1958306234,
+          1772.6842028249087
+        ],
+        [
+          50329.21210448704,
+          3159.1312096840797
+        ],
+        [
+          89499.40160889103,
+          5621.643866696063
+        ],
+        [
+          159154.94309189534,
+          9999.005000498799
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=10 L=10 C=1 f=795.7747154594767",
+      "overrides": {
+        "r": "10",
+        "l": "10",
+        "c": "1",
+        "hz": "795.7747154594767",
+        "v": "1"
+      },
+      "expected": {
+        "Impedance magnitude": 150.33296378372907,
+        "Net reactance": -150.0,
+        "Impedance phase angle": -86.18592516570965,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.006651901052377394,
+        "Real power": 0.00044247787610619474,
+        "Series quality factor": 10.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          9999.005000498799
+        ],
+        [
+          28.3021958306234,
+          5621.643866696062
+        ],
+        [
+          50.329212104487034,
+          3159.1312096840807
+        ],
+        [
+          89.49940160889103,
+          1772.6842028249084
+        ],
+        [
+          159.15494309189535,
+          990.050503762308
+        ],
+        [
+          283.021958306234,
+          544.6503408452571
+        ],
+        [
+          503.2921210448704,
+          284.7806173179628
+        ],
+        [
+          894.9940160889103,
+          122.00432066878685
+        ],
+        [
+          1591.5494309189535,
+          10.0
+        ],
+        [
+          2830.21958306234,
+          122.00432066878689
+        ],
+        [
+          5032.921210448704,
+          284.7806173179628
+        ],
+        [
+          8949.940160889102,
+          544.6503408452572
+        ],
+        [
+          15915.494309189535,
+          990.050503762308
+        ],
+        [
+          28302.1958306234,
+          1772.6842028249087
+        ],
+        [
+          50329.21210448704,
+          3159.1312096840797
+        ],
+        [
+          89499.40160889103,
+          5621.643866696063
+        ],
+        [
+          159154.94309189534,
+          9999.005000498799
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=10 L=10 C=1 f=3183.098861837907",
+      "overrides": {
+        "r": "10",
+        "l": "10",
+        "c": "1",
+        "hz": "3183.098861837907",
+        "v": "1"
+      },
+      "expected": {
+        "Impedance magnitude": 150.33296378372907,
+        "Net reactance": 150.0,
+        "Impedance phase angle": 86.18592516570965,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.006651901052377394,
+        "Real power": 0.00044247787610619474,
+        "Series quality factor": 10.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          9999.005000498799
+        ],
+        [
+          28.3021958306234,
+          5621.643866696062
+        ],
+        [
+          50.329212104487034,
+          3159.1312096840807
+        ],
+        [
+          89.49940160889103,
+          1772.6842028249084
+        ],
+        [
+          159.15494309189535,
+          990.050503762308
+        ],
+        [
+          283.021958306234,
+          544.6503408452571
+        ],
+        [
+          503.2921210448704,
+          284.7806173179628
+        ],
+        [
+          894.9940160889103,
+          122.00432066878685
+        ],
+        [
+          1591.5494309189535,
+          10.0
+        ],
+        [
+          2830.21958306234,
+          122.00432066878689
+        ],
+        [
+          5032.921210448704,
+          284.7806173179628
+        ],
+        [
+          8949.940160889102,
+          544.6503408452572
+        ],
+        [
+          15915.494309189535,
+          990.050503762308
+        ],
+        [
+          28302.1958306234,
+          1772.6842028249087
+        ],
+        [
+          50329.21210448704,
+          3159.1312096840797
+        ],
+        [
+          89499.40160889103,
+          5621.643866696063
+        ],
+        [
+          159154.94309189534,
+          9999.005000498799
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1 L=100 C=0.1 f=1000",
+      "overrides": {
+        "r": "1",
+        "l": "100",
+        "c": "0.1",
+        "hz": "1000",
+        "v": "0"
+      },
+      "expected": {
+        "Impedance magnitude": 963.2314192871924,
+        "Net reactance": -963.2309002009948,
+        "Impedance phase angle": -89.94051710870507,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.0,
+        "Real power": 0.0,
+        "Series quality factor": 1000.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          99990.00000500049
+        ],
+        [
+          28.3021958306234,
+          56216.34973382871
+        ],
+        [
+          50.329212104487034,
+          31591.153840909323
+        ],
+        [
+          89.49940160889103,
+          17726.55999607645
+        ],
+        [
+          159.15494309189535,
+          9900.00005050505
+        ],
+        [
+          283.021958306234,
+          5445.585402717091
+        ],
+        [
+          503.2921210448704,
+          2846.0500698336273
+        ],
+        [
+          894.9940160889103,
+          1215.9384960536515
+        ],
+        [
+          1591.5494309189535,
+          1.0
+        ],
+        [
+          2830.21958306234,
+          1215.9384960536524
+        ],
+        [
+          5032.921210448704,
+          2846.0500698336286
+        ],
+        [
+          8949.940160889102,
+          5445.585402717093
+        ],
+        [
+          15915.494309189535,
+          9900.00005050505
+        ],
+        [
+          28302.1958306234,
+          17726.559996076456
+        ],
+        [
+          50329.21210448704,
+          31591.153840909323
+        ],
+        [
+          89499.40160889103,
+          56216.349733828734
+        ],
+        [
+          159154.94309189534,
+          99990.0000050005
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1 L=100 C=0.1 f=1591.5494309189535",
+      "overrides": {
+        "r": "1",
+        "l": "100",
+        "c": "0.1",
+        "hz": "1591.5494309189535",
+        "v": "0"
+      },
+      "expected": {
+        "Impedance magnitude": 1.0,
+        "Net reactance": 0.0,
+        "Impedance phase angle": 0.0,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.0,
+        "Real power": 0.0,
+        "Series quality factor": 1000.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          99990.00000500049
+        ],
+        [
+          28.3021958306234,
+          56216.34973382871
+        ],
+        [
+          50.329212104487034,
+          31591.153840909323
+        ],
+        [
+          89.49940160889103,
+          17726.55999607645
+        ],
+        [
+          159.15494309189535,
+          9900.00005050505
+        ],
+        [
+          283.021958306234,
+          5445.585402717091
+        ],
+        [
+          503.2921210448704,
+          2846.0500698336273
+        ],
+        [
+          894.9940160889103,
+          1215.9384960536515
+        ],
+        [
+          1591.5494309189535,
+          1.0
+        ],
+        [
+          2830.21958306234,
+          1215.9384960536524
+        ],
+        [
+          5032.921210448704,
+          2846.0500698336286
+        ],
+        [
+          8949.940160889102,
+          5445.585402717093
+        ],
+        [
+          15915.494309189535,
+          9900.00005050505
+        ],
+        [
+          28302.1958306234,
+          17726.559996076456
+        ],
+        [
+          50329.21210448704,
+          31591.153840909323
+        ],
+        [
+          89499.40160889103,
+          56216.349733828734
+        ],
+        [
+          159154.94309189534,
+          99990.0000050005
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1 L=100 C=0.1 f=795.7747154594767",
+      "overrides": {
+        "r": "1",
+        "l": "100",
+        "c": "0.1",
+        "hz": "795.7747154594767",
+        "v": "0"
+      },
+      "expected": {
+        "Impedance magnitude": 1500.0003333332963,
+        "Net reactance": -1500.0,
+        "Impedance phase angle": -89.96180281931679,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.0,
+        "Real power": 0.0,
+        "Series quality factor": 1000.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          99990.00000500049
+        ],
+        [
+          28.3021958306234,
+          56216.34973382871
+        ],
+        [
+          50.329212104487034,
+          31591.153840909323
+        ],
+        [
+          89.49940160889103,
+          17726.55999607645
+        ],
+        [
+          159.15494309189535,
+          9900.00005050505
+        ],
+        [
+          283.021958306234,
+          5445.585402717091
+        ],
+        [
+          503.2921210448704,
+          2846.0500698336273
+        ],
+        [
+          894.9940160889103,
+          1215.9384960536515
+        ],
+        [
+          1591.5494309189535,
+          1.0
+        ],
+        [
+          2830.21958306234,
+          1215.9384960536524
+        ],
+        [
+          5032.921210448704,
+          2846.0500698336286
+        ],
+        [
+          8949.940160889102,
+          5445.585402717093
+        ],
+        [
+          15915.494309189535,
+          9900.00005050505
+        ],
+        [
+          28302.1958306234,
+          17726.559996076456
+        ],
+        [
+          50329.21210448704,
+          31591.153840909323
+        ],
+        [
+          89499.40160889103,
+          56216.349733828734
+        ],
+        [
+          159154.94309189534,
+          99990.0000050005
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1 L=100 C=0.1 f=3183.098861837907",
+      "overrides": {
+        "r": "1",
+        "l": "100",
+        "c": "0.1",
+        "hz": "3183.098861837907",
+        "v": "0"
+      },
+      "expected": {
+        "Impedance magnitude": 1500.0003333332963,
+        "Net reactance": 1500.0,
+        "Impedance phase angle": 89.96180281931679,
+        "Ideal resonance frequency": 1591.5494309189535,
+        "RMS current": 0.0,
+        "Real power": 0.0,
+        "Series quality factor": 1000.0
+      },
+      "plotPoints": [
+        [
+          15.915494309189535,
+          99990.00000500049
+        ],
+        [
+          28.3021958306234,
+          56216.34973382871
+        ],
+        [
+          50.329212104487034,
+          31591.153840909323
+        ],
+        [
+          89.49940160889103,
+          17726.55999607645
+        ],
+        [
+          159.15494309189535,
+          9900.00005050505
+        ],
+        [
+          283.021958306234,
+          5445.585402717091
+        ],
+        [
+          503.2921210448704,
+          2846.0500698336273
+        ],
+        [
+          894.9940160889103,
+          1215.9384960536515
+        ],
+        [
+          1591.5494309189535,
+          1.0
+        ],
+        [
+          2830.21958306234,
+          1215.9384960536524
+        ],
+        [
+          5032.921210448704,
+          2846.0500698336286
+        ],
+        [
+          8949.940160889102,
+          5445.585402717093
+        ],
+        [
+          15915.494309189535,
+          9900.00005050505
+        ],
+        [
+          28302.1958306234,
+          17726.559996076456
+        ],
+        [
+          50329.21210448704,
+          31591.153840909323
+        ],
+        [
+          89499.40160889103,
+          56216.349733828734
+        ],
+        [
+          159154.94309189534,
+          99990.0000050005
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=2 L=1 C=100 f=1000",
+      "overrides": {
+        "r": "2",
+        "l": "1",
+        "c": "100",
+        "hz": "1000",
+        "v": "12"
+      },
+      "expected": {
+        "Impedance magnitude": 5.100141879929996,
+        "Net reactance": 4.691635876260633,
+        "Impedance phase angle": 66.91190704852623,
+        "Ideal resonance frequency": 503.2921210448704,
+        "RMS current": 2.3528757204230386,
+        "Real power": 11.072048311512468,
+        "Series quality factor": 1.5811388300841898
+      },
+      "plotPoints": [
+        [
+          5.032921210448704,
+          316.2024683648121
+        ],
+        [
+          8.949940160889103,
+          177.78295689958992
+        ],
+        [
+          15.915494309189533,
+          99.9200180144099
+        ],
+        [
+          28.3021958306234,
+          56.091971644300216
+        ],
+        [
+          50.32921210448704,
+          31.37036818400447
+        ],
+        [
+          89.49940160889103,
+          17.336204711033343
+        ],
+        [
+          159.15494309189535,
+          9.219544457292887
+        ],
+        [
+          283.021958306234,
+          4.3341728463286
+        ],
+        [
+          503.2921210448704,
+          2.0
+        ],
+        [
+          894.9940160889103,
+          4.3341728463286024
+        ],
+        [
+          1591.5494309189535,
+          9.219544457292887
+        ],
+        [
+          2830.21958306234,
+          17.33620471103335
+        ],
+        [
+          5032.921210448704,
+          31.370368184004477
+        ],
+        [
+          8949.940160889102,
+          56.09197164430023
+        ],
+        [
+          15915.494309189535,
+          99.9200180144099
+        ],
+        [
+          28302.195830623397,
+          177.78295689958995
+        ],
+        [
+          50329.21210448704,
+          316.2024683648121
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=2 L=1 C=100 f=503.2921210448704",
+      "overrides": {
+        "r": "2",
+        "l": "1",
+        "c": "100",
+        "hz": "503.2921210448704",
+        "v": "12"
+      },
+      "expected": {
+        "Impedance magnitude": 2.0,
+        "Net reactance": 4.440892098500626e-16,
+        "Impedance phase angle": 1.2722218725854067e-14,
+        "Ideal resonance frequency": 503.2921210448704,
+        "RMS current": 6.0,
+        "Real power": 72.0,
+        "Series quality factor": 1.5811388300841898
+      },
+      "plotPoints": [
+        [
+          5.032921210448704,
+          316.2024683648121
+        ],
+        [
+          8.949940160889103,
+          177.78295689958992
+        ],
+        [
+          15.915494309189533,
+          99.9200180144099
+        ],
+        [
+          28.3021958306234,
+          56.091971644300216
+        ],
+        [
+          50.32921210448704,
+          31.37036818400447
+        ],
+        [
+          89.49940160889103,
+          17.336204711033343
+        ],
+        [
+          159.15494309189535,
+          9.219544457292887
+        ],
+        [
+          283.021958306234,
+          4.3341728463286
+        ],
+        [
+          503.2921210448704,
+          2.0
+        ],
+        [
+          894.9940160889103,
+          4.3341728463286024
+        ],
+        [
+          1591.5494309189535,
+          9.219544457292887
+        ],
+        [
+          2830.21958306234,
+          17.33620471103335
+        ],
+        [
+          5032.921210448704,
+          31.370368184004477
+        ],
+        [
+          8949.940160889102,
+          56.09197164430023
+        ],
+        [
+          15915.494309189535,
+          99.9200180144099
+        ],
+        [
+          28302.195830623397,
+          177.78295689958995
+        ],
+        [
+          50329.21210448704,
+          316.2024683648121
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=2 L=1 C=100 f=251.6460605224352",
+      "overrides": {
+        "r": "2",
+        "l": "1",
+        "c": "100",
+        "hz": "251.6460605224352",
+        "v": "12"
+      },
+      "expected": {
+        "Impedance magnitude": 5.1478150704934995,
+        "Net reactance": -4.743416490252568,
+        "Impedance phase angle": -67.13791085576509,
+        "Ideal resonance frequency": 503.2921210448704,
+        "RMS current": 2.3310860696574345,
+        "Real power": 10.867924528301891,
+        "Series quality factor": 1.5811388300841898
+      },
+      "plotPoints": [
+        [
+          5.032921210448704,
+          316.2024683648121
+        ],
+        [
+          8.949940160889103,
+          177.78295689958992
+        ],
+        [
+          15.915494309189533,
+          99.9200180144099
+        ],
+        [
+          28.3021958306234,
+          56.091971644300216
+        ],
+        [
+          50.32921210448704,
+          31.37036818400447
+        ],
+        [
+          89.49940160889103,
+          17.336204711033343
+        ],
+        [
+          159.15494309189535,
+          9.219544457292887
+        ],
+        [
+          283.021958306234,
+          4.3341728463286
+        ],
+        [
+          503.2921210448704,
+          2.0
+        ],
+        [
+          894.9940160889103,
+          4.3341728463286024
+        ],
+        [
+          1591.5494309189535,
+          9.219544457292887
+        ],
+        [
+          2830.21958306234,
+          17.33620471103335
+        ],
+        [
+          5032.921210448704,
+          31.370368184004477
+        ],
+        [
+          8949.940160889102,
+          56.09197164430023
+        ],
+        [
+          15915.494309189535,
+          99.9200180144099
+        ],
+        [
+          28302.195830623397,
+          177.78295689958995
+        ],
+        [
+          50329.21210448704,
+          316.2024683648121
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=2 L=1 C=100 f=1006.5842420897408",
+      "overrides": {
+        "r": "2",
+        "l": "1",
+        "c": "100",
+        "hz": "1006.5842420897408",
+        "v": "12"
+      },
+      "expected": {
+        "Impedance magnitude": 5.1478150704935,
+        "Net reactance": 4.743416490252569,
+        "Impedance phase angle": 67.13791085576509,
+        "Ideal resonance frequency": 503.2921210448704,
+        "RMS current": 2.331086069657434,
+        "Real power": 10.867924528301888,
+        "Series quality factor": 1.5811388300841898
+      },
+      "plotPoints": [
+        [
+          5.032921210448704,
+          316.2024683648121
+        ],
+        [
+          8.949940160889103,
+          177.78295689958992
+        ],
+        [
+          15.915494309189533,
+          99.9200180144099
+        ],
+        [
+          28.3021958306234,
+          56.091971644300216
+        ],
+        [
+          50.32921210448704,
+          31.37036818400447
+        ],
+        [
+          89.49940160889103,
+          17.336204711033343
+        ],
+        [
+          159.15494309189535,
+          9.219544457292887
+        ],
+        [
+          283.021958306234,
+          4.3341728463286
+        ],
+        [
+          503.2921210448704,
+          2.0
+        ],
+        [
+          894.9940160889103,
+          4.3341728463286024
+        ],
+        [
+          1591.5494309189535,
+          9.219544457292887
+        ],
+        [
+          2830.21958306234,
+          17.33620471103335
+        ],
+        [
+          5032.921210448704,
+          31.370368184004477
+        ],
+        [
+          8949.940160889102,
+          56.09197164430023
+        ],
+        [
+          15915.494309189535,
+          99.9200180144099
+        ],
+        [
+          28302.195830623397,
+          177.78295689958995
+        ],
+        [
+          50329.21210448704,
+          316.2024683648121
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1000000.0 L=0.001 C=1 f=1000",
+      "overrides": {
+        "r": "1000000.0",
+        "l": "0.001",
+        "c": "1",
+        "hz": "1000",
+        "v": "5"
+      },
+      "expected": {
+        "Impedance magnitude": 1000000.0126641479,
+        "Net reactance": -159.14865990658816,
+        "Impedance phase angle": -0.009118546450824654,
+        "Ideal resonance frequency": 159154.94309189534,
+        "RMS current": 4.999999936679261e-06,
+        "Real power": 2.4999999366792617e-05,
+        "Series quality factor": 1e-06
+      },
+      "plotPoints": [
+        [
+          1591.5494309189535,
+          1000000.004999
+        ],
+        [
+          2830.21958306234,
+          1000000.001580139
+        ],
+        [
+          5032.921210448703,
+          1000000.0004990005
+        ],
+        [
+          8949.940160889102,
+          1000000.0001571155
+        ],
+        [
+          15915.494309189535,
+          1000000.000049005
+        ],
+        [
+          28302.1958306234,
+          1000000.0000148272
+        ],
+        [
+          50329.21210448704,
+          1000000.00000405
+        ],
+        [
+          89499.40160889101,
+          1000000.0000007392
+        ],
+        [
+          159154.94309189534,
+          1000000.0
+        ],
+        [
+          283021.958306234,
+          1000000.0000007392
+        ],
+        [
+          503292.1210448704,
+          1000000.00000405
+        ],
+        [
+          894994.0160889103,
+          1000000.0000148272
+        ],
+        [
+          1591549.4309189534,
+          1000000.000049005
+        ],
+        [
+          2830219.58306234,
+          1000000.0001571155
+        ],
+        [
+          5032921.210448704,
+          1000000.0004990005
+        ],
+        [
+          8949940.160889102,
+          1000000.001580139
+        ],
+        [
+          15915494.309189534,
+          1000000.004999
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1000000.0 L=0.001 C=1 f=159154.94309189534",
+      "overrides": {
+        "r": "1000000.0",
+        "l": "0.001",
+        "c": "1",
+        "hz": "159154.94309189534",
+        "v": "5"
+      },
+      "expected": {
+        "Impedance magnitude": 1000000.0,
+        "Net reactance": 0.0,
+        "Impedance phase angle": 0.0,
+        "Ideal resonance frequency": 159154.94309189534,
+        "RMS current": 5e-06,
+        "Real power": 2.5e-05,
+        "Series quality factor": 1e-06
+      },
+      "plotPoints": [
+        [
+          1591.5494309189535,
+          1000000.004999
+        ],
+        [
+          2830.21958306234,
+          1000000.001580139
+        ],
+        [
+          5032.921210448703,
+          1000000.0004990005
+        ],
+        [
+          8949.940160889102,
+          1000000.0001571155
+        ],
+        [
+          15915.494309189535,
+          1000000.000049005
+        ],
+        [
+          28302.1958306234,
+          1000000.0000148272
+        ],
+        [
+          50329.21210448704,
+          1000000.00000405
+        ],
+        [
+          89499.40160889101,
+          1000000.0000007392
+        ],
+        [
+          159154.94309189534,
+          1000000.0
+        ],
+        [
+          283021.958306234,
+          1000000.0000007392
+        ],
+        [
+          503292.1210448704,
+          1000000.00000405
+        ],
+        [
+          894994.0160889103,
+          1000000.0000148272
+        ],
+        [
+          1591549.4309189534,
+          1000000.000049005
+        ],
+        [
+          2830219.58306234,
+          1000000.0001571155
+        ],
+        [
+          5032921.210448704,
+          1000000.0004990005
+        ],
+        [
+          8949940.160889102,
+          1000000.001580139
+        ],
+        [
+          15915494.309189534,
+          1000000.004999
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1000000.0 L=0.001 C=1 f=79577.47154594767",
+      "overrides": {
+        "r": "1000000.0",
+        "l": "0.001",
+        "c": "1",
+        "hz": "79577.47154594767",
+        "v": "5"
+      },
+      "expected": {
+        "Impedance magnitude": 1000000.000001125,
+        "Net reactance": -1.5,
+        "Impedance phase angle": -8.594366926955903e-05,
+        "Ideal resonance frequency": 159154.94309189534,
+        "RMS current": 4.999999999994375e-06,
+        "Real power": 2.499999999994375e-05,
+        "Series quality factor": 1e-06
+      },
+      "plotPoints": [
+        [
+          1591.5494309189535,
+          1000000.004999
+        ],
+        [
+          2830.21958306234,
+          1000000.001580139
+        ],
+        [
+          5032.921210448703,
+          1000000.0004990005
+        ],
+        [
+          8949.940160889102,
+          1000000.0001571155
+        ],
+        [
+          15915.494309189535,
+          1000000.000049005
+        ],
+        [
+          28302.1958306234,
+          1000000.0000148272
+        ],
+        [
+          50329.21210448704,
+          1000000.00000405
+        ],
+        [
+          89499.40160889101,
+          1000000.0000007392
+        ],
+        [
+          159154.94309189534,
+          1000000.0
+        ],
+        [
+          283021.958306234,
+          1000000.0000007392
+        ],
+        [
+          503292.1210448704,
+          1000000.00000405
+        ],
+        [
+          894994.0160889103,
+          1000000.0000148272
+        ],
+        [
+          1591549.4309189534,
+          1000000.000049005
+        ],
+        [
+          2830219.58306234,
+          1000000.0001571155
+        ],
+        [
+          5032921.210448704,
+          1000000.0004990005
+        ],
+        [
+          8949940.160889102,
+          1000000.001580139
+        ],
+        [
+          15915494.309189534,
+          1000000.004999
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "R=1000000.0 L=0.001 C=1 f=318309.8861837907",
+      "overrides": {
+        "r": "1000000.0",
+        "l": "0.001",
+        "c": "1",
+        "hz": "318309.8861837907",
+        "v": "5"
+      },
+      "expected": {
+        "Impedance magnitude": 1000000.000001125,
+        "Net reactance": 1.5,
+        "Impedance phase angle": 8.594366926955903e-05,
+        "Ideal resonance frequency": 159154.94309189534,
+        "RMS current": 4.999999999994375e-06,
+        "Real power": 2.499999999994375e-05,
+        "Series quality factor": 1e-06
+      },
+      "plotPoints": [
+        [
+          1591.5494309189535,
+          1000000.004999
+        ],
+        [
+          2830.21958306234,
+          1000000.001580139
+        ],
+        [
+          5032.921210448703,
+          1000000.0004990005
+        ],
+        [
+          8949.940160889102,
+          1000000.0001571155
+        ],
+        [
+          15915.494309189535,
+          1000000.000049005
+        ],
+        [
+          28302.1958306234,
+          1000000.0000148272
+        ],
+        [
+          50329.21210448704,
+          1000000.00000405
+        ],
+        [
+          89499.40160889101,
+          1000000.0000007392
+        ],
+        [
+          159154.94309189534,
+          1000000.0
+        ],
+        [
+          283021.958306234,
+          1000000.0000007392
+        ],
+        [
+          503292.1210448704,
+          1000000.00000405
+        ],
+        [
+          894994.0160889103,
+          1000000.0000148272
+        ],
+        [
+          1591549.4309189534,
+          1000000.000049005
+        ],
+        [
+          2830219.58306234,
+          1000000.0001571155
+        ],
+        [
+          5032921.210448704,
+          1000000.0004990005
+        ],
+        [
+          8949940.160889102,
+          1000000.001580139
+        ],
+        [
+          15915494.309189534,
+          1000000.004999
+        ]
+      ]
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "zero_r",
+      "overrides": {
+        "r": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "zero_l",
+      "overrides": {
+        "l": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "zero_c",
+      "overrides": {
+        "c": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "zero_freq",
+      "overrides": {
+        "hz": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "negative_v",
+      "overrides": {
+        "v": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "name": "empty",
+      "overrides": {
+        "hz": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 1000:100 current 2",
+      "overrides": {
+        "np": "1000",
+        "ns": "100",
+        "side": "primary",
+        "v": "120",
+        "a": "2"
+      },
+      "expected": {
+        "Secondary voltage": 12.0,
+        "Primary voltage": 120.0,
+        "Secondary current": 2.0,
+        "Primary current": 0.2,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 10.0,
+        "Reflected impedance magnitude": 600.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 1000:100 resistance",
+      "overrides": {
+        "np": "1000",
+        "ns": "100",
+        "side": "primary",
+        "v": "120",
+        "a": "2",
+        "mode": "resistance",
+        "r": "6"
+      },
+      "expected": {
+        "Secondary voltage": 12.0,
+        "Primary voltage": 120.0,
+        "Secondary current": 2.0,
+        "Primary current": 0.2,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 10.0,
+        "Reflected impedance magnitude": 600.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 1000:100 current 2",
+      "overrides": {
+        "np": "1000",
+        "ns": "100",
+        "side": "secondary",
+        "v": "12",
+        "a": "2"
+      },
+      "expected": {
+        "Secondary voltage": 12.0,
+        "Primary voltage": 120.0,
+        "Secondary current": 2.0,
+        "Primary current": 0.2,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 10.0,
+        "Reflected impedance magnitude": 600.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 1000:100 resistance",
+      "overrides": {
+        "np": "1000",
+        "ns": "100",
+        "side": "secondary",
+        "v": "12",
+        "a": "2",
+        "mode": "resistance",
+        "r": "6"
+      },
+      "expected": {
+        "Secondary voltage": 12.0,
+        "Primary voltage": 120.0,
+        "Secondary current": 2.0,
+        "Primary current": 0.2,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 10.0,
+        "Reflected impedance magnitude": 600.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 100:1000 current 2",
+      "overrides": {
+        "np": "100",
+        "ns": "1000",
+        "side": "primary",
+        "v": "12",
+        "a": "2"
+      },
+      "expected": {
+        "Secondary voltage": 120.0,
+        "Primary voltage": 12.0,
+        "Secondary current": 2.0,
+        "Primary current": 20.0,
+        "Ideal apparent power": 240.0,
+        "Primary to secondary turns ratio": 0.1,
+        "Reflected impedance magnitude": 0.6
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 100:1000 resistance",
+      "overrides": {
+        "np": "100",
+        "ns": "1000",
+        "side": "primary",
+        "v": "12",
+        "a": "2",
+        "mode": "resistance",
+        "r": "60"
+      },
+      "expected": {
+        "Secondary voltage": 120.0,
+        "Primary voltage": 12.0,
+        "Secondary current": 2.0,
+        "Primary current": 20.0,
+        "Ideal apparent power": 240.0,
+        "Primary to secondary turns ratio": 0.1,
+        "Reflected impedance magnitude": 0.6
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 100:1000 current 2",
+      "overrides": {
+        "np": "100",
+        "ns": "1000",
+        "side": "secondary",
+        "v": "120",
+        "a": "2"
+      },
+      "expected": {
+        "Secondary voltage": 120.0,
+        "Primary voltage": 12.0,
+        "Secondary current": 2.0,
+        "Primary current": 20.0,
+        "Ideal apparent power": 240.0,
+        "Primary to secondary turns ratio": 0.1,
+        "Reflected impedance magnitude": 0.6
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 100:1000 resistance",
+      "overrides": {
+        "np": "100",
+        "ns": "1000",
+        "side": "secondary",
+        "v": "120",
+        "a": "2",
+        "mode": "resistance",
+        "r": "60"
+      },
+      "expected": {
+        "Secondary voltage": 120.0,
+        "Primary voltage": 12.0,
+        "Secondary current": 2.0,
+        "Primary current": 20.0,
+        "Ideal apparent power": 240.0,
+        "Primary to secondary turns ratio": 0.1,
+        "Reflected impedance magnitude": 0.6
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 100:100 current 1",
+      "overrides": {
+        "np": "100",
+        "ns": "100",
+        "side": "primary",
+        "v": "24",
+        "a": "1"
+      },
+      "expected": {
+        "Secondary voltage": 24.0,
+        "Primary voltage": 24.0,
+        "Secondary current": 1.0,
+        "Primary current": 1.0,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 1.0,
+        "Reflected impedance magnitude": 24.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 100:100 resistance",
+      "overrides": {
+        "np": "100",
+        "ns": "100",
+        "side": "primary",
+        "v": "24",
+        "a": "1",
+        "mode": "resistance",
+        "r": "24"
+      },
+      "expected": {
+        "Secondary voltage": 24.0,
+        "Primary voltage": 24.0,
+        "Secondary current": 1.0,
+        "Primary current": 1.0,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 1.0,
+        "Reflected impedance magnitude": 24.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 100:100 current 1",
+      "overrides": {
+        "np": "100",
+        "ns": "100",
+        "side": "secondary",
+        "v": "24",
+        "a": "1"
+      },
+      "expected": {
+        "Secondary voltage": 24.0,
+        "Primary voltage": 24.0,
+        "Secondary current": 1.0,
+        "Primary current": 1.0,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 1.0,
+        "Reflected impedance magnitude": 24.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 100:100 resistance",
+      "overrides": {
+        "np": "100",
+        "ns": "100",
+        "side": "secondary",
+        "v": "24",
+        "a": "1",
+        "mode": "resistance",
+        "r": "24"
+      },
+      "expected": {
+        "Secondary voltage": 24.0,
+        "Primary voltage": 24.0,
+        "Secondary current": 1.0,
+        "Primary current": 1.0,
+        "Ideal apparent power": 24.0,
+        "Primary to secondary turns ratio": 1.0,
+        "Reflected impedance magnitude": 24.0
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "primary 100:10 current 0",
+      "overrides": {
+        "np": "100",
+        "ns": "10",
+        "side": "primary",
+        "v": "120",
+        "a": "0"
+      },
+      "expected": {
+        "Secondary voltage": 12.0,
+        "Primary voltage": 120.0,
+        "Secondary current": 0.0,
+        "Primary current": 0.0,
+        "Ideal apparent power": 0.0,
+        "Primary to secondary turns ratio": 10.0,
+        "Reflected impedance magnitude": "Open load (ideal)"
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "secondary 100:10 current 0",
+      "overrides": {
+        "np": "100",
+        "ns": "10",
+        "side": "secondary",
+        "v": "12",
+        "a": "0"
+      },
+      "expected": {
+        "Secondary voltage": 12.0,
+        "Primary voltage": 120.0,
+        "Secondary current": 0.0,
+        "Primary current": 0.0,
+        "Ideal apparent power": 0.0,
+        "Primary to secondary turns ratio": 10.0,
+        "Reflected impedance magnitude": "Open load (ideal)"
+      }
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "zero_turns",
+      "overrides": {
+        "ns": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "fractional_turns",
+      "overrides": {
+        "np": "1.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "zero_voltage",
+      "overrides": {
+        "v": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "negative_current",
+      "overrides": {
+        "a": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "zero_load",
+      "overrides": {
+        "mode": "resistance",
+        "r": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "name": "empty",
+      "overrides": {
+        "np": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "4S2P none",
+      "overrides": {
+        "ns": "4",
+        "np": "2",
+        "v": "3.6",
+        "ah": "2.5",
+        "mode": "none"
+      },
+      "expected": {
+        "Nominal pack voltage": 14.4,
+        "Nominal pack capacity": 5.0,
+        "Nominal pack energy": 72.0,
+        "Identical cell count": 8.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "4S2P power",
+      "overrides": {
+        "ns": "4",
+        "np": "2",
+        "v": "3.6",
+        "ah": "2.5",
+        "mode": "power"
+      },
+      "expected": {
+        "Nominal pack voltage": 14.4,
+        "Nominal pack capacity": 5.0,
+        "Nominal pack energy": 72.0,
+        "Identical cell count": 8.0,
+        "Ideal runtime": 6.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "4S2P current",
+      "overrides": {
+        "ns": "4",
+        "np": "2",
+        "v": "3.6",
+        "ah": "2.5",
+        "mode": "current"
+      },
+      "expected": {
+        "Nominal pack voltage": 14.4,
+        "Nominal pack capacity": 5.0,
+        "Nominal pack energy": 72.0,
+        "Identical cell count": 8.0,
+        "Ideal runtime": 5.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "1S1P none",
+      "overrides": {
+        "ns": "1",
+        "np": "1",
+        "v": "1.5",
+        "ah": "1.2",
+        "mode": "none"
+      },
+      "expected": {
+        "Nominal pack voltage": 1.5,
+        "Nominal pack capacity": 1.2,
+        "Nominal pack energy": 1.8,
+        "Identical cell count": 1.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "1S1P power",
+      "overrides": {
+        "ns": "1",
+        "np": "1",
+        "v": "1.5",
+        "ah": "1.2",
+        "mode": "power"
+      },
+      "expected": {
+        "Nominal pack voltage": 1.5,
+        "Nominal pack capacity": 1.2,
+        "Nominal pack energy": 1.8,
+        "Identical cell count": 1.0,
+        "Ideal runtime": 0.15
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "1S1P current",
+      "overrides": {
+        "ns": "1",
+        "np": "1",
+        "v": "1.5",
+        "ah": "1.2",
+        "mode": "current"
+      },
+      "expected": {
+        "Nominal pack voltage": 1.5,
+        "Nominal pack capacity": 1.2,
+        "Nominal pack energy": 1.8,
+        "Identical cell count": 1.0,
+        "Ideal runtime": 1.2
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "8S1P none",
+      "overrides": {
+        "ns": "8",
+        "np": "1",
+        "v": "1.2",
+        "ah": "2",
+        "mode": "none"
+      },
+      "expected": {
+        "Nominal pack voltage": 9.6,
+        "Nominal pack capacity": 2.0,
+        "Nominal pack energy": 19.2,
+        "Identical cell count": 8.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "8S1P power",
+      "overrides": {
+        "ns": "8",
+        "np": "1",
+        "v": "1.2",
+        "ah": "2",
+        "mode": "power"
+      },
+      "expected": {
+        "Nominal pack voltage": 9.6,
+        "Nominal pack capacity": 2.0,
+        "Nominal pack energy": 19.2,
+        "Identical cell count": 8.0,
+        "Ideal runtime": 1.6
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "8S1P current",
+      "overrides": {
+        "ns": "8",
+        "np": "1",
+        "v": "1.2",
+        "ah": "2",
+        "mode": "current"
+      },
+      "expected": {
+        "Nominal pack voltage": 9.6,
+        "Nominal pack capacity": 2.0,
+        "Nominal pack energy": 19.2,
+        "Identical cell count": 8.0,
+        "Ideal runtime": 2.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "1S8P none",
+      "overrides": {
+        "ns": "1",
+        "np": "8",
+        "v": "1.2",
+        "ah": "2",
+        "mode": "none"
+      },
+      "expected": {
+        "Nominal pack voltage": 1.2,
+        "Nominal pack capacity": 16.0,
+        "Nominal pack energy": 19.2,
+        "Identical cell count": 8.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "1S8P power",
+      "overrides": {
+        "ns": "1",
+        "np": "8",
+        "v": "1.2",
+        "ah": "2",
+        "mode": "power"
+      },
+      "expected": {
+        "Nominal pack voltage": 1.2,
+        "Nominal pack capacity": 16.0,
+        "Nominal pack energy": 19.2,
+        "Identical cell count": 8.0,
+        "Ideal runtime": 1.6
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "1S8P current",
+      "overrides": {
+        "ns": "1",
+        "np": "8",
+        "v": "1.2",
+        "ah": "2",
+        "mode": "current"
+      },
+      "expected": {
+        "Nominal pack voltage": 1.2,
+        "Nominal pack capacity": 16.0,
+        "Nominal pack energy": 19.2,
+        "Identical cell count": 8.0,
+        "Ideal runtime": 16.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "100S100P none",
+      "overrides": {
+        "ns": "100",
+        "np": "100",
+        "v": "3.7",
+        "ah": "0.5",
+        "mode": "none"
+      },
+      "expected": {
+        "Nominal pack voltage": 370.0,
+        "Nominal pack capacity": 50.0,
+        "Nominal pack energy": 18500.0,
+        "Identical cell count": 10000.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "100S100P power",
+      "overrides": {
+        "ns": "100",
+        "np": "100",
+        "v": "3.7",
+        "ah": "0.5",
+        "mode": "power"
+      },
+      "expected": {
+        "Nominal pack voltage": 370.0,
+        "Nominal pack capacity": 50.0,
+        "Nominal pack energy": 18500.0,
+        "Identical cell count": 10000.0,
+        "Ideal runtime": 1541.6666666666667
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "100S100P current",
+      "overrides": {
+        "ns": "100",
+        "np": "100",
+        "v": "3.7",
+        "ah": "0.5",
+        "mode": "current"
+      },
+      "expected": {
+        "Nominal pack voltage": 370.0,
+        "Nominal pack capacity": 50.0,
+        "Nominal pack energy": 18500.0,
+        "Identical cell count": 10000.0,
+        "Ideal runtime": 50.0
+      }
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "zero_count",
+      "overrides": {
+        "ns": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "fractional_count",
+      "overrides": {
+        "np": "1.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "zero_ah",
+      "overrides": {
+        "ah": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "negative_v",
+      "overrides": {
+        "v": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "zero_load",
+      "overrides": {
+        "mode": "power",
+        "load": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "zero_current",
+      "overrides": {
+        "mode": "current",
+        "a": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "name": "empty",
+      "overrides": {
+        "v": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 0 from peak",
+      "overrides": {
+        "shape": "sine",
+        "mode": "peak",
+        "value": "10",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 7.071067811865475,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.4142135623730951
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 0 from pp",
+      "overrides": {
+        "shape": "sine",
+        "mode": "pp",
+        "value": "20",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 7.071067811865475,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.4142135623730951
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 0 from ac",
+      "overrides": {
+        "shape": "sine",
+        "mode": "ac",
+        "value": "7.071067811865475",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 7.071067811865475,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.4142135623730951
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 0 from total",
+      "overrides": {
+        "shape": "sine",
+        "mode": "total",
+        "value": "7.071067811865475",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 7.071067811865475,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.4142135623730951
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 5 from peak",
+      "overrides": {
+        "shape": "sine",
+        "mode": "peak",
+        "value": "10",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 8.660254037844387,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 5 from pp",
+      "overrides": {
+        "shape": "sine",
+        "mode": "pp",
+        "value": "20",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 8.660254037844387,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 5 from ac",
+      "overrides": {
+        "shape": "sine",
+        "mode": "ac",
+        "value": "7.071067811865475",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 8.660254037844387,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 10 offset 5 from total",
+      "overrides": {
+        "shape": "sine",
+        "mode": "total",
+        "value": "8.660254037844387",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 7.071067811865475,
+        "Total RMS (AC + DC)": 8.660254037844387,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 3 offset -7 from peak",
+      "overrides": {
+        "shape": "sine",
+        "mode": "peak",
+        "value": "3",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 2.1213203435596424,
+        "Total RMS (AC + DC)": 7.314369419163897,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3671718540493265
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 3 offset -7 from pp",
+      "overrides": {
+        "shape": "sine",
+        "mode": "pp",
+        "value": "6",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 2.1213203435596424,
+        "Total RMS (AC + DC)": 7.314369419163897,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3671718540493265
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 3 offset -7 from ac",
+      "overrides": {
+        "shape": "sine",
+        "mode": "ac",
+        "value": "2.1213203435596424",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 2.1213203435596424,
+        "Total RMS (AC + DC)": 7.314369419163897,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3671718540493265
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 3 offset -7 from total",
+      "overrides": {
+        "shape": "sine",
+        "mode": "total",
+        "value": "7.314369419163897",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 2.1213203435596424,
+        "Total RMS (AC + DC)": 7.314369419163897,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3671718540493265
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset 0 from peak",
+      "overrides": {
+        "shape": "sine",
+        "mode": "peak",
+        "value": "0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset 0 from pp",
+      "overrides": {
+        "shape": "sine",
+        "mode": "pp",
+        "value": "0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset 0 from ac",
+      "overrides": {
+        "shape": "sine",
+        "mode": "ac",
+        "value": "0.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset 0 from total",
+      "overrides": {
+        "shape": "sine",
+        "mode": "total",
+        "value": "0.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset -2 from peak",
+      "overrides": {
+        "shape": "sine",
+        "mode": "peak",
+        "value": "0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset -2 from pp",
+      "overrides": {
+        "shape": "sine",
+        "mode": "pp",
+        "value": "0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset -2 from ac",
+      "overrides": {
+        "shape": "sine",
+        "mode": "ac",
+        "value": "0.0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "sine amplitude 0 offset -2 from total",
+      "overrides": {
+        "shape": "sine",
+        "mode": "total",
+        "value": "2.0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 0 from peak",
+      "overrides": {
+        "shape": "square",
+        "mode": "peak",
+        "value": "10",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 10.0,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 0 from pp",
+      "overrides": {
+        "shape": "square",
+        "mode": "pp",
+        "value": "20",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 10.0,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 0 from ac",
+      "overrides": {
+        "shape": "square",
+        "mode": "ac",
+        "value": "10.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 10.0,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 0 from total",
+      "overrides": {
+        "shape": "square",
+        "mode": "total",
+        "value": "10.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 10.0,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 5 from peak",
+      "overrides": {
+        "shape": "square",
+        "mode": "peak",
+        "value": "10",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 11.180339887498947,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.341640786499874
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 5 from pp",
+      "overrides": {
+        "shape": "square",
+        "mode": "pp",
+        "value": "20",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 11.180339887498947,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.341640786499874
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 5 from ac",
+      "overrides": {
+        "shape": "square",
+        "mode": "ac",
+        "value": "10.0",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 11.180339887498947,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.341640786499874
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 10 offset 5 from total",
+      "overrides": {
+        "shape": "square",
+        "mode": "total",
+        "value": "11.180339887498947",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 10.0,
+        "Total RMS (AC + DC)": 11.180339887498947,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.341640786499874
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 3 offset -7 from peak",
+      "overrides": {
+        "shape": "square",
+        "mode": "peak",
+        "value": "3",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 3.0,
+        "Total RMS (AC + DC)": 7.615773105863909,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3130643285972254
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 3 offset -7 from pp",
+      "overrides": {
+        "shape": "square",
+        "mode": "pp",
+        "value": "6",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 3.0,
+        "Total RMS (AC + DC)": 7.615773105863909,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3130643285972254
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 3 offset -7 from ac",
+      "overrides": {
+        "shape": "square",
+        "mode": "ac",
+        "value": "3.0",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 3.0,
+        "Total RMS (AC + DC)": 7.615773105863909,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3130643285972254
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 3 offset -7 from total",
+      "overrides": {
+        "shape": "square",
+        "mode": "total",
+        "value": "7.615773105863909",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 3.0,
+        "Total RMS (AC + DC)": 7.615773105863909,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.3130643285972254
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset 0 from peak",
+      "overrides": {
+        "shape": "square",
+        "mode": "peak",
+        "value": "0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset 0 from pp",
+      "overrides": {
+        "shape": "square",
+        "mode": "pp",
+        "value": "0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset 0 from ac",
+      "overrides": {
+        "shape": "square",
+        "mode": "ac",
+        "value": "0.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset 0 from total",
+      "overrides": {
+        "shape": "square",
+        "mode": "total",
+        "value": "0.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset -2 from peak",
+      "overrides": {
+        "shape": "square",
+        "mode": "peak",
+        "value": "0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset -2 from pp",
+      "overrides": {
+        "shape": "square",
+        "mode": "pp",
+        "value": "0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset -2 from ac",
+      "overrides": {
+        "shape": "square",
+        "mode": "ac",
+        "value": "0.0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "square amplitude 0 offset -2 from total",
+      "overrides": {
+        "shape": "square",
+        "mode": "total",
+        "value": "2.0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 0 from peak",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "peak",
+        "value": "10",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 5.773502691896258,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 0 from pp",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "pp",
+        "value": "20",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 5.773502691896258,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 0 from ac",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "ac",
+        "value": "5.773502691896258",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 5.773502691896258,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 0 from total",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "total",
+        "value": "5.773502691896258",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 5.773502691896258,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": 10.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 5 from peak",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "peak",
+        "value": "10",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 7.637626158259733,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.9639610121239315
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 5 from pp",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "pp",
+        "value": "20",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 7.637626158259733,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.9639610121239315
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 5 from ac",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "ac",
+        "value": "5.773502691896258",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 7.637626158259733,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.9639610121239315
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 10 offset 5 from total",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "total",
+        "value": "7.637626158259733",
+        "offset": "5"
+      },
+      "expected": {
+        "AC amplitude": 10.0,
+        "Peak-to-peak voltage": 20.0,
+        "AC-only RMS": 5.773502691896258,
+        "Total RMS (AC + DC)": 7.637626158259733,
+        "Minimum instantaneous voltage": -5.0,
+        "Maximum instantaneous voltage": 15.0,
+        "Absolute peak voltage": 15.0,
+        "Total crest factor": 1.9639610121239315
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 3 offset -7 from peak",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "peak",
+        "value": "3",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 1.7320508075688772,
+        "Total RMS (AC + DC)": 7.211102550927978,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.386750490563073
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 3 offset -7 from pp",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "pp",
+        "value": "6",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 1.7320508075688772,
+        "Total RMS (AC + DC)": 7.211102550927978,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.386750490563073
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 3 offset -7 from ac",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "ac",
+        "value": "1.7320508075688772",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 1.7320508075688772,
+        "Total RMS (AC + DC)": 7.211102550927978,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.386750490563073
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 3 offset -7 from total",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "total",
+        "value": "7.211102550927978",
+        "offset": "-7"
+      },
+      "expected": {
+        "AC amplitude": 3.0,
+        "Peak-to-peak voltage": 6.0,
+        "AC-only RMS": 1.7320508075688772,
+        "Total RMS (AC + DC)": 7.211102550927978,
+        "Minimum instantaneous voltage": -10.0,
+        "Maximum instantaneous voltage": -4.0,
+        "Absolute peak voltage": 10.0,
+        "Total crest factor": 1.386750490563073
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset 0 from peak",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "peak",
+        "value": "0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset 0 from pp",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "pp",
+        "value": "0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset 0 from ac",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "ac",
+        "value": "0.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset 0 from total",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "total",
+        "value": "0.0",
+        "offset": "0"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 0.0,
+        "Minimum instantaneous voltage": 0.0,
+        "Maximum instantaneous voltage": 0.0,
+        "Absolute peak voltage": 0.0,
+        "Total crest factor": "Undefined (zero waveform)"
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset -2 from peak",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "peak",
+        "value": "0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset -2 from pp",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "pp",
+        "value": "0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset -2 from ac",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "ac",
+        "value": "0.0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "triangle amplitude 0 offset -2 from total",
+      "overrides": {
+        "shape": "triangle",
+        "mode": "total",
+        "value": "2.0",
+        "offset": "-2"
+      },
+      "expected": {
+        "AC amplitude": 0.0,
+        "Peak-to-peak voltage": 0.0,
+        "AC-only RMS": 0.0,
+        "Total RMS (AC + DC)": 2.0,
+        "Minimum instantaneous voltage": -2.0,
+        "Maximum instantaneous voltage": -2.0,
+        "Absolute peak voltage": 2.0,
+        "Total crest factor": 1.0
+      }
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "total_below_offset",
+      "overrides": {
+        "mode": "total",
+        "value": "4",
+        "offset": "-5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "negative_value",
+      "overrides": {
+        "value": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "bad_shape",
+      "overrides": {
+        "shape": "pulse"
+      },
+      "expected": null
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "bad_mode",
+      "overrides": {
+        "mode": "random"
+      },
+      "expected": null
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "name": "empty",
+      "overrides": {
+        "value": ""
+      },
+      "expected": null
+    }
+  ]
+}

@@ -26,6 +26,286 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "ohms-law-power-calculator",
+    title: "Ohm's Law and DC Power Calculator",
+    description: "Solve voltage, current, resistance and dissipated DC power from any of six supported known pairs for a positive ideal resistance.",
+    category: "Engineering",
+    href: "/guides/ohms-law-power-calculator",
+    locale: "en",
+    tags: [
+      "ohms law power calculator",
+      "ohm's law and dc power calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "12 V across a 6 Ω resistor produces 2 A and 24 W in the ideal model.",
+    tool: {
+      anchor: "nm-ohms-law-power-calculator",
+      type: "calculator",
+      name: "Ohm's Law and DC Power Calculator",
+      description: "Solve voltage, current, resistance and dissipated DC power from any of six supported known pairs for a positive ideal resistance."
+    }
+  },
+  {
+    slug: "series-parallel-resistance-calculator",
+    title: "Series and Parallel Resistor Calculator",
+    description: "Compare equivalent series and parallel resistance and inspect each resistor’s ideal voltage, current and power.",
+    category: "Engineering",
+    href: "/guides/series-parallel-resistance-calculator",
+    locale: "en",
+    tags: [
+      "series parallel resistance calculator",
+      "series and parallel resistor calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "100 Ω and 200 Ω yield 300 Ω in series or 66.666667 Ω in parallel. At 12 V the total currents are 0.04 A and 0.18 A respectively.",
+    tool: {
+      anchor: "nm-series-parallel-resistance-calculator",
+      type: "calculator",
+      name: "Series and Parallel Resistor Calculator",
+      description: "Compare equivalent series and parallel resistance and inspect each resistor’s ideal voltage, current and power."
+    }
+  },
+  {
+    slug: "series-parallel-capacitance-calculator",
+    title: "Series and Parallel Capacitance Calculator",
+    description: "Calculate equivalent capacitance in series and parallel, ideal equilibrium voltage, charge and stored energy.",
+    category: "Engineering",
+    href: "/guides/series-parallel-capacitance-calculator",
+    locale: "en",
+    tags: [
+      "series parallel capacitance calculator",
+      "series and parallel capacitance calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "10 µF and 20 µF give 6.666667 µF in series or 30 µF in parallel. At 12 V the series voltages are 8 V and 4 V.",
+    tool: {
+      anchor: "nm-series-parallel-capacitance-calculator",
+      type: "calculator",
+      name: "Series and Parallel Capacitance Calculator",
+      description: "Calculate equivalent capacitance in series and parallel, ideal equilibrium voltage, charge and stored energy."
+    }
+  },
+  {
+    slug: "ac-single-three-phase-power-calculator",
+    title: "Single- and Three-Phase AC Power Calculator",
+    description: "Calculate real, reactive and apparent AC power or infer line current for sinusoidal single-phase and balanced three-phase loads.",
+    category: "Engineering",
+    href: "/guides/ac-single-three-phase-power-calculator",
+    locale: "en",
+    tags: [
+      "ac single three phase power calculator",
+      "single- and three-phase ac power calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "400 V line-to-line, 10 A and 0.8 lagging power factor give 6,928.203 VA, 5,542.563 W and 4,156.922 var.",
+    tool: {
+      anchor: "nm-ac-single-three-phase-power-calculator",
+      type: "calculator",
+      name: "Single- and Three-Phase AC Power Calculator",
+      description: "Calculate real, reactive and apparent AC power or infer line current for sinusoidal single-phase and balanced three-phase loads."
+    }
+  },
+  {
+    slug: "power-factor-correction-calculator",
+    title: "Power Factor Correction and Reactive Power Calculator",
+    description: "Estimate theoretical reactive compensation to improve a lagging power factor, with optional ideal capacitance per branch.",
+    category: "Engineering",
+    href: "/guides/power-factor-correction-calculator",
+    locale: "en",
+    tags: [
+      "power factor correction calculator",
+      "power factor correction and reactive power calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "10 kW at 0.8 lagging improved to unity needs a theoretical 7.5 kvar compensation magnitude.",
+    tool: {
+      anchor: "nm-power-factor-correction-calculator",
+      type: "calculator",
+      name: "Power Factor Correction and Reactive Power Calculator",
+      description: "Estimate theoretical reactive compensation to improve a lagging power factor, with optional ideal capacitance per branch."
+    }
+  },
+  {
+    slug: "dc-ac-voltage-drop-calculator",
+    title: "DC and AC Conductor Voltage Drop Estimator",
+    description: "Estimate signed DC or sinusoidal AC conductor voltage drop and resistive losses from one-way length and entered impedance.",
+    category: "Engineering",
+    href: "/guides/dc-ac-voltage-drop-calculator",
+    locale: "en",
+    tags: [
+      "dc ac voltage drop calculator",
+      "dc and ac conductor voltage drop estimator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "24 V DC, 10 m one way, 5 A and 0.02 Ω/m per conductor give a 2 V drop, 22 V receiving estimate and 10 W conductor loss.",
+    tool: {
+      anchor: "nm-dc-ac-voltage-drop-calculator",
+      type: "calculator",
+      name: "DC and AC Conductor Voltage Drop Estimator",
+      description: "Estimate signed DC or sinusoidal AC conductor voltage drop and resistive losses from one-way length and entered impedance."
+    }
+  },
+  {
+    slug: "series-rlc-impedance-resonance-calculator",
+    title: "Series RLC Impedance and Resonance Calculator",
+    description: "Evaluate ideal series RLC impedance, reactance, phase, current and resonance with an impedance sweep and chart.",
+    category: "Engineering",
+    href: "/guides/series-rlc-impedance-resonance-calculator",
+    locale: "en",
+    tags: [
+      "series rlc impedance resonance calculator",
+      "series rlc impedance and resonance calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "10 mH and 1 µF give ideal resonance at 1,591.549431 Hz. With 10 Ω series resistance the minimum ideal impedance is 10 Ω.",
+    tool: {
+      anchor: "nm-series-rlc-impedance-resonance-calculator",
+      type: "calculator",
+      name: "Series RLC Impedance and Resonance Calculator",
+      description: "Evaluate ideal series RLC impedance, reactance, phase, current and resonance with an impedance sweep and chart."
+    }
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    title: "Ideal Transformer Turns Ratio Calculator",
+    description: "Calculate ideal AC transformer voltage and current ratios, apparent power and reflected load impedance magnitude.",
+    category: "Engineering",
+    href: "/guides/transformer-turns-ratio-calculator",
+    locale: "en",
+    tags: [
+      "transformer turns ratio calculator",
+      "ideal transformer turns ratio calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "1,000 primary turns, 100 secondary turns, 120 V RMS primary and 2 A RMS secondary give 12 V secondary, 0.2 A primary and 24 VA.",
+    tool: {
+      anchor: "nm-transformer-turns-ratio-calculator",
+      type: "calculator",
+      name: "Ideal Transformer Turns Ratio Calculator",
+      description: "Calculate ideal AC transformer voltage and current ratios, apparent power and reflected load impedance magnitude."
+    }
+  },
+  {
+    slug: "battery-series-parallel-calculator",
+    title: "Battery Series and Parallel Configuration Calculator",
+    description: "Compare nominal voltage, amp-hour capacity, watt-hour energy and ideal runtime for identical hypothetical battery cells.",
+    category: "Engineering",
+    href: "/guides/battery-series-parallel-calculator",
+    locale: "en",
+    tags: [
+      "battery series parallel calculator",
+      "battery series and parallel configuration calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "4S2P identical 3.6 V, 2.5 Ah hypothetical cells give 14.4 V nominal, 5 Ah and 72 Wh; 12 W would give 6 ideal hours.",
+    tool: {
+      anchor: "nm-battery-series-parallel-calculator",
+      type: "calculator",
+      name: "Battery Series and Parallel Configuration Calculator",
+      description: "Compare nominal voltage, amp-hour capacity, watt-hour energy and ideal runtime for identical hypothetical battery cells."
+    }
+  },
+  {
+    slug: "rms-peak-peak-to-peak-calculator",
+    title: "RMS, Peak and Peak-to-Peak Waveform Calculator",
+    description: "Convert ideal sine, symmetric square and triangular waveform amplitude, peak-to-peak, AC RMS and total RMS with DC offset.",
+    category: "Engineering",
+    href: "/guides/rms-peak-peak-to-peak-calculator",
+    locale: "en",
+    tags: [
+      "rms peak peak to peak calculator",
+      "rms, peak and peak-to-peak waveform calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "A 10 V sine amplitude gives 20 V peak-to-peak and 7.071068 V AC RMS; with a 5 V offset total RMS is 8.660254 V.",
+    tool: {
+      anchor: "nm-rms-peak-peak-to-peak-calculator",
+      type: "calculator",
+      name: "RMS, Peak and Peak-to-Peak Waveform Calculator",
+      description: "Convert ideal sine, symmetric square and triangular waveform amplitude, peak-to-peak, AC RMS and total RMS with DC offset."
+    }
+  },
+  {
     slug: "stress-strain-youngs-modulus-calculator",
     title: "Axial Stress, Strain and Young's Modulus Calculator",
     description: "Calculate nominal axial stress, strain, length change, force or an inferred Young’s modulus for a uniform elastic member.",

@@ -1,8 +1,8 @@
 # Northward Meridian — Automated QA
 
-## Current qualification — FOUNDATIONS-2C (December 22, 2026)
+## Current qualification — FOUNDATIONS-2D (December 22, 2026)
 
-B owner accepted at tree `691ada401acccd7dcb70bca6a5a449cc01b0ecbb`: 883 browser passes/286 optional skips, 286/285 coverage, 45/45 focused passes; final source HTTP 200, rebuild and 3/3 focused pass. C candidate 296/295; see `FOUNDATIONS2_CHECKPOINT_C.md`. Run model tests and integrated affected gate, then 33 focused cross-engine cases. Any source correction requires a fresh build before focused testing. Expected full collection 904 passes/296 optional skips; verify actual counts. No local release acceptance until full integrated evidence and owner visual/editorial review. GSC-2F already merged PR #25; historical candidate statements below are not active gates.
+C owner accepted and committed `a20cd6c`, tree `ca5a03ed645ac4c40c8b0dfca407812e5c44c015`: 904 required browser passes/296 optional skips, full 296/295 structural/functional coverage, 33/33 focused cross-engine passes. D candidate 306/305; see `FOUNDATIONS2_CHECKPOINT_D.md`. Run D model tests, integrated affected gate with links, and 33 focused cross-engine cases. Expected ordinary gate 925 passes/306 optional skips, verify actual collection. Rebuild production before focused tests after any application source change. Owner visual/editorial and source review pending; full G release gate still required. GSC-2 already merged PR #25; earlier dated candidate statements below are historical.
 
 ## Historical qualification — GSC-2F (December 22, 2026)
 

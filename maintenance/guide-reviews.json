@@ -56,6 +56,14 @@
       "reviews": []
     },
     {
+      "slug": "ac-single-three-phase-power-calculator",
+      "href": "/guides/ac-single-three-phase-power-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "adc-resolution-range-calculator",
       "href": "/guides/adc-resolution-range-calculator",
       "locale": "en",
@@ -213,6 +221,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "battery-series-parallel-calculator",
+      "href": "/guides/battery-series-parallel-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {
@@ -549,6 +565,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "href": "/guides/dc-ac-voltage-drop-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {
@@ -1408,6 +1432,14 @@
       "reviews": []
     },
     {
+      "slug": "ohms-law-power-calculator",
+      "href": "/guides/ohms-law-power-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "opportunity-cost-calculator",
       "href": "/guides/opportunity-cost-calculator",
       "locale": "en",
@@ -1501,6 +1533,14 @@
       "locale": "en",
       "tier": "critical",
       "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "href": "/guides/power-factor-correction-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {
@@ -1760,6 +1800,14 @@
       "reviews": []
     },
     {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "href": "/guides/rms-peak-peak-to-peak-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "roof-rack-gas-mileage-cost",
       "href": "/guides/roof-rack-gas-mileage-cost",
       "locale": "en",
@@ -1821,6 +1869,30 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "series-parallel-capacitance-calculator",
+      "href": "/guides/series-parallel-capacitance-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "href": "/guides/series-parallel-resistance-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "href": "/guides/series-rlc-impedance-resonance-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {
@@ -2053,6 +2125,14 @@
       "locale": "es",
       "tier": "high",
       "riskReason": "Review source support, entered quote terms, model limits and localization; no financial, health, legal, safety or eligibility determination.",
+      "reviews": []
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "href": "/guides/transformer-turns-ratio-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {

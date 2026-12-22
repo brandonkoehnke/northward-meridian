@@ -31,3 +31,7 @@ Use explicitly labelled fixed engineering units (N, mm, MPa, GPa, m, etc.) rathe
 ## Owner gate
 
 Commit accepted B, install C with exact tree guards, run C model tests, GROWTH-2, source audit and `npm run qa:affected -- --base HEAD --links` (conservative full fallback expected). Verify full 296/295 structural/functional coverage, zero unexpected failures, expected 904 browser passes and 296 optional skips subject to actual collection. Then set `NM_POPULATED_SCREENSHOTS=1` and run `npx playwright test --config=playwright.foundations2.config.mjs regular-foundations2-c.spec.mjs --workers=4 --retries=0`; unset the variable afterwards. Focused tests serve `npm run start`: rebuild after *every* application source change before focused testing. Inspect populated states, limitations, sources (manual check 403/429/etc.), native print and keyboard behavior. Record actual evidence and owner acceptance before C commit. D follows. No publication before G; DISTRIBUTION-1 resumes December 23 independent of completion.
+
+## Owner acceptance
+
+December 22: all ordinary and focused browser tests passed (904/296 skips, structural 296/296, functional 295/295, focused 33/33); owner manual acceptance. Committed `a20cd6cf8a9cb71205da884bb56de0ad84b2a761`, tree `ca5a03ed645ac4c40c8b0dfca407812e5c44c015`, clean feature branch. B commit `e03ca41`. No corrective patch required. Prior pending statements are historical; D follows.
