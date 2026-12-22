@@ -4,6 +4,18 @@
   "note": "Source-level eligibility inventory, not proof of event delivery. Review after real local and controlled-stream checks; keep current with registry. Use only verified comparable cohorts.",
   "tools": [
     {
+      "slug": "15-vs-30-year-mortgage-calculator",
+      "href": "/guides/15-vs-30-year-mortgage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "3d-printing-filament-inventory-job-planner",
       "href": "/guides/3d-printing-filament-inventory-job-planner",
       "locale": "en",
@@ -64,6 +76,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "adc-resolution-range-calculator",
+      "href": "/guides/adc-resolution-range-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "air-purifier-annual-cost-calculator",
+      "href": "/guides/air-purifier-annual-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "air-sealing-insulation-payback",
+      "href": "/guides/air-sealing-insulation-payback",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "airline-24-hour-cancellation-rule-checker",
       "href": "/guides/airline-24-hour-cancellation-rule-checker",
       "locale": "en",
@@ -74,6 +122,30 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "airport-parking-vs-rideshare-cost",
+      "href": "/guides/airport-parking-vs-rideshare-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "analog-signal-scaling-calculator",
+      "href": "/guides/analog-signal-scaling-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "android-phone-charges-but-no-usb-file-transfer",
@@ -88,6 +160,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "api-pagination-call-time-calculator",
+      "href": "/guides/api-pagination-call-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "appliance-running-cost-calculator",
+      "href": "/guides/appliance-running-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "apy-apr-effective-rate-converter",
       "href": "/guides/apy-apr-effective-rate-converter",
       "locale": "en",
@@ -98,6 +194,30 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
+    },
+    {
+      "slug": "audio-pcm-storage-calculator",
+      "href": "/guides/audio-pcm-storage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "aumento-pago-hipoteca-deficit-escrow",
+      "href": "/es/guides/aumento-pago-hipoteca-deficit-escrow",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "auto-loan-refinance-longer-term-cost",
@@ -112,6 +232,54 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "auto-loan-term-comparison-calculator",
+      "href": "/guides/auto-loan-term-comparison-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "backup-restore-time-cost-calculator",
+      "href": "/guides/backup-restore-time-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "backup-retention-storage-planner",
+      "href": "/guides/backup-retention-storage-planner",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "balance-transfer-break-even-calculator",
+      "href": "/guides/balance-transfer-break-even-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "basic-economy-vs-main-cabin-real-cost",
       "href": "/guides/basic-economy-vs-main-cabin-real-cost",
       "locale": "en",
@@ -122,6 +290,30 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "binary-hex-ieee754-inspector",
+      "href": "/guides/binary-hex-ieee754-inspector",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "bulk-buying-spoilage-break-even",
+      "href": "/guides/bulk-buying-spoilage-break-even",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "camping-power-station-daily-energy-planner",
@@ -172,6 +364,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "capacitor-code-value-decoder",
+      "href": "/guides/capacitor-code-value-decoder",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "car-battery-parasitic-drain-calculator",
+      "href": "/guides/car-battery-parasitic-drain-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "car-down-payment-vs-cash-calculator",
+      "href": "/guides/car-down-payment-vs-cash-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "car-insurance-pay-in-full-vs-monthly",
       "href": "/guides/car-insurance-pay-in-full-vs-monthly",
       "locale": "en",
@@ -182,6 +410,30 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "cash-vs-finance-car-calculator",
+      "href": "/guides/cash-vs-finance-car-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "cd-early-withdrawal-break-even-calculator",
+      "href": "/guides/cd-early-withdrawal-break-even-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
     },
     {
       "slug": "checked-baggage-vs-shipping-luggage",
@@ -220,6 +472,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "cloud-storage-cost-per-tb-year",
+      "href": "/guides/cloud-storage-cost-per-tb-year",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "college-meal-plan-cost-per-meal",
       "href": "/guides/college-meal-plan-cost-per-meal",
       "locale": "en",
@@ -230,6 +494,42 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "comfortable-home-affordability-calculator",
+      "href": "/guides/comfortable-home-affordability-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "comparar-ofertas-trabajo-compensacion-total",
+      "href": "/es/guides/comparar-ofertas-trabajo-compensacion-total",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "comparar-plan-salud-hdhp-ppo",
+      "href": "/es/guides/comparar-plan-salud-hdhp-ppo",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "compare-college-financial-aid-offers",
@@ -266,6 +566,90 @@
       "resetEvidence": "source-candidate",
       "pilot": true,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "compare-usps-postage-shipping-cost",
+      "href": "/guides/compare-usps-postage-shipping-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "compound-gear-ratio-calculator",
+      "href": "/guides/compound-gear-ratio-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "comprar-carro-arrendado-o-devolver",
+      "href": "/es/guides/comprar-carro-arrendado-o-devolver",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "compressed-air-volume-cost-calculator",
+      "href": "/guides/compressed-air-volume-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "concentrated-product-dilution-cost",
+      "href": "/guides/concentrated-product-dilution-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "costo-aire-acondicionado-ventana-vs-portatil",
+      "href": "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "costo-fuga-agua-medidor",
+      "href": "/es/guides/costo-fuga-agua-medidor",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "credit-card-interest-after-paying-off-balance",
@@ -316,6 +700,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "current-loop-compliance-voltage-calculator",
+      "href": "/guides/current-loop-compliance-voltage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "cycle-time-throughput-oee-calculator",
+      "href": "/guides/cycle-time-throughput-oee-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "daq-sample-rate-storage-calculator",
+      "href": "/guides/daq-sample-rate-storage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "dash-cam-sd-card-recording-time",
       "href": "/guides/dash-cam-sd-card-recording-time",
       "locale": "en",
@@ -326,6 +746,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "debt-consolidation-cost-calculator",
+      "href": "/guides/debt-consolidation-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
     },
     {
       "slug": "debt-payoff-strategy-calculator",
@@ -352,6 +784,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "digital-logic-level-compatibility-checker",
+      "href": "/guides/digital-logic-level-compatibility-checker",
+      "locale": "en",
+      "toolType": "decision-check",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "dirty-engine-air-filter-gas-mileage",
       "href": "/guides/dirty-engine-air-filter-gas-mileage",
       "locale": "en",
@@ -376,6 +820,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "display-bandwidth-monitor-scaling-calculator",
+      "href": "/guides/display-bandwidth-monitor-scaling-calculator",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "dns-ttl-cache-expiry-calculator",
+      "href": "/guides/dns-ttl-cache-expiry-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
       "href": "/guides/do-i-need-cloud-backup-if-i-use-onedrive-icloud-google-drive",
       "locale": "en",
@@ -398,6 +866,30 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "drill-point-length-calculator",
+      "href": "/guides/drill-point-length-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "drop-collision-comprehensive-calculator",
+      "href": "/guides/drop-collision-comprehensive-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
     },
     {
       "slug": "early-payment-discount-vs-keep-cash",
@@ -436,6 +928,54 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "embedding-vector-storage-calculator",
+      "href": "/guides/embedding-vector-storage-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "emergency-fund-target-calculator",
+      "href": "/guides/emergency-fund-target-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "emergency-fund-vs-debt-payoff",
+      "href": "/guides/emergency-fund-vs-debt-payoff",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "encoder-ppr-cpr-resolution-calculator",
+      "href": "/guides/encoder-ppr-cpr-resolution-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "engine-braking-automatic-transmission",
       "href": "/guides/engine-braking-automatic-transmission",
       "locale": "en",
@@ -446,6 +986,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "engineering-notation-prefix-parser",
+      "href": "/guides/engineering-notation-prefix-parser",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "ethernet-stuck-at-100-mbps",
@@ -470,6 +1022,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "ev-vs-gas-car-cost-calculator",
+      "href": "/guides/ev-vs-gas-car-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
     },
     {
       "slug": "exif-gps-privacy-checker",
@@ -544,6 +1108,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "foreign-transaction-atm-fee-comparison",
+      "href": "/guides/foreign-transaction-atm-fee-comparison",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "forklift-battery-charging-cost-calculator",
+      "href": "/guides/forklift-battery-charging-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "gas-vs-electric-water-heater-cost",
+      "href": "/guides/gas-vs-electric-water-heater-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "google-takeout-json-files-not-matching-photos",
       "href": "/guides/google-takeout-json-files-not-matching-photos",
       "locale": "en",
@@ -556,6 +1156,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "hdhp-vs-ppo-cost-calculator",
+      "href": "/guides/hdhp-vs-ppo-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "heat-pump-auxiliary-heat-cost",
       "href": "/guides/heat-pump-auxiliary-heat-cost",
       "locale": "en",
@@ -566,6 +1178,30 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "heat-pump-vs-gas-furnace-cost",
+      "href": "/guides/heat-pump-vs-gas-furnace-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "hibrido-vs-gasolina-punto-equilibrio",
+      "href": "/es/guides/hibrido-vs-gasolina-punto-equilibrio",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "higher-wattage-usb-c-laptop-charger",
@@ -592,6 +1228,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "hole-pin-clearance-calculator",
+      "href": "/guides/hole-pin-clearance-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "home-battery-vs-generator-calculator",
+      "href": "/guides/home-battery-vs-generator-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "home-inspection-before-selling-house",
       "href": "/guides/home-inspection-before-selling-house",
       "locale": "en",
@@ -614,6 +1274,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "home-insurance-deductible-break-even",
+      "href": "/guides/home-insurance-deductible-break-even",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
     },
     {
       "slug": "how-much-is-working-from-home-worth",
@@ -652,6 +1324,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "hsa-vs-fsa-comparison-calculator",
+      "href": "/guides/hsa-vs-fsa-comparison-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "hvac-repair-vs-replace-calculator",
+      "href": "/guides/hvac-repair-vs-replace-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "hybrid-vs-gas-break-even-calculator",
+      "href": "/guides/hybrid-vs-gas-break-even-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "i2c-pull-up-resistor-range-checker",
       "href": "/guides/i2c-pull-up-resistor-range-checker",
       "locale": "en",
@@ -674,6 +1382,78 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "induction-vs-gas-cooking-cost",
+      "href": "/guides/induction-vs-gas-cooking-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "inductor-reactance-marking-calculator",
+      "href": "/guides/inductor-reactance-marking-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "inference-throughput-capacity-calculator",
+      "href": "/guides/inference-throughput-capacity-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "internet-data-cap-planner",
+      "href": "/guides/internet-data-cap-planner",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "ipv4-subnet-vlsm-planner",
+      "href": "/guides/ipv4-subnet-vlsm-planner",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "ipv6-prefix-subnet-planner",
+      "href": "/guides/ipv6-prefix-subnet-planner",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "is-a-heat-pump-dryer-worth-it",
@@ -868,6 +1648,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "job-offer-total-compensation-calculator",
+      "href": "/guides/job-offer-total-compensation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "keep-downsize-or-empty-storage-unit",
       "href": "/guides/keep-downsize-or-empty-storage-unit",
       "locale": "en",
@@ -878,6 +1670,42 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "lead-screw-step-resolution-calculator",
+      "href": "/guides/lead-screw-step-resolution-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "lease-buyout-vs-return-calculator",
+      "href": "/guides/lease-buyout-vs-return-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "lease-vs-buy-car-calculator",
+      "href": "/guides/lease-vs-buy-car-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
     },
     {
       "slug": "leave-job-before-rsus-vest",
@@ -928,6 +1756,66 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
     },
     {
+      "slug": "local-llm-vram-context-calculator",
+      "href": "/guides/local-llm-vram-context-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "machining-speed-feed-converter",
+      "href": "/guides/machining-speed-feed-converter",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "mejorar-router-o-plan-internet",
+      "href": "/es/guides/mejorar-router-o-plan-internet",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "meta-fondo-emergencia-calculadora",
+      "href": "/es/guides/meta-fondo-emergencia-calculadora",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "modbus-register-float-decoder",
+      "href": "/guides/modbus-register-float-decoder",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "mortgage-cash-flow-calculator",
       "href": "/guides/mortgage-cash-flow-calculator",
       "locale": "en",
@@ -952,6 +1840,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "mortgage-down-payment-vs-cash-calculator",
+      "href": "/guides/mortgage-down-payment-vs-cash-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "mortgage-escrow-shortage-payment-increase",
       "href": "/guides/mortgage-escrow-shortage-payment-increase",
       "locale": "en",
@@ -962,6 +1862,42 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "mortgage-refinance-cost-calculator",
+      "href": "/guides/mortgage-refinance-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "motion-profile-time-distance-calculator",
+      "href": "/guides/motion-profile-time-distance-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "motor-electricity-cost-calculator",
+      "href": "/guides/motor-electricity-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
     },
     {
       "slug": "national-park-annual-pass-cost-comparison",
@@ -976,6 +1912,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "new-vs-used-car-cost-calculator",
+      "href": "/guides/new-vs-used-car-cost-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "opportunity-cost-calculator",
       "href": "/guides/opportunity-cost-calculator",
       "locale": "en",
@@ -988,6 +1936,42 @@
       "runtimeVerification": "pending-FOUNDATIONS-1D1-owner-qualification"
     },
     {
+      "slug": "oscilloscope-probe-loading-checker",
+      "href": "/guides/oscilloscope-probe-loading-checker",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "pallet-container-cube-utilization-calculator",
+      "href": "/guides/pallet-container-cube-utilization-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "parental-leave-runway-calculator",
+      "href": "/guides/parental-leave-runway-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
       "slug": "passport-arrival-before-trip-planner",
       "href": "/guides/passport-arrival-before-trip-planner",
       "locale": "en",
@@ -998,6 +1982,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "pcie-lane-bandwidth-calculator",
+      "href": "/guides/pcie-lane-bandwidth-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "phone-trade-in-vs-private-sale",
@@ -1108,6 +2104,66 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "printer-subscription-vs-cartridge-cost",
+      "href": "/guides/printer-subscription-vs-cartridge-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "production-line-bottleneck-calculator",
+      "href": "/guides/production-line-bottleneck-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "propane-vs-electric-heating-cost",
+      "href": "/guides/propane-vs-electric-heating-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "pt100-pt1000-rtd-temperature-calculator",
+      "href": "/guides/pt100-pt1000-rtd-temperature-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "pulley-belt-speed-calculator",
+      "href": "/guides/pulley-belt-speed-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
       "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "locale": "es",
@@ -1120,6 +2176,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "raid-zfs-usable-capacity-calculator",
+      "href": "/guides/raid-zfs-usable-capacity-calculator",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "rc-time-constant-settling-calculator",
+      "href": "/guides/rc-time-constant-settling-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "real-return-purchasing-power-calculator",
       "href": "/guides/real-return-purchasing-power-calculator",
       "locale": "en",
@@ -1130,6 +2210,42 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
+    },
+    {
+      "slug": "refinanciar-hipoteca-punto-equilibrio",
+      "href": "/es/guides/refinanciar-hipoteca-punto-equilibrio",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "refrigerator-replacement-energy-payback",
+      "href": "/guides/refrigerator-replacement-energy-payback",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "relocation-package-value-calculator",
+      "href": "/guides/relocation-package-value-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
     },
     {
       "slug": "remove-underground-oil-tank-before-selling-house",
@@ -1156,6 +2272,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "rental-car-prepaid-fuel-comparison",
+      "href": "/guides/rental-car-prepaid-fuel-comparison",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
       "slug": "rental-car-toll-plan-worth-it",
       "href": "/guides/rental-car-toll-plan-worth-it",
       "locale": "en",
@@ -1168,6 +2296,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "repair-or-replace-car-calculator",
+      "href": "/guides/repair-or-replace-car-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
       "slug": "repair-or-replace-water-heater",
       "href": "/guides/repair-or-replace-water-heater",
       "locale": "en",
@@ -1178,6 +2318,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "reparar-o-reemplazar-carro",
+      "href": "/es/guides/reparar-o-reemplazar-carro",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "replace-galvanized-plumbing-before-selling-house",
@@ -1202,6 +2354,30 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "resistance-heater-vs-heat-pump-cost",
+      "href": "/guides/resistance-heater-vs-heat-pump-cost",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "resistor-color-code-tolerance-visualizer",
+      "href": "/guides/resistor-color-code-tolerance-visualizer",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "retirement-contribution-gap-calculator",
@@ -1252,6 +2428,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "router-vs-internet-plan-upgrade",
+      "href": "/guides/router-vs-internet-plan-upgrade",
+      "locale": "en",
+      "toolType": "decision-check",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "rv-shore-power-load-checker",
       "href": "/guides/rv-shore-power-load-checker",
       "locale": "en",
@@ -1262,6 +2450,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "sampling-aliasing-demonstrator",
+      "href": "/guides/sampling-aliasing-demonstrator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
     },
     {
       "slug": "savings-goal-calculator",
@@ -1276,6 +2476,18 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
     },
     {
+      "slug": "sensor-two-point-calibration-calculator",
+      "href": "/guides/sensor-two-point-calibration-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
       "slug": "septic-inspection-before-selling-house",
       "href": "/guides/septic-inspection-before-selling-house",
       "locale": "en",
@@ -1286,6 +2498,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "severance-runway-calculator",
+      "href": "/guides/severance-runway-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9F-qualification"
     },
     {
       "slug": "shipping-box-fit-dim-optimizer",
@@ -1348,6 +2572,54 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "smd-resistor-marking-decoder",
+      "href": "/guides/smd-resistor-marking-decoder",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "software-subscription-seat-utilization",
+      "href": "/guides/software-subscription-seat-utilization",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "spi-transfer-time-calculator",
+      "href": "/guides/spi-transfer-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "spring-rate-series-parallel-calculator",
+      "href": "/guides/spring-rate-series-parallel-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
       "slug": "srt-webvtt-subtitle-preflight-checker",
       "href": "/guides/srt-webvtt-subtitle-preflight-checker",
       "locale": "en",
@@ -1358,6 +2630,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "ssd-endurance-tbw-dwpd-calculator",
+      "href": "/guides/ssd-endurance-tbw-dwpd-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
       "slug": "tengo-que-comprar-extras-concesionario",
@@ -1382,6 +2666,54 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "text-json-csv-byte-size-inspector",
+      "href": "/guides/text-json-csv-byte-size-inspector",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "thermal-expansion-fit-calculator",
+      "href": "/guides/thermal-expansion-fit-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "thermocouple-mv-temperature-calculator",
+      "href": "/guides/thermocouple-mv-temperature-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "thread-pitch-tpi-converter",
+      "href": "/guides/thread-pitch-tpi-converter",
+      "locale": "en",
+      "toolType": "utility",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
     },
     {
       "slug": "time-of-use-electricity-rate-plan-comparison",
@@ -1420,6 +2752,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "tire-diameter-speedometer-error-calculator",
+      "href": "/guides/tire-diameter-speedometer-error-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
+    },
+    {
+      "slug": "tolerance-stackup-calculator",
+      "href": "/guides/tolerance-stackup-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
       "slug": "tonneau-cover-gas-savings-payback",
       "href": "/guides/tonneau-cover-gas-savings-payback",
       "locale": "en",
@@ -1430,6 +2786,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "transferencia-saldo-tarjeta-punto-equilibrio",
+      "href": "/es/guides/transferencia-saldo-tarjeta-punto-equilibrio",
+      "locale": "es",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
       "slug": "uart-baud-rate-clock-tolerance-checker",
@@ -1660,6 +3028,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "vfd-energy-savings-payback-calculator",
+      "href": "/guides/vfd-energy-savings-payback-calculator",
+      "locale": "en",
+      "toolType": "decision-check",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "video-recording-storage-bitrate-calculator",
+      "href": "/guides/video-recording-storage-bitrate-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "voltage-divider-loading-calculator",
+      "href": "/guides/voltage-divider-loading-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
       "slug": "wallpaper-pattern-repeat-roll-calculator",
       "href": "/guides/wallpaper-pattern-repeat-roll-calculator",
       "locale": "en",
@@ -1670,6 +3074,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "warehouse-travel-distance-savings-calculator",
+      "href": "/guides/warehouse-travel-distance-savings-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9D-qualification"
     },
     {
       "slug": "water-meter-leak-cost-calculator",
@@ -1744,6 +3160,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "wifi-link-rate-transfer-time-calculator",
+      "href": "/guides/wifi-link-rate-transfer-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
       "slug": "will-furniture-fit-through-doorway",
       "href": "/guides/will-furniture-fit-through-doorway",
       "locale": "en",
@@ -1766,6 +3194,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "window-replacement-energy-payback",
+      "href": "/guides/window-replacement-energy-payback",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-CONTENT-9E-qualification"
     },
     {
       "slug": "windows-zip-destination-path-too-long",

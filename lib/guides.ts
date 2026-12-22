@@ -26,6 +26,3414 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "rental-car-prepaid-fuel-comparison",
+    title: "Rental Car Prepaid Fuel vs. Refilling Calculator",
+    description: "Compare prepaid rental fuel with refilling or paying a return fuel charge using expected fuel use and actual quoted terms.",
+    category: "Travel",
+    href: "/guides/rental-car-prepaid-fuel-comparison",
+    locale: "en",
+    tags: [
+      "rental car prepaid fuel comparison",
+      "rental car prepaid fuel vs. refilling calculator",
+      "travel-logistics"
+    ],
+    published: true,
+    clusters: [
+      "travel-logistics"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "With 10 gallons consumed, a $3.50 local price and a $5 detour cost, self-refilling costs $40 versus $48 prepaid. The return-charge example costs $100.",
+    tool: {
+      anchor: "nm-rental-car-prepaid-fuel-comparison",
+      type: "calculator",
+      name: "Rental Car Prepaid Fuel vs. Refilling Calculator",
+      description: "Compare prepaid rental fuel with refilling or paying a return fuel charge using expected fuel use and actual quoted terms."
+    }
+  },
+  {
+    slug: "airport-parking-vs-rideshare-cost",
+    title: "Airport Parking vs. Rideshare Cost Calculator",
+    description: "Compare round-trip airport transportation and parking using quoted fares, parking billing days, tolls and driving costs.",
+    category: "Travel",
+    href: "/guides/airport-parking-vs-rideshare-cost",
+    locale: "en",
+    tags: [
+      "airport parking vs rideshare cost",
+      "airport parking vs. rideshare cost calculator",
+      "travel-logistics"
+    ],
+    published: true,
+    clusters: [
+      "travel-logistics"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "Seven $15 parking days plus $5 fixed fees, $20 driving cost and $8 tolls total $138. Two rides costing $75 and $80 plus $10 additional fees total $165.",
+    tool: {
+      anchor: "nm-airport-parking-vs-rideshare-cost",
+      type: "calculator",
+      name: "Airport Parking vs. Rideshare Cost Calculator",
+      description: "Compare round-trip airport transportation and parking using quoted fares, parking billing days, tolls and driving costs."
+    }
+  },
+  {
+    slug: "concentrated-product-dilution-cost",
+    title: "Concentrated Product Dilution Cost Calculator",
+    description: "Compare the cost per usable liter of a labeled concentrate mixture and a ready-to-use product.",
+    category: "Household",
+    href: "/guides/concentrated-product-dilution-cost",
+    locale: "en",
+    tags: [
+      "concentrated product dilution cost",
+      "concentrated product dilution cost calculator",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "A 1 L, $12 concentrate with a verified 1 part concentrate to 9 parts water ratio prepares 10 L. With 10% loss and $0.09 water cost, 9 L usable cost $12.09, or $1.3433/L.",
+    tool: {
+      anchor: "nm-concentrated-product-dilution-cost",
+      type: "calculator",
+      name: "Concentrated Product Dilution Cost Calculator",
+      description: "Compare the cost per usable liter of a labeled concentrate mixture and a ready-to-use product."
+    }
+  },
+  {
+    slug: "bulk-buying-spoilage-break-even",
+    title: "Bulk Buying vs. Spoilage Break-Even Calculator",
+    description: "Compare small and bulk packages on cost per consumed unit after entered spoilage and incremental storage costs.",
+    category: "Household",
+    href: "/guides/bulk-buying-spoilage-break-even",
+    locale: "en",
+    tags: [
+      "bulk buying spoilage break even",
+      "bulk buying vs. spoilage break-even calculator",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "A $6 two-unit pack costs $3 per consumed unit without waste. A $22 ten-unit pack with $1 storage cost and 20% waste costs $2.875 per consumed unit. Break-even waste is about 23.33%.",
+    tool: {
+      anchor: "nm-bulk-buying-spoilage-break-even",
+      type: "calculator",
+      name: "Bulk Buying vs. Spoilage Break-Even Calculator",
+      description: "Compare small and bulk packages on cost per consumed unit after entered spoilage and incremental storage costs."
+    }
+  },
+  {
+    slug: "printer-subscription-vs-cartridge-cost",
+    title: "Printer Ink Subscription vs. Cartridge Cost Calculator",
+    description: "Compare recurring page-based subscription charges and effective cartridge consumption cost using representative monthly usage and quoted overage blocks.",
+    category: "Technology",
+    href: "/guides/printer-subscription-vs-cartridge-cost",
+    locale: "en",
+    tags: [
+      "printer subscription vs cartridge cost",
+      "printer ink subscription vs. cartridge cost calculator",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "At 100 pages/month, a $6 plan including 50 pages with $1.50 per 10 additional pages costs $162 over 12 months. A $45 set yielding 300 usable pages costs $180 on a consumption basis.",
+    tool: {
+      anchor: "nm-printer-subscription-vs-cartridge-cost",
+      type: "calculator",
+      name: "Printer Ink Subscription vs. Cartridge Cost Calculator",
+      description: "Compare recurring page-based subscription charges and effective cartridge consumption cost using representative monthly usage and quoted overage blocks."
+    }
+  },
+  {
+    slug: "foreign-transaction-atm-fee-comparison",
+    title: "Foreign Transaction and ATM Fee Comparison Calculator",
+    description: "Compare two payment methods using the same purchase and cash-withdrawal amounts, entered exchange markups and ATM fees.",
+    category: "Travel",
+    href: "/guides/foreign-transaction-atm-fee-comparison",
+    locale: "en",
+    tags: [
+      "foreign transaction atm fee comparison",
+      "foreign transaction and atm fee comparison calculator",
+      "travel-logistics"
+    ],
+    published: true,
+    clusters: [
+      "travel-logistics"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "For $800 in purchases and $200 cash over two withdrawals, method A at 3% on both plus $5 per withdrawal costs $40 extra; method B at 0% purchases, 1% cash and $2 per withdrawal costs $6 extra.",
+    tool: {
+      anchor: "nm-foreign-transaction-atm-fee-comparison",
+      type: "calculator",
+      name: "Foreign Transaction and ATM Fee Comparison Calculator",
+      description: "Compare two payment methods using the same purchase and cash-withdrawal amounts, entered exchange markups and ATM fees."
+    }
+  },
+  {
+    slug: "software-subscription-seat-utilization",
+    title: "Software Subscription Seat Utilization Calculator",
+    description: "Estimate subscription cost per active seat and savings from right-sizing paid licenses subject to commitments and seat floors.",
+    category: "Technology",
+    href: "/guides/software-subscription-seat-utilization",
+    locale: "en",
+    tags: [
+      "software subscription seat utilization",
+      "software subscription seat utilization calculator",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "50 seats at $15/month, 32 active, a three-seat buffer and three locked months: reducing to 35 seats for nine months saves $2,025 before a $25 change cost, or $2,000 net.",
+    tool: {
+      anchor: "nm-software-subscription-seat-utilization",
+      type: "calculator",
+      name: "Software Subscription Seat Utilization Calculator",
+      description: "Estimate subscription cost per active seat and savings from right-sizing paid licenses subject to commitments and seat floors."
+    }
+  },
+  {
+    slug: "compare-usps-postage-shipping-cost",
+    title: "USPS Postage and Shipping Cost Comparison Calculator",
+    description: "Compare two verified domestic USPS shipping quotes including packaging, optional services, drop-off costs and stated delivery windows.",
+    category: "Household",
+    href: "/guides/compare-usps-postage-shipping-cost",
+    locale: "en",
+    tags: [
+      "compare usps postage shipping cost",
+      "usps postage and shipping cost comparison calculator",
+      "delivery-and-returns"
+    ],
+    published: true,
+    clusters: [
+      "delivery-and-returns"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing actual quotes, costs and realistic scenarios.",
+    bottomLine: "Option A at $8 postage, $1.50 packaging and $2 drop-off totals $11.50. Option B at $13 postage and $2 drop-off totals $15. The $3.50 difference buys a different quoted window in this synthetic scenario.",
+    tool: {
+      anchor: "nm-compare-usps-postage-shipping-cost",
+      type: "calculator",
+      name: "USPS Postage and Shipping Cost Comparison Calculator",
+      description: "Compare two verified domestic USPS shipping quotes including packaging, optional services, drop-off costs and stated delivery windows."
+    }
+  },
+  {
+    slug: "aumento-pago-hipoteca-deficit-escrow",
+    title: "¿Por qué subió mi pago hipotecario por un déficit de escrow?",
+    description: "Separa el aumento mensual de la cuenta de depósito en garantía (escrow) del pago temporal para cubrir un déficit.",
+    category: "Finanzas personales",
+    href: "/es/guides/aumento-pago-hipoteca-deficit-escrow",
+    locale: "es",
+    tags: [
+      "aumento pago hipoteca deficit escrow",
+      "¿por qué subió mi pago hipotecario por un déficit de escrow?",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con $1,200 de capital e intereses, $5,400 de desembolsos anuales y un déficit de $1,200 a 12 meses, el pago estimado es $1,750; después del déficit, $1,650 si nada más cambia.",
+    tool: {
+      anchor: "nm-aumento-pago-hipoteca-deficit-escrow",
+      type: "calculator",
+      name: "¿Por qué subió mi pago hipotecario por un déficit de escrow?",
+      description: "Separa el aumento mensual de la cuenta de depósito en garantía (escrow) del pago temporal para cubrir un déficit."
+    }
+  },
+  {
+    slug: "costo-aire-acondicionado-ventana-vs-portatil",
+    title: "Aire acondicionado de ventana vs. portátil: costo de uso",
+    description: "Compara consumo anual y costo total de dos equipos con potencia media, horas de uso, tarifa eléctrica y precio instalado.",
+    category: "Hogar",
+    href: "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
+    locale: "es",
+    tags: [
+      "costo aire acondicionado ventana vs portatil",
+      "aire acondicionado de ventana vs. portátil: costo de uso",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Un equipo de 650 W durante 600 horas/año consume 390 kWh. Uno portátil de 1,000 W durante 800 horas consume 800 kWh. Con los precios del ejemplo, el portátil cuesta $560 más a cinco años.",
+    tool: {
+      anchor: "nm-costo-aire-acondicionado-ventana-vs-portatil",
+      type: "calculator",
+      name: "Aire acondicionado de ventana vs. portátil: costo de uso",
+      description: "Compara consumo anual y costo total de dos equipos con potencia media, horas de uso, tarifa eléctrica y precio instalado."
+    }
+  },
+  {
+    slug: "hibrido-vs-gasolina-punto-equilibrio",
+    title: "Carro híbrido vs. gasolina: calculadora de punto de equilibrio",
+    description: "Calcula el ahorro de combustible y el tiempo para recuperar la diferencia de precio de un híbrido convencional.",
+    category: "Automóviles",
+    href: "/es/guides/hibrido-vs-gasolina-punto-equilibrio",
+    locale: "es",
+    tags: [
+      "hibrido vs gasolina punto equilibrio",
+      "carro híbrido vs. gasolina: calculadora de punto de equilibrio",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Si el carro de gasolina consume 500 galones al año y el híbrido 300, a $4/galón se ahorran $800 anuales antes de otros gastos. Un sobreprecio de $3,000 se recupera en 3.75 años en ese escenario.",
+    tool: {
+      anchor: "nm-hibrido-vs-gasolina-punto-equilibrio",
+      type: "calculator",
+      name: "Carro híbrido vs. gasolina: calculadora de punto de equilibrio",
+      description: "Calcula el ahorro de combustible y el tiempo para recuperar la diferencia de precio de un híbrido convencional."
+    }
+  },
+  {
+    slug: "comprar-carro-arrendado-o-devolver",
+    title: "¿Comprar o devolver mi carro arrendado? Calculadora de costos",
+    description: "Compara comprar el carro al final del lease o devolverlo y adquirir otro, con el mismo plazo de propiedad.",
+    category: "Automóviles",
+    href: "/es/guides/comprar-carro-arrendado-o-devolver",
+    locale: "es",
+    tags: [
+      "comprar carro arrendado o devolver",
+      "¿comprar o devolver mi carro arrendado? calculadora de costos",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con las cotizaciones sintéticas del ejemplo, comprar cuesta $14,000 y devolver y reemplazar $15,600 durante el mismo plazo, una diferencia de $1,600.",
+    tool: {
+      anchor: "nm-comprar-carro-arrendado-o-devolver",
+      type: "calculator",
+      name: "¿Comprar o devolver mi carro arrendado? Calculadora de costos",
+      description: "Compara comprar el carro al final del lease o devolverlo y adquirir otro, con el mismo plazo de propiedad."
+    }
+  },
+  {
+    slug: "costo-fuga-agua-medidor",
+    title: "Calculadora del costo de una posible fuga de agua",
+    description: "Estima el caudal y costo variable de una posible fuga con dos lecturas del medidor y las tarifas de agua y alcantarillado.",
+    category: "Hogar",
+    href: "/es/guides/costo-fuga-agua-medidor",
+    locale: "es",
+    tags: [
+      "costo fuga agua medidor",
+      "calculadora del costo de una posible fuga de agua",
+      "household-cost-decisions"
+    ],
+    published: true,
+    clusters: [
+      "household-cost-decisions"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Una diferencia de 4 galones en 2 horas equivale a 2 gal/h. A $12 por mil galones, la proyección de 30 días es $17.28 y la anual es $210.24.",
+    tool: {
+      anchor: "nm-costo-fuga-agua-medidor",
+      type: "calculator",
+      name: "Calculadora del costo de una posible fuga de agua",
+      description: "Estima el caudal y costo variable de una posible fuga con dos lecturas del medidor y las tarifas de agua y alcantarillado."
+    }
+  },
+  {
+    slug: "meta-fondo-emergencia-calculadora",
+    title: "Calculadora para determinar tu fondo de emergencia",
+    description: "Estima cuánto efectivo líquido reservar según gastos esenciales, ingresos fiables, meses de cobertura y una reserva adicional.",
+    category: "Finanzas personales",
+    href: "/es/guides/meta-fondo-emergencia-calculadora",
+    locale: "es",
+    tags: [
+      "meta fondo emergencia calculadora",
+      "calculadora para determinar tu fondo de emergencia",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con $3,000 de gastos mensuales, una reserva puntual de $2,000 y una meta de seis meses, necesitas $20,000. Si ya tienes $12,000 y ahorras $500 al mes, el faltante se cubre en 16 meses.",
+    tool: {
+      anchor: "nm-meta-fondo-emergencia-calculadora",
+      type: "calculator",
+      name: "Calculadora para determinar tu fondo de emergencia",
+      description: "Estima cuánto efectivo líquido reservar según gastos esenciales, ingresos fiables, meses de cobertura y una reserva adicional."
+    }
+  },
+  {
+    slug: "transferencia-saldo-tarjeta-punto-equilibrio",
+    title: "Transferencia de saldo de tarjeta: calculadora de punto de equilibrio",
+    description: "Compara el costo de una transferencia de saldo, la comisión, el plazo promocional y el interés posterior con la deuda actual.",
+    category: "Finanzas personales",
+    href: "/es/guides/transferencia-saldo-tarjeta-punto-equilibrio",
+    locale: "es",
+    tags: [
+      "transferencia saldo tarjeta punto equilibrio",
+      "transferencia de saldo de tarjeta: calculadora de punto de equilibrio",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Transferir $6,000 con una comisión del 3% agrega $180. A 0% durante 12 meses, se necesitan $515/mes para pagar los $6,180 antes del vencimiento, sin compras nuevas.",
+    tool: {
+      anchor: "nm-transferencia-saldo-tarjeta-punto-equilibrio",
+      type: "calculator",
+      name: "Transferencia de saldo de tarjeta: calculadora de punto de equilibrio",
+      description: "Compara el costo de una transferencia de saldo, la comisión, el plazo promocional y el interés posterior con la deuda actual."
+    }
+  },
+  {
+    slug: "refinanciar-hipoteca-punto-equilibrio",
+    title: "Refinanciar una hipoteca: calculadora de costos y punto de equilibrio",
+    description: "Compara los intereses, costos de cierre, pagos y deuda pendiente de tu hipoteca actual y una refinanciación cotizada.",
+    category: "Finanzas personales",
+    href: "/es/guides/refinanciar-hipoteca-punto-equilibrio",
+    locale: "es",
+    tags: [
+      "refinanciar hipoteca punto equilibrio",
+      "refinanciar una hipoteca: calculadora de costos y punto de equilibrio",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Si los intereses actuales a cinco años son $55,770.92 y los refinanciados $36,930.86, con $5,000 de cargos, el ahorro estimado es $13,840.07. El saldo restante también debe compararse.",
+    tool: {
+      anchor: "nm-refinanciar-hipoteca-punto-equilibrio",
+      type: "calculator",
+      name: "Refinanciar una hipoteca: calculadora de costos y punto de equilibrio",
+      description: "Compara los intereses, costos de cierre, pagos y deuda pendiente de tu hipoteca actual y una refinanciación cotizada."
+    }
+  },
+  {
+    slug: "comparar-ofertas-trabajo-compensacion-total",
+    title: "Comparador de ofertas de trabajo y compensación total",
+    description: "Compara dos ofertas con salario, pago por hora, bonos, beneficios, días libres, gastos y tiempo de traslado.",
+    category: "Empleo",
+    href: "/es/guides/comparar-ofertas-trabajo-compensacion-total",
+    locale: "es",
+    tags: [
+      "comparar ofertas trabajo compensacion total",
+      "comparador de ofertas de trabajo y compensación total",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "En el ejemplo, A tiene un valor anual de $92,000 y B de $93,500; al incluir el traslado, el valor estimado por hora es aproximadamente $41.72 y $45.83 respectivamente.",
+    tool: {
+      anchor: "nm-comparar-ofertas-trabajo-compensacion-total",
+      type: "calculator",
+      name: "Comparador de ofertas de trabajo y compensación total",
+      description: "Compara dos ofertas con salario, pago por hora, bonos, beneficios, días libres, gastos y tiempo de traslado."
+    }
+  },
+  {
+    slug: "comparar-plan-salud-hdhp-ppo",
+    title: "Plan de salud HDHP vs. PPO: calculadora de costos",
+    description: "Compara dos cotizaciones de seguro médico de Estados Unidos con primas, deducibles, coaseguro, máximo de bolsillo y aporte del empleador.",
+    category: "Empleo",
+    href: "/es/guides/comparar-plan-salud-hdhp-ppo",
+    locale: "es",
+    tags: [
+      "comparar plan salud hdhp ppo",
+      "plan de salud hdhp vs. ppo: calculadora de costos",
+      "employee-benefits"
+    ],
+    published: true,
+    clusters: [
+      "employee-benefits"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con $5,000 en cargos cubiertos, ambas cotizaciones del ejemplo tienen $4,600 de costo bruto. Un aporte utilizable del empleador de $750 reduce el costo económico del HDHP a $3,850.",
+    tool: {
+      anchor: "nm-comparar-plan-salud-hdhp-ppo",
+      type: "calculator",
+      name: "Plan de salud HDHP vs. PPO: calculadora de costos",
+      description: "Compara dos cotizaciones de seguro médico de Estados Unidos con primas, deducibles, coaseguro, máximo de bolsillo y aporte del empleador."
+    }
+  },
+  {
+    slug: "reparar-o-reemplazar-carro",
+    title: "¿Reparar o reemplazar mi carro? Calculadora de costos",
+    description: "Compara conservar el carro con una reparación o comprar un reemplazo, usando costos de reparación, financiación y valor de reventa.",
+    category: "Automóviles",
+    href: "/es/guides/reparar-o-reemplazar-carro",
+    locale: "es",
+    tags: [
+      "reparar o reemplazar carro",
+      "¿reparar o reemplazar mi carro? calculadora de costos",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "En el ejemplo, conservar cuesta entre $8,500 y $11,500 y reemplazar $9,000. El resultado depende de los gastos futuros, por lo que conviene considerar ambos escenarios.",
+    tool: {
+      anchor: "nm-reparar-o-reemplazar-carro",
+      type: "calculator",
+      name: "¿Reparar o reemplazar mi carro? Calculadora de costos",
+      description: "Compara conservar el carro con una reparación o comprar un reemplazo, usando costos de reparación, financiación y valor de reventa."
+    }
+  },
+  {
+    slug: "mejorar-router-o-plan-internet",
+    title: "¿Mejorar el router o el plan de internet? Calculadora de costos",
+    description: "Compara velocidad medida por cable y Wi-Fi con la demanda simultánea, y el costo de cambiar el router o subir el plan.",
+    category: "Tecnología",
+    href: "/es/guides/mejorar-router-o-plan-internet",
+    locale: "es",
+    tags: [
+      "mejorar router o plan internet",
+      "¿mejorar el router o el plan de internet? calculadora de costos",
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    updated: "Diciembre de 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Personas que comparan costos, cotizaciones y escenarios reales en Estados Unidos.",
+    bottomLine: "Con 280 Mbps por cable, 80 Mbps por Wi-Fi y 150 Mbps de demanda, conviene investigar la vía Wi-Fi primero; un router de $180 se compara con $480 de costo adicional del plan en el plazo del ejemplo.",
+    tool: {
+      anchor: "nm-mejorar-router-o-plan-internet",
+      type: "calculator",
+      name: "¿Mejorar el router o el plan de internet? Calculadora de costos",
+      description: "Compara velocidad medida por cable y Wi-Fi con la demanda simultánea, y el costo de cambiar el router o subir el plan."
+    }
+  },
+  {
+    slug: "air-purifier-annual-cost-calculator",
+    title: "Air Purifier Annual Operating Cost Calculator",
+    description: "Compare two air purifiers using actual average power, operating hours, filter cost and purchase prices.",
+    category: "Home",
+    href: "/guides/air-purifier-annual-cost-calculator",
+    locale: "en",
+    tags: [
+      "air purifier annual operating cost calculator",
+      "air purifier annual cost calculator",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "At 24 hours/day and $0.20/kWh, the 40 W example uses 350.4 kWh/year and costs $70.08 in electricity. Two $60 filters per year bring annual operating cost to $190.08.",
+    tool: {
+      anchor: "nm-air-purifier-annual-cost-calculator",
+      type: "calculator",
+      name: "Air Purifier Annual Operating Cost Calculator",
+      description: "Compare two air purifiers using actual average power, operating hours, filter cost and purchase prices."
+    }
+  },
+  {
+    slug: "resistance-heater-vs-heat-pump-cost",
+    title: "Electric Resistance vs Heat Pump Heating Cost Calculator",
+    description: "Compare delivered heating energy at entered resistance load, heat pump COP, backup share and electricity rates.",
+    category: "Home",
+    href: "/guides/resistance-heater-vs-heat-pump-cost",
+    locale: "en",
+    tags: [
+      "electric resistance vs heat pump heating cost calculator",
+      "resistance heater vs heat pump cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "6,000 kWh of delivered heat at COP 3 and 20% resistance backup requires 2,800 kWh of electricity, saving $640/year at equal $0.20/kWh rates.",
+    tool: {
+      anchor: "nm-resistance-heater-vs-heat-pump-cost",
+      type: "calculator",
+      name: "Electric Resistance vs Heat Pump Heating Cost Calculator",
+      description: "Compare delivered heating energy at entered resistance load, heat pump COP, backup share and electricity rates."
+    }
+  },
+  {
+    slug: "gas-vs-electric-water-heater-cost",
+    title: "Gas vs Electric Water Heater Cost Calculator",
+    description: "Compare gas and electric water heating using annual consumption or equal delivered heat and entered effective efficiency.",
+    category: "Home",
+    href: "/guides/gas-vs-electric-water-heater-cost",
+    locale: "en",
+    tags: [
+      "gas vs electric water heater cost calculator",
+      "gas vs electric water heater cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "At 30 MMBtu/year, gas ratio 0.65 and electricity ratio 0.95, annual gas use is about 461.54 therms and electric use about 9,255 kWh. Multiply each by its own tariff.",
+    tool: {
+      anchor: "nm-gas-vs-electric-water-heater-cost",
+      type: "calculator",
+      name: "Gas vs Electric Water Heater Cost Calculator",
+      description: "Compare gas and electric water heating using annual consumption or equal delivered heat and entered effective efficiency."
+    }
+  },
+  {
+    slug: "induction-vs-gas-cooking-cost",
+    title: "Induction vs Gas Cooking Cost Calculator",
+    description: "Compare measured or estimated fuel per cooking session, equipment quotes and avoidable gas service costs.",
+    category: "Home",
+    href: "/guides/induction-vs-gas-cooking-cost",
+    locale: "en",
+    tags: [
+      "induction vs gas cooking cost calculator",
+      "induction vs gas cooking cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Households comparing actual equipment quotes and energy usage.",
+    bottomLine: "Seven sessions per week at 0.7 kWh or 0.05 therm each cost $50.96/year for induction at $0.20/kWh versus $29.12/year for gas at $1.60/therm, before any avoidable fixed charge.",
+    tool: {
+      anchor: "nm-induction-vs-gas-cooking-cost",
+      type: "calculator",
+      name: "Induction vs Gas Cooking Cost Calculator",
+      description: "Compare measured or estimated fuel per cooking session, equipment quotes and avoidable gas service costs."
+    }
+  },
+  {
+    slug: "comfortable-home-affordability-calculator",
+    title: "Comfortable Home Affordability Calculator",
+    description: "Find a budget-based home price ceiling using take-home income, expenses, cash reserves and quoted mortgage terms.",
+    category: "Personal Finance",
+    href: "/guides/comfortable-home-affordability-calculator",
+    locale: "en",
+    tags: [
+      "comfortable home affordability calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "With $2,500 of monthly housing room and $700 of other housing costs, $1,800 remains for principal and interest. At zero interest for 240 months, this finances $432,000; a $40,000 available down payment gives a $472,000 illustrative ceiling.",
+    tool: {
+      anchor: "nm-comfortable-home-affordability-calculator",
+      type: "calculator",
+      name: "Comfortable Home Affordability Calculator",
+      description: "Find a budget-based home price ceiling using take-home income, expenses, cash reserves and quoted mortgage terms."
+    }
+  },
+  {
+    slug: "mortgage-refinance-cost-calculator",
+    title: "Mortgage Refinance Cost and Break-Even Calculator",
+    description: "Compare a remaining fixed-term mortgage with a quoted refinance, including fees, remaining balances and borrowing cost over equal months.",
+    category: "Personal Finance",
+    href: "/guides/mortgage-refinance-cost-calculator",
+    locale: "en",
+    tags: [
+      "mortgage refinance cost and break-even calculator",
+      "mortgage refinance cost calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "For $200,000 outstanding, $3,000 cash fees and $2,000 rolled fees, the refinance starts with $202,000 principal and $5,000 total fees. Compare actual accrued interest and unpaid principal at the same horizon, not payment savings alone.",
+    tool: {
+      anchor: "nm-mortgage-refinance-cost-calculator",
+      type: "calculator",
+      name: "Mortgage Refinance Cost and Break-Even Calculator",
+      description: "Compare a remaining fixed-term mortgage with a quoted refinance, including fees, remaining balances and borrowing cost over equal months."
+    }
+  },
+  {
+    slug: "emergency-fund-target-calculator",
+    title: "Emergency Fund Target and Runway Calculator",
+    description: "Estimate liquid cash runway and reserve gaps under two user-defined income-loss scenarios.",
+    category: "Personal Finance",
+    href: "/guides/emergency-fund-target-calculator",
+    locale: "en",
+    tags: [
+      "emergency fund target and runway calculator",
+      "emergency fund target calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "At $3,000 of essential monthly costs, no continuing income and $2,000 reserved for a separate shock, a six-month target is $20,000. $12,000 in cash covers the shock reserve and about 3.33 months of ongoing expenses.",
+    tool: {
+      anchor: "nm-emergency-fund-target-calculator",
+      type: "calculator",
+      name: "Emergency Fund Target and Runway Calculator",
+      description: "Estimate liquid cash runway and reserve gaps under two user-defined income-loss scenarios."
+    }
+  },
+  {
+    slug: "emergency-fund-vs-debt-payoff",
+    title: "Emergency Fund vs Debt Payoff Calculator",
+    description: "Compare keeping cash with paying down debt above an entered cash reserve floor, under the same monthly budget.",
+    category: "Personal Finance",
+    href: "/guides/emergency-fund-vs-debt-payoff",
+    locale: "en",
+    tags: [
+      "emergency fund vs debt payoff calculator",
+      "emergency fund vs debt payoff",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "With $15,000 cash and a $10,000 reserve floor, at most $5,000 can be applied immediately to a $10,000 debt. Both scenarios allocate $800/month, including the $500 debt payment while owed.",
+    tool: {
+      anchor: "nm-emergency-fund-vs-debt-payoff",
+      type: "calculator",
+      name: "Emergency Fund vs Debt Payoff Calculator",
+      description: "Compare keeping cash with paying down debt above an entered cash reserve floor, under the same monthly budget."
+    }
+  },
+  {
+    slug: "debt-consolidation-cost-calculator",
+    title: "Debt Consolidation Cost Calculator",
+    description: "Compare two existing fixed-rate debts against a new consolidation loan with fees and optional continued payments.",
+    category: "Personal Finance",
+    href: "/guides/debt-consolidation-cost-calculator",
+    locale: "en",
+    tags: [
+      "debt consolidation cost calculator",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "Two existing debts totaling $10,000 and a new loan financing $200 of fees give $10,200 in new principal. Add $100 cash fees, then compare interest and balances through the same horizon.",
+    tool: {
+      anchor: "nm-debt-consolidation-cost-calculator",
+      type: "calculator",
+      name: "Debt Consolidation Cost Calculator",
+      description: "Compare two existing fixed-rate debts against a new consolidation loan with fees and optional continued payments."
+    }
+  },
+  {
+    slug: "balance-transfer-break-even-calculator",
+    title: "Balance Transfer Break-Even Calculator",
+    description: "Compare an existing revolving balance with a promotional transfer using an entered fee, duration, payments and post-promotion rate.",
+    category: "Personal Finance",
+    href: "/guides/balance-transfer-break-even-calculator",
+    locale: "en",
+    tags: [
+      "balance transfer break-even calculator",
+      "balance transfer break even calculator",
+      "purchase-financing"
+    ],
+    published: true,
+    clusters: [
+      "purchase-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "A 3% fee on $6,000 is $180. At 0% for twelve months, $515/month clears $6,180 within the promotion; $500/month leaves $180 before the post-promotion rate begins.",
+    tool: {
+      anchor: "nm-balance-transfer-break-even-calculator",
+      type: "calculator",
+      name: "Balance Transfer Break-Even Calculator",
+      description: "Compare an existing revolving balance with a promotional transfer using an entered fee, duration, payments and post-promotion rate."
+    }
+  },
+  {
+    slug: "mortgage-down-payment-vs-cash-calculator",
+    title: "Mortgage Down Payment vs Keeping Cash Calculator",
+    description: "Compare two down payments with quoted rates, mortgage insurance, cash to close and retained reserves.",
+    category: "Personal Finance",
+    href: "/guides/mortgage-down-payment-vs-cash-calculator",
+    locale: "en",
+    tags: [
+      "mortgage down payment vs keeping cash calculator",
+      "mortgage down payment vs cash calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "On a $300,000 home, $30,000 and $60,000 down payments leave $52,000 and $22,000 of the entered cash after $8,000 closing costs each. The lower down payment retains $30,000 more liquid cash before financing effects.",
+    tool: {
+      anchor: "nm-mortgage-down-payment-vs-cash-calculator",
+      type: "calculator",
+      name: "Mortgage Down Payment vs Keeping Cash Calculator",
+      description: "Compare two down payments with quoted rates, mortgage insurance, cash to close and retained reserves."
+    }
+  },
+  {
+    slug: "15-vs-30-year-mortgage-calculator",
+    title: "15-Year vs 30-Year Mortgage Calculator",
+    description: "Compare quoted 15- and 30-year mortgage rates, required payments, lifetime interest and remaining balances with optional matched payments.",
+    category: "Personal Finance",
+    href: "/guides/15-vs-30-year-mortgage-calculator",
+    locale: "en",
+    tags: [
+      "15-year vs 30-year mortgage calculator",
+      "15 vs 30 year mortgage calculator",
+      "mortgage-costs"
+    ],
+    published: true,
+    clusters: [
+      "mortgage-costs"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "At zero interest, a $240,000 mortgage has required payments of $1,333.33 over 15 years and $666.67 over 30 years. Matching the larger payment would clear either zero-rate loan in 180 months.",
+    tool: {
+      anchor: "nm-15-vs-30-year-mortgage-calculator",
+      type: "calculator",
+      name: "15-Year vs 30-Year Mortgage Calculator",
+      description: "Compare quoted 15- and 30-year mortgage rates, required payments, lifetime interest and remaining balances with optional matched payments."
+    }
+  },
+  {
+    slug: "cd-early-withdrawal-break-even-calculator",
+    title: "CD Early Withdrawal Break-Even Calculator",
+    description: "Compare keeping a certificate of deposit until maturity with withdrawing early and reinvesting net proceeds over the same remaining term.",
+    category: "Personal Finance",
+    href: "/guides/cd-early-withdrawal-break-even-calculator",
+    locale: "en",
+    tags: [
+      "cd early withdrawal break-even calculator",
+      "cd early withdrawal break even calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "A $20,000 CD earning 3% APY grows to $20,600 in one year. After a $300 early withdrawal penalty, $19,700 at 5% grows to $20,685, an $85 gross advantage.",
+    tool: {
+      anchor: "nm-cd-early-withdrawal-break-even-calculator",
+      type: "calculator",
+      name: "CD Early Withdrawal Break-Even Calculator",
+      description: "Compare keeping a certificate of deposit until maturity with withdrawing early and reinvesting net proceeds over the same remaining term."
+    }
+  },
+  {
+    slug: "home-insurance-deductible-break-even",
+    title: "Home Insurance Deductible Break-Even Calculator",
+    description: "Compare two homeowners insurance deductible and premium quotes, cash reserves and hypothetical covered-loss scenarios.",
+    category: "Personal Finance",
+    href: "/guides/home-insurance-deductible-break-even",
+    locale: "en",
+    tags: [
+      "home insurance deductible break-even calculator",
+      "home insurance deductible break even",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People comparing entered household budgets and financial quotes.",
+    bottomLine: "A $300 annual premium reduction for increasing a deductible from $1,000 to $2,500 takes five claim-free years to accumulate the $1,500 difference. One covered loss of at least $2,500 uses that entire difference.",
+    tool: {
+      anchor: "nm-home-insurance-deductible-break-even",
+      type: "calculator",
+      name: "Home Insurance Deductible Break-Even Calculator",
+      description: "Compare two homeowners insurance deductible and premium quotes, cash reserves and hypothetical covered-loss scenarios."
+    }
+  },
+  {
+    slug: "job-offer-total-compensation-calculator",
+    title: "Job Offer Total Compensation Comparison Calculator",
+    description: "Compare two offers using salary or hourly pay, paid leave, bonuses, employer benefits, commuting and actual time.",
+    category: "Career",
+    href: "/guides/job-offer-total-compensation-calculator",
+    locale: "en",
+    tags: [
+      "job offer total compensation comparison calculator",
+      "job offer total compensation calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "An $85,000 salary with $5,000 bonus and $5,000 employer benefit value has $95,000 of modeled gross compensation before $3,000 in work expenses. Paid days off reduce time worked, not the salary again.",
+    tool: {
+      anchor: "nm-job-offer-total-compensation-calculator",
+      type: "calculator",
+      name: "Job Offer Total Compensation Comparison Calculator",
+      description: "Compare two offers using salary or hourly pay, paid leave, bonuses, employer benefits, commuting and actual time."
+    }
+  },
+  {
+    slug: "hdhp-vs-ppo-cost-calculator",
+    title: "HDHP vs PPO Annual Cost Calculator",
+    description: "Compare two entered health plans across low, selected and high covered in-network spending scenarios.",
+    category: "Career",
+    href: "/guides/hdhp-vs-ppo-cost-calculator",
+    locale: "en",
+    tags: [
+      "hdhp vs ppo annual cost calculator",
+      "hdhp vs ppo cost calculator",
+      "employee-benefits"
+    ],
+    published: true,
+    clusters: [
+      "employee-benefits"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "At $5,000 allowed charges, an entered $3,000 deductible and 20% coinsurance produce $3,400 member cost, before premiums and account funding. The PPO example with $750 deductible and 20% coinsurance produces $1,600.",
+    tool: {
+      anchor: "nm-hdhp-vs-ppo-cost-calculator",
+      type: "calculator",
+      name: "HDHP vs PPO Annual Cost Calculator",
+      description: "Compare two entered health plans across low, selected and high covered in-network spending scenarios."
+    }
+  },
+  {
+    slug: "hsa-vs-fsa-comparison-calculator",
+    title: "HSA vs FSA Contribution and Tax Savings Calculator",
+    description: "Compare verified health account contributions, eligible spending, entered tax rates, employer funding and unused balance treatment.",
+    category: "Career",
+    href: "/guides/hsa-vs-fsa-comparison-calculator",
+    locale: "en",
+    tags: [
+      "hsa vs fsa contribution and tax savings calculator",
+      "hsa vs fsa comparison calculator",
+      "employee-benefits"
+    ],
+    published: true,
+    clusters: [
+      "employee-benefits"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "With $2,000 spending, a $2,000 HSA employee contribution and $500 employer contribution, $500 remains in the HSA after reimbursement. At 25% entered tax savings, cash cost is $1,500 and modeled net economic cost is $1,000.",
+    tool: {
+      anchor: "nm-hsa-vs-fsa-comparison-calculator",
+      type: "calculator",
+      name: "HSA vs FSA Contribution and Tax Savings Calculator",
+      description: "Compare verified health account contributions, eligible spending, entered tax rates, employer funding and unused balance treatment."
+    }
+  },
+  {
+    slug: "severance-runway-calculator",
+    title: "Severance and Financial Runway Calculator",
+    description: "Estimate available cash runway after net severance, one-time transition costs, essential expenses and temporary or ongoing income.",
+    category: "Career",
+    href: "/guides/severance-runway-calculator",
+    locale: "en",
+    tags: [
+      "severance and financial runway calculator",
+      "severance runway calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "With $23,000 after severance and transition costs, $18,000 is above a $5,000 floor. Four months of $2,000 net burn use $8,000; the remaining $10,000 lasts about 3.33 months at $3,000 net burn.",
+    tool: {
+      anchor: "nm-severance-runway-calculator",
+      type: "calculator",
+      name: "Severance and Financial Runway Calculator",
+      description: "Estimate available cash runway after net severance, one-time transition costs, essential expenses and temporary or ongoing income."
+    }
+  },
+  {
+    slug: "relocation-package-value-calculator",
+    title: "Relocation Package Net Value Calculator",
+    description: "Compare moving costs, employer relocation payments, estimated tax impact, ongoing budget changes and hypothetical repayment exposure.",
+    category: "Career",
+    href: "/guides/relocation-package-value-calculator",
+    locale: "en",
+    tags: [
+      "relocation package net value calculator",
+      "relocation package value calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "A $10,000 taxable reimbursement with a 25% entered tax cost yields $7,500 before gross-up. Against $9,000 moving costs, upfront net cash is −$1,500; a $400 monthly surplus gives $3,300 at twelve months.",
+    tool: {
+      anchor: "nm-relocation-package-value-calculator",
+      type: "calculator",
+      name: "Relocation Package Net Value Calculator",
+      description: "Compare moving costs, employer relocation payments, estimated tax impact, ongoing budget changes and hypothetical repayment exposure."
+    }
+  },
+  {
+    slug: "parental-leave-runway-calculator",
+    title: "Parental Leave Cash Flow and Runway Calculator",
+    description: "Plan household cash through two consecutive leave periods with entered net pay, other income, expenses and cash reserves.",
+    category: "Career",
+    href: "/guides/parental-leave-runway-calculator",
+    locale: "en",
+    tags: [
+      "parental leave cash flow and runway calculator",
+      "parental leave runway calculator",
+      "career-compensation"
+    ],
+    published: true,
+    clusters: [
+      "career-compensation"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Employees comparing verified offer or benefit terms.",
+    bottomLine: "Six weeks at $600 net leave pay plus $500 other income meet $1,100 weekly expenses. Six further weeks with no leave pay draw $3,600. After a $1,500 initial cost, $10,000 starting cash ends at $4,900.",
+    tool: {
+      anchor: "nm-parental-leave-runway-calculator",
+      type: "calculator",
+      name: "Parental Leave Cash Flow and Runway Calculator",
+      description: "Plan household cash through two consecutive leave periods with entered net pay, other income, expenses and cash reserves."
+    }
+  },
+  {
+    slug: "repair-or-replace-car-calculator",
+    title: "Repair or Replace Your Car? Cost Calculator",
+    description: "Compare a repair quote with a replacement purchase over the same months, including financing, running costs and resale.",
+    category: "Automotive",
+    href: "/guides/repair-or-replace-car-calculator",
+    locale: "en",
+    tags: [
+      "repair or replace your car? cost calculator",
+      "repair or replace car calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "At 36 months the illustrative repair costs are $8,500 to $11,500; replacing costs $9,000 at a zero note rate, before changing any quotes.",
+    tool: {
+      anchor: "nm-repair-or-replace-car-calculator",
+      type: "calculator",
+      name: "Repair or Replace Your Car? Cost Calculator",
+      description: "Compare a repair quote with a replacement purchase over the same months, including financing, running costs and resale."
+    }
+  },
+  {
+    slug: "lease-vs-buy-car-calculator",
+    title: "Lease vs Buy a Car Cost Calculator",
+    description: "Compare one full lease term with buying, including mileage overages, end fees, financing and resale equity.",
+    category: "Automotive",
+    href: "/guides/lease-vs-buy-car-calculator",
+    locale: "en",
+    tags: [
+      "lease vs buy a car cost calculator",
+      "lease vs buy car calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "36 payments of $350 plus $2,000 upfront, $1,500 mileage and $500 return fees give $16,600 before operating costs. The purchase example costs $10,000 before operating costs.",
+    tool: {
+      anchor: "nm-lease-vs-buy-car-calculator",
+      type: "calculator",
+      name: "Lease vs Buy a Car Cost Calculator",
+      description: "Compare one full lease term with buying, including mileage overages, end fees, financing and resale equity."
+    }
+  },
+  {
+    slug: "ev-vs-gas-car-cost-calculator",
+    title: "EV vs Gasoline Car Total Ownership Cost Calculator",
+    description: "Compare net purchase, home and public charging, gasoline, insurance, maintenance and resale over equal years.",
+    category: "Automotive",
+    href: "/guides/ev-vs-gas-car-cost-calculator",
+    locale: "en",
+    tags: [
+      "ev vs gasoline car total ownership cost calculator",
+      "ev vs gas car cost calculator",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "At 12,000 miles per year, 30 billed kWh/100 mi and a blended $0.20/kWh, annual EV energy costs $720. A 30-mpg gas car at $3.50/gal costs $1,400.",
+    tool: {
+      anchor: "nm-ev-vs-gas-car-cost-calculator",
+      type: "calculator",
+      name: "EV vs Gasoline Car Total Ownership Cost Calculator",
+      description: "Compare net purchase, home and public charging, gasoline, insurance, maintenance and resale over equal years."
+    }
+  },
+  {
+    slug: "new-vs-used-car-cost-calculator",
+    title: "New vs Used Car Ownership Cost Calculator",
+    description: "Compare new and used vehicle quotes, loans, repairs, running costs and resale on a common ownership horizon.",
+    category: "Automotive",
+    href: "/guides/new-vs-used-car-cost-calculator",
+    locale: "en",
+    tags: [
+      "new vs used car ownership cost calculator",
+      "new vs used car cost calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "With zero interest, the four-year example costs $21,000 new versus $20,600 used, even though the used purchase price is $12,000 lower.",
+    tool: {
+      anchor: "nm-new-vs-used-car-cost-calculator",
+      type: "calculator",
+      name: "New vs Used Car Ownership Cost Calculator",
+      description: "Compare new and used vehicle quotes, loans, repairs, running costs and resale on a common ownership horizon."
+    }
+  },
+  {
+    slug: "auto-loan-term-comparison-calculator",
+    title: "60 vs 72 vs 84 Month Auto Loan Comparison Calculator",
+    description: "Compare monthly payments, lifetime interest and remaining balances at a chosen sale month using three quoted note rates.",
+    category: "Automotive",
+    href: "/guides/auto-loan-term-comparison-calculator",
+    locale: "en",
+    tags: [
+      "60 vs 72 vs 84 month auto loan comparison calculator",
+      "auto loan term comparison calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "At a 6% annual note rate on $25,200, monthly payments are about $487.19, $417.64 and $368.14 for 60, 72 and 84 months. Lifetime interest rises from $4,031.20 to $5,723.39.",
+    tool: {
+      anchor: "nm-auto-loan-term-comparison-calculator",
+      type: "calculator",
+      name: "60 vs 72 vs 84 Month Auto Loan Comparison Calculator",
+      description: "Compare monthly payments, lifetime interest and remaining balances at a chosen sale month using three quoted note rates."
+    }
+  },
+  {
+    slug: "hybrid-vs-gas-break-even-calculator",
+    title: "Hybrid vs Gas Fuel Savings Break-Even Calculator",
+    description: "Compare gasoline consumption using city and highway mileage shares, purchase premiums and incremental annual costs.",
+    category: "Automotive",
+    href: "/guides/hybrid-vs-gas-break-even-calculator",
+    locale: "en",
+    tags: [
+      "hybrid vs gas fuel savings break-even calculator",
+      "hybrid vs gas break even calculator",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "6,000 city and 6,000 highway miles use 500 gallons at 20/30 MPG versus 300 at 40/40 MPG. At $4/gal, $800 annual fuel savings recover $3,000 in 3.75 years.",
+    tool: {
+      anchor: "nm-hybrid-vs-gas-break-even-calculator",
+      type: "calculator",
+      name: "Hybrid vs Gas Fuel Savings Break-Even Calculator",
+      description: "Compare gasoline consumption using city and highway mileage shares, purchase premiums and incremental annual costs."
+    }
+  },
+  {
+    slug: "lease-buyout-vs-return-calculator",
+    title: "Lease Buyout vs Return Calculator",
+    description: "Compare buying your leased car with returning it and acquiring a replacement, including return charges, loan costs and resale.",
+    category: "Automotive",
+    href: "/guides/lease-buyout-vs-return-calculator",
+    locale: "en",
+    tags: [
+      "lease buyout vs return calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A $19,000 residual plus $1,000 fees gives a $20,000 buyout. At 36 months the illustrative buyout costs $14,000 versus $15,600 for return and replacement.",
+    tool: {
+      anchor: "nm-lease-buyout-vs-return-calculator",
+      type: "calculator",
+      name: "Lease Buyout vs Return Calculator",
+      description: "Compare buying your leased car with returning it and acquiring a replacement, including return charges, loan costs and resale."
+    }
+  },
+  {
+    slug: "cash-vs-finance-car-calculator",
+    title: "Pay Cash or Finance a Car? Calculator",
+    description: "Compare cash purchase and financing using matched timing, a quoted note rate, finance fees and an entered after-tax return scenario.",
+    category: "Automotive",
+    href: "/guides/cash-vs-finance-car-calculator",
+    locale: "en",
+    tags: [
+      "pay cash or finance a car? calculator",
+      "cash vs finance car calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "With a $30,000 cash price, $10,000 down, a 6% note rate and zero assumed cash return, the 36-month financing scenario is about $2,643.69 more costly, including the remaining debt.",
+    tool: {
+      anchor: "nm-cash-vs-finance-car-calculator",
+      type: "calculator",
+      name: "Pay Cash or Finance a Car? Calculator",
+      description: "Compare cash purchase and financing using matched timing, a quoted note rate, finance fees and an entered after-tax return scenario."
+    }
+  },
+  {
+    slug: "car-down-payment-vs-cash-calculator",
+    title: "Car Down Payment vs Keeping Cash Calculator",
+    description: "Compare two down payments, loan payments and interest, cash reserves and reserve-floor gaps.",
+    category: "Automotive",
+    href: "/guides/car-down-payment-vs-cash-calculator",
+    locale: "en",
+    tags: [
+      "car down payment vs keeping cash calculator",
+      "car down payment vs cash calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "On a $30,000 car with $18,000 available, a $5,000 down payment leaves $13,000 cash; $12,000 down leaves $6,000, below a $10,000 reserve target. With the illustrative 6% and 5.5% note rates, lifetime interest is about $3,999 and $2,629 respectively.",
+    tool: {
+      anchor: "nm-car-down-payment-vs-cash-calculator",
+      type: "calculator",
+      name: "Car Down Payment vs Keeping Cash Calculator",
+      description: "Compare two down payments, loan payments and interest, cash reserves and reserve-floor gaps."
+    }
+  },
+  {
+    slug: "drop-collision-comprehensive-calculator",
+    title: "Collision or Comprehensive Coverage Cost Comparison",
+    description: "Estimate premium savings versus an entered covered loss and deductible, with a contract-requirement check.",
+    category: "Automotive",
+    href: "/guides/drop-collision-comprehensive-calculator",
+    locale: "en",
+    tags: [
+      "collision or comprehensive coverage cost comparison",
+      "drop collision comprehensive calculator",
+      "auto-buying-financing"
+    ],
+    published: true,
+    clusters: [
+      "auto-buying-financing"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A $5,000 loss with $1,000 deductible and adequate vehicle value implies a $4,000 illustrative payment. Three years of $400 premiums save $1,200, leaving a $2,800 shortfall in that claim scenario.",
+    tool: {
+      anchor: "nm-drop-collision-comprehensive-calculator",
+      type: "calculator",
+      name: "Collision or Comprehensive Coverage Cost Comparison",
+      description: "Estimate premium savings versus an entered covered loss and deductible, with a contract-requirement check."
+    }
+  },
+  {
+    slug: "tire-diameter-speedometer-error-calculator",
+    title: "Tire Diameter and Speedometer Error Calculator",
+    description: "Compare two nominal metric radial tire sizes, diameter, circumference, revolutions and indicated-versus-modeled road speed.",
+    category: "Automotive",
+    href: "/guides/tire-diameter-speedometer-error-calculator",
+    locale: "en",
+    tags: [
+      "tire diameter and speedometer error calculator",
+      "tire diameter speedometer error calculator",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A 265/65R18 nominal diameter is 801.7 mm. A 275/70R18 is 842.2 mm; at indicated 60 mph the nominal speed estimate is about 63.03 mph.",
+    tool: {
+      anchor: "nm-tire-diameter-speedometer-error-calculator",
+      type: "calculator",
+      name: "Tire Diameter and Speedometer Error Calculator",
+      description: "Compare two nominal metric radial tire sizes, diameter, circumference, revolutions and indicated-versus-modeled road speed."
+    }
+  },
+  {
+    slug: "car-battery-parasitic-drain-calculator",
+    title: "Car Battery Parasitic Drain Time Estimator",
+    description: "Estimate amp-hours removed during parking and time to an entered usable capacity allowance using measured key-off current.",
+    category: "Automotive",
+    href: "/guides/car-battery-parasitic-drain-calculator",
+    locale: "en",
+    tags: [
+      "car battery parasitic drain time estimator",
+      "car battery parasitic drain calculator",
+      "automotive-maintenance"
+    ],
+    published: true,
+    clusters: [
+      "automotive-maintenance"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Drivers comparing their own vehicle and financing quotes.",
+    bottomLine: "A 60 Ah battery with an entered 30% usable allowance has 18 Ah available. At 50 mA the allowance lasts 360 hours (15 days), and seven days remove 8.4 Ah.",
+    tool: {
+      anchor: "nm-car-battery-parasitic-drain-calculator",
+      type: "calculator",
+      name: "Car Battery Parasitic Drain Time Estimator",
+      description: "Estimate amp-hours removed during parking and time to an entered usable capacity allowance using measured key-off current."
+    }
+  },
+  {
+    slug: "appliance-running-cost-calculator",
+    title: "Appliance Running Cost Calculator",
+    description: "Estimate monthly and annual energy cost from power and duty cycle or measured kWh, with weighted electricity rates.",
+    category: "Home",
+    href: "/guides/appliance-running-cost-calculator",
+    locale: "en",
+    tags: [
+      "appliance running cost calculator",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "A 1,000 W appliance active half of a four-hour window uses 2 kWh/day. At 365 days and blended $0.18/kWh, annual cost is $131.40.",
+    tool: {
+      anchor: "nm-appliance-running-cost-calculator",
+      type: "calculator",
+      name: "Appliance Running Cost Calculator",
+      description: "Estimate monthly and annual energy cost from power and duty cycle or measured kWh, with weighted electricity rates."
+    }
+  },
+  {
+    slug: "home-battery-vs-generator-calculator",
+    title: "Home Battery vs Generator Outage Cost Calculator",
+    description: "Compare entered outage load, stored energy, fuel availability, runtime and costs; identify incomplete coverage in either scenario.",
+    category: "Home",
+    href: "/guides/home-battery-vs-generator-calculator",
+    locale: "en",
+    tags: [
+      "home battery vs generator outage cost calculator",
+      "home battery vs generator calculator",
+      "home-backup"
+    ],
+    published: true,
+    clusters: [
+      "home-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "A 10 kWh usable battery at 1 kW supplies 10 of 12 requested hours. A generator with 10 gallons and a 0.5 gal/h burn rate supplies all 12 under the entered model.",
+    tool: {
+      anchor: "nm-home-battery-vs-generator-calculator",
+      type: "calculator",
+      name: "Home Battery vs Generator Outage Cost Calculator",
+      description: "Compare entered outage load, stored energy, fuel availability, runtime and costs; identify incomplete coverage in either scenario."
+    }
+  },
+  {
+    slug: "refrigerator-replacement-energy-payback",
+    title: "Refrigerator or Freezer Replacement Energy Payback Calculator",
+    description: "Compare measured or label annual kWh, net replacement cost, energy savings and simple payback over a chosen horizon.",
+    category: "Home",
+    href: "/guides/refrigerator-replacement-energy-payback",
+    locale: "en",
+    tags: [
+      "refrigerator or freezer replacement energy payback calculator",
+      "refrigerator replacement energy payback",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "Replacing a 900 kWh/year appliance with a 400 kWh/year model saves 500 kWh, or $100 per year at $0.20/kWh. A $900 net outlay pays back in nine years.",
+    tool: {
+      anchor: "nm-refrigerator-replacement-energy-payback",
+      type: "calculator",
+      name: "Refrigerator or Freezer Replacement Energy Payback Calculator",
+      description: "Compare measured or label annual kWh, net replacement cost, energy savings and simple payback over a chosen horizon."
+    }
+  },
+  {
+    slug: "window-replacement-energy-payback",
+    title: "Window Repair vs Replacement Energy Payback Calculator",
+    description: "Compare repair and replacement quotes with low and high entered annual energy savings and a matching time horizon.",
+    category: "Home",
+    href: "/guides/window-replacement-energy-payback",
+    locale: "en",
+    tags: [
+      "window repair vs replacement energy payback calculator",
+      "window replacement energy payback",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "A $12,000 replacement compared with $2,000 repair has a $10,000 premium. At $150–$400 annual incremental savings, simple payback ranges from about 25 to 66.7 years.",
+    tool: {
+      anchor: "nm-window-replacement-energy-payback",
+      type: "calculator",
+      name: "Window Repair vs Replacement Energy Payback Calculator",
+      description: "Compare repair and replacement quotes with low and high entered annual energy savings and a matching time horizon."
+    }
+  },
+  {
+    slug: "hvac-repair-vs-replace-calculator",
+    title: "HVAC Repair vs Replace Cost Calculator",
+    description: "Compare HVAC repair and replacement quotes over equal years using entered energy and service-cost ranges.",
+    category: "Home",
+    href: "/guides/hvac-repair-vs-replace-calculator",
+    locale: "en",
+    tags: [
+      "hvac repair vs replace cost calculator",
+      "hvac repair vs replace calculator",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "Over eight years, the repair example totals $17,800 to $21,000; replacement totals $20,200 to $23,400. The ranges overlap.",
+    tool: {
+      anchor: "nm-hvac-repair-vs-replace-calculator",
+      type: "calculator",
+      name: "HVAC Repair vs Replace Cost Calculator",
+      description: "Compare HVAC repair and replacement quotes over equal years using entered energy and service-cost ranges."
+    }
+  },
+  {
+    slug: "heat-pump-vs-gas-furnace-cost",
+    title: "Heat Pump vs Gas Furnace Operating Cost Calculator",
+    description: "Compare delivered heating cost using two entered heat-pump COP conditions, furnace AFUE and marginal energy prices.",
+    category: "Home",
+    href: "/guides/heat-pump-vs-gas-furnace-cost",
+    locale: "en",
+    tags: [
+      "heat pump vs gas furnace operating cost calculator",
+      "heat pump vs gas furnace cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "For 60 MMBtu delivered heat, 60% at COP 3.5 and 40% at COP 2, heat pump consumption is about 6,531.6 kWh. At $0.20/kWh that is about $1,306; a 95% furnace at $1.50/therm costs about $947.",
+    tool: {
+      anchor: "nm-heat-pump-vs-gas-furnace-cost",
+      type: "calculator",
+      name: "Heat Pump vs Gas Furnace Operating Cost Calculator",
+      description: "Compare delivered heating cost using two entered heat-pump COP conditions, furnace AFUE and marginal energy prices."
+    }
+  },
+  {
+    slug: "propane-vs-electric-heating-cost",
+    title: "Propane vs Electric Heating Cost Calculator",
+    description: "Normalize propane and electric resistance or heat pump costs per delivered MMBtu using entered efficiencies and energy prices.",
+    category: "Home",
+    href: "/guides/propane-vs-electric-heating-cost",
+    locale: "en",
+    tags: [
+      "propane vs electric heating cost calculator",
+      "propane vs electric heating cost",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "At $2.50/gal, 91,452 Btu/gal and 90% efficiency, propane costs about $30.38 per delivered MMBtu. At $0.18/kWh, resistance costs $52.75 and a COP 3 heat pump costs $17.59.",
+    tool: {
+      anchor: "nm-propane-vs-electric-heating-cost",
+      type: "calculator",
+      name: "Propane vs Electric Heating Cost Calculator",
+      description: "Normalize propane and electric resistance or heat pump costs per delivered MMBtu using entered efficiencies and energy prices."
+    }
+  },
+  {
+    slug: "air-sealing-insulation-payback",
+    title: "Air Sealing and Insulation Payback Calculator",
+    description: "Compare air sealing, insulation and a combined quote with independently entered annual savings and horizon economics.",
+    category: "Home",
+    href: "/guides/air-sealing-insulation-payback",
+    locale: "en",
+    tags: [
+      "air sealing and insulation payback calculator",
+      "air sealing insulation payback",
+      "home-energy"
+    ],
+    published: true,
+    clusters: [
+      "home-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Homeowners evaluating actual equipment quotes, energy use and tariffs.",
+    bottomLine: "At $1,200 cost and $180/year savings, air sealing pays back in about 6.67 years. A combined $4,300 quote with $450/year savings pays back in about 9.56 years, not the sum of standalone paybacks.",
+    tool: {
+      anchor: "nm-air-sealing-insulation-payback",
+      type: "calculator",
+      name: "Air Sealing and Insulation Payback Calculator",
+      description: "Compare air sealing, insulation and a combined quote with independently entered annual savings and horizon economics."
+    }
+  },
+  {
+    slug: "thread-pitch-tpi-converter",
+    title: "Thread Pitch, TPI and Lead Converter",
+    description: "Convert millimeter thread pitch, threads per inch and multi-start screw lead; estimate pitch from measured crest intervals.",
+    category: "Engineering",
+    href: "/guides/thread-pitch-tpi-converter",
+    locale: "en",
+    tags: [
+      "thread pitch, tpi and lead converter",
+      "thread pitch tpi converter",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for thread pitch, tpi and lead converter.",
+    bottomLine: "20 TPI gives a 1.27 mm pitch; with two starts, axial travel is 2.54 mm per revolution.",
+    tool: {
+      anchor: "nm-thread-pitch-tpi-converter",
+      type: "utility",
+      name: "Thread Pitch, TPI and Lead Converter",
+      description: "Convert millimeter thread pitch, threads per inch and multi-start screw lead; estimate pitch from measured crest intervals."
+    }
+  },
+  {
+    slug: "tolerance-stackup-calculator",
+    title: "Linear Tolerance Stack-Up Calculator",
+    description: "Combine signed asymmetric dimensional contributors into a worst-case interval and an optional independent standard-deviation RSS estimate.",
+    category: "Engineering",
+    href: "/guides/tolerance-stackup-calculator",
+    locale: "en",
+    tags: [
+      "linear tolerance stack-up calculator",
+      "tolerance stackup calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for linear tolerance stack-up calculator.",
+    bottomLine: "100 +0.2/−0.1 minus 60 +0.1/−0.05 minus 30 +0.05/−0.1 gives nominal 10 mm, minimum 9.75 mm, maximum 10.35 mm.",
+    tool: {
+      anchor: "nm-tolerance-stackup-calculator",
+      type: "calculator",
+      name: "Linear Tolerance Stack-Up Calculator",
+      description: "Combine signed asymmetric dimensional contributors into a worst-case interval and an optional independent standard-deviation RSS estimate."
+    }
+  },
+  {
+    slug: "lead-screw-step-resolution-calculator",
+    title: "Lead Screw Travel, RPM and Step Resolution Calculator",
+    description: "Calculate theoretical travel per motor revolution, microsteps per millimeter, pulse rate and required motor speed from screw lead and reduction.",
+    category: "Engineering",
+    href: "/guides/lead-screw-step-resolution-calculator",
+    locale: "en",
+    tags: [
+      "lead screw travel, rpm and step resolution calculator",
+      "lead screw step resolution calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for lead screw travel, rpm and step resolution calculator.",
+    bottomLine: "A 5 mm lead, 2:1 reduction, 200 full steps and 16 microsteps yields 1,280 increments/mm, 0.78125 µm per increment, and 1,200 motor RPM at 50 mm/s.",
+    tool: {
+      anchor: "nm-lead-screw-step-resolution-calculator",
+      type: "calculator",
+      name: "Lead Screw Travel, RPM and Step Resolution Calculator",
+      description: "Calculate theoretical travel per motor revolution, microsteps per millimeter, pulse rate and required motor speed from screw lead and reduction."
+    }
+  },
+  {
+    slug: "compound-gear-ratio-calculator",
+    title: "Compound Gear Ratio, Speed and Torque Calculator",
+    description: "Calculate stage-by-stage speed ratios, rotation direction and modeled output torque for a compound external gear train.",
+    category: "Engineering",
+    href: "/guides/compound-gear-ratio-calculator",
+    locale: "en",
+    tags: [
+      "compound gear ratio, speed and torque calculator",
+      "compound gear ratio calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for compound gear ratio, speed and torque calculator.",
+    bottomLine: "20:60 then 15:30 gives 6:1 reduction, 200 RPM from 1,200 RPM, same rotation direction, and 43.2 N·m modeled output from 10 N·m at 90% and 80% stage efficiency.",
+    tool: {
+      anchor: "nm-compound-gear-ratio-calculator",
+      type: "calculator",
+      name: "Compound Gear Ratio, Speed and Torque Calculator",
+      description: "Calculate stage-by-stage speed ratios, rotation direction and modeled output torque for a compound external gear train."
+    }
+  },
+  {
+    slug: "pulley-belt-speed-calculator",
+    title: "Pulley Ratio, Belt Speed and Open Belt Length Calculator",
+    description: "Estimate driven speed and ideal open-belt geometry from pitch diameters, shaft speed and center distance.",
+    category: "Engineering",
+    href: "/guides/pulley-belt-speed-calculator",
+    locale: "en",
+    tags: [
+      "pulley ratio, belt speed and open belt length calculator",
+      "pulley belt speed calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for pulley ratio, belt speed and open belt length calculator.",
+    bottomLine: "100 mm driving 200 mm at 1,200 RPM gives 600 driven RPM and approximately 6.2832 m/s belt speed. Equal 100 mm pulleys at 400 mm centers have length 1,114.1593 mm.",
+    tool: {
+      anchor: "nm-pulley-belt-speed-calculator",
+      type: "calculator",
+      name: "Pulley Ratio, Belt Speed and Open Belt Length Calculator",
+      description: "Estimate driven speed and ideal open-belt geometry from pitch diameters, shaft speed and center distance."
+    }
+  },
+  {
+    slug: "thermal-expansion-fit-calculator",
+    title: "Thermal Expansion and Fit Change Calculator",
+    description: "Estimate free linear dimensional change for two mating features using separate temperature changes and entered expansion coefficients.",
+    category: "Engineering",
+    href: "/guides/thermal-expansion-fit-calculator",
+    locale: "en",
+    tags: [
+      "thermal expansion and fit change calculator",
+      "thermal expansion fit calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for thermal expansion and fit change calculator.",
+    bottomLine: "A 50.02 mm opening and 50 mm mating part with coefficients 23 and 12 µm/(m·K) and +100 K change each grow by 0.115046 mm and 0.06 mm, respectively; final gap is 0.075046 mm.",
+    tool: {
+      anchor: "nm-thermal-expansion-fit-calculator",
+      type: "calculator",
+      name: "Thermal Expansion and Fit Change Calculator",
+      description: "Estimate free linear dimensional change for two mating features using separate temperature changes and entered expansion coefficients."
+    }
+  },
+  {
+    slug: "hole-pin-clearance-calculator",
+    title: "Hole and Pin Clearance Limit Calculator",
+    description: "Calculate exact diametral clearance or interference intervals from entered hole and pin limit dimensions.",
+    category: "Engineering",
+    href: "/guides/hole-pin-clearance-calculator",
+    locale: "en",
+    tags: [
+      "hole and pin clearance limit calculator",
+      "hole pin clearance calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for hole and pin clearance limit calculator.",
+    bottomLine: "Hole 10.02–10.05 mm with pin 9.98–10.00 mm gives diametral clearance 0.02–0.07 mm.",
+    tool: {
+      anchor: "nm-hole-pin-clearance-calculator",
+      type: "calculator",
+      name: "Hole and Pin Clearance Limit Calculator",
+      description: "Calculate exact diametral clearance or interference intervals from entered hole and pin limit dimensions."
+    }
+  },
+  {
+    slug: "machining-speed-feed-converter",
+    title: "Machining Surface Speed, RPM and Feed Converter",
+    description: "Convert a known cutting speed or spindle RPM and chip load to equivalent spindle speed, feed per revolution and table feed.",
+    category: "Engineering",
+    href: "/guides/machining-speed-feed-converter",
+    locale: "en",
+    tags: [
+      "machining surface speed, rpm and feed converter",
+      "machining speed feed converter",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for machining surface speed, rpm and feed converter.",
+    bottomLine: "10 mm cutter at 1,000 RPM, four effective teeth and 0.05 mm/tooth gives 31.4159 m/min and 200 mm/min table feed.",
+    tool: {
+      anchor: "nm-machining-speed-feed-converter",
+      type: "utility",
+      name: "Machining Surface Speed, RPM and Feed Converter",
+      description: "Convert a known cutting speed or spindle RPM and chip load to equivalent spindle speed, feed per revolution and table feed."
+    }
+  },
+  {
+    slug: "drill-point-length-calculator",
+    title: "Drill Point Length and Hole Depth Calculator",
+    description: "Convert between ideal conical drill-tip depth and full-diameter depth; compare the result with entered stock thickness.",
+    category: "Engineering",
+    href: "/guides/drill-point-length-calculator",
+    locale: "en",
+    tags: [
+      "drill point length and hole depth calculator",
+      "drill point length calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for drill point length and hole depth calculator.",
+    bottomLine: "10 mm diameter with a 90° included angle has 5 mm point length. A 20 mm full-diameter hole has an ideal tip depth of 25 mm.",
+    tool: {
+      anchor: "nm-drill-point-length-calculator",
+      type: "calculator",
+      name: "Drill Point Length and Hole Depth Calculator",
+      description: "Convert between ideal conical drill-tip depth and full-diameter depth; compare the result with entered stock thickness."
+    }
+  },
+  {
+    slug: "spring-rate-series-parallel-calculator",
+    title: "Spring Rate in Series and Parallel Calculator",
+    description: "Combine two or more known ideal linear spring rates and estimate incremental force or deflection for a selected arrangement.",
+    category: "Engineering",
+    href: "/guides/spring-rate-series-parallel-calculator",
+    locale: "en",
+    tags: [
+      "spring rate in series and parallel calculator",
+      "spring rate series parallel calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for spring rate in series and parallel calculator.",
+    bottomLine: "20 and 30 N/mm in series give 12 N/mm; at 120 N, the assembly deflects 10 mm. In parallel they give 50 N/mm and deflect 2.4 mm at the same force.",
+    tool: {
+      anchor: "nm-spring-rate-series-parallel-calculator",
+      type: "calculator",
+      name: "Spring Rate in Series and Parallel Calculator",
+      description: "Combine two or more known ideal linear spring rates and estimate incremental force or deflection for a selected arrangement."
+    }
+  },
+  {
+    slug: "motion-profile-time-distance-calculator",
+    title: "Triangular and Trapezoidal Motion Profile Calculator",
+    description: "Estimate ideal rest-to-rest move time, peak speed and phase distances under symmetric acceleration and a velocity limit, with a velocity plot.",
+    category: "Engineering",
+    href: "/guides/motion-profile-time-distance-calculator",
+    locale: "en",
+    tags: [
+      "triangular and trapezoidal motion profile calculator",
+      "motion profile time distance calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for triangular and trapezoidal motion profile calculator.",
+    bottomLine: "1,000 mm at 500 mm/s and 1,000 mm/s² requires two 0.5 s ramps and 1.5 s cruise, for 2.5 s total.",
+    tool: {
+      anchor: "nm-motion-profile-time-distance-calculator",
+      type: "calculator",
+      name: "Triangular and Trapezoidal Motion Profile Calculator",
+      description: "Estimate ideal rest-to-rest move time, peak speed and phase distances under symmetric acceleration and a velocity limit, with a velocity plot."
+    }
+  },
+  {
+    slug: "cycle-time-throughput-oee-calculator",
+    title: "Cycle Time, Throughput and OEE Calculator",
+    description: "Calculate OEE factors and observed production rates from planned production time, actual run time, ideal cycle time and first-pass counts.",
+    category: "Engineering",
+    href: "/guides/cycle-time-throughput-oee-calculator",
+    locale: "en",
+    tags: [
+      "cycle time, throughput and oee calculator",
+      "cycle time throughput oee calculator",
+      "industrial-productivity"
+    ],
+    published: true,
+    clusters: [
+      "industrial-productivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for cycle time, throughput and oee calculator.",
+    bottomLine: "480 planned minutes, 420 running, 30 s ideal cycle, 800 total and 760 good units: availability 87.5%, performance 95.2381%, quality 95%, OEE 79.1667%.",
+    tool: {
+      anchor: "nm-cycle-time-throughput-oee-calculator",
+      type: "calculator",
+      name: "Cycle Time, Throughput and OEE Calculator",
+      description: "Calculate OEE factors and observed production rates from planned production time, actual run time, ideal cycle time and first-pass counts."
+    }
+  },
+  {
+    slug: "production-line-bottleneck-calculator",
+    title: "Production Line Bottleneck and Capacity Calculator",
+    description: "Compare station capacities with parallel identical machines, cycle time, availability and a common planning window; identify limiting stages.",
+    category: "Engineering",
+    href: "/guides/production-line-bottleneck-calculator",
+    locale: "en",
+    tags: [
+      "production line bottleneck and capacity calculator",
+      "production line bottleneck calculator",
+      "industrial-productivity"
+    ],
+    published: true,
+    clusters: [
+      "industrial-productivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for production line bottleneck and capacity calculator.",
+    bottomLine: "Cutting at 108 units/h, two assembly stations at 96 units/h combined, and packing at 171 units/h yields a 96 units/h modeled bottleneck and 768 units over 8 hours.",
+    tool: {
+      anchor: "nm-production-line-bottleneck-calculator",
+      type: "calculator",
+      name: "Production Line Bottleneck and Capacity Calculator",
+      description: "Compare station capacities with parallel identical machines, cycle time, availability and a common planning window; identify limiting stages."
+    }
+  },
+  {
+    slug: "sensor-two-point-calibration-calculator",
+    title: "Two-Point Sensor Calibration and Correction Calculator",
+    description: "Fit a linear reference-to-indication mapping from two measured pairs, correct a new indication or calculate its expected value, and flag extrapolation.",
+    category: "Engineering",
+    href: "/guides/sensor-two-point-calibration-calculator",
+    locale: "en",
+    tags: [
+      "two-point sensor calibration and correction calculator",
+      "sensor two point calibration calculator",
+      "industrial-productivity"
+    ],
+    published: true,
+    clusters: [
+      "industrial-productivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for two-point sensor calibration and correction calculator.",
+    bottomLine: "Reference 0 reads 2 and reference 100 reads 102: slope 1, offset 2, and a new indication of 52 maps to reference 50.",
+    tool: {
+      anchor: "nm-sensor-two-point-calibration-calculator",
+      type: "calculator",
+      name: "Two-Point Sensor Calibration and Correction Calculator",
+      description: "Fit a linear reference-to-indication mapping from two measured pairs, correct a new indication or calculate its expected value, and flag extrapolation."
+    }
+  },
+  {
+    slug: "vfd-energy-savings-payback-calculator",
+    title: "VFD Energy Savings and Simple Payback Calculator",
+    description: "Compare matched operating profiles from entered measured input power and hours, or illustrate the ideal cubic speed relationship for a centrifugal load.",
+    category: "Engineering",
+    href: "/guides/vfd-energy-savings-payback-calculator",
+    locale: "en",
+    tags: [
+      "vfd energy savings and simple payback calculator",
+      "vfd energy savings payback calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for vfd energy savings and simple payback calculator.",
+    bottomLine: "15→10 kW for 2,000 h plus 5→3 kW for 1,000 h saves 12,000 kWh/year. At $0.12/kWh the energy savings are $1,440/year; a $5,000 installation has 3.4722 years simple payback if no extra recurring costs.",
+    tool: {
+      anchor: "nm-vfd-energy-savings-payback-calculator",
+      type: "decision-check",
+      name: "VFD Energy Savings and Simple Payback Calculator",
+      description: "Compare matched operating profiles from entered measured input power and hours, or illustrate the ideal cubic speed relationship for a centrifugal load."
+    }
+  },
+  {
+    slug: "motor-electricity-cost-calculator",
+    title: "Electric Motor Input Power and Electricity Cost Calculator",
+    description: "Estimate energy and cost from measured input kW or entered voltage, current and power factor for single-phase or balanced three-phase sinusoidal supply.",
+    category: "Engineering",
+    href: "/guides/motor-electricity-cost-calculator",
+    locale: "en",
+    tags: [
+      "electric motor input power and electricity cost calculator",
+      "motor electricity cost calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for electric motor input power and electricity cost calculator.",
+    bottomLine: "Measured running power of 7.5 kW for 2,000 h plus 0.5 kW for 500 idle hours consumes 15,250 kWh/year, costing $1,830 at $0.12/kWh.",
+    tool: {
+      anchor: "nm-motor-electricity-cost-calculator",
+      type: "calculator",
+      name: "Electric Motor Input Power and Electricity Cost Calculator",
+      description: "Estimate energy and cost from measured input kW or entered voltage, current and power factor for single-phase or balanced three-phase sinusoidal supply."
+    }
+  },
+  {
+    slug: "compressed-air-volume-cost-calculator",
+    title: "Compressed Air Cost per Standard Volume Calculator",
+    description: "Use measured compressor system power and delivered standard flow to allocate energy cost to a standard-volume demand or timed air-use event.",
+    category: "Engineering",
+    href: "/guides/compressed-air-volume-cost-calculator",
+    locale: "en",
+    tags: [
+      "compressed air cost per standard volume calculator",
+      "compressed air volume cost calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for compressed air cost per standard volume calculator.",
+    bottomLine: "20 kW delivering 100 scfm uses 3.3333 kWh per 1,000 scf. A 20 scfm use lasting 30 s is 10 scf; 100 events/day for 250 days allocate 833.3333 kWh/year or $100 at $0.12/kWh.",
+    tool: {
+      anchor: "nm-compressed-air-volume-cost-calculator",
+      type: "calculator",
+      name: "Compressed Air Cost per Standard Volume Calculator",
+      description: "Use measured compressor system power and delivered standard flow to allocate energy cost to a standard-volume demand or timed air-use event."
+    }
+  },
+  {
+    slug: "forklift-battery-charging-cost-calculator",
+    title: "Forklift Battery Charging Energy and Schedule Planner",
+    description: "Compare fleet charging electricity cost and average charger occupancy using metered energy or replenished battery energy, charger efficiency and time windows.",
+    category: "Engineering",
+    href: "/guides/forklift-battery-charging-cost-calculator",
+    locale: "en",
+    tags: [
+      "forklift battery charging energy and schedule planner",
+      "forklift battery charging cost calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for forklift battery charging energy and schedule planner.",
+    bottomLine: "Ten trucks each replenishing 20 kWh at 80% efficiency require 250 AC kWh/day. Four occupied hours each uses 40 charger-hours/day, equal to five chargers × eight hours. At 40% of energy on $0.20/kWh and 60% on $0.10/kWh for 250 days, annual energy cost is $8,750.",
+    tool: {
+      anchor: "nm-forklift-battery-charging-cost-calculator",
+      type: "calculator",
+      name: "Forklift Battery Charging Energy and Schedule Planner",
+      description: "Compare fleet charging electricity cost and average charger occupancy using metered energy or replenished battery energy, charger efficiency and time windows."
+    }
+  },
+  {
+    slug: "pallet-container-cube-utilization-calculator",
+    title: "Pallet and Container Cube Utilization Calculator",
+    description: "Compare six uniform orthogonal arrangements of identical boxes within a measured usable rectangular volume and estimate occupied cube.",
+    category: "Engineering",
+    href: "/guides/pallet-container-cube-utilization-calculator",
+    locale: "en",
+    tags: [
+      "pallet and container cube utilization calculator",
+      "pallet container cube utilization calculator",
+      "warehouse-planning"
+    ],
+    published: true,
+    clusters: [
+      "warehouse-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for pallet and container cube utilization calculator.",
+    bottomLine: "1,200×1,000×1,000 mm space with upright 400×250×200 mm boxes fits 3×4×5 = 60 boxes on a uniform grid. 50 boxes occupy 1 m³, or 83.3333% of 1.2 m³.",
+    tool: {
+      anchor: "nm-pallet-container-cube-utilization-calculator",
+      type: "calculator",
+      name: "Pallet and Container Cube Utilization Calculator",
+      description: "Compare six uniform orthogonal arrangements of identical boxes within a measured usable rectangular volume and estimate occupied cube."
+    }
+  },
+  {
+    slug: "warehouse-travel-distance-savings-calculator",
+    title: "Warehouse Route Travel Time and Labor Cost Calculator",
+    description: "Compare measured current and alternative round-trip routes with travel speed, handling time, trip count and labor rate; estimate time and theoretical throughput changes.",
+    category: "Engineering",
+    href: "/guides/warehouse-travel-distance-savings-calculator",
+    locale: "en",
+    tags: [
+      "warehouse route travel time and labor cost calculator",
+      "warehouse travel distance savings calculator",
+      "warehouse-planning"
+    ],
+    published: true,
+    clusters: [
+      "warehouse-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for warehouse route travel time and labor cost calculator.",
+    bottomLine: "120 m versus 90 m at 1.5 m/s with 60 s handling gives 140 versus 120 seconds per trip. At 100 trips/day and 250 days/year, the modeled saving is 138.8889 labor-hours/year, equivalent to $4,166.6667 at $30/h.",
+    tool: {
+      anchor: "nm-warehouse-travel-distance-savings-calculator",
+      type: "calculator",
+      name: "Warehouse Route Travel Time and Labor Cost Calculator",
+      description: "Compare measured current and alternative round-trip routes with travel speed, handling time, trip count and labor rate; estimate time and theoretical throughput changes."
+    }
+  },
+  {
+    slug: "binary-hex-ieee754-inspector",
+    title: "Binary, Hex and IEEE-754 Bit Inspector",
+    description: "Decode and encode exact 8-, 16-, 32- or 64-bit patterns locally, including signed integers, endian byte order and IEEE-754 special values.",
+    category: "Engineering",
+    href: "/guides/binary-hex-ieee754-inspector",
+    locale: "en",
+    tags: [
+      "binary, hex and ieee-754 bit inspector",
+      "binary hex ieee754 inspector",
+      "technical-data"
+    ],
+    published: true,
+    clusters: [
+      "technical-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for binary, hex and ieee-754 bit inspector.",
+    bottomLine: "Hex 3F 80 00 00 (big endian) represents unsigned 1065353216 and IEEE-754 binary32 1. Reversing the byte order changes the represented bits.",
+    tool: {
+      anchor: "nm-binary-hex-ieee754-inspector",
+      type: "utility",
+      name: "Binary, Hex and IEEE-754 Bit Inspector",
+      description: "Decode and encode exact 8-, 16-, 32- or 64-bit patterns locally, including signed integers, endian byte order and IEEE-754 special values."
+    }
+  },
+  {
+    slug: "engineering-notation-prefix-parser",
+    title: "Engineering Notation and SI Prefix Parser",
+    description: "Normalize SI-prefixed quantities and resistor-style decimal markings such as 4k7 while preserving case-sensitive meanings and rejecting ambiguous formats.",
+    category: "Engineering",
+    href: "/guides/engineering-notation-prefix-parser",
+    locale: "en",
+    tags: [
+      "engineering notation and si prefix parser",
+      "engineering notation prefix parser",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for engineering notation and si prefix parser.",
+    bottomLine: "4k7 means 4.7 × 1000 = 4700 Ω. In SI mode 3 M is 3,000,000 base units, whereas 3 m is 0.003.",
+    tool: {
+      anchor: "nm-engineering-notation-prefix-parser",
+      type: "utility",
+      name: "Engineering Notation and SI Prefix Parser",
+      description: "Normalize SI-prefixed quantities and resistor-style decimal markings such as 4k7 while preserving case-sensitive meanings and rejecting ambiguous formats."
+    }
+  },
+  {
+    slug: "adc-resolution-range-calculator",
+    title: "ADC Resolution, LSB Size and Input Range Calculator",
+    description: "Compare ideal ADC step size, endpoint spacing, quantization error and effective-resolution estimates from the actual input span and bit depth.",
+    category: "Engineering",
+    href: "/guides/adc-resolution-range-calculator",
+    locale: "en",
+    tags: [
+      "adc resolution, lsb size and input range calculator",
+      "adc resolution range calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for adc resolution, lsb size and input range calculator.",
+    bottomLine: "A 12-bit ADC over 0–10 V has 4096 codes and 2.44140625 mV per ideal bin. At 5 V the illustrated lower-edge bin index is 2048.",
+    tool: {
+      anchor: "nm-adc-resolution-range-calculator",
+      type: "calculator",
+      name: "ADC Resolution, LSB Size and Input Range Calculator",
+      description: "Compare ideal ADC step size, endpoint spacing, quantization error and effective-resolution estimates from the actual input span and bit depth."
+    }
+  },
+  {
+    slug: "digital-logic-level-compatibility-checker",
+    title: "Digital Logic-Level Compatibility and Noise Margin Checker",
+    description: "Compare guaranteed driver VOH/VOL and receiver VIH/VIL, then check separately supplied operating and absolute voltage limits.",
+    category: "Engineering",
+    href: "/guides/digital-logic-level-compatibility-checker",
+    locale: "en",
+    tags: [
+      "digital logic-level compatibility and noise margin checker",
+      "digital logic level compatibility checker",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for digital logic-level compatibility and noise margin checker.",
+    bottomLine: "VOH 2.9 V, VIH 2.0 V, VOL 0.4 V and VIL 0.8 V give margins 0.9 V high and 0.4 V low. A 0–3.3 V driver fits the entered 0–3.6 V operating range.",
+    tool: {
+      anchor: "nm-digital-logic-level-compatibility-checker",
+      type: "decision-check",
+      name: "Digital Logic-Level Compatibility and Noise Margin Checker",
+      description: "Compare guaranteed driver VOH/VOL and receiver VIH/VIL, then check separately supplied operating and absolute voltage limits."
+    }
+  },
+  {
+    slug: "voltage-divider-loading-calculator",
+    title: "Loaded Voltage Divider and Resistor Tolerance Calculator",
+    description: "Calculate a divider’s unloaded and loaded output, worst-case resistor tolerance corners, source current and output resistance.",
+    category: "Engineering",
+    href: "/guides/voltage-divider-loading-calculator",
+    locale: "en",
+    tags: [
+      "loaded voltage divider and resistor tolerance calculator",
+      "voltage divider loading calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for loaded voltage divider and resistor tolerance calculator.",
+    bottomLine: "5 V with two 10 kΩ resistors gives 2.5 V unloaded. A 10 kΩ load puts 5 kΩ in the lower leg, reducing output to 1.6667 V.",
+    tool: {
+      anchor: "nm-voltage-divider-loading-calculator",
+      type: "calculator",
+      name: "Loaded Voltage Divider and Resistor Tolerance Calculator",
+      description: "Calculate a divider’s unloaded and loaded output, worst-case resistor tolerance corners, source current and output resistance."
+    }
+  },
+  {
+    slug: "oscilloscope-probe-loading-checker",
+    title: "Oscilloscope Probe Loading and RC Bandwidth Checker",
+    description: "Estimate the amplitude reduction and first-order pole caused by source resistance and probe input resistance and capacitance.",
+    category: "Engineering",
+    href: "/guides/oscilloscope-probe-loading-checker",
+    locale: "en",
+    tags: [
+      "oscilloscope probe loading and rc bandwidth checker",
+      "oscilloscope probe loading checker",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for oscilloscope probe loading and rc bandwidth checker.",
+    bottomLine: "A 10 kΩ source, 10 MΩ probe and 15 pF input give DC gain about 0.999 and a loading pole near 1.062 MHz. At 1 MHz the ideal loading model predicts about 72.8% of the unloaded signal.",
+    tool: {
+      anchor: "nm-oscilloscope-probe-loading-checker",
+      type: "calculator",
+      name: "Oscilloscope Probe Loading and RC Bandwidth Checker",
+      description: "Estimate the amplitude reduction and first-order pole caused by source resistance and probe input resistance and capacitance."
+    }
+  },
+  {
+    slug: "spi-transfer-time-calculator",
+    title: "SPI Transfer Time and Payload Throughput Calculator",
+    description: "Estimate SPI transaction duration, clocked payload and command overhead using a user-entered clock rate and inter-transaction gap.",
+    category: "Engineering",
+    href: "/guides/spi-transfer-time-calculator",
+    locale: "en",
+    tags: [
+      "spi transfer time and payload throughput calculator",
+      "spi transfer time calculator",
+      "technical-data"
+    ],
+    published: true,
+    clusters: [
+      "technical-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for spi transfer time and payload throughput calculator.",
+    bottomLine: "At 8 MHz, 16 payload bytes plus 16 overhead bits take 18 µs. A hundred transactions with 99 gaps of 5 µs take 2.295 ms.",
+    tool: {
+      anchor: "nm-spi-transfer-time-calculator",
+      type: "calculator",
+      name: "SPI Transfer Time and Payload Throughput Calculator",
+      description: "Estimate SPI transaction duration, clocked payload and command overhead using a user-entered clock rate and inter-transaction gap."
+    }
+  },
+  {
+    slug: "rc-time-constant-settling-calculator",
+    title: "RC Time Constant, Cutoff and Settling Calculator",
+    description: "Calculate an ideal first-order RC pole, step-response voltage and settling time, with a plotted response for the entered initial and final voltages.",
+    category: "Engineering",
+    href: "/guides/rc-time-constant-settling-calculator",
+    locale: "en",
+    tags: [
+      "rc time constant, cutoff and settling calculator",
+      "rc time constant settling calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for rc time constant, cutoff and settling calculator.",
+    bottomLine: "10 kΩ and 0.1 µF produce τ = 1 ms and cutoff ≈159.15 Hz. Reaching 99% of the step takes 4.6052 ms.",
+    tool: {
+      anchor: "nm-rc-time-constant-settling-calculator",
+      type: "calculator",
+      name: "RC Time Constant, Cutoff and Settling Calculator",
+      description: "Calculate an ideal first-order RC pole, step-response voltage and settling time, with a plotted response for the entered initial and final voltages."
+    }
+  },
+  {
+    slug: "capacitor-code-value-decoder",
+    title: "Capacitor Code Decoder: pF, nF, µF and Tolerance",
+    description: "Decode common three-digit pF capacitor markings and documented J, K or M tolerance suffixes, with equivalent units and tolerance limits.",
+    category: "Engineering",
+    href: "/guides/capacitor-code-value-decoder",
+    locale: "en",
+    tags: [
+      "capacitor code decoder: pf, nf, µf and tolerance",
+      "capacitor code value decoder",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for capacitor code decoder: pf, nf, µf and tolerance.",
+    bottomLine: "104K = 10 × 10^4 pF = 100 nF = 0.1 µF, with 90–110 nF nominal tolerance limits.",
+    tool: {
+      anchor: "nm-capacitor-code-value-decoder",
+      type: "utility",
+      name: "Capacitor Code Decoder: pF, nF, µF and Tolerance",
+      description: "Decode common three-digit pF capacitor markings and documented J, K or M tolerance suffixes, with equivalent units and tolerance limits."
+    }
+  },
+  {
+    slug: "smd-resistor-marking-decoder",
+    title: "SMD Resistor Marking Decoder: Three, Four Digit and R Codes",
+    description: "Decode common SMD resistor value codes, decimal R markings and user-entered tolerance without guessing EIA-96 or proprietary identifiers.",
+    category: "Engineering",
+    href: "/guides/smd-resistor-marking-decoder",
+    locale: "en",
+    tags: [
+      "smd resistor marking decoder: three, four digit and r codes",
+      "smd resistor marking decoder",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for smd resistor marking decoder: three, four digit and r codes.",
+    bottomLine: "472 = 47 × 100 Ω = 4700 Ω. A 4R7 marking represents 4.7 Ω under the stated decimal scheme.",
+    tool: {
+      anchor: "nm-smd-resistor-marking-decoder",
+      type: "utility",
+      name: "SMD Resistor Marking Decoder: Three, Four Digit and R Codes",
+      description: "Decode common SMD resistor value codes, decimal R markings and user-entered tolerance without guessing EIA-96 or proprietary identifiers."
+    }
+  },
+  {
+    slug: "inductor-reactance-marking-calculator",
+    title: "Inductor Marking and Inductive Reactance Calculator",
+    description: "Decode the documented microhenry marking convention or enter inductance directly, then calculate ideal reactance and series R-L impedance.",
+    category: "Engineering",
+    href: "/guides/inductor-reactance-marking-calculator",
+    locale: "en",
+    tags: [
+      "inductor marking and inductive reactance calculator",
+      "inductor reactance marking calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for inductor marking and inductive reactance calculator.",
+    bottomLine: "100 = 10 µH in the TDK example convention. At 100 kHz, ideal reactance is 2π × 100000 × 0.000010 ≈ 6.2832 Ω.",
+    tool: {
+      anchor: "nm-inductor-reactance-marking-calculator",
+      type: "calculator",
+      name: "Inductor Marking and Inductive Reactance Calculator",
+      description: "Decode the documented microhenry marking convention or enter inductance directly, then calculate ideal reactance and series R-L impedance."
+    }
+  },
+  {
+    slug: "resistor-color-code-tolerance-visualizer",
+    title: "Resistor Color Code Calculator: 4- and 5-Band Tolerance",
+    description: "Decode and reverse-encode common four- and five-band resistor markings with labeled color bands and nominal tolerance limits.",
+    category: "Engineering",
+    href: "/guides/resistor-color-code-tolerance-visualizer",
+    locale: "en",
+    tags: [
+      "resistor color code calculator: 4- and 5-band tolerance",
+      "resistor color code tolerance visualizer",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for resistor color code calculator: 4- and 5-band tolerance.",
+    bottomLine: "Brown black red gold gives 10 × 100 = 1000 Ω, ±5%, or 950–1050 Ω. In reverse mode, a four-band representation needs two significant digits.",
+    tool: {
+      anchor: "nm-resistor-color-code-tolerance-visualizer",
+      type: "utility",
+      name: "Resistor Color Code Calculator: 4- and 5-Band Tolerance",
+      description: "Decode and reverse-encode common four- and five-band resistor markings with labeled color bands and nominal tolerance limits."
+    }
+  },
+  {
+    slug: "sampling-aliasing-demonstrator",
+    title: "Sampling and Aliasing Calculator with Interactive Waveform",
+    description: "Calculate Nyquist frequency and the folded alias of an ideal sine wave, then compare continuous signal and discrete sample positions.",
+    category: "Engineering",
+    href: "/guides/sampling-aliasing-demonstrator",
+    locale: "en",
+    tags: [
+      "sampling and aliasing calculator with interactive waveform",
+      "sampling aliasing demonstrator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for sampling and aliasing calculator with interactive waveform.",
+    bottomLine: "A 700 Hz tone sampled at 1000 samples/s folds to 300 Hz (signed −300 Hz). A 30° phase makes the equal sample values visible without implying reconstruction of the original tone.",
+    tool: {
+      anchor: "nm-sampling-aliasing-demonstrator",
+      type: "calculator",
+      name: "Sampling and Aliasing Calculator with Interactive Waveform",
+      description: "Calculate Nyquist frequency and the folded alias of an ideal sine wave, then compare continuous signal and discrete sample positions."
+    }
+  },
+  {
+    slug: "pt100-pt1000-rtd-temperature-calculator",
+    title: "Pt100 and Pt1000 RTD Temperature / Resistance Calculator",
+    description: "Convert nominal platinum RTD temperature and resistance using the 385-class Callendar–Van Dusen reference curve, with an explicit two-wire lead allowance.",
+    category: "Engineering",
+    href: "/guides/pt100-pt1000-rtd-temperature-calculator",
+    locale: "en",
+    tags: [
+      "pt100 and pt1000 rtd temperature / resistance calculator",
+      "pt100 pt1000 rtd temperature calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for pt100 and pt1000 rtd temperature / resistance calculator.",
+    bottomLine: "At 100 °C, a nominal Pt100 has 138.5055 Ω. Two ohms of total series lead resistance would give a measured 140.5055 Ω.",
+    tool: {
+      anchor: "nm-pt100-pt1000-rtd-temperature-calculator",
+      type: "calculator",
+      name: "Pt100 and Pt1000 RTD Temperature / Resistance Calculator",
+      description: "Convert nominal platinum RTD temperature and resistance using the 385-class Callendar–Van Dusen reference curve, with an explicit two-wire lead allowance."
+    }
+  },
+  {
+    slug: "thermocouple-mv-temperature-calculator",
+    title: "Type K and J Thermocouple mV / Temperature Calculator",
+    description: "Convert Type K or J reference temperatures and measured millivolts using bounded ITS-90 forward functions and cold-junction compensation.",
+    category: "Engineering",
+    href: "/guides/thermocouple-mv-temperature-calculator",
+    locale: "en",
+    tags: [
+      "type k and j thermocouple mv / temperature calculator",
+      "thermocouple mv temperature calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for type k and j thermocouple mv / temperature calculator.",
+    bottomLine: "With a 0 °C cold junction, 100 °C gives about 4.096 mV for Type K and 5.269 mV for Type J. At nonzero cold-junction temperature, subtract the reference EMF at that temperature.",
+    tool: {
+      anchor: "nm-thermocouple-mv-temperature-calculator",
+      type: "calculator",
+      name: "Type K and J Thermocouple mV / Temperature Calculator",
+      description: "Convert Type K or J reference temperatures and measured millivolts using bounded ITS-90 forward functions and cold-junction compensation."
+    }
+  },
+  {
+    slug: "current-loop-compliance-voltage-calculator",
+    title: "4–20 mA Current Loop Compliance Voltage Calculator",
+    description: "Budget a current loop using minimum supply voltage, transmitter requirement, receiver resistance, round-trip wire resistance and other series drops.",
+    category: "Engineering",
+    href: "/guides/current-loop-compliance-voltage-calculator",
+    locale: "en",
+    tags: [
+      "4–20 ma current loop compliance voltage calculator",
+      "current loop compliance voltage calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for 4–20 ma current loop compliance voltage calculator.",
+    bottomLine: "20 mA through 250 Ω and 50 Ω consumes 6 V. Add 12 V transmitter minimum and 1 V other drops: 19 V required, leaving 5 V at a 24 V supply.",
+    tool: {
+      anchor: "nm-current-loop-compliance-voltage-calculator",
+      type: "calculator",
+      name: "4–20 mA Current Loop Compliance Voltage Calculator",
+      description: "Budget a current loop using minimum supply voltage, transmitter requirement, receiver resistance, round-trip wire resistance and other series drops."
+    }
+  },
+  {
+    slug: "modbus-register-float-decoder",
+    title: "Modbus Register Decoder: Float, Integer, Word and Byte Order",
+    description: "Interpret two or four entered 16-bit registers as integers or IEEE-754 floats, compare order conventions and reverse-encode values locally.",
+    category: "Engineering",
+    href: "/guides/modbus-register-float-decoder",
+    locale: "en",
+    tags: [
+      "modbus register decoder: float, integer, word and byte order",
+      "modbus register float decoder",
+      "technical-data"
+    ],
+    published: true,
+    clusters: [
+      "technical-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for modbus register decoder: float, integer, word and byte order.",
+    bottomLine: "Registers 3F80 0000 in high-word/high-byte order represent binary32 1.0. The same words can represent other values under different order conventions.",
+    tool: {
+      anchor: "nm-modbus-register-float-decoder",
+      type: "utility",
+      name: "Modbus Register Decoder: Float, Integer, Word and Byte Order",
+      description: "Interpret two or four entered 16-bit registers as integers or IEEE-754 floats, compare order conventions and reverse-encode values locally."
+    }
+  },
+  {
+    slug: "analog-signal-scaling-calculator",
+    title: "Analog Signal Scaling Calculator: 4–20 mA, 0–10 V and Raw Counts",
+    description: "Map configurable signal, PLC raw count and engineering ranges in either direction, with reverse-acting spans and a five-point loop-check table.",
+    category: "Engineering",
+    href: "/guides/analog-signal-scaling-calculator",
+    locale: "en",
+    tags: [
+      "analog signal scaling calculator: 4–20 ma, 0–10 v and raw counts",
+      "analog signal scaling calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for analog signal scaling calculator: 4–20 ma, 0–10 v and raw counts.",
+    bottomLine: "With 4–20 mA, 0–27648 raw counts and 0–100 bar, 12 mA is 50%: 13824 counts and 50 bar. Reverse-acting engineering endpoints use the same equation.",
+    tool: {
+      anchor: "nm-analog-signal-scaling-calculator",
+      type: "calculator",
+      name: "Analog Signal Scaling Calculator: 4–20 mA, 0–10 V and Raw Counts",
+      description: "Map configurable signal, PLC raw count and engineering ranges in either direction, with reverse-acting spans and a five-point loop-check table."
+    }
+  },
+  {
+    slug: "encoder-ppr-cpr-resolution-calculator",
+    title: "Encoder PPR, CPR and Linear Resolution Calculator",
+    description: "Distinguish cycles per revolution from decoded counts, account for quadrature and gear ratio, then estimate travel increments and input frequency.",
+    category: "Engineering",
+    href: "/guides/encoder-ppr-cpr-resolution-calculator",
+    locale: "en",
+    tags: [
+      "encoder ppr, cpr and linear resolution calculator",
+      "encoder ppr cpr resolution calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for encoder ppr, cpr and linear resolution calculator.",
+    bottomLine: "1024 cycles, x4 decoding and two encoder revolutions per output revolution produce 8192 counts/output revolution. At 200 mm/revolution, nominal travel per count is 0.024414 mm.",
+    tool: {
+      anchor: "nm-encoder-ppr-cpr-resolution-calculator",
+      type: "calculator",
+      name: "Encoder PPR, CPR and Linear Resolution Calculator",
+      description: "Distinguish cycles per revolution from decoded counts, account for quadrature and gear ratio, then estimate travel increments and input frequency."
+    }
+  },
+  {
+    slug: "daq-sample-rate-storage-calculator",
+    title: "DAQ Sample Rate, Channel Count and Storage Calculator",
+    description: "Estimate uncompressed sampled-data throughput, frame and timestamp overhead, recording storage and duration at a given capacity budget.",
+    category: "Engineering",
+    href: "/guides/daq-sample-rate-storage-calculator",
+    locale: "en",
+    tags: [
+      "daq sample rate, channel count and storage calculator",
+      "daq sample rate storage calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students using their own verified specifications for daq sample rate, channel count and storage calculator.",
+    bottomLine: "Eight channels at 10,000 samples/s each with packed 16-bit samples and an eight-byte timestamp per frame use 24 bytes/frame, 240,000 B/s and 0.864 GB/hour.",
+    tool: {
+      anchor: "nm-daq-sample-rate-storage-calculator",
+      type: "calculator",
+      name: "DAQ Sample Rate, Channel Count and Storage Calculator",
+      description: "Estimate uncompressed sampled-data throughput, frame and timestamp overhead, recording storage and duration at a given capacity budget."
+    }
+  },
+  {
+    slug: "raid-zfs-usable-capacity-calculator",
+    title: "RAID and ZFS Capacity Calculator: Compare Mirrors and RAIDZ",
+    description: "Compare nominal RAID and ZFS capacity in TB and TiB, using equal-sized drives, spare disks and mirror or parity groups. See the protection tradeoff per group.",
+    category: "Technology",
+    href: "/guides/raid-zfs-usable-capacity-calculator",
+    locale: "en",
+    tags: [
+      "raid and zfs usable capacity comparator",
+      "raid zfs usable capacity calculator",
+      "raid and zfs capacity calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating raid and zfs usable capacity comparator using their own measurements or specifications.",
+    bottomLine: "Eight 4 TB disks form two four-wide RAIDZ2 groups: 16 TB nominal data. Two-way mirrors also provide 16 TB. A 10% reserve leaves 14.4 TB in either layout.",
+    tool: {
+      anchor: "nm-raid-zfs-usable-capacity-calculator",
+      type: "utility",
+      name: "RAID and ZFS usable capacity comparator",
+      description: "Compare nominal RAID and ZFS capacity in TB and TiB, using equal-sized drives, spare disks and mirror or parity groups. See the protection tradeoff per group."
+    }
+  },
+  {
+    slug: "backup-retention-storage-planner",
+    title: "Backup Retention Storage Calculator: Full and Incremental Chains",
+    description: "Simulate daily backup chains, retained restore points and peak storage with scheduled full backups, changed data and a measured stored-size ratio.",
+    category: "Technology",
+    href: "/guides/backup-retention-storage-planner",
+    locale: "en",
+    tags: [
+      "backup retention and storage planner",
+      "backup retention storage planner",
+      "backup retention storage calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating backup retention and storage planner using their own measurements or specifications.",
+    bottomLine: "A 1,000 GB dataset stored at 80% yields 800 GB full backups and 40 GB daily increments at 5% change. With weekly fulls and seven daily points, creating day 14 requires 2,080 GB before removing days 1–7, leaving 1,040 GB.",
+    tool: {
+      anchor: "nm-backup-retention-storage-planner",
+      type: "utility",
+      name: "Backup retention and storage planner",
+      description: "Simulate daily backup chains, retained restore points and peak storage with scheduled full backups, changed data and a measured stored-size ratio."
+    }
+  },
+  {
+    slug: "backup-restore-time-cost-calculator",
+    title: "Backup Restore Time and Cost Calculator: Local vs. Cloud",
+    description: "Compare local and cloud restore time using measured payload throughput, available daily windows and entered retrieval and egress prices.",
+    category: "Technology",
+    href: "/guides/backup-restore-time-cost-calculator",
+    locale: "en",
+    tags: [
+      "cloud and local backup restore time and cost",
+      "backup restore time cost calculator",
+      "backup restore time and cost calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating cloud and local backup restore time and cost using their own measurements or specifications.",
+    bottomLine: "A 1,000 GB restore at 100 MB/s takes 2.78 hours locally. At 100 Mbps, the cloud transfer takes 22.22 hours and three eight-hour windows. The entered fees total $65.",
+    tool: {
+      anchor: "nm-backup-restore-time-cost-calculator",
+      type: "calculator",
+      name: "Cloud and local backup restore time and cost",
+      description: "Compare local and cloud restore time using measured payload throughput, available daily windows and entered retrieval and egress prices."
+    }
+  },
+  {
+    slug: "ssd-endurance-tbw-dwpd-calculator",
+    title: "SSD Endurance Calculator: TBW, DWPD and Daily Writes",
+    description: "Translate SSD endurance ratings into a daily write budget, rated drive writes per day and remaining workload allowance from measured host writes.",
+    category: "Technology",
+    href: "/guides/ssd-endurance-tbw-dwpd-calculator",
+    locale: "en",
+    tags: [
+      "ssd endurance tbw and dwpd planner",
+      "ssd endurance tbw dwpd calculator",
+      "ssd endurance calculator",
+      "data-storage-backup",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating ssd endurance tbw and dwpd planner using their own measurements or specifications.",
+    bottomLine: "A 2 TB drive rated 600 TBW over five years has a 328.77 GB/day rating budget. With 100 TB already written and 100 GB/day, the remaining 500 TB corresponds to about 13.70 years of writing, not an extended warranty.",
+    tool: {
+      anchor: "nm-ssd-endurance-tbw-dwpd-calculator",
+      type: "calculator",
+      name: "SSD endurance TBW and DWPD planner",
+      description: "Translate SSD endurance ratings into a daily write budget, rated drive writes per day and remaining workload allowance from measured host writes."
+    }
+  },
+  {
+    slug: "router-vs-internet-plan-upgrade",
+    title: "Replace Your Router or Upgrade Your Internet Plan?",
+    description: "Compare wired and Wi-Fi speed tests with simultaneous household demand, then compare the cost of an equipment purchase and a higher service tier.",
+    category: "Technology",
+    href: "/guides/router-vs-internet-plan-upgrade",
+    locale: "en",
+    tags: [
+      "replace router or upgrade internet plan?",
+      "router vs internet plan upgrade",
+      "replace your router or upgrade your internet plan?",
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating replace router or upgrade internet plan using their own measurements or specifications.",
+    bottomLine: "With wired 280 Mbps, Wi-Fi 80 Mbps and demand 150 Mbps, wired margin is +130 Mbps and Wi-Fi margin is −70 Mbps. A $180 equipment quote is less than 24 × $20 = $480 of added plan cost, but neither purchase is proven necessary.",
+    tool: {
+      anchor: "nm-router-vs-internet-plan-upgrade",
+      type: "decision-check",
+      name: "Replace router or upgrade internet plan?",
+      description: "Compare wired and Wi-Fi speed tests with simultaneous household demand, then compare the cost of an equipment purchase and a higher service tier."
+    }
+  },
+  {
+    slug: "display-bandwidth-monitor-scaling-calculator",
+    title: "Display Bandwidth and Monitor PPI Calculator: Compare Two Screens",
+    description: "Compare two monitors by pixel density, scaled UI size and uncompressed video payload. Test an entered effective transport budget without claiming link compatibility.",
+    category: "Technology",
+    href: "/guides/display-bandwidth-monitor-scaling-calculator",
+    locale: "en",
+    tags: [
+      "display bandwidth and monitor scaling comparator",
+      "display bandwidth monitor scaling calculator",
+      "display bandwidth and monitor ppi calculator",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating display bandwidth and monitor scaling comparator using their own measurements or specifications.",
+    bottomLine: "1080p60 RGB at 24 bits per pixel requires 2.985984 Gbps of active pixels; 4K60 requires 11.943936 Gbps. With 10% extra timing, their combined estimate is 16.422912 Gbps.",
+    tool: {
+      anchor: "nm-display-bandwidth-monitor-scaling-calculator",
+      type: "utility",
+      name: "Display bandwidth and monitor scaling comparator",
+      description: "Compare two monitors by pixel density, scaled UI size and uncompressed video payload. Test an entered effective transport budget without claiming link compatibility."
+    }
+  },
+  {
+    slug: "text-json-csv-byte-size-inspector",
+    title: "Text, JSON and CSV Byte Size Inspector — UTF-8, LF and CRLF",
+    description: "Inspect pasted text locally. Measure UTF-8 bytes, newline overhead, JSON whitespace savings and CSV record-size projections without uploading content.",
+    category: "Technology",
+    href: "/guides/text-json-csv-byte-size-inspector",
+    locale: "en",
+    tags: [
+      "text, json and csv byte-size inspector",
+      "text json csv byte size inspector",
+      "text, json and csv byte size inspector — utf-8, lf and crlf",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating text, json and csv byte-size inspector using their own measurements or specifications.",
+    bottomLine: "The example contains 21 UTF-8 bytes: header 9 bytes plus two 6-byte records, each including LF. A 1,000-record projection is 6,009 bytes with the header once.",
+    tool: {
+      anchor: "nm-text-json-csv-byte-size-inspector",
+      type: "utility",
+      name: "Text, JSON and CSV byte-size inspector",
+      description: "Inspect pasted text locally. Measure UTF-8 bytes, newline overhead, JSON whitespace savings and CSV record-size projections without uploading content."
+    }
+  },
+  {
+    slug: "internet-data-cap-planner",
+    title: "Home Internet Data Cap Calculator: Estimate Monthly Usage",
+    description: "Estimate household streaming, calls, gaming/download and backup data for a billing cycle. Compare a data allowance and entered overage terms.",
+    category: "Technology",
+    href: "/guides/internet-data-cap-planner",
+    locale: "en",
+    tags: [
+      "household internet data-cap planner",
+      "internet data cap planner",
+      "home internet data cap calculator",
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    published: true,
+    clusters: [
+      "home-connectivity",
+      "technology-connectivity"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating household internet data-cap planner using their own measurements or specifications.",
+    bottomLine: "Six hours/day at 3 GB/h and two call hours/day at 1 GB/h produce 600 GB over 30 days. Adding 250 GB of other activities gives 850 GB, leaving 150 GB of a 1 TB allowance.",
+    tool: {
+      anchor: "nm-internet-data-cap-planner",
+      type: "calculator",
+      name: "Household internet data-cap planner",
+      description: "Estimate household streaming, calls, gaming/download and backup data for a billing cycle. Compare a data allowance and entered overage terms."
+    }
+  },
+  {
+    slug: "api-pagination-call-time-calculator",
+    title: "API Pagination Calculator: Request Count, Limits and Runtime",
+    description: "Estimate paginated API calls, serial and bounded-concurrency duration, remaining request budget and approximate payload volume using your endpoint settings.",
+    category: "Technology",
+    href: "/guides/api-pagination-call-time-calculator",
+    locale: "en",
+    tags: [
+      "api pagination call and duration estimator",
+      "api pagination call time calculator",
+      "api pagination calculator",
+      "data-storage-backup",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating api pagination call and duration estimator using their own measurements or specifications.",
+    bottomLine: "10,000 records at 100 per page means 100 calls. At 250 ms and four independent concurrent requests the no-pacing estimate is 6.25 seconds. At 60 calls/minute, reserve 100 seconds of rate budget.",
+    tool: {
+      anchor: "nm-api-pagination-call-time-calculator",
+      type: "calculator",
+      name: "API pagination call and duration estimator",
+      description: "Estimate paginated API calls, serial and bounded-concurrency duration, remaining request budget and approximate payload volume using your endpoint settings."
+    }
+  },
+  {
+    slug: "ipv4-subnet-vlsm-planner",
+    title: "IPv4 Subnet Calculator and VLSM Allocation Planner",
+    description: "Calculate an IPv4 network, mask, broadcast and host range, then allocate largest-first LAN subnet requests inside the selected CIDR block. No network scanning.",
+    category: "Technology",
+    href: "/guides/ipv4-subnet-vlsm-planner",
+    locale: "en",
+    tags: [
+      "ipv4 subnet and vlsm planner",
+      "ipv4 subnet vlsm planner",
+      "ipv4 subnet calculator and vlsm allocation planner",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating ipv4 subnet and vlsm planner using their own measurements or specifications.",
+    bottomLine: "192.0.2.42/24 has network 192.0.2.0, last address .255 and 254 traditional host addresses. LAN requests 100, 50 and 20 fit in /25, /26 and /27 blocks, leaving 32 parent addresses.",
+    tool: {
+      anchor: "nm-ipv4-subnet-vlsm-planner",
+      type: "utility",
+      name: "IPv4 subnet and VLSM planner",
+      description: "Calculate an IPv4 network, mask, broadcast and host range, then allocate largest-first LAN subnet requests inside the selected CIDR block. No network scanning."
+    }
+  },
+  {
+    slug: "ipv6-prefix-subnet-planner",
+    title: "IPv6 Prefix Calculator: Subnet Boundaries and Child Prefixes",
+    description: "Expand or compress IPv6 addresses, inspect prefix ranges and calculate exact child subnet counts without enumerating enormous address spaces.",
+    category: "Technology",
+    href: "/guides/ipv6-prefix-subnet-planner",
+    locale: "en",
+    tags: [
+      "ipv6 prefix and subnet planner",
+      "ipv6 prefix subnet planner",
+      "ipv6 prefix calculator",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating ipv6 prefix and subnet planner using their own measurements or specifications.",
+    bottomLine: "A /56 contains 256 /64 prefixes. For 2001:db8:abcd:1234::42/56, index 3 selects 2001:db8:abcd:1203::/64.",
+    tool: {
+      anchor: "nm-ipv6-prefix-subnet-planner",
+      type: "utility",
+      name: "IPv6 prefix and subnet planner",
+      description: "Expand or compress IPv6 addresses, inspect prefix ranges and calculate exact child subnet counts without enumerating enormous address spaces."
+    }
+  },
+  {
+    slug: "local-llm-vram-context-calculator",
+    title: "Local LLM VRAM Calculator: Model Weights, KV Cache and Context",
+    description: "Estimate decoder-model memory from parameter count, weight precision, layers, KV heads, context and concurrent sequences, with explicit runtime reserve.",
+    category: "Technology",
+    href: "/guides/local-llm-vram-context-calculator",
+    locale: "en",
+    tags: [
+      "local llm memory and context estimator",
+      "local llm vram context calculator",
+      "local llm vram calculator",
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    published: true,
+    clusters: [
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating local llm memory and context estimator using their own measurements or specifications.",
+    bottomLine: "An 8B model at 4 bits plus 10% weight overhead uses about 4.10 GiB. With 32 layers, 8 KV heads, 128 values/head and 8,192 tokens at 16-bit cache precision, KV uses exactly 1 GiB per sequence.",
+    tool: {
+      anchor: "nm-local-llm-vram-context-calculator",
+      type: "calculator",
+      name: "Local LLM memory and context estimator",
+      description: "Estimate decoder-model memory from parameter count, weight precision, layers, KV heads, context and concurrent sequences, with explicit runtime reserve."
+    }
+  },
+  {
+    slug: "embedding-vector-storage-calculator",
+    title: "Embedding Storage Calculator: Vector Dimensions, Index and Replicas",
+    description: "Estimate raw vector, metadata, index and replica storage in GB and GiB. Compare two component precisions using explicit overhead assumptions.",
+    category: "Technology",
+    href: "/guides/embedding-vector-storage-calculator",
+    locale: "en",
+    tags: [
+      "embedding and vector storage estimator",
+      "embedding vector storage calculator",
+      "embedding storage calculator",
+      "developer-data",
+      "ai-infrastructure",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "developer-data",
+      "ai-infrastructure",
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating embedding and vector storage estimator using their own measurements or specifications.",
+    bottomLine: "One million 1,536-dimensional float32 vectors require 6.144 GB raw. Add 0.2 GB metadata and 30% index allowance, then two copies: 16.3744 GB total.",
+    tool: {
+      anchor: "nm-embedding-vector-storage-calculator",
+      type: "calculator",
+      name: "Embedding and vector storage estimator",
+      description: "Estimate raw vector, metadata, index and replica storage in GB and GiB. Compare two component precisions using explicit overhead assumptions."
+    }
+  },
+  {
+    slug: "inference-throughput-capacity-calculator",
+    title: "LLM Inference Throughput Calculator: Request Capacity and GPU Hours",
+    description: "Estimate capacity from measured prefill and decode throughput, token counts, target request volume and utilization allowance. No hardware benchmark database.",
+    category: "Technology",
+    href: "/guides/inference-throughput-capacity-calculator",
+    locale: "en",
+    tags: [
+      "inference throughput and concurrency planner",
+      "inference throughput capacity calculator",
+      "llm inference throughput calculator",
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    published: true,
+    clusters: [
+      "developer-data",
+      "ai-infrastructure"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating inference throughput and concurrency planner using their own measurements or specifications.",
+    bottomLine: "1,000 input tokens at 2,000/s plus 200 output tokens at 100/s occupy 2.5 serial-equivalent worker seconds. 10,000 requests consume about 6.94 worker-hours.",
+    tool: {
+      anchor: "nm-inference-throughput-capacity-calculator",
+      type: "calculator",
+      name: "Inference throughput and concurrency planner",
+      description: "Estimate capacity from measured prefill and decode throughput, token counts, target request volume and utilization allowance. No hardware benchmark database."
+    }
+  },
+  {
+    slug: "dns-ttl-cache-expiry-calculator",
+    title: "DNS TTL Calculator: Cached Record Expiry and Change Window",
+    description: "Compare remaining cached record lifetime, TTL reduction staging and old-answer exposure after a DNS record change. No live DNS requests.",
+    category: "Technology",
+    href: "/guides/dns-ttl-cache-expiry-calculator",
+    locale: "en",
+    tags: [
+      "dns ttl and cache expiry simulator",
+      "dns ttl cache expiry calculator",
+      "dns ttl calculator",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating dns ttl and cache expiry simulator using their own measurements or specifications.",
+    bottomLine: "With a one-hour original TTL and reduction to five minutes, wait a full original TTL before changing the record to exhaust older caches in the ordinary model. A resolver refreshing just before the change may still hold the old answer for the new five-minute TTL.",
+    tool: {
+      anchor: "nm-dns-ttl-cache-expiry-calculator",
+      type: "calculator",
+      name: "DNS TTL and cache expiry simulator",
+      description: "Compare remaining cached record lifetime, TTL reduction staging and old-answer exposure after a DNS record change. No live DNS requests."
+    }
+  },
+  {
+    slug: "pcie-lane-bandwidth-calculator",
+    title: "PCIe Bandwidth Calculator: Generation, Lanes and Negotiated Speed",
+    description: "Compare theoretical encoding-adjusted one-direction bandwidth for PCIe generations 1–5 and x1–x16 links. Compare a negotiated link with the expected link.",
+    category: "Technology",
+    href: "/guides/pcie-lane-bandwidth-calculator",
+    locale: "en",
+    tags: [
+      "pcie lane and generation bandwidth calculator",
+      "pcie lane bandwidth calculator",
+      "pcie bandwidth calculator",
+      "technology-connectivity",
+      "developer-data"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "developer-data"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating pcie lane and generation bandwidth calculator using their own measurements or specifications.",
+    bottomLine: "Gen 4 x4 has an encoding-adjusted ceiling of about 7.8769 GB/s one-way. Gen 3 x4 has half that, about 3.9385 GB/s before packet and workload overhead.",
+    tool: {
+      anchor: "nm-pcie-lane-bandwidth-calculator",
+      type: "calculator",
+      name: "PCIe lane and generation bandwidth calculator",
+      description: "Compare theoretical encoding-adjusted one-direction bandwidth for PCIe generations 1–5 and x1–x16 links. Compare a negotiated link with the expected link."
+    }
+  },
+  {
+    slug: "wifi-link-rate-transfer-time-calculator",
+    title: "Wi-Fi Link Rate to Real Transfer Time Calculator",
+    description: "Estimate payload throughput and transfer time from Wi-Fi PHY rate, measured efficiency, drive speeds and optional internet or wired bottlenecks.",
+    category: "Technology",
+    href: "/guides/wifi-link-rate-transfer-time-calculator",
+    locale: "en",
+    tags: [
+      "wi-fi link rate versus real transfer time",
+      "wifi link rate transfer time calculator",
+      "wi-fi link rate to real transfer time calculator",
+      "technology-connectivity",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "technology-connectivity",
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating wi-fi link rate versus real transfer time using their own measurements or specifications.",
+    bottomLine: "An 866.7 Mbps link at 60% useful efficiency delivers an assumed 520.02 Mbps. A 25 GB transfer then takes about 6.41 minutes if the other components are faster.",
+    tool: {
+      anchor: "nm-wifi-link-rate-transfer-time-calculator",
+      type: "calculator",
+      name: "Wi-Fi link rate versus real transfer time",
+      description: "Estimate payload throughput and transfer time from Wi-Fi PHY rate, measured efficiency, drive speeds and optional internet or wired bottlenecks."
+    }
+  },
+  {
+    slug: "video-recording-storage-bitrate-calculator",
+    title: "Video Recording Storage Calculator: Bitrate, Cameras and Retention",
+    description: "Estimate storage for multiple continuous or scheduled recording streams from average video/audio bitrate, hours per day and retention. Compare storage budget with required capacity.",
+    category: "Technology",
+    href: "/guides/video-recording-storage-bitrate-calculator",
+    locale: "en",
+    tags: [
+      "video recording storage and bitrate planner",
+      "video recording storage bitrate calculator",
+      "video recording storage calculator",
+      "data-storage-backup",
+      "photo-media"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "photo-media"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating video recording storage and bitrate planner using their own measurements or specifications.",
+    bottomLine: "Four streams at 8 Mbps video plus 128 kbps audio, 12 hours per day, with 10% allowance require 193.12128 GB/day, or 5,793.6384 GB for 30 days.",
+    tool: {
+      anchor: "nm-video-recording-storage-bitrate-calculator",
+      type: "calculator",
+      name: "Video recording storage and bitrate planner",
+      description: "Estimate storage for multiple continuous or scheduled recording streams from average video/audio bitrate, hours per day and retention. Compare storage budget with required capacity."
+    }
+  },
+  {
+    slug: "audio-pcm-storage-calculator",
+    title: "PCM Audio Storage Calculator: Sample Rate, Channels and Bit Depth",
+    description: "Estimate uncompressed PCM recording bitrate, packed or padded sample storage, per-file overhead and hours available on a storage budget.",
+    category: "Technology",
+    href: "/guides/audio-pcm-storage-calculator",
+    locale: "en",
+    tags: [
+      "audio recording storage and pcm bitrate calculator",
+      "audio pcm storage calculator",
+      "pcm audio storage calculator",
+      "data-storage-backup",
+      "photo-media"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup",
+      "photo-media"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating audio recording storage and pcm bitrate calculator using their own measurements or specifications.",
+    bottomLine: "48 kHz, stereo, packed 24-bit PCM uses 288,000 bytes per second. One hour requires 1,036.8 MB of payload; a 44-byte example header adds 44 bytes.",
+    tool: {
+      anchor: "nm-audio-pcm-storage-calculator",
+      type: "calculator",
+      name: "Audio recording storage and PCM bitrate calculator",
+      description: "Estimate uncompressed PCM recording bitrate, packed or padded sample storage, per-file overhead and hours available on a storage budget."
+    }
+  },
+  {
+    slug: "cloud-storage-cost-per-tb-year",
+    title: "Cloud Storage Cost per TB-Year Calculator: Compare Two Quotes",
+    description: "Compare two user-entered storage quotes including monthly cost, occupied capacity, setup, retrieval and transfer fees over a chosen horizon.",
+    category: "Technology",
+    href: "/guides/cloud-storage-cost-per-tb-year",
+    locale: "en",
+    tags: [
+      "cloud storage effective cost per tb-year",
+      "cloud storage cost per tb year",
+      "cloud storage cost per tb-year calculator",
+      "data-storage-backup"
+    ],
+    published: true,
+    clusters: [
+      "data-storage-backup"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-21",
+    readingTime: "5 min",
+    recommendedFor: "People evaluating cloud storage effective cost per tb-year using their own measurements or specifications.",
+    bottomLine: "Plan A at $10/month plus 50 GB/month at $0.09/GB costs $174 in a year. For 2 TB provisioned and 75% occupancy that is $87 per provisioned TB-year or $116 per occupied TB-year.",
+    tool: {
+      anchor: "nm-cloud-storage-cost-per-tb-year",
+      type: "calculator",
+      name: "Cloud storage effective cost per TB-year",
+      description: "Compare two user-entered storage quotes including monthly cost, occupied capacity, setup, retrieval and transfer fees over a chosen horizon."
+    }
+  },
+  {
     slug: "retirement-contribution-gap-calculator",
     title: "Retirement Savings Calculator: How Much More Should You Contribute?",
     description: "Estimate your retirement contribution gap using current savings, target balance or spending, employer contributions, capped matching, inflation and return scenarios.",

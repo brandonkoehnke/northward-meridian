@@ -8,6 +8,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## CONTENT-9H release handoff
+
+Read `CONTENT9_CHECKPOINT_H.md` for the current qualified application tree and release gates. All 120 additions are committed; integrated full and three-engine qualification passed. H4 is documentation-only; do not equate acceptance with deployment. Preserve all 12 reciprocal translation pairs, shared English calculation engines and DEV-2 full fallback. Keep CI and production verification intact. No new feature work before release. After H6, prioritize acquisition and measurement; external actions require owner authorization.
+
 ## Northward Meridian repository guidance (maintained)
 
 Before changing guide architecture or generating a new guide, read `README.md`, `STYLE_GUIDE.md`, `CONTENT_STRATEGY.md`, `HANDOFF.md` and `QA_SETUP.md`. Preserve the Next.js-managed block above; consult installed Next.js documentation as instructed there.

@@ -44,7 +44,7 @@ export default function DecisionSnapshot({
                         {labels.bottomLine}
                     </p>
 
-                    <p className="mt-3 text-lg leading-8">{bottomLine}</p>
+                    <p className="mt-3 text-lg leading-8 [overflow-wrap:anywhere]">{bottomLine}</p>
                 </div>
 
                 <div className="mt-10 grid gap-8 border-t border-[var(--border)] pt-8 md:grid-cols-3">

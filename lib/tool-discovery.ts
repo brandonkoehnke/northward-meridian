@@ -110,7 +110,8 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "usps-no-access-to-delivery-location",
       "usps-delivered-to-agent-no-package",
       "usps-available-for-pickup-no-notice",
-      "usps-delivered-to-parcel-locker-no-key"
+      "usps-delivered-to-parcel-locker-no-key",
+      "compare-usps-postage-shipping-cost"
     ]
   },
   {
@@ -132,6 +133,275 @@ export const taskFilters: readonly {id:string;label:string;slugs:readonly string
       "is-a-professional-certification-worth-it",
       "effective-compensation-calculator",
       "retirement-contribution-gap-calculator"
+    ]
+  },
+  {
+    "id": "storage-and-recovery",
+    "label": "Plan storage and recovery",
+    "slugs": [
+      "raid-zfs-usable-capacity-calculator",
+      "backup-retention-storage-planner",
+      "backup-restore-time-cost-calculator",
+      "ssd-endurance-tbw-dwpd-calculator",
+      "cloud-storage-cost-per-tb-year"
+    ]
+  },
+  {
+    "id": "network-planning",
+    "label": "Plan internet and network capacity",
+    "slugs": [
+      "router-vs-internet-plan-upgrade",
+      "internet-data-cap-planner",
+      "ipv4-subnet-vlsm-planner",
+      "ipv6-prefix-subnet-planner",
+      "dns-ttl-cache-expiry-calculator",
+      "wifi-link-rate-transfer-time-calculator"
+    ]
+  },
+  {
+    "id": "developer-data",
+    "label": "Inspect data and estimate API workload",
+    "slugs": [
+      "text-json-csv-byte-size-inspector",
+      "api-pagination-call-time-calculator",
+      "ipv4-subnet-vlsm-planner",
+      "ipv6-prefix-subnet-planner",
+      "dns-ttl-cache-expiry-calculator",
+      "software-subscription-seat-utilization"
+    ]
+  },
+  {
+    "id": "ai-capacity",
+    "label": "Estimate AI infrastructure capacity",
+    "slugs": [
+      "local-llm-vram-context-calculator",
+      "embedding-vector-storage-calculator",
+      "inference-throughput-capacity-calculator",
+      "pcie-lane-bandwidth-calculator"
+    ]
+  },
+  {
+    "id": "display-and-media-capacity",
+    "label": "Plan displays and recording storage",
+    "slugs": [
+      "display-bandwidth-monitor-scaling-calculator",
+      "pcie-lane-bandwidth-calculator",
+      "video-recording-storage-bitrate-calculator",
+      "audio-pcm-storage-calculator"
+    ]
+  },
+  {
+    "id": "electronics-reference",
+    "label": "Decode components and check circuit assumptions",
+    "slugs": [
+      "engineering-notation-prefix-parser",
+      "digital-logic-level-compatibility-checker",
+      "voltage-divider-loading-calculator",
+      "rc-time-constant-settling-calculator",
+      "capacitor-code-value-decoder",
+      "smd-resistor-marking-decoder",
+      "inductor-reactance-marking-calculator",
+      "resistor-color-code-tolerance-visualizer",
+      "led-series-resistor-tolerance-check",
+      "can-this-op-amp-work-with-my-supply-voltage",
+      "i2c-pull-up-resistor-range-checker"
+    ]
+  },
+  {
+    "id": "instrumentation-measurement",
+    "label": "Plan measurements and signal scaling",
+    "slugs": [
+      "adc-resolution-range-calculator",
+      "oscilloscope-probe-loading-checker",
+      "sampling-aliasing-demonstrator",
+      "pt100-pt1000-rtd-temperature-calculator",
+      "thermocouple-mv-temperature-calculator",
+      "current-loop-compliance-voltage-calculator",
+      "analog-signal-scaling-calculator",
+      "encoder-ppr-cpr-resolution-calculator",
+      "daq-sample-rate-storage-calculator"
+    ]
+  },
+  {
+    "id": "technical-data",
+    "label": "Inspect register and digital signal representations",
+    "slugs": [
+      "binary-hex-ieee754-inspector",
+      "spi-transfer-time-calculator",
+      "modbus-register-float-decoder",
+      "uart-baud-rate-clock-tolerance-checker",
+      "text-json-csv-byte-size-inspector"
+    ]
+  },
+  {
+    "id": "mechanical-reference",
+    "label": "Check mechanical dimensions and fits",
+    "slugs": [
+      "thread-pitch-tpi-converter",
+      "tolerance-stackup-calculator",
+      "thermal-expansion-fit-calculator",
+      "hole-pin-clearance-calculator",
+      "machining-speed-feed-converter",
+      "drill-point-length-calculator",
+      "spring-rate-series-parallel-calculator"
+    ]
+  },
+  {
+    "id": "motion-and-drives",
+    "label": "Calculate mechanical motion and transmission",
+    "slugs": [
+      "lead-screw-step-resolution-calculator",
+      "compound-gear-ratio-calculator",
+      "pulley-belt-speed-calculator",
+      "motion-profile-time-distance-calculator",
+      "encoder-ppr-cpr-resolution-calculator"
+    ]
+  },
+  {
+    "id": "industrial-productivity",
+    "label": "Analyze production capacity and measurements",
+    "slugs": [
+      "cycle-time-throughput-oee-calculator",
+      "production-line-bottleneck-calculator",
+      "sensor-two-point-calibration-calculator",
+      "analog-signal-scaling-calculator"
+    ]
+  },
+  {
+    "id": "industrial-energy",
+    "label": "Estimate industrial equipment energy costs",
+    "slugs": [
+      "vfd-energy-savings-payback-calculator",
+      "motor-electricity-cost-calculator",
+      "compressed-air-volume-cost-calculator",
+      "forklift-battery-charging-cost-calculator"
+    ]
+  },
+  {
+    "id": "warehouse-planning",
+    "label": "Compare warehouse travel and space",
+    "slugs": [
+      "pallet-container-cube-utilization-calculator",
+      "warehouse-travel-distance-savings-calculator",
+      "shipping-box-fit-dim-optimizer"
+    ]
+  },
+  {
+    "id": "compare-auto-buying-financing",
+    "label": "Compare vehicle ownership and financing costs",
+    "slugs": [
+      "repair-or-replace-car-calculator",
+      "lease-vs-buy-car-calculator",
+      "new-vs-used-car-cost-calculator",
+      "auto-loan-term-comparison-calculator",
+      "lease-buyout-vs-return-calculator",
+      "cash-vs-finance-car-calculator",
+      "car-down-payment-vs-cash-calculator",
+      "drop-collision-comprehensive-calculator",
+      "auto-loan-refinance-longer-term-cost"
+    ]
+  },
+  {
+    "id": "compare-automotive-efficiency",
+    "label": "Compare vehicle energy use and tire geometry",
+    "slugs": [
+      "ev-vs-gas-car-cost-calculator",
+      "hybrid-vs-gas-break-even-calculator",
+      "tire-diameter-speedometer-error-calculator",
+      "highway-speed-fuel-cost-time-savings"
+    ]
+  },
+  {
+    "id": "compare-automotive-maintenance",
+    "label": "Estimate vehicle maintenance and battery use",
+    "slugs": [
+      "car-battery-parasitic-drain-calculator",
+      "how-much-money-save-changing-your-own-oil"
+    ]
+  },
+  {
+    "id": "compare-home-energy",
+    "label": "Compare household energy and upgrade costs",
+    "slugs": [
+      "appliance-running-cost-calculator",
+      "refrigerator-replacement-energy-payback",
+      "window-replacement-energy-payback",
+      "hvac-repair-vs-replace-calculator",
+      "heat-pump-vs-gas-furnace-cost",
+      "propane-vs-electric-heating-cost",
+      "air-sealing-insulation-payback",
+      "time-of-use-electricity-rate-plan-comparison"
+    ]
+  },
+  {
+    "id": "compare-home-backup",
+    "label": "Compare outage energy and backup costs",
+    "slugs": [
+      "home-battery-vs-generator-calculator",
+      "is-a-home-battery-backup-worth-it",
+      "is-a-whole-house-generator-worth-it"
+    ]
+  },
+  {
+    "id": "compare-household-equipment-energy",
+    "label": "Compare household equipment operating costs",
+    "slugs": [
+      "air-purifier-annual-cost-calculator",
+      "resistance-heater-vs-heat-pump-cost",
+      "gas-vs-electric-water-heater-cost",
+      "induction-vs-gas-cooking-cost",
+      "appliance-running-cost-calculator"
+    ]
+  },
+  {
+    "id": "plan-home-mortgage-budget",
+    "label": "Compare mortgage quotes and housing budgets",
+    "slugs": [
+      "comfortable-home-affordability-calculator",
+      "mortgage-refinance-cost-calculator",
+      "mortgage-down-payment-vs-cash-calculator",
+      "15-vs-30-year-mortgage-calculator",
+      "mortgage-cash-flow-calculator"
+    ]
+  },
+  {
+    "id": "plan-household-reserves",
+    "label": "Plan cash reserves and compare household costs",
+    "slugs": [
+      "emergency-fund-target-calculator",
+      "emergency-fund-vs-debt-payoff",
+      "cd-early-withdrawal-break-even-calculator",
+      "home-insurance-deductible-break-even",
+      "savings-goal-calculator"
+    ]
+  },
+  {
+    "id": "compare-debt-repayment-offers",
+    "label": "Compare debt repayment and consolidation quotes",
+    "slugs": [
+      "debt-consolidation-cost-calculator",
+      "balance-transfer-break-even-calculator",
+      "debt-payoff-strategy-calculator"
+    ]
+  },
+  {
+    "id": "compare-job-offer-leave",
+    "label": "Compare job offers and employment transitions",
+    "slugs": [
+      "job-offer-total-compensation-calculator",
+      "severance-runway-calculator",
+      "relocation-package-value-calculator",
+      "parental-leave-runway-calculator",
+      "effective-compensation-calculator"
+    ]
+  },
+  {
+    "id": "compare-health-benefit-costs",
+    "label": "Compare health plan and account costs",
+    "slugs": [
+      "hdhp-vs-ppo-cost-calculator",
+      "hsa-vs-fsa-comparison-calculator",
+      "effective-compensation-calculator"
     ]
   }
 ];
