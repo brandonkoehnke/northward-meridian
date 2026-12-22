@@ -8,7 +8,7 @@ import {buildFindings,findingsFiles,findingsThresholds,DEFAULT_FINDINGS_THRESHOL
 
 const manifest=JSON.parse(readFileSync(new URL('../../analytics/gsc-release-cohorts.json',import.meta.url),'utf8'));
 const routes=id=>manifest.groups.find(g=>g.id===id).routes;
-const [a,b,c]=routes('CONTENT-9B'), [d,e]=routes('CONTENT-9G-ES'), [old]=routes('PRE-FOUNDATIONS-1'), [foundation]=routes('FOUNDATIONS-1-W1'), [unknownDate]=routes('FOUNDATIONS-1-W2');
+const [a,b,c]=routes('CONTENT-9B'), [d,e]=routes('CONTENT-9G-ES'), [old]=routes('PRE-FOUNDATIONS-1'), [unknownDate]=routes('FOUNDATIONS-1-W2');
 const url=r=>CANONICAL+r;
 const dt=(day,hour=12)=>`2026-12-${String(day).padStart(2,'0')}T${String(hour).padStart(2,'0')}:00:00Z`;
 const guide=r=>({url:url(r),slug:r.split('/').at(-1),title:`Test ${r}`,locale:r.startsWith('/es/')?'es':'en',clusters:['test'],published:'2026-12-01',revised:'2026-12-21',dateConflict:false,toolType:'calculator'});

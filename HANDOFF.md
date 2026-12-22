@@ -1,6 +1,10 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — FOUNDATIONS-2A (December 22, 2026)
+## Current handoff — FOUNDATIONS-2B candidate (December 22, 2026)
+
+Owner A installation accepted: three planning tests, guide/tool validation and 85 applicable GSC tests passed. B adds 14 mathematics/statistics guides/tools, candidate 286/285 (264/263 EN, 22/22 ES), expected sitemap 300, not production. See `FOUNDATIONS2_CHECKPOINT_B.md` and the independent B fixtures; 253 new tests, 1099 regular tests and 85 applicable GSC tests passed in reconstruction, strict pure-model typecheck passed. Full build/lint/browser/source-link/visual owner qualification pending. Commit A before applying B, then retain evidence before committing B. Next C after B acceptance.
+
+## FOUNDATIONS-2A production baseline and plan (December 22, 2026)
 
 GSC-2 completed and merged PR #25 at `01ff550ca66b914d51eb70f9f23628ccd1e6687b`, tree `d3d0c9eb26671ede31e834f3cdbe06cf5e427ed2`; owner local main clean and synchronized, local/remote feature branches deleted, post-merge review passed. See final acceptance in `GSC2_CHECKPOINT_F.md`. Production inventory remains 272 guides/271 tools (250/249 EN, 22/22 ES), 286 sitemap URLs. Vercel status for GSC-2 not independently confirmed. CONTENT-9 release receipt unchanged. Owner elected bounded FOUNDATIONS-2 development today before starting DISTRIBUTION-1 tomorrow, December 23; distribution must not be delayed by completion of the entire initiative. January 10, 2027 review unchanged.
 

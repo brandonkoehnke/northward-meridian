@@ -204,6 +204,32 @@
   ],
   "taskFilters": [
     {
+      "id": "foundational-math",
+      "label": "Calculate ratios, geometry and foundational mathematics",
+      "slugs": [
+        "percentage-change-difference-calculator",
+        "ratio-proportion-calculator",
+        "weighted-average-calculator",
+        "linear-bilinear-interpolation-calculator",
+        "significant-figures-rounding-calculator",
+        "triangle-geometry-calculator",
+        "area-volume-surface-area-calculator",
+        "linear-equation-system-solver"
+      ]
+    },
+    {
+      "id": "foundational-statistics",
+      "label": "Analyze measurements, statistics and process capability",
+      "slugs": [
+        "descriptive-statistics-calculator",
+        "process-capability-cp-cpk-calculator",
+        "confidence-interval-calculator",
+        "sample-size-margin-of-error-calculator",
+        "linear-regression-correlation-calculator",
+        "measurement-uncertainty-propagation-calculator"
+      ]
+    },
+    {
       "id": "saving-investing",
       "label": "Plan savings and compare cash choices",
       "slugs": [
@@ -1393,6 +1419,96 @@
       "emergency-fund-target-calculator",
       "severance-runway-calculator",
       "job-offer-total-compensation-calculator"
+    ],
+    "percentage-change-difference-calculator": [
+      "ratio-proportion-calculator",
+      "weighted-average-calculator",
+      "how-much-raise-changing-jobs-worth-it",
+      "real-return-purchasing-power-calculator"
+    ],
+    "ratio-proportion-calculator": [
+      "percentage-change-difference-calculator",
+      "weighted-average-calculator",
+      "area-volume-surface-area-calculator",
+      "concentrated-product-dilution-cost",
+      "photo-print-resolution-crop-planner"
+    ],
+    "weighted-average-calculator": [
+      "descriptive-statistics-calculator",
+      "sample-size-margin-of-error-calculator",
+      "percentage-change-difference-calculator",
+      "effective-compensation-calculator",
+      "job-offer-total-compensation-calculator"
+    ],
+    "linear-bilinear-interpolation-calculator": [
+      "linear-regression-correlation-calculator",
+      "linear-equation-system-solver",
+      "sensor-two-point-calibration-calculator",
+      "pt100-pt1000-rtd-temperature-calculator"
+    ],
+    "significant-figures-rounding-calculator": [
+      "measurement-uncertainty-propagation-calculator",
+      "descriptive-statistics-calculator",
+      "engineering-notation-prefix-parser",
+      "adc-resolution-range-calculator"
+    ],
+    "triangle-geometry-calculator": [
+      "area-volume-surface-area-calculator",
+      "linear-bilinear-interpolation-calculator",
+      "drill-point-length-calculator",
+      "will-furniture-fit-through-doorway"
+    ],
+    "area-volume-surface-area-calculator": [
+      "triangle-geometry-calculator",
+      "ratio-proportion-calculator",
+      "pallet-container-cube-utilization-calculator",
+      "shipping-box-fit-dim-optimizer"
+    ],
+    "linear-equation-system-solver": [
+      "linear-regression-correlation-calculator",
+      "linear-bilinear-interpolation-calculator",
+      "sensor-two-point-calibration-calculator",
+      "analog-signal-scaling-calculator"
+    ],
+    "descriptive-statistics-calculator": [
+      "process-capability-cp-cpk-calculator",
+      "confidence-interval-calculator",
+      "linear-regression-correlation-calculator",
+      "tolerance-stackup-calculator",
+      "sensor-two-point-calibration-calculator"
+    ],
+    "process-capability-cp-cpk-calculator": [
+      "descriptive-statistics-calculator",
+      "measurement-uncertainty-propagation-calculator",
+      "confidence-interval-calculator",
+      "tolerance-stackup-calculator",
+      "cycle-time-throughput-oee-calculator"
+    ],
+    "confidence-interval-calculator": [
+      "descriptive-statistics-calculator",
+      "sample-size-margin-of-error-calculator",
+      "sensor-two-point-calibration-calculator",
+      "tolerance-stackup-calculator"
+    ],
+    "sample-size-margin-of-error-calculator": [
+      "confidence-interval-calculator",
+      "descriptive-statistics-calculator",
+      "cycle-time-throughput-oee-calculator",
+      "production-line-bottleneck-calculator"
+    ],
+    "linear-regression-correlation-calculator": [
+      "descriptive-statistics-calculator",
+      "linear-bilinear-interpolation-calculator",
+      "linear-equation-system-solver",
+      "sensor-two-point-calibration-calculator",
+      "analog-signal-scaling-calculator"
+    ],
+    "measurement-uncertainty-propagation-calculator": [
+      "descriptive-statistics-calculator",
+      "process-capability-cp-cpk-calculator",
+      "significant-figures-rounding-calculator",
+      "adc-resolution-range-calculator",
+      "tolerance-stackup-calculator"
     ]
   },
   "browserTests": [

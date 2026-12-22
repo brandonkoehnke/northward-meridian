@@ -26,6 +26,397 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "percentage-change-difference-calculator",
+    title: "Percentage Change, Difference and Percentage Points",
+    description: "Calculate percent change from a positive baseline, symmetric percent difference, percentage-point change or the starting value before a specified increase or decrease.",
+    category: "Education",
+    href: "/guides/percentage-change-difference-calculator",
+    locale: "en",
+    tags: [
+      "percentage change difference calculator",
+      "percentage change, difference and percentage points",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "80 to 100: +25%; 80 vs 100: 22.222222%; 20% to 25%: +5 percentage points.",
+    tool: {
+      anchor: "nm-percentage-change-difference-calculator",
+      type: "calculator",
+      name: "Percentage Change, Difference and Percentage Points",
+      description: "Calculate percent change from a positive baseline, symmetric percent difference, percentage-point change or the starting value before a specified increase or decrease."
+    }
+  },
+  {
+    slug: "ratio-proportion-calculator",
+    title: "Ratio, Proportion and Scale Calculator",
+    description: "Reduce integer ratios, solve any one term in a proportion, split a total by relative weights or convert lengths using a drawing scale.",
+    category: "Education",
+    href: "/guides/ratio-proportion-calculator",
+    locale: "en",
+    tags: [
+      "ratio proportion calculator",
+      "ratio, proportion and scale calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Reduce 18:24 to 3:4; allocate 70 at 3:4 -> 30 and 40.",
+    tool: {
+      anchor: "nm-ratio-proportion-calculator",
+      type: "calculator",
+      name: "Ratio, Proportion and Scale Calculator",
+      description: "Reduce integer ratios, solve any one term in a proportion, split a total by relative weights or convert lengths using a drawing scale."
+    }
+  },
+  {
+    slug: "weighted-average-calculator",
+    title: "Weighted Average and Weighted Grade Calculator",
+    description: "Compute a weighted average from paired observations and weights, or estimate the remaining score needed to attain a target grade.",
+    category: "Education",
+    href: "/guides/weighted-average-calculator",
+    locale: "en",
+    tags: [
+      "weighted average calculator",
+      "weighted average and weighted grade calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Scores 70,90 with weights 1,3 -> 85.",
+    tool: {
+      anchor: "nm-weighted-average-calculator",
+      type: "calculator",
+      name: "Weighted Average and Weighted Grade Calculator",
+      description: "Compute a weighted average from paired observations and weights, or estimate the remaining score needed to attain a target grade."
+    }
+  },
+  {
+    slug: "linear-bilinear-interpolation-calculator",
+    title: "Linear and Bilinear Interpolation Calculator",
+    description: "Estimate intermediate values from two points or four rectangular-grid corners, with explicit extrapolation control.",
+    category: "Education",
+    href: "/guides/linear-bilinear-interpolation-calculator",
+    locale: "en",
+    tags: [
+      "linear bilinear interpolation calculator",
+      "linear and bilinear interpolation calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Corners 0,10,20,30 at (0.25,0.5) on unit square -> 12.5.",
+    tool: {
+      anchor: "nm-linear-bilinear-interpolation-calculator",
+      type: "calculator",
+      name: "Linear and Bilinear Interpolation Calculator",
+      description: "Estimate intermediate values from two points or four rectangular-grid corners, with explicit extrapolation control."
+    }
+  },
+  {
+    slug: "significant-figures-rounding-calculator",
+    title: "Significant Figures and Scientific Notation Calculator",
+    description: "Count significant digits in decimal text and round to a requested number of figures without binary floating-point tie errors.",
+    category: "Education",
+    href: "/guides/significant-figures-rounding-calculator",
+    locale: "en",
+    tags: [
+      "significant figures rounding calculator",
+      "significant figures and scientific notation calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "0.004560 has four significant figures; to three -> 0.00456; 9.995 to three -> 10.0.",
+    tool: {
+      anchor: "nm-significant-figures-rounding-calculator",
+      type: "calculator",
+      name: "Significant Figures and Scientific Notation Calculator",
+      description: "Count significant digits in decimal text and round to a requested number of figures without binary floating-point tie errors."
+    }
+  },
+  {
+    slug: "triangle-geometry-calculator",
+    title: "Triangle Geometry: Side, Angle and Area Calculator",
+    description: "Solve a triangle from three sides, two sides and included angle, two angles and a side, or two perpendicular legs.",
+    category: "Education",
+    href: "/guides/triangle-geometry-calculator",
+    locale: "en",
+    tags: [
+      "triangle geometry calculator",
+      "triangle geometry: side, angle and area calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "3,4,5 sides -> area 6, right angle opposite 5.",
+    tool: {
+      anchor: "nm-triangle-geometry-calculator",
+      type: "calculator",
+      name: "Triangle Geometry: Side, Angle and Area Calculator",
+      description: "Solve a triangle from three sides, two sides and included angle, two angles and a side, or two perpendicular legs."
+    }
+  },
+  {
+    slug: "area-volume-surface-area-calculator",
+    title: "Area, Volume and Surface Area Calculator",
+    description: "Calculate ideal areas, perimeters, volumes and surface areas for common shapes using metric or US customary units.",
+    category: "Education",
+    href: "/guides/area-volume-surface-area-calculator",
+    locale: "en",
+    tags: [
+      "area volume surface area calculator",
+      "area, volume and surface area calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Cylinder r=2,h=3 -> volume 12pi, closed surface 20pi.",
+    tool: {
+      anchor: "nm-area-volume-surface-area-calculator",
+      type: "calculator",
+      name: "Area, Volume and Surface Area Calculator",
+      description: "Calculate ideal areas, perimeters, volumes and surface areas for common shapes using metric or US customary units."
+    }
+  },
+  {
+    slug: "linear-equation-system-solver",
+    title: "Two- and Three-Variable Linear Equation Solver",
+    description: "Solve small two- or three-variable linear systems from coefficient rows, with numerical conditioning and residual checks.",
+    category: "Education",
+    href: "/guides/linear-equation-system-solver",
+    locale: "en",
+    tags: [
+      "linear equation system solver",
+      "two- and three-variable linear equation solver",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "2x+y=7 and x-y=2 -> x=3,y=1.",
+    tool: {
+      anchor: "nm-linear-equation-system-solver",
+      type: "calculator",
+      name: "Two- and Three-Variable Linear Equation Solver",
+      description: "Solve small two- or three-variable linear systems from coefficient rows, with numerical conditioning and residual checks."
+    }
+  },
+  {
+    slug: "descriptive-statistics-calculator",
+    title: "Descriptive Statistics, Variance and Standard Deviation",
+    description: "Summarize a bounded numeric data set with mean, median, quartiles, variance, standard deviation and range.",
+    category: "Education",
+    href: "/guides/descriptive-statistics-calculator",
+    locale: "en",
+    tags: [
+      "descriptive statistics calculator",
+      "descriptive statistics, variance and standard deviation",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "1,2,3,4 -> mean 2.5, population variance 1.25, sample variance 5/3.",
+    tool: {
+      anchor: "nm-descriptive-statistics-calculator",
+      type: "calculator",
+      name: "Descriptive Statistics, Variance and Standard Deviation",
+      description: "Summarize a bounded numeric data set with mean, median, quartiles, variance, standard deviation and range."
+    }
+  },
+  {
+    slug: "process-capability-cp-cpk-calculator",
+    title: "Process Capability: Cp, Cpk, Pp and Ppk Calculator",
+    description: "Compare two-sided specification width and centering against entered within-process and overall standard deviations.",
+    category: "Engineering",
+    href: "/guides/process-capability-cp-cpk-calculator",
+    locale: "en",
+    tags: [
+      "process capability cp cpk calculator",
+      "process capability: cp, cpk, pp and ppk calculator",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "LSL 90, USL 110, mean 102, sigma 2 -> Cp 1.666667, Cpk 1.333333.",
+    tool: {
+      anchor: "nm-process-capability-cp-cpk-calculator",
+      type: "calculator",
+      name: "Process Capability: Cp, Cpk, Pp and Ppk Calculator",
+      description: "Compare two-sided specification width and centering against entered within-process and overall standard deviations."
+    }
+  },
+  {
+    slug: "confidence-interval-calculator",
+    title: "Confidence Interval Calculator for Mean and Proportion",
+    description: "Calculate two-sided Student t or known-sigma z intervals for a mean and Wilson intervals for a binomial proportion.",
+    category: "Education",
+    href: "/guides/confidence-interval-calculator",
+    locale: "en",
+    tags: [
+      "confidence interval calculator",
+      "confidence interval calculator for mean and proportion",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Mean 10, s=2, n=25, 95% t interval approximately [9.17444,10.82556].",
+    tool: {
+      anchor: "nm-confidence-interval-calculator",
+      type: "calculator",
+      name: "Confidence Interval Calculator for Mean and Proportion",
+      description: "Calculate two-sided Student t or known-sigma z intervals for a mean and Wilson intervals for a binomial proportion."
+    }
+  },
+  {
+    slug: "sample-size-margin-of-error-calculator",
+    title: "Sample Size and Margin of Error Calculator",
+    description: "Plan sample size or estimate a normal-approximation margin of error for a mean or proportion, optionally for a finite population.",
+    category: "Education",
+    href: "/guides/sample-size-margin-of-error-calculator",
+    locale: "en",
+    tags: [
+      "sample size margin of error calculator",
+      "sample size and margin of error calculator",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "95%, p=.5, margin .05 -> 385 before finite population correction.",
+    tool: {
+      anchor: "nm-sample-size-margin-of-error-calculator",
+      type: "calculator",
+      name: "Sample Size and Margin of Error Calculator",
+      description: "Plan sample size or estimate a normal-approximation margin of error for a mean or proportion, optionally for a finite population."
+    }
+  },
+  {
+    slug: "linear-regression-correlation-calculator",
+    title: "Linear Regression and Correlation Calculator",
+    description: "Fit a least-squares line to matched numeric pairs, calculate Pearson correlation, and review residuals and extrapolation.",
+    category: "Education",
+    href: "/guides/linear-regression-correlation-calculator",
+    locale: "en",
+    tags: [
+      "linear regression correlation calculator",
+      "linear regression and correlation calculator",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "(1,2),(2,4),(3,6) -> slope 2, intercept 0, r=1.",
+    tool: {
+      anchor: "nm-linear-regression-correlation-calculator",
+      type: "calculator",
+      name: "Linear Regression and Correlation Calculator",
+      description: "Fit a least-squares line to matched numeric pairs, calculate Pearson correlation, and review residuals and extrapolation."
+    }
+  },
+  {
+    slug: "measurement-uncertainty-propagation-calculator",
+    title: "Measurement Uncertainty Propagation Calculator",
+    description: "Combine independent standard uncertainty contributions using signed sensitivity coefficients and an explicitly entered coverage factor.",
+    category: "Engineering",
+    href: "/guides/measurement-uncertainty-propagation-calculator",
+    locale: "en",
+    tags: [
+      "measurement uncertainty propagation calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Sensitivity-weighted components 3 and 4 units -> combined 5; k=2 -> expanded 10.",
+    tool: {
+      anchor: "nm-measurement-uncertainty-propagation-calculator",
+      type: "calculator",
+      name: "Measurement Uncertainty Propagation Calculator",
+      description: "Combine independent standard uncertainty contributions using signed sensitivity coefficients and an explicitly entered coverage factor."
+    }
+  },
+  {
     slug: "rental-car-prepaid-fuel-comparison",
     title: "Rental Car Prepaid Fuel vs. Refilling Calculator",
     description: "Compare prepaid rental fuel with refilling or paying a return fuel charge using expected fuel use and actual quoted terms.",

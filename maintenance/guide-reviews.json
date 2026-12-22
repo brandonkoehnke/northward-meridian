@@ -136,6 +136,14 @@
       "reviews": []
     },
     {
+      "slug": "area-volume-surface-area-calculator",
+      "href": "/guides/area-volume-surface-area-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "audio-pcm-storage-calculator",
       "href": "/guides/audio-pcm-storage-calculator",
       "locale": "en",
@@ -424,6 +432,14 @@
       "reviews": []
     },
     {
+      "slug": "confidence-interval-calculator",
+      "href": "/guides/confidence-interval-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "costo-aire-acondicionado-ventana-vs-portatil",
       "href": "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
       "locale": "es",
@@ -525,6 +541,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "href": "/guides/descriptive-statistics-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -1176,6 +1200,30 @@
       "reviews": []
     },
     {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "href": "/guides/linear-bilinear-interpolation-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "href": "/guides/linear-equation-system-solver",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "href": "/guides/linear-regression-correlation-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "loan-amortization-extra-payment-calculator",
       "href": "/guides/loan-amortization-extra-payment-calculator",
       "locale": "en",
@@ -1197,6 +1245,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "href": "/guides/measurement-uncertainty-propagation-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -1344,6 +1400,14 @@
       "reviews": []
     },
     {
+      "slug": "percentage-change-difference-calculator",
+      "href": "/guides/percentage-change-difference-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "phone-trade-in-vs-private-sale",
       "href": "/guides/phone-trade-in-vs-private-sale",
       "locale": "en",
@@ -1424,6 +1488,14 @@
       "reviews": []
     },
     {
+      "slug": "process-capability-cp-cpk-calculator",
+      "href": "/guides/process-capability-cp-cpk-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "production-line-bottleneck-calculator",
       "href": "/guides/production-line-bottleneck-calculator",
       "locale": "en",
@@ -1469,6 +1541,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "href": "/guides/ratio-proportion-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -1648,6 +1728,14 @@
       "reviews": []
     },
     {
+      "slug": "sample-size-margin-of-error-calculator",
+      "href": "/guides/sample-size-margin-of-error-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "sampling-aliasing-demonstrator",
       "href": "/guides/sampling-aliasing-demonstrator",
       "locale": "en",
@@ -1717,6 +1805,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "href": "/guides/significant-figures-rounding-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -1877,6 +1973,14 @@
       "locale": "es",
       "tier": "high",
       "riskReason": "Review source support, entered quote terms, model limits and localization; no financial, health, legal, safety or eligibility determination.",
+      "reviews": []
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "href": "/guides/triangle-geometry-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -2077,6 +2181,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "href": "/guides/weighted-average-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {

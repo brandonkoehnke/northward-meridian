@@ -8,6 +8,8 @@ export const homepageToolSlugs: readonly string[] = [
   "photo-date-checker"
 ];
 export const taskFilters: readonly {id:string;label:string;slugs:readonly string[]}[] = [
+  {"id": "foundational-math", "label": "Calculate ratios, geometry and foundational mathematics", "slugs": ["percentage-change-difference-calculator", "ratio-proportion-calculator", "weighted-average-calculator", "linear-bilinear-interpolation-calculator", "significant-figures-rounding-calculator", "triangle-geometry-calculator", "area-volume-surface-area-calculator", "linear-equation-system-solver"]},
+  {"id": "foundational-statistics", "label": "Analyze measurements, statistics and process capability", "slugs": ["descriptive-statistics-calculator", "process-capability-cp-cpk-calculator", "confidence-interval-calculator", "sample-size-margin-of-error-calculator", "linear-regression-correlation-calculator", "measurement-uncertainty-propagation-calculator"]},
 {
   "id": "saving-investing",
   "label": "Plan savings and compare cash choices",

@@ -1,0 +1,5 @@
+import {num,m,define,requireThat} from "../../../lib/foundations2/math.ts";
+
+export {formatMetric,visibleField,fmt,type Inputs,type Field,type Result} from "../../../lib/foundations2/math.ts";
+export const fields=[num('lsl','Lower specification limit',90),num('usl','Upper specification limit',110),num('mean','Process mean',102),num('within','Within-process standard deviation',2,1e-12,1e12),num('overall','Overall standard deviation',3,1e-12,1e12)];
+export const {defaults,calculate}=define(fields,n=>{requireThat(n.usl>n.lsl,'Upper specification limit must exceed lower limit.');const width=n.usl-n.lsl,near=Math.min(n.usl-n.mean,n.mean-n.lsl);return {metrics:[m('Cp',width/(6*n.within)),m('Cpk',near/(3*n.within)),m('Pp',width/(6*n.overall)),m('Ppk',near/(3*n.overall)),m('Distance to nearest limit',near),m('Mean status',near<0?'Outside specification limits':'Within or at specification limits')],note:'Indices use entered sigma estimates. Establish stability, measurement quality and suitable distribution before interpretation. No automatic pass/fail.'};});

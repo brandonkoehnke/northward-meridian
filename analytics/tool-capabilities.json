@@ -196,6 +196,18 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
+      "slug": "area-volume-surface-area-calculator",
+      "href": "/guides/area-volume-surface-area-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "audio-pcm-storage-calculator",
       "href": "/guides/audio-pcm-storage-calculator",
       "locale": "en",
@@ -628,6 +640,18 @@
       "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
+      "slug": "confidence-interval-calculator",
+      "href": "/guides/confidence-interval-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "costo-aire-acondicionado-ventana-vs-portatil",
       "href": "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
       "locale": "es",
@@ -782,6 +806,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "href": "/guides/descriptive-statistics-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "digital-logic-level-compatibility-checker",
@@ -1744,6 +1780,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "href": "/guides/linear-bilinear-interpolation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "href": "/guides/linear-equation-system-solver",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "href": "/guides/linear-regression-correlation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "loan-amortization-extra-payment-calculator",
       "href": "/guides/loan-amortization-extra-payment-calculator",
       "locale": "en",
@@ -1778,6 +1850,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "href": "/guides/measurement-uncertainty-propagation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "mejorar-router-o-plan-internet",
@@ -1996,6 +2080,18 @@
       "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
+      "slug": "percentage-change-difference-calculator",
+      "href": "/guides/percentage-change-difference-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "phone-trade-in-vs-private-sale",
       "href": "/guides/phone-trade-in-vs-private-sale",
       "locale": "en",
@@ -2116,6 +2212,18 @@
       "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
+      "slug": "process-capability-cp-cpk-calculator",
+      "href": "/guides/process-capability-cp-cpk-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "production-line-bottleneck-calculator",
       "href": "/guides/production-line-bottleneck-calculator",
       "locale": "en",
@@ -2186,6 +2294,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "href": "/guides/ratio-proportion-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "rc-time-constant-settling-calculator",
@@ -2452,6 +2572,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "sample-size-margin-of-error-calculator",
+      "href": "/guides/sample-size-margin-of-error-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "sampling-aliasing-demonstrator",
       "href": "/guides/sampling-aliasing-demonstrator",
       "locale": "en",
@@ -2558,6 +2690,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "href": "/guides/significant-figures-rounding-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "size-on-disk-larger-than-file-size",
@@ -2798,6 +2942,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "href": "/guides/triangle-geometry-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "uart-baud-rate-clock-tolerance-checker",
@@ -3098,6 +3254,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "href": "/guides/weighted-average-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "what-freelance-hourly-rate-equals-my-salary",
