@@ -26,6 +26,286 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "stress-strain-youngs-modulus-calculator",
+    title: "Axial Stress, Strain and Young's Modulus Calculator",
+    description: "Calculate nominal axial stress, strain, length change, force or an inferred Young’s modulus for a uniform elastic member.",
+    category: "Engineering",
+    href: "/guides/stress-strain-youngs-modulus-calculator",
+    locale: "en",
+    tags: [
+      "stress strain youngs modulus calculator",
+      "axial stress, strain and young's modulus calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "1,000 N on 100 mm² at 200 GPa over 1,000 mm gives 10 MPa, 50 µε and 0.05 mm elongation.",
+    tool: {
+      anchor: "nm-stress-strain-youngs-modulus-calculator",
+      type: "calculator",
+      name: "Axial Stress, Strain and Young's Modulus Calculator",
+      description: "Calculate nominal axial stress, strain, length change, force or an inferred Young’s modulus for a uniform elastic member."
+    }
+  },
+  {
+    slug: "beam-deflection-bending-stress-calculator",
+    title: "Beam Deflection and Bending Stress Calculator",
+    description: "Estimate maximum elastic deflection, bending stress, reactions and the deflection curve for four standard ideal beam cases.",
+    category: "Engineering",
+    href: "/guides/beam-deflection-bending-stress-calculator",
+    locale: "en",
+    tags: [
+      "beam deflection bending stress calculator",
+      "beam deflection and bending stress calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "A 2 m simply supported beam with center load 1,000 N, E = 200 GPa, I = 1,000,000 mm⁴ and c = 50 mm gives 0.833333 mm and 25 MPa.",
+    tool: {
+      anchor: "nm-beam-deflection-bending-stress-calculator",
+      type: "calculator",
+      name: "Beam Deflection and Bending Stress Calculator",
+      description: "Estimate maximum elastic deflection, bending stress, reactions and the deflection curve for four standard ideal beam cases."
+    }
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    title: "Area Moment of Inertia and Section Modulus Calculator",
+    description: "Calculate centroidal area moments, elastic section moduli, area and parallel-axis moments for four symmetric cross sections.",
+    category: "Engineering",
+    href: "/guides/area-moment-of-inertia-calculator",
+    locale: "en",
+    tags: [
+      "area moment of inertia calculator",
+      "area moment of inertia and section modulus calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "A 20 mm wide by 40 mm high solid rectangle gives Ix = 106,666.6667 mm⁴ and Sx = 5,333.3333 mm³.",
+    tool: {
+      anchor: "nm-area-moment-of-inertia-calculator",
+      type: "calculator",
+      name: "Area Moment of Inertia and Section Modulus Calculator",
+      description: "Calculate centroidal area moments, elastic section moduli, area and parallel-axis moments for four symmetric cross sections."
+    }
+  },
+  {
+    slug: "shaft-torsion-calculator",
+    title: "Circular Shaft Torsion and Twist Calculator",
+    description: "Calculate outer-fiber torsional shear stress and signed elastic angular twist in a solid or hollow circular shaft.",
+    category: "Engineering",
+    href: "/guides/shaft-torsion-calculator",
+    locale: "en",
+    tags: [
+      "shaft torsion calculator",
+      "circular shaft torsion and twist calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "A solid 40 mm shaft, 100 N·m torque, 1 m length and G = 80 GPa gives outer shear magnitude 7.957747 MPa and twist 0.004974 rad.",
+    tool: {
+      anchor: "nm-shaft-torsion-calculator",
+      type: "calculator",
+      name: "Circular Shaft Torsion and Twist Calculator",
+      description: "Calculate outer-fiber torsional shear stress and signed elastic angular twist in a solid or hollow circular shaft."
+    }
+  },
+  {
+    slug: "static-kinetic-friction-calculator",
+    title: "Static and Kinetic Friction Calculator",
+    description: "Calculate static friction limits, equilibrium friction and kinetic friction for a specified horizontal motion state.",
+    category: "Engineering",
+    href: "/guides/static-kinetic-friction-calculator",
+    locale: "en",
+    tags: [
+      "static kinetic friction calculator",
+      "static and kinetic friction calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Normal force 100 N, μs = 0.4 and applied force +25 N: static friction −25 N, limit 40 N, net zero.",
+    tool: {
+      anchor: "nm-static-kinetic-friction-calculator",
+      type: "calculator",
+      name: "Static and Kinetic Friction Calculator",
+      description: "Calculate static friction limits, equilibrium friction and kinetic friction for a specified horizontal motion state."
+    }
+  },
+  {
+    slug: "bolt-preload-torque-estimator",
+    title: "Bolt Torque and Preload Sensitivity Estimator",
+    description: "Explore the simplified torque–preload relation and the sensitivity of separate fixed-torque and fixed-preload scenarios to an entered nut factor range.",
+    category: "Engineering",
+    href: "/guides/bolt-preload-torque-estimator",
+    locale: "en",
+    tags: [
+      "bolt preload torque estimator",
+      "bolt torque and preload sensitivity estimator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Synthetic K = 0.2, hypothetical preload 10,000 N and diameter 10 mm give 20 N·m in this model. At fixed 20 N·m, K = 0.15 gives 13,333.33 N and K = 0.25 gives 8,000 N.",
+    tool: {
+      anchor: "nm-bolt-preload-torque-estimator",
+      type: "calculator",
+      name: "Bolt Torque and Preload Sensitivity Estimator",
+      description: "Explore the simplified torque–preload relation and the sensitivity of separate fixed-torque and fixed-preload scenarios to an entered nut factor range."
+    }
+  },
+  {
+    slug: "bearing-l10-life-calculator",
+    title: "Bearing L10 Basic Rating Life Calculator",
+    description: "Estimate unadjusted rolling bearing basic rating fatigue life in million revolutions and hours at a constant speed.",
+    category: "Engineering",
+    href: "/guides/bearing-l10-life-calculator",
+    locale: "en",
+    tags: [
+      "bearing l10 life calculator",
+      "bearing l10 basic rating life calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Ball bearing C = 20 kN, P = 10 kN and speed 1,000 rpm: L10 = 8 million revolutions, L10h = 133.333333 h.",
+    tool: {
+      anchor: "nm-bearing-l10-life-calculator",
+      type: "calculator",
+      name: "Bearing L10 Basic Rating Life Calculator",
+      description: "Estimate unadjusted rolling bearing basic rating fatigue life in million revolutions and hours at a constant speed."
+    }
+  },
+  {
+    slug: "euler-column-buckling-calculator",
+    title: "Euler Column Buckling and Slenderness Calculator",
+    description: "Calculate an ideal elastic Euler buckling load and slenderness ratio using a justified effective length factor and weak-axis section properties.",
+    category: "Engineering",
+    href: "/guides/euler-column-buckling-calculator",
+    locale: "en",
+    tags: [
+      "euler column buckling calculator",
+      "euler column buckling and slenderness calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Pinned ideal column, L = 2 m, E = 200 GPa, I = 1,000,000 mm⁴: Pcr = 493,480.22 N. With A = 2,000 mm², σcr = 246.74 MPa.",
+    tool: {
+      anchor: "nm-euler-column-buckling-calculator",
+      type: "calculator",
+      name: "Euler Column Buckling and Slenderness Calculator",
+      description: "Calculate an ideal elastic Euler buckling load and slenderness ratio using a justified effective length factor and weak-axis section properties."
+    }
+  },
+  {
+    slug: "mechanical-power-torque-rpm-calculator",
+    title: "Mechanical Power, Torque and RPM Calculator",
+    description: "Convert signed mechanical shaft power, torque and speed in either direction, with watts, kilowatts and mechanical horsepower.",
+    category: "Engineering",
+    href: "/guides/mechanical-power-torque-rpm-calculator",
+    locale: "en",
+    tags: [
+      "mechanical power torque rpm calculator",
+      "mechanical power, torque and rpm calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Torque 10 N·m at 3,000 rpm produces 3,141.592654 W or approximately 4.212945 mechanical hp.",
+    tool: {
+      anchor: "nm-mechanical-power-torque-rpm-calculator",
+      type: "calculator",
+      name: "Mechanical Power, Torque and RPM Calculator",
+      description: "Convert signed mechanical shaft power, torque and speed in either direction, with watts, kilowatts and mechanical horsepower."
+    }
+  },
+  {
+    slug: "mass-moment-of-inertia-calculator",
+    title: "Mass Moment of Inertia and Rotational Energy Calculator",
+    description: "Calculate mass moment of inertia for a specified ideal body and axis, apply a parallel-axis shift, and estimate rotational kinetic energy.",
+    category: "Engineering",
+    href: "/guides/mass-moment-of-inertia-calculator",
+    locale: "en",
+    tags: [
+      "mass moment of inertia calculator",
+      "mass moment of inertia and rotational energy calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Uniform disk m = 10 kg, R = 0.2 m, zero axis shift, ω = 10 rad/s: I = 0.2 kg·m² and energy = 10 J.",
+    tool: {
+      anchor: "nm-mass-moment-of-inertia-calculator",
+      type: "calculator",
+      name: "Mass Moment of Inertia and Rotational Energy Calculator",
+      description: "Calculate mass moment of inertia for a specified ideal body and axis, apply a parallel-axis shift, and estimate rotational kinetic energy."
+    }
+  },
+  {
     slug: "percentage-change-difference-calculator",
     title: "Percentage Change, Difference and Percentage Points",
     description: "Calculate percent change from a positive baseline, symmetric percent difference, percentage-point change or the starting value before a specified increase or decrease.",

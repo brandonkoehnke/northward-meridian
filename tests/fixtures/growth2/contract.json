@@ -204,6 +204,28 @@
   ],
   "taskFilters": [
     {
+      "id": "foundational-mechanics",
+      "label": "Calculate stress, stiffness, load and mechanical section properties",
+      "slugs": [
+        "stress-strain-youngs-modulus-calculator",
+        "beam-deflection-bending-stress-calculator",
+        "area-moment-of-inertia-calculator",
+        "shaft-torsion-calculator",
+        "static-kinetic-friction-calculator",
+        "bolt-preload-torque-estimator",
+        "bearing-l10-life-calculator",
+        "euler-column-buckling-calculator"
+      ]
+    },
+    {
+      "id": "foundational-rotation",
+      "label": "Calculate shaft power, rotational inertia and energy",
+      "slugs": [
+        "mechanical-power-torque-rpm-calculator",
+        "mass-moment-of-inertia-calculator"
+      ]
+    },
+    {
       "id": "foundational-math",
       "label": "Calculate ratios, geometry and foundational mathematics",
       "slugs": [
@@ -627,6 +649,71 @@
     }
   ],
   "curatedRelated": {
+    "stress-strain-youngs-modulus-calculator": [
+      "beam-deflection-bending-stress-calculator",
+      "euler-column-buckling-calculator",
+      "area-moment-of-inertia-calculator",
+      "thermal-expansion-fit-calculator",
+      "hole-pin-clearance-calculator"
+    ],
+    "beam-deflection-bending-stress-calculator": [
+      "area-moment-of-inertia-calculator",
+      "stress-strain-youngs-modulus-calculator",
+      "euler-column-buckling-calculator",
+      "spring-rate-series-parallel-calculator",
+      "thermal-expansion-fit-calculator"
+    ],
+    "area-moment-of-inertia-calculator": [
+      "beam-deflection-bending-stress-calculator",
+      "shaft-torsion-calculator",
+      "mass-moment-of-inertia-calculator",
+      "hole-pin-clearance-calculator",
+      "thermal-expansion-fit-calculator"
+    ],
+    "shaft-torsion-calculator": [
+      "area-moment-of-inertia-calculator",
+      "mechanical-power-torque-rpm-calculator",
+      "mass-moment-of-inertia-calculator",
+      "compound-gear-ratio-calculator",
+      "machining-speed-feed-converter"
+    ],
+    "static-kinetic-friction-calculator": [
+      "mechanical-power-torque-rpm-calculator",
+      "stress-strain-youngs-modulus-calculator",
+      "motion-profile-time-distance-calculator",
+      "compound-gear-ratio-calculator"
+    ],
+    "bolt-preload-torque-estimator": [
+      "stress-strain-youngs-modulus-calculator",
+      "area-moment-of-inertia-calculator",
+      "thread-pitch-tpi-converter",
+      "tolerance-stackup-calculator"
+    ],
+    "bearing-l10-life-calculator": [
+      "mechanical-power-torque-rpm-calculator",
+      "shaft-torsion-calculator",
+      "machining-speed-feed-converter",
+      "motor-electricity-cost-calculator"
+    ],
+    "euler-column-buckling-calculator": [
+      "area-moment-of-inertia-calculator",
+      "stress-strain-youngs-modulus-calculator",
+      "beam-deflection-bending-stress-calculator",
+      "spring-rate-series-parallel-calculator",
+      "thermal-expansion-fit-calculator"
+    ],
+    "mechanical-power-torque-rpm-calculator": [
+      "shaft-torsion-calculator",
+      "mass-moment-of-inertia-calculator",
+      "motor-electricity-cost-calculator",
+      "compound-gear-ratio-calculator"
+    ],
+    "mass-moment-of-inertia-calculator": [
+      "mechanical-power-torque-rpm-calculator",
+      "area-moment-of-inertia-calculator",
+      "motion-profile-time-distance-calculator",
+      "lead-screw-step-resolution-calculator"
+    ],
     "rental-car-prepaid-fuel-comparison": [
       "rental-car-toll-plan-worth-it",
       "highway-speed-fuel-cost-time-savings",

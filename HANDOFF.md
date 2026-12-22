@@ -1,8 +1,8 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — FOUNDATIONS-2B candidate (December 22, 2026)
+## Current handoff — FOUNDATIONS-2C candidate (December 22, 2026)
 
-Owner A installation accepted: three planning tests, guide/tool validation and 85 applicable GSC tests passed. B adds 14 mathematics/statistics guides/tools, candidate 286/285 (264/263 EN, 22/22 ES), expected sitemap 300, not production. See `FOUNDATIONS2_CHECKPOINT_B.md` and the independent B fixtures; 253 new tests, 1099 regular tests and 85 applicable GSC tests passed in reconstruction, strict pure-model typecheck passed. Full build/lint/browser/source-link/visual owner qualification pending. Commit A before applying B, then retain evidence before committing B. Next C after B acceptance.
+A committed `0e8b6fe`. B owner accepted: 253 model tests, 883 full browser passes/286 skips, 286/285 coverage, 45/45 focused browser tests; final source replacement HTTP 200, rebuilt 305 pages and 3/3 focused tests, manual acceptance. Exact accepted B tree `691ada401acccd7dcb70bca6a5a449cc01b0ecbb`. Commit B before C. C adds ten mechanical engineering tools, candidate 296/295 (274/273 EN, 22/22 ES), expected sitemap 310. 160 new model tests, 1,259 regular tests, strict pure-model typecheck and available independent regressions passed in reconstruction. Full unit command blocked by missing installed `@noble/hashes`; owner full QA, source checks, 33 focused browser tests and visual/editorial review remain required. See `FOUNDATIONS2_CHECKPOINT_C.md`. Synchronize capability inventories and discovery contracts; explicitly rebuild production after any source change before focused browser tests; wrap mathematical formulas and diagnose overflow before correction. Next D after C acceptance. Production remains 272/271 until G; resume DISTRIBUTION-1 December 23.
 
 ## FOUNDATIONS-2A production baseline and plan (December 22, 2026)
 

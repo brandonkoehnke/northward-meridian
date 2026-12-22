@@ -1,0 +1,2345 @@
+{
+  "generator": "generate-c-oracles.py: independent Decimal, analytic force balances and SciPy virtual-work/mass integrals",
+  "cases": [
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Axial stress": 10.0,
+        "Axial strain": 5e-05,
+        "Microstrain": 50.0,
+        "Length change": 0.05,
+        "Axial force": 1000.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "compression",
+      "overrides": {
+        "force": "-2000"
+      },
+      "expected": {
+        "Axial stress": -20.0,
+        "Axial strain": -0.0001,
+        "Microstrain": -100.0,
+        "Length change": -0.1,
+        "Axial force": -2000.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "zero load",
+      "overrides": {
+        "force": "0"
+      },
+      "expected": {
+        "Axial stress": 0.0,
+        "Axial strain": 0.0,
+        "Microstrain": 0.0,
+        "Length change": 0.0,
+        "Axial force": 0.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "extension mode",
+      "overrides": {
+        "mode": "extension"
+      },
+      "expected": {
+        "Axial stress": 10.0,
+        "Axial strain": 5e-05,
+        "Microstrain": 50.0,
+        "Length change": 0.05,
+        "Axial force": 1000.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "reverse compression",
+      "overrides": {
+        "mode": "extension",
+        "extension": "-0.1"
+      },
+      "expected": {
+        "Axial stress": -20.0,
+        "Axial strain": -0.0001,
+        "Microstrain": -100.0,
+        "Length change": -0.1,
+        "Axial force": -2000.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "measured modulus",
+      "overrides": {
+        "mode": "modulus",
+        "force": "2000",
+        "extension": "0.1"
+      },
+      "expected": {
+        "Axial stress": 20.0,
+        "Axial strain": 0.0001,
+        "Microstrain": 100.0,
+        "Length change": 0.1,
+        "Axial force": 2000.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "measured compression",
+      "overrides": {
+        "mode": "modulus",
+        "force": "-1000",
+        "extension": "-0.05"
+      },
+      "expected": {
+        "Axial stress": -10.0,
+        "Axial strain": -5e-05,
+        "Microstrain": -50.0,
+        "Length change": -0.05,
+        "Axial force": -1000.0,
+        "Young's modulus": 200.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "alternate geometry",
+      "overrides": {
+        "area": "500",
+        "length": "200",
+        "modulus": "70",
+        "force": "10000"
+      },
+      "expected": {
+        "Axial stress": 20.0,
+        "Axial strain": 0.00028571428571428574,
+        "Microstrain": 285.7142857142857,
+        "Length change": 0.05714285714285714,
+        "Axial force": 10000.0,
+        "Young's modulus": 70.0
+      }
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "zero_area",
+      "overrides": {
+        "area": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "zero_length",
+      "overrides": {
+        "length": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "zero_modulus",
+      "overrides": {
+        "modulus": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "undefined_modulus",
+      "overrides": {
+        "mode": "modulus",
+        "extension": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "opposite_sign",
+      "overrides": {
+        "mode": "modulus",
+        "extension": "-0.05"
+      },
+      "expected": null
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "zero_force_modulus",
+      "overrides": {
+        "mode": "modulus",
+        "force": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "name": "empty",
+      "overrides": {
+        "force": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "simple-point default geometry",
+      "overrides": {
+        "case": "simple-point"
+      },
+      "expected": {
+        "Maximum deflection": 0.8333333333333334,
+        "Maximum bending stress magnitude": 25.0,
+        "Maximum moment magnitude": 500.0,
+        "Left upward reaction": 500.0,
+        "Right upward reaction": 500.0,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.30598958333333337
+        ],
+        [
+          0.5,
+          0.5729166666666666
+        ],
+        [
+          0.75,
+          0.76171875
+        ],
+        [
+          1.0,
+          0.8333333333333334
+        ],
+        [
+          1.25,
+          0.76171875
+        ],
+        [
+          1.5,
+          0.5729166666666666
+        ],
+        [
+          1.75,
+          0.30598958333333337
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "simple-point alternate geometry",
+      "overrides": {
+        "case": "simple-point",
+        "length": "3.3",
+        "modulus": "70",
+        "inertia": "2000000.0",
+        "c": "25",
+        "point": "1850",
+        "udl": "875"
+      },
+      "expected": {
+        "Maximum deflection": 9.893370535714288,
+        "Maximum bending stress magnitude": 19.078125,
+        "Maximum moment magnitude": 1526.25,
+        "Left upward reaction": 925.0,
+        "Right upward reaction": 925.0,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.4125,
+          3.63272199358259
+        ],
+        [
+          0.825,
+          6.801692243303569
+        ],
+        [
+          1.2374999999999998,
+          9.043159005301339
+        ],
+        [
+          1.65,
+          9.893370535714288
+        ],
+        [
+          2.0625,
+          9.043159005301337
+        ],
+        [
+          2.4749999999999996,
+          6.801692243303571
+        ],
+        [
+          2.8874999999999997,
+          3.632721993582589
+        ],
+        [
+          3.3,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "simple-point zero load",
+      "overrides": {
+        "case": "simple-point",
+        "point": "0",
+        "udl": "0"
+      },
+      "expected": {
+        "Maximum deflection": 0.0,
+        "Maximum bending stress magnitude": 0.0,
+        "Maximum moment magnitude": 0.0,
+        "Left upward reaction": 0.0,
+        "Right upward reaction": 0.0,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.25,
+          0.0
+        ],
+        [
+          1.5,
+          0.0
+        ],
+        [
+          1.75,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "simple-udl default geometry",
+      "overrides": {
+        "case": "simple-udl"
+      },
+      "expected": {
+        "Maximum deflection": 1.0416666666666667,
+        "Maximum bending stress magnitude": 25.0,
+        "Maximum moment magnitude": 500.0,
+        "Left upward reaction": 1000.0,
+        "Right upward reaction": 1000.0,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.4044596354166667
+        ],
+        [
+          0.5,
+          0.7421875
+        ],
+        [
+          0.75,
+          0.9643554687499999
+        ],
+        [
+          1.0,
+          1.0416666666666667
+        ],
+        [
+          1.25,
+          0.96435546875
+        ],
+        [
+          1.5,
+          0.7421875000000001
+        ],
+        [
+          1.75,
+          0.4044596354166667
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "simple-udl alternate geometry",
+      "overrides": {
+        "case": "simple-udl",
+        "length": "3.3",
+        "modulus": "70",
+        "inertia": "2000000.0",
+        "c": "25",
+        "point": "1850",
+        "udl": "875"
+      },
+      "expected": {
+        "Maximum deflection": 9.651049804687501,
+        "Maximum bending stress magnitude": 14.888671875,
+        "Maximum moment magnitude": 1191.09375,
+        "Left upward reaction": 1443.75,
+        "Right upward reaction": 1443.75,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.4125,
+          3.7473216819763193
+        ],
+        [
+          0.825,
+          6.876372985839839
+        ],
+        [
+          1.2374999999999998,
+          8.934760951995848
+        ],
+        [
+          1.65,
+          9.651049804687501
+        ],
+        [
+          2.0625,
+          8.934760951995848
+        ],
+        [
+          2.4749999999999996,
+          6.876372985839844
+        ],
+        [
+          2.8874999999999997,
+          3.7473216819763184
+        ],
+        [
+          3.3,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "simple-udl zero load",
+      "overrides": {
+        "case": "simple-udl",
+        "point": "0",
+        "udl": "0"
+      },
+      "expected": {
+        "Maximum deflection": 0.0,
+        "Maximum bending stress magnitude": 0.0,
+        "Maximum moment magnitude": 0.0,
+        "Left upward reaction": 0.0,
+        "Right upward reaction": 0.0,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.25,
+          0.0
+        ],
+        [
+          1.5,
+          0.0
+        ],
+        [
+          1.75,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "cantilever-point default geometry",
+      "overrides": {
+        "case": "cantilever-point"
+      },
+      "expected": {
+        "Maximum deflection": 13.333333333333334,
+        "Maximum bending stress magnitude": 100.0,
+        "Maximum moment magnitude": 2000,
+        "Left upward reaction": 1000,
+        "Right upward reaction": 0,
+        "Fixed-end reaction moment magnitude": 2000
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.29947916666666663
+        ],
+        [
+          0.5,
+          1.1458333333333333
+        ],
+        [
+          0.75,
+          2.4609375
+        ],
+        [
+          1.0,
+          4.166666666666667
+        ],
+        [
+          1.25,
+          6.184895833333332
+        ],
+        [
+          1.5,
+          8.4375
+        ],
+        [
+          1.75,
+          10.846354166666668
+        ],
+        [
+          2.0,
+          13.333333333333334
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "cantilever-point alternate geometry",
+      "overrides": {
+        "case": "cantilever-point",
+        "length": "3.3",
+        "modulus": "70",
+        "inertia": "2000000.0",
+        "c": "25",
+        "point": "1850",
+        "udl": "875"
+      },
+      "expected": {
+        "Maximum deflection": 158.29392857142858,
+        "Maximum bending stress magnitude": 76.3125,
+        "Maximum moment magnitude": 6105.0,
+        "Left upward reaction": 1850,
+        "Right upward reaction": 0,
+        "Fixed-end reaction moment magnitude": 6105.0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.4125,
+          3.555430036272321
+        ],
+        [
+          0.825,
+          13.603384486607142
+        ],
+        [
+          1.2374999999999998,
+          29.216359863281237
+        ],
+        [
+          1.65,
+          49.46685267857142
+        ],
+        [
+          2.0625,
+          73.42735944475446
+        ],
+        [
+          2.4749999999999996,
+          100.17037667410712
+        ],
+        [
+          2.8874999999999997,
+          128.7684008789062
+        ],
+        [
+          3.3,
+          158.29392857142858
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "cantilever-point zero load",
+      "overrides": {
+        "case": "cantilever-point",
+        "point": "0",
+        "udl": "0"
+      },
+      "expected": {
+        "Maximum deflection": 0.0,
+        "Maximum bending stress magnitude": 0.0,
+        "Maximum moment magnitude": 0,
+        "Left upward reaction": 0,
+        "Right upward reaction": 0,
+        "Fixed-end reaction moment magnitude": 0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.25,
+          0.0
+        ],
+        [
+          1.5,
+          0.0
+        ],
+        [
+          1.75,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "cantilever-udl default geometry",
+      "overrides": {
+        "case": "cantilever-udl"
+      },
+      "expected": {
+        "Maximum deflection": 10.000000000000004,
+        "Maximum bending stress magnitude": 100.0,
+        "Maximum moment magnitude": 2000.0,
+        "Left upward reaction": 2000,
+        "Right upward reaction": 0,
+        "Fixed-end reaction moment magnitude": 2000.0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.28727213541666663
+        ],
+        [
+          0.5,
+          1.0546874999999998
+        ],
+        [
+          0.75,
+          2.17529296875
+        ],
+        [
+          1.0,
+          3.541666666666666
+        ],
+        [
+          1.25,
+          5.065917968749999
+        ],
+        [
+          1.5,
+          6.6796875
+        ],
+        [
+          1.75,
+          8.334147135416666
+        ],
+        [
+          2.0,
+          10.000000000000004
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "cantilever-udl alternate geometry",
+      "overrides": {
+        "case": "cantilever-udl",
+        "length": "3.3",
+        "modulus": "70",
+        "inertia": "2000000.0",
+        "c": "25",
+        "point": "1850",
+        "udl": "875"
+      },
+      "expected": {
+        "Maximum deflection": 92.650078125,
+        "Maximum bending stress magnitude": 59.55468749999999,
+        "Maximum moment magnitude": 4764.374999999999,
+        "Left upward reaction": 2887.5,
+        "Right upward reaction": 0,
+        "Fixed-end reaction moment magnitude": 4764.374999999999
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.4125,
+          2.6615785789489737
+        ],
+        [
+          0.825,
+          9.771687927246093
+        ],
+        [
+          1.2374999999999998,
+          20.15410634994506
+        ],
+        [
+          1.65,
+          32.813569335937494
+        ],
+        [
+          2.0625,
+          46.93576955795287
+        ],
+        [
+          2.4749999999999996,
+          61.88735687255857
+        ],
+        [
+          2.8874999999999997,
+          77.21593832015988
+        ],
+        [
+          3.3,
+          92.650078125
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "cantilever-udl zero load",
+      "overrides": {
+        "case": "cantilever-udl",
+        "point": "0",
+        "udl": "0"
+      },
+      "expected": {
+        "Maximum deflection": 0.0,
+        "Maximum bending stress magnitude": 0.0,
+        "Maximum moment magnitude": 0.0,
+        "Left upward reaction": 0,
+        "Right upward reaction": 0,
+        "Fixed-end reaction moment magnitude": 0.0
+      },
+      "plotPoints": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.75,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.25,
+          0.0
+        ],
+        [
+          1.5,
+          0.0
+        ],
+        [
+          1.75,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "invalid_case",
+      "overrides": {
+        "case": "unknown"
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "zero_span",
+      "overrides": {
+        "length": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "zero_E",
+      "overrides": {
+        "modulus": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "negative_I",
+      "overrides": {
+        "inertia": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "negative_load",
+      "overrides": {
+        "point": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "negative_udl",
+      "overrides": {
+        "case": "simple-udl",
+        "udl": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "name": "empty",
+      "overrides": {
+        "c": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Centroidal Ix": 106666.66666666667,
+        "Centroidal Iy": 26666.666666666668,
+        "Section area": 800.0,
+        "Centroidal Sx": 5333.333333333333,
+        "Centroidal Sy": 2666.6666666666665,
+        "Shifted Ix": 106666.66666666667,
+        "Shifted Iy": 26666.666666666668,
+        "Centroidal polar area moment": 133333.33333333334
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "swapped rectangle",
+      "overrides": {
+        "width": "40",
+        "height": "20"
+      },
+      "expected": {
+        "Centroidal Ix": 26666.666666666668,
+        "Centroidal Iy": 106666.66666666667,
+        "Section area": 800.0,
+        "Centroidal Sx": 2666.6666666666665,
+        "Centroidal Sy": 5333.333333333333,
+        "Shifted Ix": 26666.666666666668,
+        "Shifted Iy": 106666.66666666667,
+        "Centroidal polar area moment": 133333.33333333334
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "circle",
+      "overrides": {
+        "shape": "circle"
+      },
+      "expected": {
+        "Centroidal Ix": 125663.70614359173,
+        "Centroidal Iy": 125663.70614359173,
+        "Section area": 1256.6370614359173,
+        "Centroidal Sx": 6283.185307179587,
+        "Centroidal Sy": 6283.185307179587,
+        "Shifted Ix": 125663.70614359173,
+        "Shifted Iy": 125663.70614359173,
+        "Centroidal polar area moment": 251327.41228718346
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "annulus",
+      "overrides": {
+        "shape": "annulus"
+      },
+      "expected": {
+        "Centroidal Ix": 85902.9241215959,
+        "Centroidal Iy": 85902.9241215959,
+        "Section area": 549.7787143782139,
+        "Centroidal Sx": 4295.146206079796,
+        "Centroidal Sy": 4295.146206079796,
+        "Shifted Ix": 85902.9241215959,
+        "Shifted Iy": 85902.9241215959,
+        "Centroidal polar area moment": 171805.8482431918
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "rectangular tube",
+      "overrides": {
+        "shape": "tube"
+      },
+      "expected": {
+        "Centroidal Ix": 44458.666666666664,
+        "Centroidal Iy": 14378.666666666666,
+        "Section area": 224.0,
+        "Centroidal Sx": 2222.9333333333334,
+        "Centroidal Sy": 1437.8666666666666,
+        "Shifted Ix": 44458.666666666664,
+        "Shifted Iy": 14378.666666666666,
+        "Centroidal polar area moment": 58837.333333333336
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "shift",
+      "overrides": {
+        "dx": "-20",
+        "dy": "30"
+      },
+      "expected": {
+        "Centroidal Ix": 106666.66666666667,
+        "Centroidal Iy": 26666.666666666668,
+        "Section area": 800.0,
+        "Centroidal Sx": 5333.333333333333,
+        "Centroidal Sy": 2666.6666666666665,
+        "Shifted Ix": 826666.6666666666,
+        "Shifted Iy": 346666.6666666667,
+        "Centroidal polar area moment": 133333.33333333334
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "thin annulus",
+      "overrides": {
+        "shape": "annulus",
+        "innerDiameter": "39.9999"
+      },
+      "expected": {
+        "Centroidal Ix": 1.2566323490547908,
+        "Centroidal Iy": 1.2566323490547908,
+        "Section area": 0.006283177453197952,
+        "Centroidal Sx": 0.06283161745273955,
+        "Centroidal Sy": 0.06283161745273955,
+        "Shifted Ix": 1.2566323490547908,
+        "Shifted Iy": 1.2566323490547908,
+        "Centroidal polar area moment": 2.5132646981095816
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "thin rectangular tube",
+      "overrides": {
+        "shape": "tube",
+        "innerWidth": "19.9999",
+        "innerHeight": "39.9999"
+      },
+      "expected": {
+        "Centroidal Ix": 1.333327333345,
+        "Centroidal Iy": 0.466663666675,
+        "Section area": 0.00599999,
+        "Centroidal Sx": 0.06666636666725,
+        "Centroidal Sy": 0.0466663666675,
+        "Shifted Ix": 1.333327333345,
+        "Shifted Iy": 0.466663666675,
+        "Centroidal polar area moment": 1.79999100002
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "round shifted",
+      "overrides": {
+        "shape": "circle",
+        "dx": "2",
+        "dy": "3"
+      },
+      "expected": {
+        "Centroidal Ix": 125663.70614359173,
+        "Centroidal Iy": 125663.70614359173,
+        "Section area": 1256.6370614359173,
+        "Centroidal Sx": 6283.185307179587,
+        "Centroidal Sy": 6283.185307179587,
+        "Shifted Ix": 136973.43969651498,
+        "Shifted Iy": 130690.2543893354,
+        "Centroidal polar area moment": 251327.41228718346
+      }
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "zero_width",
+      "overrides": {
+        "width": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "equal_diameters",
+      "overrides": {
+        "shape": "annulus",
+        "innerDiameter": "40"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "oversize_void",
+      "overrides": {
+        "shape": "tube",
+        "innerWidth": "21"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "equal_heights",
+      "overrides": {
+        "shape": "tube",
+        "innerHeight": "40"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "negative_inner",
+      "overrides": {
+        "shape": "annulus",
+        "innerDiameter": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-moment-of-inertia-calculator",
+      "name": "empty",
+      "overrides": {
+        "height": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Outer shear stress magnitude": 7.957747154594767,
+        "Signed angle of twist": 0.0049735919716217296,
+        "Signed twist in degrees": 0.28496582899407497,
+        "Polar area moment J": 251327.41228718346,
+        "Signed outer shear stress": 7.957747154594767
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "hollow",
+      "overrides": {
+        "shape": "hollow"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 11.641047266150059,
+        "Signed angle of twist": 0.007275654541343787,
+        "Signed twist in degrees": 0.4168642984141897,
+        "Polar area moment J": 171805.8482431918,
+        "Signed outer shear stress": 11.641047266150059
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "negative torque",
+      "overrides": {
+        "torque": "-100"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 7.957747154594767,
+        "Signed angle of twist": -0.0049735919716217296,
+        "Signed twist in degrees": -0.28496582899407497,
+        "Polar area moment J": 251327.41228718346,
+        "Signed outer shear stress": -7.957747154594767
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "zero torque",
+      "overrides": {
+        "torque": "0"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 0.0,
+        "Signed angle of twist": 0.0,
+        "Signed twist in degrees": 0.0,
+        "Polar area moment J": 251327.41228718346,
+        "Signed outer shear stress": 0.0
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "long shaft",
+      "overrides": {
+        "length": "5"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 7.957747154594767,
+        "Signed angle of twist": 0.024867959858108645,
+        "Signed twist in degrees": 1.424829144970375,
+        "Polar area moment J": 251327.41228718346,
+        "Signed outer shear stress": 7.957747154594767
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "lower modulus",
+      "overrides": {
+        "modulus": "40"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 7.957747154594767,
+        "Signed angle of twist": 0.009947183943243459,
+        "Signed twist in degrees": 0.5699316579881499,
+        "Polar area moment J": 251327.41228718346,
+        "Signed outer shear stress": 7.957747154594767
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "larger diameter",
+      "overrides": {
+        "outer": "80"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 0.9947183943243458,
+        "Signed angle of twist": 0.0003108494982263581,
+        "Signed twist in degrees": 0.017810364312129685,
+        "Polar area moment J": 4021238.5965949353,
+        "Signed outer shear stress": 0.9947183943243458
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "thin wall",
+      "overrides": {
+        "shape": "hollow",
+        "inner": "39.9999"
+      },
+      "expected": {
+        "Outer shear stress magnitude": 795777.6996208767,
+        "Signed angle of twist": 497.3610622630479,
+        "Signed twist in degrees": 28496.689761816,
+        "Polar area moment J": 2.5132646981095816,
+        "Signed outer shear stress": 795777.6996208767
+      }
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "zero_diameter",
+      "overrides": {
+        "outer": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "zero_length",
+      "overrides": {
+        "length": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "zero_G",
+      "overrides": {
+        "modulus": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "equal_diameters",
+      "overrides": {
+        "shape": "hollow",
+        "inner": "40"
+      },
+      "expected": null
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "oversize_inner",
+      "overrides": {
+        "shape": "hollow",
+        "inner": "41"
+      },
+      "expected": null
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "name": "empty",
+      "overrides": {
+        "torque": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Static friction limit": 40,
+        "Kinetic friction magnitude": 30,
+        "Rest equilibrium": "Possible",
+        "Signed static friction": -25,
+        "Net horizontal force": 0
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "negative applied",
+      "overrides": {
+        "applied": "-25"
+      },
+      "expected": {
+        "Rest equilibrium": "Possible",
+        "Signed static friction": 25,
+        "Net horizontal force": 0
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "zero applied",
+      "overrides": {
+        "applied": "0"
+      },
+      "expected": {
+        "Rest equilibrium": "Possible",
+        "Signed static friction": 0,
+        "Net horizontal force": 0
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "at limit",
+      "overrides": {
+        "applied": "40"
+      },
+      "expected": {
+        "Rest equilibrium": "At static limit",
+        "Signed static friction": -40
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "decimal roundoff at limit",
+      "overrides": {
+        "static": "0.29",
+        "kinetic": "0.2",
+        "applied": "29"
+      },
+      "expected": {
+        "Rest equilibrium": "At static limit",
+        "Signed static friction": -29
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "beyond limit",
+      "overrides": {
+        "applied": "41"
+      },
+      "expected": {
+        "Rest equilibrium": "Not possible",
+        "Signed static friction": "No static equilibrium"
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "sliding positive",
+      "overrides": {
+        "mode": "slide-positive"
+      },
+      "expected": {
+        "Signed kinetic friction": -30,
+        "Net horizontal force": -5
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "sliding positive with negative applied",
+      "overrides": {
+        "mode": "slide-positive",
+        "applied": "-5"
+      },
+      "expected": {
+        "Signed kinetic friction": -30,
+        "Net horizontal force": -35
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "sliding negative",
+      "overrides": {
+        "mode": "slide-negative"
+      },
+      "expected": {
+        "Signed kinetic friction": 30,
+        "Net horizontal force": 55
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "no normal load",
+      "overrides": {
+        "normal": "0"
+      },
+      "expected": {
+        "Static friction limit": 0,
+        "Kinetic friction magnitude": 0,
+        "Rest equilibrium": "Not possible"
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "zero coefficients",
+      "overrides": {
+        "static": "0",
+        "kinetic": "0",
+        "mode": "slide-negative"
+      },
+      "expected": {
+        "Signed kinetic friction": 0,
+        "Net horizontal force": 25
+      }
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "negative_normal",
+      "overrides": {
+        "normal": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "negative_static",
+      "overrides": {
+        "static": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "negative_kinetic",
+      "overrides": {
+        "kinetic": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "kinetic_above_static",
+      "overrides": {
+        "kinetic": "0.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "name": "empty",
+      "overrides": {
+        "applied": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Modeled nominal torque": 20.0,
+        "Modeled nominal preload": 10000.0,
+        "Torque at lower K (fixed preload)": 15.0,
+        "Torque at upper K (fixed preload)": 25.0,
+        "Preload at lower K (fixed torque)": 13333.333333333334,
+        "Preload at upper K (fixed torque)": 8000.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "reverse",
+      "overrides": {
+        "mode": "preload"
+      },
+      "expected": {
+        "Modeled nominal torque": 20.0,
+        "Modeled nominal preload": 10000.0,
+        "Torque at lower K (fixed preload)": 15.0,
+        "Torque at upper K (fixed preload)": 25.0,
+        "Preload at lower K (fixed torque)": 13333.333333333334,
+        "Preload at upper K (fixed torque)": 8000.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "changed torque",
+      "overrides": {
+        "mode": "preload",
+        "torque": "40"
+      },
+      "expected": {
+        "Modeled nominal torque": 40.0,
+        "Modeled nominal preload": 20000.0,
+        "Torque at lower K (fixed preload)": 30.0,
+        "Torque at upper K (fixed preload)": 50.0,
+        "Preload at lower K (fixed torque)": 26666.666666666668,
+        "Preload at upper K (fixed torque)": 16000.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "zero load",
+      "overrides": {
+        "force": "0"
+      },
+      "expected": {
+        "Modeled nominal torque": 0.0,
+        "Modeled nominal preload": 0.0,
+        "Torque at lower K (fixed preload)": 0.0,
+        "Torque at upper K (fixed preload)": 0.0,
+        "Preload at lower K (fixed torque)": 0.0,
+        "Preload at upper K (fixed torque)": 0.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "zero torque",
+      "overrides": {
+        "mode": "preload",
+        "torque": "0"
+      },
+      "expected": {
+        "Modeled nominal torque": 0.0,
+        "Modeled nominal preload": 0.0,
+        "Torque at lower K (fixed preload)": 0.0,
+        "Torque at upper K (fixed preload)": 0.0,
+        "Preload at lower K (fixed torque)": 0.0,
+        "Preload at upper K (fixed torque)": 0.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "fixed K",
+      "overrides": {
+        "low": "0.2",
+        "high": "0.2"
+      },
+      "expected": {
+        "Modeled nominal torque": 20.0,
+        "Modeled nominal preload": 10000.0,
+        "Torque at lower K (fixed preload)": 20.0,
+        "Torque at upper K (fixed preload)": 20.0,
+        "Preload at lower K (fixed torque)": 10000.0,
+        "Preload at upper K (fixed torque)": 10000.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "larger diameter",
+      "overrides": {
+        "diameter": "20"
+      },
+      "expected": {
+        "Modeled nominal torque": 40.0,
+        "Modeled nominal preload": 10000.0,
+        "Torque at lower K (fixed preload)": 30.0,
+        "Torque at upper K (fixed preload)": 50.0,
+        "Preload at lower K (fixed torque)": 13333.333333333334,
+        "Preload at upper K (fixed torque)": 8000.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "different factor",
+      "overrides": {
+        "k": "0.3",
+        "low": "0.2",
+        "high": "0.4"
+      },
+      "expected": {
+        "Modeled nominal torque": 30.0,
+        "Modeled nominal preload": 10000.0,
+        "Torque at lower K (fixed preload)": 20.0,
+        "Torque at upper K (fixed preload)": 40.0,
+        "Preload at lower K (fixed torque)": 15000.0,
+        "Preload at upper K (fixed torque)": 7500.0
+      }
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "zero_k",
+      "overrides": {
+        "k": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "zero_d",
+      "overrides": {
+        "diameter": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "zero_lower",
+      "overrides": {
+        "low": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "lower_above_nominal",
+      "overrides": {
+        "low": "0.21"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "upper_below_nominal",
+      "overrides": {
+        "high": "0.19"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "negative_torque",
+      "overrides": {
+        "mode": "preload",
+        "torque": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "name": "empty",
+      "overrides": {
+        "force": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Basic rating life L10": 8.0,
+        "Basic rating life L10h": 133.33333333333334,
+        "Dynamic load ratio C/P": 2.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "roller",
+      "overrides": {
+        "type": "roller"
+      },
+      "expected": {
+        "Basic rating life L10": 10.079368399158986,
+        "Basic rating life L10h": 167.98947331931643,
+        "Dynamic load ratio C/P": 2.0,
+        "Life exponent": 3.3333333333333335
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "load equals rating",
+      "overrides": {
+        "load": "20"
+      },
+      "expected": {
+        "Basic rating life L10": 1.0,
+        "Basic rating life L10h": 16.666666666666668,
+        "Dynamic load ratio C/P": 1.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "above rating",
+      "overrides": {
+        "load": "40"
+      },
+      "expected": {
+        "Basic rating life L10": 0.125,
+        "Basic rating life L10h": 2.0833333333333335,
+        "Dynamic load ratio C/P": 0.5,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "twice speed",
+      "overrides": {
+        "rpm": "2000"
+      },
+      "expected": {
+        "Basic rating life L10": 8.0,
+        "Basic rating life L10h": 66.66666666666667,
+        "Dynamic load ratio C/P": 2.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "same units scaled",
+      "overrides": {
+        "unit": "N",
+        "rating": "20000",
+        "load": "10000"
+      },
+      "expected": {
+        "Basic rating life L10": 8.0,
+        "Basic rating life L10h": 133.33333333333334,
+        "Dynamic load ratio C/P": 2.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "lbf ratio",
+      "overrides": {
+        "unit": "lbf",
+        "rating": "4000",
+        "load": "2000"
+      },
+      "expected": {
+        "Basic rating life L10": 8.0,
+        "Basic rating life L10h": 133.33333333333334,
+        "Dynamic load ratio C/P": 2.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "light load",
+      "overrides": {
+        "load": "1"
+      },
+      "expected": {
+        "Basic rating life L10": 8000.0,
+        "Basic rating life L10h": 133333.33333333334,
+        "Dynamic load ratio C/P": 20.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "fractional speed",
+      "overrides": {
+        "rpm": "0.1"
+      },
+      "expected": {
+        "Basic rating life L10": 8.0,
+        "Basic rating life L10h": 1333333.3333333333,
+        "Dynamic load ratio C/P": 2.0,
+        "Life exponent": 3.0
+      }
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "zero_load",
+      "overrides": {
+        "load": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "zero_rating",
+      "overrides": {
+        "rating": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "zero_speed",
+      "overrides": {
+        "rpm": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "negative_speed",
+      "overrides": {
+        "rpm": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "unknown_type",
+      "overrides": {
+        "type": "plain"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "invalid_unit",
+      "overrides": {
+        "unit": "psi"
+      },
+      "expected": null
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "name": "empty",
+      "overrides": {
+        "rating": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Ideal Euler critical load": 493480.2200544679,
+        "Elastic critical stress": 246.74011002723395,
+        "Effective length": 2.0,
+        "Radius of gyration": 22.360679774997898,
+        "Slenderness ratio": 89.44271909999159,
+        "Critical stress / yield stress": 0.9869604401089359
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "fixed-free",
+      "overrides": {
+        "factor": "2"
+      },
+      "expected": {
+        "Ideal Euler critical load": 123370.05501361698,
+        "Elastic critical stress": 61.68502750680849,
+        "Effective length": 4.0,
+        "Radius of gyration": 22.360679774997898,
+        "Slenderness ratio": 178.88543819998318,
+        "Critical stress / yield stress": 0.24674011002723398
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "fixed-fixed",
+      "overrides": {
+        "factor": "0.5"
+      },
+      "expected": {
+        "Ideal Euler critical load": 1973920.8802178716,
+        "Elastic critical stress": 986.9604401089358,
+        "Effective length": 1.0,
+        "Radius of gyration": 22.360679774997898,
+        "Slenderness ratio": 44.721359549995796,
+        "Critical stress / yield stress": 3.9478417604357436
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "longer",
+      "overrides": {
+        "length": "4"
+      },
+      "expected": {
+        "Ideal Euler critical load": 123370.05501361698,
+        "Elastic critical stress": 61.68502750680849,
+        "Effective length": 4.0,
+        "Radius of gyration": 22.360679774997898,
+        "Slenderness ratio": 178.88543819998318,
+        "Critical stress / yield stress": 0.24674011002723398
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "lower modulus",
+      "overrides": {
+        "modulus": "70"
+      },
+      "expected": {
+        "Ideal Euler critical load": 172718.07701906378,
+        "Elastic critical stress": 86.35903850953189,
+        "Effective length": 2.0,
+        "Radius of gyration": 22.360679774997898,
+        "Slenderness ratio": 89.44271909999159,
+        "Critical stress / yield stress": 0.34543615403812755
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "weak axis",
+      "overrides": {
+        "inertia": "100000.0"
+      },
+      "expected": {
+        "Ideal Euler critical load": 49348.02200544679,
+        "Elastic critical stress": 24.674011002723397,
+        "Effective length": 2.0,
+        "Radius of gyration": 7.0710678118654755,
+        "Slenderness ratio": 282.842712474619,
+        "Critical stress / yield stress": 0.09869604401089359
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "area variation",
+      "overrides": {
+        "area": "4000"
+      },
+      "expected": {
+        "Ideal Euler critical load": 493480.2200544679,
+        "Elastic critical stress": 123.37005501361698,
+        "Effective length": 2.0,
+        "Radius of gyration": 15.811388300841896,
+        "Slenderness ratio": 126.49110640673517,
+        "Critical stress / yield stress": 0.49348022005446796
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "arbitrary K",
+      "overrides": {
+        "factor": "0.7"
+      },
+      "expected": {
+        "Ideal Euler critical load": 1007102.4899070774,
+        "Elastic critical stress": 503.5512449535387,
+        "Effective length": 1.4,
+        "Radius of gyration": 22.360679774997898,
+        "Slenderness ratio": 62.609903369994115,
+        "Critical stress / yield stress": 2.014204979814155
+      }
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "zero_length",
+      "overrides": {
+        "length": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "zero_K",
+      "overrides": {
+        "factor": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "zero_E",
+      "overrides": {
+        "modulus": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "zero_I",
+      "overrides": {
+        "inertia": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "zero_area",
+      "overrides": {
+        "area": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "zero_yield",
+      "overrides": {
+        "yield": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "name": "empty",
+      "overrides": {
+        "inertia": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Mechanical power": 3141.5926535897934,
+        "Mechanical power (kW)": 3.141592653589793,
+        "Mechanical horsepower": 4.212945144973373,
+        "Torque": 10.0,
+        "Rotational speed": 3000.0,
+        "Angular velocity": 314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "negative torque",
+      "overrides": {
+        "torque": "-10"
+      },
+      "expected": {
+        "Mechanical power": -3141.5926535897934,
+        "Mechanical power (kW)": -3.141592653589793,
+        "Mechanical horsepower": -4.212945144973373,
+        "Torque": -10.0,
+        "Rotational speed": 3000.0,
+        "Angular velocity": 314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "negative speed",
+      "overrides": {
+        "rpm": "-3000"
+      },
+      "expected": {
+        "Mechanical power": -3141.5926535897934,
+        "Mechanical power (kW)": -3.141592653589793,
+        "Mechanical horsepower": -4.212945144973373,
+        "Torque": 10.0,
+        "Rotational speed": -3000.0,
+        "Angular velocity": -314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "both negative",
+      "overrides": {
+        "torque": "-10",
+        "rpm": "-3000"
+      },
+      "expected": {
+        "Mechanical power": 3141.5926535897934,
+        "Mechanical power (kW)": 3.141592653589793,
+        "Mechanical horsepower": 4.212945144973373,
+        "Torque": -10.0,
+        "Rotational speed": -3000.0,
+        "Angular velocity": -314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "zero speed",
+      "overrides": {
+        "rpm": "0"
+      },
+      "expected": {
+        "Mechanical power": 0.0,
+        "Mechanical power (kW)": 0.0,
+        "Mechanical horsepower": 0.0,
+        "Torque": 10.0,
+        "Rotational speed": 0.0,
+        "Angular velocity": 0.0
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "zero torque",
+      "overrides": {
+        "torque": "0"
+      },
+      "expected": {
+        "Mechanical power": 0.0,
+        "Mechanical power (kW)": 0.0,
+        "Mechanical horsepower": 0.0,
+        "Torque": 0.0,
+        "Rotational speed": 3000.0,
+        "Angular velocity": 314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "solve torque",
+      "overrides": {
+        "mode": "torque"
+      },
+      "expected": {
+        "Mechanical power": 3141.592653589793,
+        "Mechanical power (kW)": 3.141592653589793,
+        "Mechanical horsepower": 4.212945144973373,
+        "Torque": 10.0,
+        "Rotational speed": 3000.0,
+        "Angular velocity": 314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "solve speed",
+      "overrides": {
+        "mode": "speed"
+      },
+      "expected": {
+        "Mechanical power": 3141.592653589793,
+        "Mechanical power (kW)": 3.141592653589793,
+        "Mechanical horsepower": 4.212945144973373,
+        "Torque": 10.0,
+        "Rotational speed": 2999.9999999999995,
+        "Angular velocity": 314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "solve negative torque",
+      "overrides": {
+        "mode": "torque",
+        "power": "-3141.592653589793"
+      },
+      "expected": {
+        "Mechanical power": -3141.592653589793,
+        "Mechanical power (kW)": -3.141592653589793,
+        "Mechanical horsepower": -4.212945144973373,
+        "Torque": -10.0,
+        "Rotational speed": 3000.0,
+        "Angular velocity": 314.1592653589793
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "solve zero speed",
+      "overrides": {
+        "mode": "speed",
+        "power": "0"
+      },
+      "expected": {
+        "Mechanical power": 0.0,
+        "Mechanical power (kW)": 0.0,
+        "Mechanical horsepower": 0.0,
+        "Torque": 10.0,
+        "Rotational speed": 0.0,
+        "Angular velocity": 0.0
+      }
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "zero_inverse_speed",
+      "overrides": {
+        "mode": "torque",
+        "rpm": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "zero_inverse_torque",
+      "overrides": {
+        "mode": "speed",
+        "torque": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "unknown_mode",
+      "overrides": {
+        "mode": "unknown"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "name": "empty",
+      "overrides": {
+        "torque": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Centroidal mass moment of inertia": 0.19999999999999998,
+        "Mass moment about selected axis": 0.19999999999999998,
+        "Rotational kinetic energy": 9.999999999999998,
+        "Angular speed": 10,
+        "Angular speed (rpm)": 95.4929658551372
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "ring",
+      "overrides": {
+        "shape": "ring"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.4000000000000001,
+        "Mass moment about selected axis": 0.4000000000000001,
+        "Rotational kinetic energy": 20.000000000000004,
+        "Angular speed": 10,
+        "Angular speed (rpm)": 95.4929658551372
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "sphere",
+      "overrides": {
+        "shape": "sphere"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.15999999999999995,
+        "Mass moment about selected axis": 0.15999999999999995,
+        "Rotational kinetic energy": 7.999999999999997,
+        "Angular speed": 10,
+        "Angular speed (rpm)": 95.4929658551372
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "rod",
+      "overrides": {
+        "shape": "rod"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.8333333333333333,
+        "Mass moment about selected axis": 0.8333333333333333,
+        "Rotational kinetic energy": 41.66666666666666,
+        "Angular speed": 10,
+        "Angular speed (rpm)": 95.4929658551372
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "rod about end",
+      "overrides": {
+        "shape": "rod",
+        "offset": "0.5"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.8333333333333333,
+        "Mass moment about selected axis": 3.333333333333333,
+        "Rotational kinetic energy": 166.66666666666663,
+        "Angular speed": 10,
+        "Angular speed (rpm)": 95.4929658551372
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "offset disk",
+      "overrides": {
+        "offset": "0.3"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.19999999999999998,
+        "Mass moment about selected axis": 1.0999999999999999,
+        "Rotational kinetic energy": 54.99999999999999,
+        "Angular speed": 10,
+        "Angular speed (rpm)": 95.4929658551372
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "rpm",
+      "overrides": {
+        "speedUnit": "rpm",
+        "speed": "3000"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.19999999999999998,
+        "Mass moment about selected axis": 0.19999999999999998,
+        "Rotational kinetic energy": 9869.604401089358,
+        "Angular speed": 314.1592653589793,
+        "Angular speed (rpm)": 3000.0
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "zero speed",
+      "overrides": {
+        "speed": "0"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.19999999999999998,
+        "Mass moment about selected axis": 0.19999999999999998,
+        "Rotational kinetic energy": 0.0,
+        "Angular speed": 0,
+        "Angular speed (rpm)": 0.0
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "double speed",
+      "overrides": {
+        "speed": "20"
+      },
+      "expected": {
+        "Centroidal mass moment of inertia": 0.19999999999999998,
+        "Mass moment about selected axis": 0.19999999999999998,
+        "Rotational kinetic energy": 39.99999999999999,
+        "Angular speed": 20,
+        "Angular speed (rpm)": 190.9859317102744
+      }
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "zero_mass",
+      "overrides": {
+        "mass": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "zero_radius",
+      "overrides": {
+        "radius": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "zero_rod_length",
+      "overrides": {
+        "shape": "rod",
+        "length": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "negative_offset",
+      "overrides": {
+        "offset": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "negative_speed",
+      "overrides": {
+        "speed": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "name": "empty",
+      "overrides": {
+        "mass": ""
+      },
+      "expected": null
+    }
+  ]
+}

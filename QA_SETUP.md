@@ -1,6 +1,10 @@
 # Northward Meridian — Automated QA
 
-## Current qualification — GSC-2F (December 22, 2026)
+## Current qualification — FOUNDATIONS-2C (December 22, 2026)
+
+B owner accepted at tree `691ada401acccd7dcb70bca6a5a449cc01b0ecbb`: 883 browser passes/286 optional skips, 286/285 coverage, 45/45 focused passes; final source HTTP 200, rebuild and 3/3 focused pass. C candidate 296/295; see `FOUNDATIONS2_CHECKPOINT_C.md`. Run model tests and integrated affected gate, then 33 focused cross-engine cases. Any source correction requires a fresh build before focused testing. Expected full collection 904 passes/296 optional skips; verify actual counts. No local release acceptance until full integrated evidence and owner visual/editorial review. GSC-2F already merged PR #25; historical candidate statements below are not active gates.
+
+## Historical qualification — GSC-2F (December 22, 2026)
 
 CONTENT-9 production release complete at `747e75a`; post-overflow-correction owner-local full QA 854 required Chromium passes / 272 optional skips, full 272/271 coverage; required hosted checks and targeted Firefox/WebKit correction regression passed. GSC-2E owner-local accepted: 84 applicable tests, one expected non-Windows DPAPI skip, Chromium/Firefox/WebKit synthetic file-navigation at 320/390/768/1440 px; actual dashboard and eight preserved raw files reconciled. F adds print regression and offline review CLI. Run `npm run test:gsc` (expected 85 applicable Windows passes, one expected skip), `npm run qa:gsc:dashboard` (all three engines, print-media geometry/labels/context and Chromium PDF generation), `npm run gsc:review -- --run ID` offline against saved data, owner visual print acceptance, and full `npm run qa` with analytics off before PR. Retain existing 854/272 application-browser expectation, verify actual collection and coverage; no weakened gate or production application changes. See `GSC2_CHECKPOINT_F.md` for pending gates and evidence. Historical QA sections below do not establish current qualification.
 

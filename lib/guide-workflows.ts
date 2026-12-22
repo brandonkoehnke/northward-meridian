@@ -1,5 +1,15 @@
 /** Ordered, bounded workflows; deliberately do not fill these with generic cluster entries. */
 export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
+  "stress-strain-youngs-modulus-calculator": ["beam-deflection-bending-stress-calculator", "euler-column-buckling-calculator", "area-moment-of-inertia-calculator", "thermal-expansion-fit-calculator", "hole-pin-clearance-calculator"],
+  "beam-deflection-bending-stress-calculator": ["area-moment-of-inertia-calculator", "stress-strain-youngs-modulus-calculator", "euler-column-buckling-calculator", "spring-rate-series-parallel-calculator", "thermal-expansion-fit-calculator"],
+  "area-moment-of-inertia-calculator": ["beam-deflection-bending-stress-calculator", "shaft-torsion-calculator", "mass-moment-of-inertia-calculator", "hole-pin-clearance-calculator", "thermal-expansion-fit-calculator"],
+  "shaft-torsion-calculator": ["area-moment-of-inertia-calculator", "mechanical-power-torque-rpm-calculator", "mass-moment-of-inertia-calculator", "compound-gear-ratio-calculator", "machining-speed-feed-converter"],
+  "static-kinetic-friction-calculator": ["mechanical-power-torque-rpm-calculator", "stress-strain-youngs-modulus-calculator", "motion-profile-time-distance-calculator", "compound-gear-ratio-calculator"],
+  "bolt-preload-torque-estimator": ["stress-strain-youngs-modulus-calculator", "area-moment-of-inertia-calculator", "thread-pitch-tpi-converter", "tolerance-stackup-calculator"],
+  "bearing-l10-life-calculator": ["mechanical-power-torque-rpm-calculator", "shaft-torsion-calculator", "machining-speed-feed-converter", "motor-electricity-cost-calculator"],
+  "euler-column-buckling-calculator": ["area-moment-of-inertia-calculator", "stress-strain-youngs-modulus-calculator", "beam-deflection-bending-stress-calculator", "spring-rate-series-parallel-calculator", "thermal-expansion-fit-calculator"],
+  "mechanical-power-torque-rpm-calculator": ["shaft-torsion-calculator", "mass-moment-of-inertia-calculator", "motor-electricity-cost-calculator", "compound-gear-ratio-calculator"],
+  "mass-moment-of-inertia-calculator": ["mechanical-power-torque-rpm-calculator", "area-moment-of-inertia-calculator", "motion-profile-time-distance-calculator", "lead-screw-step-resolution-calculator"],
   "percentage-change-difference-calculator": ["ratio-proportion-calculator", "weighted-average-calculator", "how-much-raise-changing-jobs-worth-it", "real-return-purchasing-power-calculator"],
   "ratio-proportion-calculator": ["percentage-change-difference-calculator", "weighted-average-calculator", "area-volume-surface-area-calculator", "concentrated-product-dilution-cost", "photo-print-resolution-crop-planner"],
   "weighted-average-calculator": ["descriptive-statistics-calculator", "sample-size-margin-of-error-calculator", "percentage-change-difference-calculator", "effective-compensation-calculator", "job-offer-total-compensation-calculator"],

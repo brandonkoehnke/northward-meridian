@@ -196,6 +196,18 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
+      "slug": "area-moment-of-inertia-calculator",
+      "href": "/guides/area-moment-of-inertia-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
       "slug": "area-volume-surface-area-calculator",
       "href": "/guides/area-volume-surface-area-calculator",
       "locale": "en",
@@ -304,6 +316,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "href": "/guides/beam-deflection-bending-stress-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "href": "/guides/bearing-l10-life-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
       "slug": "binary-hex-ieee754-inspector",
       "href": "/guides/binary-hex-ieee754-inspector",
       "locale": "en",
@@ -314,6 +350,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "href": "/guides/bolt-preload-torque-estimator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "bulk-buying-spoilage-break-even",
@@ -1046,6 +1094,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "href": "/guides/euler-column-buckling-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "ev-charging-per-minute-vs-kwh",
@@ -1852,6 +1912,18 @@
       "runtimeVerification": "pending-CONTENT-9D-qualification"
     },
     {
+      "slug": "mass-moment-of-inertia-calculator",
+      "href": "/guides/mass-moment-of-inertia-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
       "slug": "measurement-uncertainty-propagation-calculator",
       "href": "/guides/measurement-uncertainty-propagation-calculator",
       "locale": "en",
@@ -1862,6 +1934,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "href": "/guides/mechanical-power-torque-rpm-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "mejorar-router-o-plan-internet",
@@ -2644,6 +2728,18 @@
       "runtimeVerification": "pending-CONTENT-9F-qualification"
     },
     {
+      "slug": "shaft-torsion-calculator",
+      "href": "/guides/shaft-torsion-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
       "slug": "shipping-box-fit-dim-optimizer",
       "href": "/guides/shipping-box-fit-dim-optimizer",
       "locale": "en",
@@ -2786,6 +2882,30 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "href": "/guides/static-kinetic-friction-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "href": "/guides/stress-strain-youngs-modulus-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "tengo-que-comprar-extras-concesionario",

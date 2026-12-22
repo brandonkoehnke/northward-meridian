@@ -136,6 +136,14 @@
       "reviews": []
     },
     {
+      "slug": "area-moment-of-inertia-calculator",
+      "href": "/guides/area-moment-of-inertia-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
       "slug": "area-volume-surface-area-calculator",
       "href": "/guides/area-volume-surface-area-calculator",
       "locale": "en",
@@ -208,11 +216,35 @@
       "reviews": []
     },
     {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "href": "/guides/beam-deflection-bending-stress-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "href": "/guides/bearing-l10-life-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
       "slug": "binary-hex-ieee754-inspector",
       "href": "/guides/binary-hex-ieee754-inspector",
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "href": "/guides/bolt-preload-torque-estimator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -709,6 +741,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "href": "/guides/euler-column-buckling-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -1248,11 +1288,27 @@
       "reviews": []
     },
     {
+      "slug": "mass-moment-of-inertia-calculator",
+      "href": "/guides/mass-moment-of-inertia-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
       "slug": "measurement-uncertainty-propagation-calculator",
       "href": "/guides/measurement-uncertainty-propagation-calculator",
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "href": "/guides/mechanical-power-torque-rpm-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -1776,6 +1832,14 @@
       "reviews": []
     },
     {
+      "slug": "shaft-torsion-calculator",
+      "href": "/guides/shaft-torsion-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
       "slug": "shipping-box-fit-dim-optimizer",
       "href": "/guides/shipping-box-fit-dim-optimizer",
       "locale": "en",
@@ -1869,6 +1933,22 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "static-kinetic-friction-calculator",
+      "href": "/guides/static-kinetic-friction-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "href": "/guides/stress-strain-youngs-modulus-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
