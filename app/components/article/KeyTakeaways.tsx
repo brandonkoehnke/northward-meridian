@@ -25,7 +25,7 @@ export default function KeyTakeaways({
                                 aria-hidden="true"
                                 className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-[var(--accent)]"
                             />
-                            <span className="leading-8 text-[var(--foreground)]">
+                            <span className="min-w-0 leading-8 [overflow-wrap:anywhere] text-[var(--foreground)]">
                                 {item}
                             </span>
                         </li>
