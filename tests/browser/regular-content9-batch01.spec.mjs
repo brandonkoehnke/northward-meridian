@@ -800,7 +800,51 @@ test('content9 B: local text inspection, privacy and clipboard summary',async({p
 });
 test('content9 B: narrow viewport, accessible controls, and mock print cleanup',async({page})=>{
  await page.setViewportSize({width:320,height:800});const t=await open(page,'ipv6-prefix-subnet-planner');const run=button(t,'Calculate results');await expect(run).toBeEnabled();await run.focus();await expect(run).toBeFocused();await page.keyboard.press('Enter');await expect(ready(t)).toHaveCount(1);await metric(t,'Addresses per child','18446744073709551616');
- for(const width of [320,390,1440]){await page.setViewportSize({width,height:900});const d=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)}));expect(d.scroll).toBeLessThanOrEqual(d.client+1);}
+ for(const width of [320,390,1440]){await page.setViewportSize({width,height:900});const d=await page.evaluate(()=>({client:document.documentElement.clientWidth,scroll:Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)}));if(d.scroll>d.client+1){
+  console.log('OVERFLOW DIAGNOSTIC',JSON.stringify(
+    await page.evaluate(()=>{
+      const vw=document.documentElement.clientWidth;
+      function contained(el){
+        for(let p=el.parentElement;p;p=p.parentElement){
+          if(p===document.body||p===document.documentElement)break;
+          const s=getComputedStyle(p);
+          if(['auto','scroll','hidden','clip'].includes(s.overflowX))
+            return true;
+        }
+        return false;
+      }
+      return {
+        viewport:vw,
+        documentWidth:document.documentElement.scrollWidth,
+        bodyWidth:document.body.scrollWidth,
+        elements:[...document.querySelectorAll('body *')]
+          .filter(el=>!contained(el))
+          .map(el=>{
+            const r=el.getBoundingClientRect();
+            const s=getComputedStyle(el);
+            return {
+              tag:el.tagName,
+              className:String(el.className),
+              text:el.textContent?.trim().slice(0,120),
+              left:r.left,
+              right:r.right,
+              width:r.width,
+              clientWidth:el.clientWidth,
+              scrollWidth:el.scrollWidth,
+              minWidth:s.minWidth,
+              whiteSpace:s.whiteSpace,
+              overflowWrap:s.overflowWrap,
+              overflowX:s.overflowX,
+              font:s.fontFamily
+            };
+          })
+          .filter(e=>e.width>0&&(e.right>vw+1||
+            e.scrollWidth>e.clientWidth+1))
+          .slice(0,60)
+      };
+    }),null,2));
+}
+expect(d.scroll).toBeLessThanOrEqual(d.client+1);}
  await t.getByText('Summary to copy',{exact:true}).click();await page.evaluate(()=>{window.print=()=>{};});await button(t,'Print summary').click();await expect(page.locator('[data-nm-print-active]')).toHaveCount(1);await expect(page.locator('[data-nm-print-active]')).toContainText('18446744073709551616');await page.evaluate(()=>window.dispatchEvent(new Event('afterprint')));await expect(page.locator('[data-nm-print-active]')).toHaveCount(0);
 });
 test('content9 B: new task lenses and no-JS controls',async({page,browser,baseURL})=>{
