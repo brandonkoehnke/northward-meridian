@@ -42,8 +42,22 @@ try {
       await page.selectOption('#history-group','portfolio / ALL');assert.equal(await page.locator('#history-table tbody tr').count(),2);
       assert.equal(await page.locator('#history-bars progress').count(),2);
       for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:900});assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,`${name} horizontal overflow at ${width}px`);}
+      // Verify actual print media, not only screen widths. Long tables must take their
+      // full height in normal flow, repeat headers and preserve guide labels.
+      await page.emulateMedia({media:'print'});
+      const printLayout=await page.evaluate(()=>{
+        const q=document.querySelector('#queue-table'),g=document.querySelector('#guide-table');
+        const regions=[q,g];
+        return {regions:regions.map(r=>({full:r.clientHeight>=r.scrollHeight-1,uncapped:getComputedStyle(r).maxHeight==='none',header:getComputedStyle(r.querySelector('thead')).display,sticky:getComputedStyle(r.querySelector('th')).position,guideVisible:[...r.querySelectorAll('td button')].every(b=>getComputedStyle(b).display!=='none'&&b.getBoundingClientRect().height>0)})),
+          ordered:[...document.querySelectorAll('main section')].every((s,i,a)=>!i||s.getBoundingClientRect().top>=a[i-1].getBoundingClientRect().bottom-1),
+          context:[...document.querySelectorAll('.print-context')].every(x=>x.textContent.length>0&&getComputedStyle(x).display!=='none')};
+      });
+      assert.ok(printLayout.ordered&&printLayout.context,`${name} print section order or context`);
+      for(const r of printLayout.regions)assert.ok(r.full&&r.uncapped&&r.header==='table-header-group'&&r.sticky==='static'&&r.guideVisible,`${name} print table layout ${JSON.stringify(r)}`);
+      if(name==='chromium'){const pdf=await page.pdf({preferCSSPageSize:true,printBackground:true});assert.ok(pdf.subarray(0,5).toString()==='%PDF-'&&pdf.length>10000,'Print PDF failed');}
+      await page.emulateMedia({media:'screen'});
       assert.deepEqual(errors,[]);assert.ok(requests.every(url=>url===pathToFileURL(file).href),'Unexpected network request');
-      console.log(`PASS ${name}: file:// render, CSP, private-data safety, filters, guide drill-down, queue, age and history, 320/390/768/1440 px; no network requests.`);
+      console.log(`PASS ${name}: file:// render, CSP, private-data safety, filters, guide drill-down, queue, age and history, 320/390/768/1440 px; print layout; no network requests.`);
     } finally {await browser.close();}
   }
 } finally {await rm(dir,{recursive:true,force:true});}

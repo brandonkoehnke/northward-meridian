@@ -1,5 +1,7 @@
 # GSC-2C — Longitudinal guide lifecycle and matched publication-age observations
 
+**December 22, 2026 update:** Accepted and committed `714511143b5cde8119c06f92de232e757864a4a6`, tree `1b1242251335193fcd151f26041df682b0b5aa8b`; 63 applicable Windows tests, both real lifecycle reports, 272 consolidated observations and eight raw files preserved. See D and F. Earlier dated candidate text below is retained as historical evidence.
+
 Status: December 22, 2026, implementation candidate on accepted B. All work is local/offline; no additional provider requests, OAuth changes, new dependencies, public routes, or deployment. Final integrated QA and owner-authorized PR remain outstanding.
 
 ## Accepted GSC-2B evidence

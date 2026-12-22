@@ -1,5 +1,7 @@
 # GSC-1 — Checkpoint C: weekly operations and release qualification
 
+**December 22, 2026 update:** GSC-1 merged; original auth/collection/cache/recovery instructions remain valid. GSC-2 extends them without new scopes or credentials. Use `GSC2_CHECKPOINT_F.md` for current reporting, targeted refresh and cadence; earlier acceptance projections below are historical. Earlier dated candidate text below is retained as historical evidence.
+
 December 16, 2026. Reconstructed from the exact GROWTH-2 Git archive (`82b305356a2dd7aa1564b3cc34bce17fa8321296`) and the delivered A/B patches. Owner-local A and B qualification: 28/28 applicable GSC tests, Windows CurrentUser DPAPI and four live read-only API endpoints passed; one expected platform skip. First full portfolio inspection completed in approximately 12 minutes. No changes to published routes, guide content, engines, packages, credentials, consent or runtime website behavior. C requires owner-local qualification below; do not treat this document as deployment evidence.
 
 ## Normal operation

@@ -34,6 +34,7 @@
     "gsc:intelligence": "node --experimental-strip-types scripts/gsc-report.mjs intelligence",
     "qa:gsc:dashboard": "node --experimental-strip-types tests/qualification/gsc2-dashboard.mjs",
     "gsc:dashboard": "node --experimental-strip-types scripts/gsc-report.mjs dashboard",
+    "gsc:review": "node --experimental-strip-types scripts/gsc-report.mjs review",
     "gsc:findings": "node --experimental-strip-types scripts/gsc-report.mjs findings",
     "gsc:lifecycle": "node --experimental-strip-types scripts/gsc-report.mjs lifecycle",
     "gsc:weekly": "node --experimental-strip-types scripts/gsc-report.mjs weekly",

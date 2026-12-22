@@ -1,5 +1,7 @@
 # Northward Meridian — TOOL-UX strategy
 
+**December 22, 2026 update:** TOOL-UX-1 is merged; FOUNDATIONS-1 and CONTENT-9 released. Current portfolio 272/271; strategy is now acquisition and evidence-led development. Earlier planning cap and temporary allocation were superseded; use `CONTENT_STRATEGY.md` for current 40/20/30/10 and DISTRIBUTION-1 priority. Earlier dated candidate text below is retained as historical evidence.
+
 ## Current disposition — December 17, 2026
 
 A–G implementation complete for 38 selected tools. H1 automated qualification, asset and synthetic processing comparison, controlled analytics replay and owner native EN/ES raise printing passed within documented scopes. H2 consolidates acceptance and documentation; production is not yet released. Keep the feature freeze and do not extend this initiative for cosmetic polish. Remaining acceptance gates and nonblocking improvements are separated in `TOOLUX1_CHECKPOINT_H2.md` and `TOOLUX1_CAPABILITIES.md`. Preserve original research and cohort decisions below as historical intent, not proof of current demand or universal capability. No additional major pre-distribution initiative.

@@ -1,26 +1,22 @@
 # Northward Meridian
 
-## Current production baseline — December 22, 2026
+## Current baseline and next work — December 22, 2026
 
-CONTENT-9 released (PR #24, `747e75a`, tree `057708aa94b19416f36ffccdd27617b8275dc566`): 272 guides / 271 tools, 286 sitemap URLs; 123 publication targets verified and accepted by IndexNow, not proven indexed. See `GSC2_CHECKPOINT_A.md` for release reconciliation and the owner-local GSC-2A candidate. `npm run gsc:intelligence` generates cohort reports offline from existing snapshots; no changes to public routes or credentials. Earlier candidate sections are historical.
+CONTENT-9 released (PR #24, `747e75a101806a3ae9e37935a287e19f0a342074`, tree `057708aa94b19416f36ffccdd27617b8275dc566`): 272 guides / 271 tools (250/249 EN, 22/22 ES), 286 sitemap URLs; 123 routes verified and accepted by IndexNow, not proven indexed. See `CONTENT9_CHECKPOINT_H.md` for final release evidence. GSC-2 A–E accepted on Windows through `4b453d3`; F candidate adds the unified offline review command, print correction and documentation. Owner integrated qualification, CI and merge still required; see `GSC2_CHECKPOINT_F.md`. No production URL or runtime changes; no IndexNow for GSC-2. Next initiative: DISTRIBUTION-1, then evidence-led FLAGSHIP-1 and FOUNDATIONS-2. January 10, 2027 review remains fixed. All older dated candidate sections are historical snapshots, not active instructions.
 
-GSC-2D accepted (77 applicable Windows tests, 272 guides evaluated, eight raw files preserved). E candidate: `npm run gsc:dashboard` or `npm run gsc:dashboard -- --run ID` generates `analytics/gsc/<run>/dashboard.html`. Open the file locally; no hosting, live calls or credentials needed. `npm run qa:gsc:dashboard` qualifies the synthetic dashboard on installed Chromium, Firefox and WebKit (optionally pass browser names). See `GSC2_CHECKPOINT_E.md`. Keep all generated search intelligence owner-local; E owner acceptance pending.
+### Owner-local search intelligence
 
-GSC-2C accepted (63 applicable Windows tests, both actual lifecycle reports, eight raw snapshots preserved). D candidate adds `npm run gsc:findings` or `npm run gsc:findings -- --run ID` for offline prioritized review queues and opportunity signals; see `GSC2_CHECKPOINT_D.md`. Optional ignored `analytics/gsc/findings-thresholds.json` overrides review heuristics, not Google standards. No automatic site edits or extra API calls; D owner qualification pending.
+Use `npm run gsc:weekly` for ordinary collection; resume the same saved run with `npm run gsc:inspect -- --run ID --limit 200` if pending. `npm run gsc:weekly -- --cohort CONTENT-9 --limit 120` refreshes exactly that release. `npm run gsc:review` regenerates intelligence, lifecycle, findings and dashboard offline for the latest saved performance run; `-- --run ID` selects an explicit run. Open `analytics/gsc/<run>/dashboard.html` locally; filter before printing if a smaller report is desired. Individual `gsc:intelligence`, `gsc:lifecycle`, `gsc:findings`, `gsc:dashboard`, and legacy `gsc:report` commands remain available. Optional ignored `analytics/gsc/findings-thresholds.json` overrides owner-review heuristics. These reports are not live diagnosis or indexing requests. Keep raw snapshots, generated reports and credentials private and outside Git/Vercel. `npm run test:gsc`, `npm run qa:gsc:dashboard` and full `npm run qa` qualify the final candidate. See F for the collection calendar, interpretation, recovery and release gates.
 
-GSC-2B owner Windows and live targeted qualification passed (51 applicable tests, 12/12 selected Spanish guides, full baseline preserved). GSC-2C candidate adds `npm run gsc:lifecycle` or `npm run gsc:lifecycle -- --run ID` for offline consolidated latest-known status, first observed events, transitions and publication-age checkpoints. See `GSC2_CHECKPOINT_C.md`; no extra API calls. C owner acceptance pending.
-
-GSC-2A owner Windows qualification passed (41 applicable tests, full 272-guide observation). GSC-2B candidate adds `npm run gsc:weekly -- --cohort CONTENT-9 --limit 120` and exact subcohort refresh, with explicit same-run resume using `gsc:inspect -- --run ID`. See `GSC2_CHECKPOINT_B.md` for scope, safe evidence handling and pending owner-local qualification.
-
-## Current release baseline — CONTENT-9H (December 21, 2026)
+## Historical release baseline — CONTENT-9H (December 21, 2026)
 
 All 120 CONTENT-9 additions are implemented and committed. Application candidate `4daee18` has 272 guides / 271 tools (250/249 EN, 22/22 ES); prior production remains 152/151 until verified release. Integrated three-browser qualification: 2,562 passes, 816 optional screenshot skips, zero unexpected failures reported, full 272/271 coverage. Source verification: 99 OK, 25 provisional warnings, zero confirmed 404/410. See `CONTENT9_CHECKPOINT_H.md` for evidence, acceptance limitations and release procedure. H4 is documentation-only; required CI, PR/merge, production smoke, bulk verification and explicit IndexNow remain pending. Historical status sections below are not current.
 
-## Current development baseline — DEV-2 (December 18, 2026)
+## Historical development baseline — DEV-2 (December 18, 2026)
 
 FOUNDATIONS-1 is released: 152 guides / 151 tools (142/141 EN, 10/10 ES). Owner confirmed Wave 3's 166 sitemap URLs, five route/canonical/sitemap checks and five accepted IndexNow submissions. Recovery tree `a821f75481bedc1fed73231f6905e2bb7b3abf87`; final Wave 3 local qualification 571 required passes / 152 optional skips, 1,430 model groups and both matrices. Actual merge SHA and production smoke/real GA ingestion remain distinct. DEV-2 is an unqualified tooling candidate, not a deployment. Read `DEV2_IMPLEMENTATION.md` for the current workflow. Stage changes, `npm run qa:affected -- --plan`, then `npm run qa:affected -- --links` for each local 10–20-guide checkpoint; `npm run qa` once before the integrated production PR (and unchanged CI). Post-merge `npm run release:batch -- --base <prior-production-commit> --plan`, verify correct Vercel deployment and smoke, then `--submit` explicitly. Targeted QA does not replace the full gate. Older status sections are historical.
 
-## Current development baseline - FOUNDATIONS-1 B1 candidate (December 17, 2026)
+## Historical development baseline - FOUNDATIONS-1 B1 candidate (December 17, 2026)
 
 TOOL-UX-1 and DEV-1 are merged; production/main recovery point is `7bc5ff0`. Checkpoint A is qualified and committed at `96c4618` on `growth/foundations-1-wave1` (owner full QA 408 required passes / 141 optional skips, 141/141 structural, 140/140 functional). DEV-1 preserves eight local workers and two CI workers. These are historical owner-local results, not a live production guarantee.
 
@@ -42,9 +38,9 @@ Six new Spanish supporting routes; existing guide URLs remain `/guides/<slug>` a
 
 ## Owner-local Google Search Console reporting
 
-GSC-1 is a read-only, Windows-local reporting workflow. See `GSC1_CHECKPOINT_C.md` for setup, qualification, inspection cache semantics and OAuth recovery; `GSC1_CHECKPOINT_A.md` and `GSC1_CHECKPOINT_B.md` retain historical implementation evidence. Run `npm run gsc:weekly` for the normal weekly report; `npm run gsc:weekly -- --full` forces a full scan, `npm run gsc:inspect` resumes, and `npm run gsc:report` regenerates offline. Data stays under ignored `analytics/gsc/`; OAuth credentials and DPAPI tokens remain outside Git and Vercel. No indexing submissions or scheduled tasks.
+GSC-1 is the read-only Windows-local collection and authentication foundation for GSC-2. For current reporting and collection instructions use `GSC2_CHECKPOINT_F.md`; the original commands below remain supported. See `GSC1_CHECKPOINT_C.md` for setup, qualification, inspection cache semantics and OAuth recovery; `GSC1_CHECKPOINT_A.md` and `GSC1_CHECKPOINT_B.md` retain historical implementation evidence. Run `npm run gsc:weekly` for the normal weekly report; `npm run gsc:weekly -- --full` forces a full scan, `npm run gsc:inspect` resumes, and `npm run gsc:report` regenerates offline. Data stays under ignored `analytics/gsc/`; OAuth credentials and DPAPI tokens remain outside Git and Vercel. No indexing submissions or scheduled tasks.
 
-## GROWTH-2 finalization candidate — December 11, 2026
+## Historical GROWTH-2 finalization candidate — December 11, 2026
 
 The production baseline is CONTENT-8 merge `41a194c`, with 141 guides / 140 tools. This candidate adds no public routes or runtime dependencies. For current install/QA and strategy, read `GROWTH2_FINALIZATION.md`, `GROWTH2_INSTALLATION.md`, `GROWTH2_IMPLEMENTATION.md`, `GROWTH2_VALIDATION.md`, `GROWTH2_MEASUREMENT.md` and `DISTRIBUTION1_PILOT.md` before older instructions. GROWTH-2 adds six homepage shortcuts, optional task filters, Spanish anchor navigation, exact directory membership checks and risk-based maintenance reporting (`npm run maintenance:report`). All existing guide dates and engine behavior are preserved. **The analytics activation instructions here supersede the earlier GROWTH-1 GA tag setup:** production collection is off unless affirmative versioned browser-local analytics consent is present, the canonical origin and safe route match, and both the existing measurement ID and `NEXT_PUBLIC_NM_ANALYTICS_READY=1` are set at build time after owner GA stream and actual-tag privacy clearance. Advertising consent stays denied. Decline/withdrawal do not restrict any tool. The owner-qualified core 312-test gate is historical; final amended candidate requires 314 required Chromium tests and 50 targeted Firefox/WebKit invocations. Keep local analytics off; the QA mock is not proof of real collection. See runbook before deploying. Candidate requires full local QA, focused cross-browser and visual review, then owner-approved CI/deployment. Do not claim new release or performance results before verification.
 
@@ -659,7 +655,7 @@ In GA4 Admin, register event-scoped custom dimensions `guide_slug`, `guide_langu
 The production GA tag is restricted to the canonical origin and a valid measurement ID, with ad personalization and Google signals disabled in tag configuration. Local/preview loads are excluded; no analytics secrets are needed. GA4's own automatic enhanced measurement is separate from our custom schema: in the Web data stream review/disable form interactions, file downloads, site search and outbound click events where they could expose private inputs, file names or query strings. Review URL redaction, consent/opt-out controls, retention, and applicable privacy requirements before enabling or expanding collection. No files, inputs, calculations, selected answers, clipboard contents, raw links or paths are included in NM custom event payloads. This is not a claim of anonymity or that all third-party collection is prevented. GA4 configuration has not been changed by this patch. See Privacy and the project QA notes.
 
 
-## CONTENT-8 local utility candidate
+## Historical CONTENT-8 local utility candidate
 
 The integrated #132-141 candidate adds shared browser-local processing and ten tool-first guides, for 141 registry guides / 140 tools. See `CONTENT8_IMPLEMENTATION.md` (scope/limits), `CONTENT8_DEPENDENCIES.md` (dependency/bundle review), `CONTENT8_VALIDATION.md` (local results and outstanding evidence) and `CONTENT8_INSTALLATION.md` (guarded installation and QA). Owner-local full Chromium QA (295 passes), targeted Firefox/WebKit (34 passes) and overall visual review passed. Production release remains pending. The full Chromium release gate is preserved; targeted Firefox/WebKit tests supplement it. No commit, push, merge or deployment is performed by the installer.
 
@@ -687,22 +683,22 @@ Production status must be confirmed separately following merge
 and deployment verification. See FOUNDATIONS1_CHECKPOINT_B2.md
 for qualification evidence and limitations.
 
-## Wave 1 released; C1 candidate
+## Historical Wave 1 released; C1 candidate
 
 Wave 1 PR #20 (`669d0e7`) is live: 145 guides, 144 interactive tools, 457 required Chromium tests at release qualification. Vercel Ready, all four new pages HTTP 200 with matching www canonicals and sitemap entries, and IndexNow accepted all four submissions. C1 candidate expands the toolkit with a mathematical annual-rate/borrowing-yield converter and a forward inflation/real-return planner. Candidate inventory 147 guides / 146 tools; local full QA and visual acceptance pending. See `FOUNDATIONS1_CHECKPOINT_C1.md`. The live canonical origin is `https://www.northwardmeridian.com`; the apex host redirects. IndexNow acceptance is not indexing.
 
-## FOUNDATIONS-1 C2 candidate
+## Historical FOUNDATIONS-1 C2 candidate
 
 Wave 1 remains live (145 guides / 144 tools). C1 is committed; C2 adds mortgage cash-flow and matched-budget mortgage-vs-invest tools, bringing the local candidate to 149 guides / 148 tools. See `FOUNDATIONS1_CHECKPOINT_C2.md` for independent model evidence, numerical bounds and pending release gates. No new dependencies.
 
-## FOUNDATIONS-1 Wave 3 in development
+## Historical FOUNDATIONS-1 Wave 3 in development
 
 Wave 2 production has 149 guides/148 tools; owner verified the four new routes, canonicals, sitemap and IndexNow acceptance. D1 candidate adds Opportunity Cost and Time Value of Money (151 guides/150 tools) with equal-resource comparisons and signed periodic cash flows. See FOUNDATIONS1_CHECKPOINT_D1.md for qualification status and limitations. Production publication remains pending Wave 3 completion.
 
-## FOUNDATIONS-1 D2 candidate
+## Historical FOUNDATIONS-1 D2 candidate
 
 All eleven planned financial products are implemented locally. D2 adds a retirement savings target and starting contribution gap planner, bringing the candidate to 152 guides / 151 tools. See `FOUNDATIONS1_CHECKPOINT_D2.md`. Production remains at Wave 2's 149 guides / 148 tools until D2 qualification, E maintenance and final Wave 3 release. No new dependencies or retirement-law calculations.
 
-## FOUNDATIONS-1 final maintenance candidate
+## Historical FOUNDATIONS-1 final maintenance candidate
 
 D2 reported successful local automated QA (564 required passes, 152 optional skips). E repairs long/high-rate loan and debt arithmetic; 152 guides/151 tools unchanged. All 1430 FOUNDATIONS model groups and four source-audit groups passed in the development environment. Full browser qualification, performance measurements, human acceptance and production release remain pending; see `FOUNDATIONS1_CHECKPOINT_E.md` and `QA_SETUP.md`. No new dependencies or analytics policy changes.

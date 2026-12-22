@@ -1,5 +1,7 @@
 # GSC-2D — Prioritized search findings and opportunity review
 
+**December 22, 2026 update:** Accepted and committed `1022e7ec8946bf59d795588b59959f3efa094ca2`, tree `0d8e74530e1dc5e26064f7146797a3e7e07e04f7`; 77 applicable Windows tests, 272 guides evaluated, 132 findings, eight raw files preserved. Owner rerequested indexing on dirty-engine-air-filter; no recovery verified. See E and F. Earlier dated candidate text below is retained as historical evidence.
+
 Status: December 22, 2026, implementation candidate on accepted C. Offline owner-local reporting only. No new dependencies, public runtime changes, credential changes, API requests, indexing requests or automatic site edits.
 
 ## Accepted C evidence

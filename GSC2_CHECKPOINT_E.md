@@ -1,5 +1,7 @@
 # GSC-2E — Owner-local interactive search dashboard
 
+**December 22, 2026 update:** Accepted and committed `4b453d3b4c4ec1d51bb353436628329cd9dcf2e7`, tree `8515dc9e80ca50dc5fa6c5f418ae5914ffc1db2a`; 84 applicable Windows tests, one expected skip, all three native file-navigation browser checks passed, both actual dashboards generated and eight raw files preserved; owner accepted interactive visual layout. Owner PDF exposed print overlap and hidden guide names; F fixes print. See F for current status. Earlier dated candidate text below is retained as historical evidence.
+
 Parent: `1022e7ec8946bf59d795588b59959f3efa094ca2`; accepted tree `0d8e74530e1dc5e26064f7146797a3e7e07e04f7`. D passed 77 Windows tests, one expected platform skip; real report generated with 272 guides, 132 findings and eight raw files preserved. Owner reports rerequesting indexing for dirty-engine-air-filter-gas-mileage; no evidence of recovery yet.
 
 ## Scope and design

@@ -1,5 +1,7 @@
 # GSC-2B — Targeted URL inspection and richer evidence
 
+**December 22, 2026 update:** Accepted and committed `6c3f8881dfd339bf76a10fb7634897b51492ee3f`, tree `ae0a0407cc74e4b4bb97dd6c2572d52996de824b`; 51 applicable Windows tests passed, real targeted 12/12 and preserved full baseline. See C and F. Earlier dated candidate text below is retained as historical evidence.
+
 Status: December 22, 2026, implementation candidate. GSC-2A is owner-locally accepted; its commit is still pending at the time of packaging. No production routes, dependencies, Google settings, OAuth scopes, deployment or IndexNow changes. Full integrated QA and hosted checks remain required before the final GSC-2 PR.
 
 ## Accepted GSC-2A evidence

@@ -1,34 +1,40 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — GSC-2E (December 22, 2026)
+## Current handoff — GSC-2F candidate (December 22, 2026)
+
+Production/main recovery reference `747e75a101806a3ae9e37935a287e19f0a342074` (tree `057708aa94b19416f36ffccdd27617b8275dc566`), 272 guides / 271 tools, 286 sitemap URLs. CONTENT-9 complete; receipt in `CONTENT9_CHECKPOINT_H.md`. Owner E commit `4b453d3b4c4ec1d51bb353436628329cd9dcf2e7`, tree `8515dc9e80ca50dc5fa6c5f418ae5914ffc1db2a`: 84 Windows tests passed, one expected non-Windows skip, native Chromium/Firefox/WebKit file render at four widths passed; actual dashboards reconcile, all eight raw files preserved, owner visual acceptance. Owner PDF exposed print overlap and missing names; F corrects print, adds offline review and consolidates documentation. Final F Windows tests, print acceptance, full QA, PR/CI and merge remain pending; see `GSC2_CHECKPOINT_F.md`. No public runtime changes, new URLs or IndexNow. Do not treat this candidate as merged.
+
+December 22 baseline (owner outputs): full run `20261222T154121553Z-fec0db8f`, targeted Spanish `20261222T173937308Z-1bdd6d3b`; 272 observed, 164 latest PASS without reported mismatch, CONTENT-9 76 cumulative discovery / 23 crawl evidence / 21 PASS out of 120. 132 findings (one high PASS loss; owner rerequested indexing, recovery not established). Search window Nov 22–Dec 19: property 6,017 impressions, 34 clicks; previous adjacent window 1,198 / 3. No CONTENT-9 performance yet observable. Next: active six-product DISTRIBUTION-1 pilot, owner-approved external contributions, January 10 strategic review, FLAGSHIP-1 and FOUNDATIONS-2 only with evidence. Use 40/20/30/10 planning allocation. Historical handoffs below are evidence, not current status.
+
+## Historical handoff — GSC-2E (December 22, 2026)
 
 D accepted at `1022e7ec8946bf59d795588b59959f3efa094ca2` (tree `0d8e74530e1dc5e26064f7146797a3e7e07e04f7`), 77 applicable Windows passes, eight raw snapshots preserved, 272 guides evaluated, 132 findings: 0 critical, 1 high, 5 optimization, 18 watch, 107 monitor, 1 maintenance. Owner reports rerequesting indexing for the dirty-engine-air-filter guide; request is not evidence of restored indexing. E candidate `npm run gsc:dashboard -- --run ID` generates a standalone offline dashboard. `npm run qa:gsc:dashboard` runs synthetic file-navigation browser qualification with the installed Playwright browsers. See `GSC2_CHECKPOINT_E.md`. Owner-local actual data and native browser qualification pending. F follows accepted E; keep raw evidence ignored and do not submit indexing or edit production automatically. Distribution and January 10 review remain priorities.
 
-## Current handoff — GSC-2D (December 22, 2026)
+## Historical handoff — GSC-2D (December 22, 2026)
 
 C accepted and committed at `714511143b5cde8119c06f92de232e757864a4a6` (tree `1b1242251335193fcd151f26041df682b0b5aa8b`). Windows 63 applicable passes, native DPAPI passed, both actual lifecycle runs succeeded and eight raw files preserved. Targeted consolidated latest known 272/272, 164 PASS without reported mismatch; CONTENT-9 21/120 PASS, cumulative 76 discovery and 23 crawl timestamp evidence; one older historical PASS loss, details require owner-local data. D candidate `npm run gsc:findings -- --run ID` generates evidence-ranked technical, indexing, refresh, growth and maintenance review queue offline; see `GSC2_CHECKPOINT_D.md` for explicit thresholds and acceptance. No extra API calls or public runtime changes. Continue E–F after owner qualification, alongside distribution and January 10 review. Earlier handoffs are historical.
 
-## Current handoff — GSC-2C (December 22, 2026)
+## Historical handoff — GSC-2C (December 22, 2026)
 
 B accepted and committed `6c3f8881dfd339bf76a10fb7634897b51492ee3f` (tree `ae0a0407cc74e4b4bb97dd6c2572d52996de824b`), 51 Windows passes, native DPAPI success, one expected skip. Actual target run `20261222T173937308Z-1bdd6d3b` has 12 fresh Spanish guides: 1 indexed, 6 discovered not indexed, 5 unknown to Google; 260 outside selection, original full baseline preserved. C candidate `npm run gsc:lifecycle -- --run ID` reconstructs mixed-date latest known observations, earliest available positive events, transitions and exact-day/cumulative publication-age evidence. See `GSC2_CHECKPOINT_C.md` for semantics, tests and acceptance. Run offline for both actual Dec 22 snapshots; do not recollect just to qualify C. Actual per-guide lifecycle not yet reviewed. Continue D–F and DISTRIBUTION-1; no raw data sharing or indexing requests. Older handoffs below are historical.
 
-## Current handoff — GSC-2B (December 22, 2026)
+## Historical handoff — GSC-2B (December 22, 2026)
 
 Owner GSC-2A Windows tests passed (41 applicable, one non-Windows skip); real full baseline `20261222T154121553Z-fec0db8f`: 272 fresh, 164 PASS without reported mismatch, 168 crawl timestamps; CONTENT-9 120 fresh, 21 PASS, 23 crawl timestamps. Search performance window ends Dec 19 before CONTENT-9 release. Preserve baseline and local credential protection. B candidate implements exact targeted release/cohort selection and resume, new optional sitemap/referrer/crawler evidence, scoped reports; see `GSC2_CHECKPOINT_B.md`. B requires owner-local qualification, then C–F. A commit SHA not yet supplied. No public runtime changes, no indexing requests. Distribution and January 10 review remain priorities. Older handoffs below are historical.
 
-## Current handoff — GSC-2A (December 22, 2026)
+## Historical handoff — GSC-2A (December 22, 2026)
 
 CONTENT-9 released on `main` at `747e75a101806a3ae9e37935a287e19f0a342074`, tree `057708aa94b19416f36ffccdd27617b8275dc566`; 272 guides/271 tools, 286 sitemap URLs, 123 production route checks and IndexNow acceptances, both feature branches deleted. Post-CSS-fix full local QA and required CI passed; Firefox/WebKit targeted regression passed. Owner approved GSC-2 after release. Read `GSC2_CHECKPOINT_A.md`: existing GSC-1 already collects full URL Inspection snapshots. Capture first fresh 272-guide observation, then install/qualify the offline cohort report candidate. No live data or credentials in archive, no observed individual CONTENT-9 indexing count yet. Continue B–F in a bounded local-only initiative, in parallel with DISTRIBUTION-1 and Jan 10 review; no automatic external action or new canonical routes. Older handoffs below are historical.
 
-## Current handoff — CONTENT-9H (December 21, 2026)
+## Historical handoff — CONTENT-9H (December 21, 2026)
 
 All six CONTENT-9 batches committed at `4daee18c3ee3432d4fe0b7b17c43433c0c86dc2d` on `content/content-9`; qualified application tree `b89ccf04f5ba9443c98e4dc7e98339b454f4d1e3`, prior production `18626abb22e44f9e4d6a88cbb4ac723834c5c939`. Candidate 272 guides / 271 tools (250/249 EN, 22/22 ES), 120 new and three revised existing guides. Integrated full fallback passed (241.2 s), 854 Chromium + 1,708 Firefox/WebKit passes, 272/271 coverage; 124 external URLs checked (99 OK, 25 provisional warnings, zero confirmed 404/410). Owner confirmed proceeding after manual-acceptance request; independent full-resolution/native-print/editorial verification not established. See `CONTENT9_CHECKPOINT_H.md`. H4 documentation-only; no production merge/deploy/IndexNow evidence yet. Use one PR with required CI, then clean synchronized main and DEV-2 release:batch against original production base; verify correct deployment and smoke before explicit submission. Next: active DISTRIBUTION-1, acquisition/analytics, January 10 strategic review; no broad infrastructure initiative. Historical sections below do not override current state.
 
-## Current handoff — DEV-2 (December 18, 2026)
+## Historical handoff — DEV-2 (December 18, 2026)
 
 Wave 3 released; owner output confirms 166 sitemap URLs, all five HTTP/canonical/sitemap checks and IndexNow accepted. Final committed candidate tree `a821f75481bedc1fed73231f6905e2bb7b3abf87`, E commit `c7f5eae`; actual merge SHA not supplied. 152 guides/151 tools, 571 local required browser passes, 1,430 model groups; native E manual acceptance owner-confirmed, no actual GA ingestion or search indexing claim. DEV-2 implements local staged-diff qualification and bulk release tooling, pending owner-local qualification. Read `DEV2_IMPLEMENTATION.md` first. Keep 8 local/2 CI, full release QA unchanged except one additional required sitemap/metadata check. Future CONTENT-9 may target 100+ valuable additions (252+ total) in checkpoints of 10–20 and one integrated release; no quota, no duplicate intent. DISTRIBUTION-1 concurrent with owner-approved activity, then FLAGSHIP-1 and FOUNDATIONS-2. Retain January 10 strategic review and transition to acquisition-focused allocation. Do not expand DEV-2 into another platform initiative. Prior candidate sections below are historical.
 
-## Current handoff - FOUNDATIONS-1 B1 candidate, December 17, 2026
+## Historical handoff - FOUNDATIONS-1 B1 candidate, December 17, 2026
 
 Checkpoint A is qualified and committed at `96c4618` on `growth/foundations-1-wave1`; owner reported a clean working tree and 408 Chromium passes / 141 optional skips, full 141/141 structural and 140/140 functional coverage (125.6 seconds). The exact 642-file A tree is `3c2b35d188609ad07aa9b52ad8560b05b29b17b3`. TOOL-UX-1 and DEV-1 remain completed releases; production/main baseline remains `7bc5ff0`. Historical production smoke/GA-ingestion limitations remain separate, not reopened feature work.
 
@@ -75,7 +81,7 @@ GROWTH-2 merged PR #15 at `82b3053` and owner reported deployment/inventory veri
 - Controlled real Google tag probe: 13/13 checks passed after supplying both local build variables. No tag before acceptance, after decline or after withdrawal in tested scenarios; unsupported query blocked. Observed attempted page_view, tool_start and tool_result with public route/tool metadata; synthetic filename/content/hash/fragment canaries absent. Advertising non-personalization indicator observed. Google loader GET allowed; collector, diagnostic and fallback requests intercepted and blocked. No actual ingestion, tool_export real-tag exercise or exhaustive third-party privacy certification.
 - Remaining: verify staged integrity and protected fixture bytes, hosted CI, production inventory and consent behavior. Keep analytics activation flag unset until owner confirms outstanding administrative settings and remaining real-tag checks in measurement runbook; actual ingestion requires a separate approved production verification. No deployment or indexing action claimed. No further feature development in this release.
 
-## Current candidate — GROWTH-2 finalization (December 11, 2026)
+## Historical candidate — GROWTH-2 finalization (December 11, 2026)
 
 Production baseline `41a194cef2c0245028ffea71ab8b946948c2c65f` (CONTENT-8 merged PR #14). Inventory 141 guides (131 EN, 10 ES), 140 tools (130 EN, 10 ES); 147 sitemap URLs. The owner-qualified core GROWTH-2 candidate was reconciled from the corrected 543-file archive against the original baseline and 61-file patch: exactly five intended source/test corrections, no unexplained changes (83 line-ending-only differences; protected fixtures unchanged). No new guides, routes, dependencies or changes to tool engines, publication dates, founder wording or canonical URLs.
 
@@ -87,7 +93,7 @@ Strategic decisions agreed December 11: finish GROWTH-2 only; run GSC-1 and DIST
 
 Earlier CONTENT-8 and GROWTH-1 snapshots below are historical, not current release instructions. Current registry and fresh owner-run evidence take precedence.
 
-## Current candidate - CONTENT-8, December 9, 2026
+## Historical candidate - CONTENT-8, December 9, 2026
 
 The supplied Git archive identifies exact baseline `683d2f95ca961ada98f8512c9e299293550636f3`; both upload copies were identical. The owner confirms GROWTH-1 merged/deployed/production-verified, with 131 published guides, 130 tools and 268 required browser passes. This candidate adds the approved integrated batch #132-141: **141 guides / 140 tools**. Old registry entries, dates, canonical routes, founder wording and GROWTH-1 behavior are preserved.
 
@@ -105,7 +111,7 @@ Read `CONTENT8_IMPLEMENTATION.md`, `CONTENT8_DEPENDENCIES.md`, `CONTENT8_VALIDAT
 2. `CLAUDE.md` remains an `@AGENTS.md` pointer.
 3. Inspect `lib/guides.ts`, current routes and Git status before editing. Never replace the registry with an older snapshot.
 
-## Current project state
+## Historical project state
 
 - QA-4 merged in PR #4, DOCS-1 in PR #5, CONTENT-1 in PR #6, CONTENT-2 in PR #7 and CONTENT-3 in PR #8. Owner supplied merge output showing synchronized `main` at `acc4891` with completed branches removed. The sole outstanding local change was `QA_SETUP.md`, omitted from PR #8 staging; its supplied diff is preserved and integrated into the CONTENT-4 patch. IndexNow acceptance for #66–68 was confirmed; later production deployment and notification were not independently verified or reported in the available closeout.
 - Most recent owner-reported local full QA: **111 published entries (105 English, 6 Spanish), 110 tools (104 English, 6 Spanish)**; 111/111 structural and 110/110 functional scenarios, 223 required browser tests, 111 optional screenshot skips, zero failures, 168.0 seconds. The owner reported PR #11 merged and branch deleted, and confirmed 20 canonical paths. Individual IndexNow HTTP receipts and the merged commit SHA were not supplied. The heat-pump dryer drainage guide remains intentionally static.
@@ -351,6 +357,6 @@ The qualified D1 parent is `4d6e078`, tree `e69df574d3b1af981ee897517fcd6d9acd27
 
 Next checkpoint E: fix and independently qualify the B1 known-term and contractual-payment conditioning weakness without weakening existing loan or debt tests; inspect every affected consumer and preserve historical evidence. Evaluate QA runtime with measured worker/configuration benchmarks rather than changing defaults on intuition. Review mobile chart backlog, source links, privacy/consent/network evidence and native print checks. Execute complete current FOUNDATIONS and legacy three-browser matrices plus full Chromium gate after runtime changes. Prepare final Wave 3 PR, then verify Vercel, canonical www URLs, sitemap, public examples and submit only new/materially changed guides after production passes. Distinguish controlled analytics transport evidence from real provider ingestion.
 
-## Current priority — FOUNDATIONS-1E (December 18, 2026)
+## Historical priority — FOUNDATIONS-1E (December 18, 2026)
 
 All eleven products implemented; D1 committed at `4d6e078`; D2 local automated QA 564/152, full 152/151 coverage, 57 focused browser passes, 164.4s full QA. E baseline requires the D2 closeout commit tree `bc99b2c41cbcfd79332c983df4f0f27eb03d7712`; actual owner D2 hash pending at package creation. E fixes reproduced B1 known-term and entered-payment conditioning and B2 debt allocation conditioning; 410 E / 1430 cumulative model groups, four audit groups passed in development. No new guides/dependencies. Candidate local full build, browser/visual/manual, benchmark, asset measurement and final production acceptance pending. `FOUNDATIONS1_CHECKPOINT_E.md` supersedes earlier pending-maintenance status. Final product inventory 152/151; production remains Wave 2 149/148 until release. Then selective CONTENT-9, active DISTRIBUTION-1, FLAGSHIP-1, FOUNDATIONS-2. Do not start another broad infrastructure phase.

@@ -49,3 +49,8 @@ test('dashboard command is offline, default or selected run only',()=>{
   assert.equal(parseArgs(['dashboard']).command,'dashboard');assert.equal(parseArgs(['dashboard','--run','20261222T173937308Z-bbbbbbbb']).run,'20261222T173937308Z-bbbbbbbb');
   for(const args of [['--full'],['--limit','1'],['--cohort','CONTENT-9'],['--run','../x']])assert.throws(()=>parseArgs(['dashboard',...args]));
 });
+
+test('review command is offline-only and accepts exactly one optional saved run',()=>{
+  assert.equal(parseArgs(['review']).command,'review');assert.equal(parseArgs(['review','--run','20261222T173937308Z-bbbbbbbb']).run,'20261222T173937308Z-bbbbbbbb');
+  for(const args of [['--full'],['--limit','1'],['--cohort','CONTENT-9'],['--run','../x'],['--run','20261222T173937308Z-bbbbbbbb','--run','20261222T173937308Z-bbbbbbbb']])assert.throws(()=>parseArgs(['review',...args]));
+});

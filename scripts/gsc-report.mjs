@@ -20,7 +20,7 @@ const ID = /^\d{8}T\d{9}Z-[a-f0-9]{8}$/;
 const error = message => { throw new GscError(message); };
 export function parseArgs(args) {
   const [command,...options]=args;
-  if (!['fetch','inspect','report','weekly','intelligence','lifecycle','findings','dashboard'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly|intelligence|lifecycle|findings|dashboard [--run ID] [--limit N] [--full | --cohort ID (weekly only)]');
+  if (!['fetch','inspect','report','weekly','intelligence','lifecycle','findings','dashboard','review'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly|intelligence|lifecycle|findings|dashboard|review [--run ID] [--limit N] [--full | --cohort ID (weekly only)]');
   let run=null, limit=200, full=false, cohort=null;
   const seen=new Set();
   for(let i=0;i<options.length;) {
@@ -28,7 +28,7 @@ export function parseArgs(args) {
     if(seen.has(key)) error('Duplicate option.'); seen.add(key);
     if(key==='--full'&&command==='weekly') {full=true;continue;}
     const value=options[i++];
-    if(key==='--run' && ['inspect','report','intelligence','lifecycle','findings','dashboard'].includes(command) && ID.test(value??'')) run=value;
+    if(key==='--run' && ['inspect','report','intelligence','lifecycle','findings','dashboard','review'].includes(command) && ID.test(value??'')) run=value;
     else if(key==='--limit' && ['inspect','weekly'].includes(command) && /^\d+$/.test(value??'') && +value>=1 && +value<=200) limit=+value;
     else if(key==='--cohort' && command==='weekly' && /^[A-Z0-9][A-Z0-9-]{0,127}$/.test(value??'')) cohort=value;
     else error('Invalid command option.');
@@ -237,6 +237,7 @@ async function main() {
   if(command==='lifecycle') { await lifecycle(await resolveRun(run)); return; }
   if(command==='findings') { await findings(await resolveRun(run)); return; }
   if(command==='dashboard') { await dashboard(await resolveRun(run)); return; }
+  if(command==='review') { const selected=await resolveRun(run); await intelligence(selected); await lifecycle(selected); await findings(selected); await dashboard(selected); console.log('PASS review generated: four offline report families; no API or indexing request.'); return; }
   // Resolve and validate a cohort before acquiring credentials or querying Google.
   const inventory=cohort?currentInventory():undefined;
   const selection=cohort?selectCohort(inventory,await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json')),cohort):null;

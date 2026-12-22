@@ -1,5 +1,7 @@
 # GSC-2A — Search intelligence: audit and first offline cohort report
 
+**December 22, 2026 update:** Accepted and committed `6778b18` on December 22; 41 applicable Windows tests and native DPAPI passed, 272 fresh URL observations. See B for actual baseline and F for current workflow. Earlier dated candidate text below is retained as historical evidence.
+
 Status: first local implementation candidate, December 22, 2026. Owner Windows installation, real snapshot review, subsequent development, full repository QA and CI remain pending. Do not claim indexing or traffic from synthetic tests. This is owner-local analytics tooling, not new public functionality.
 
 ## Release reconciliation and baseline
