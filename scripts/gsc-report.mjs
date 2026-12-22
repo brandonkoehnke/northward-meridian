@@ -11,6 +11,7 @@ import { SCHEMA, inventoryFrom, verifyProperty, fetchPerformance, inspectGuide, 
 
 import { buildIntelligence, intelligenceFiles, selectCohort } from './gsc-intelligence-core.mjs';
 import { buildLifecycle, lifecycleFiles } from './gsc-lifecycle-core.mjs';
+import { buildFindings, findingsFiles } from './gsc-findings-core.mjs';
 
 const REPO = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const ROOT = path.join(REPO,'analytics','gsc');
@@ -18,7 +19,7 @@ const ID = /^\d{8}T\d{9}Z-[a-f0-9]{8}$/;
 const error = message => { throw new GscError(message); };
 export function parseArgs(args) {
   const [command,...options]=args;
-  if (!['fetch','inspect','report','weekly','intelligence','lifecycle'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly|intelligence|lifecycle [--run ID] [--limit N] [--full | --cohort ID (weekly only)]');
+  if (!['fetch','inspect','report','weekly','intelligence','lifecycle','findings'].includes(command)) error('Usage: gsc-report.mjs fetch|inspect|report|weekly|intelligence|lifecycle|findings [--run ID] [--limit N] [--full | --cohort ID (weekly only)]');
   let run=null, limit=200, full=false, cohort=null;
   const seen=new Set();
   for(let i=0;i<options.length;) {
@@ -26,7 +27,7 @@ export function parseArgs(args) {
     if(seen.has(key)) error('Duplicate option.'); seen.add(key);
     if(key==='--full'&&command==='weekly') {full=true;continue;}
     const value=options[i++];
-    if(key==='--run' && ['inspect','report','intelligence','lifecycle'].includes(command) && ID.test(value??'')) run=value;
+    if(key==='--run' && ['inspect','report','intelligence','lifecycle','findings'].includes(command) && ID.test(value??'')) run=value;
     else if(key==='--limit' && ['inspect','weekly'].includes(command) && /^\d+$/.test(value??'') && +value>=1 && +value<=200) limit=+value;
     else if(key==='--cohort' && command==='weekly' && /^[A-Z0-9][A-Z0-9-]{0,127}$/.test(value??'')) cohort=value;
     else error('Invalid command option.');
@@ -209,12 +210,22 @@ async function lifecycle(run) {
   for(const g of [all,release].filter(Boolean)) console.log(`${g.key}: ${g.observed}/${g.guides} latest known; ${g.selectedFresh} fresh in selected run; ${g.knownPass} latest PASS without reported mismatch; ${g.unobserved} unobserved (mixed dates).`);
   console.log(`PASS lifecycle generated: ${path.relative(REPO,dir)}; ${result.runsIncluded.length} saved runs. Offline; no API or indexing request.`);
 }
+async function findings(run) {
+  const {dir,snapshot}=run;
+  const inspection=await readJson(path.join(dir,'index.json'),true);
+  const manifest=await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json'));
+  const config=await readJson(path.join(ROOT,'findings-thresholds.json'),true)??{};
+  const result=buildFindings(snapshot,inspection,await historyFor(snapshot,{all:true}),manifest,config);
+  for(const [name,content] of Object.entries(findingsFiles(result))) await atomic(path.join(dir,name),content);
+  console.log(`PASS findings generated: ${path.relative(REPO,dir)}; ${result.guideCount} guides, ${result.counts.findings} findings, ${result.counts.affectedGuides} affected guides. Offline; no API or indexing request.`);
+}
 async function main() {
   const {command,run,limit,full,cohort}=parseArgs(process.argv.slice(2));
   await checkedRoot();
   if(command==='report') { await report(await resolveRun(run)); return; }
   if(command==='intelligence') { await intelligence(await resolveRun(run)); return; }
   if(command==='lifecycle') { await lifecycle(await resolveRun(run)); return; }
+  if(command==='findings') { await findings(await resolveRun(run)); return; }
   // Resolve and validate a cohort before acquiring credentials or querying Google.
   const inventory=cohort?currentInventory():undefined;
   const selection=cohort?selectCohort(inventory,await readJson(path.join(REPO,'analytics','gsc-release-cohorts.json')),cohort):null;

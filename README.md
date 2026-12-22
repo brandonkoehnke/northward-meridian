@@ -4,6 +4,8 @@
 
 CONTENT-9 released (PR #24, `747e75a`, tree `057708aa94b19416f36ffccdd27617b8275dc566`): 272 guides / 271 tools, 286 sitemap URLs; 123 publication targets verified and accepted by IndexNow, not proven indexed. See `GSC2_CHECKPOINT_A.md` for release reconciliation and the owner-local GSC-2A candidate. `npm run gsc:intelligence` generates cohort reports offline from existing snapshots; no changes to public routes or credentials. Earlier candidate sections are historical.
 
+GSC-2C accepted (63 applicable Windows tests, both actual lifecycle reports, eight raw snapshots preserved). D candidate adds `npm run gsc:findings` or `npm run gsc:findings -- --run ID` for offline prioritized review queues and opportunity signals; see `GSC2_CHECKPOINT_D.md`. Optional ignored `analytics/gsc/findings-thresholds.json` overrides review heuristics, not Google standards. No automatic site edits or extra API calls; D owner qualification pending.
+
 GSC-2B owner Windows and live targeted qualification passed (51 applicable tests, 12/12 selected Spanish guides, full baseline preserved). GSC-2C candidate adds `npm run gsc:lifecycle` or `npm run gsc:lifecycle -- --run ID` for offline consolidated latest-known status, first observed events, transitions and publication-age checkpoints. See `GSC2_CHECKPOINT_C.md`; no extra API calls. C owner acceptance pending.
 
 GSC-2A owner Windows qualification passed (41 applicable tests, full 272-guide observation). GSC-2B candidate adds `npm run gsc:weekly -- --cohort CONTENT-9 --limit 120` and exact subcohort refresh, with explicit same-run resume using `gsc:inspect -- --run ID`. See `GSC2_CHECKPOINT_B.md` for scope, safe evidence handling and pending owner-local qualification.
