@@ -8,6 +8,17 @@ export const homepageToolSlugs: readonly string[] = [
   "photo-date-checker"
 ];
 export const taskFilters: readonly {id:string;label:string;slugs:readonly string[]}[] = [
+  {"id": "foundational-investment", "label": "Compare investment fees, returns and distributions", "slugs": ["investment-fee-impact-calculator", "annualized-investment-return-calculator", "dividend-reinvestment-calculator"]},
+  {"id": "foundational-capital-allocation", "label": "Calculate discounted cash flows, allocations and bond values", "slugs": ["net-present-value-payback-calculator", "portfolio-allocation-rebalance-calculator", "fixed-rate-bond-price-yield-calculator"]},
+  {"id": "foundational-reference", "label": "Convert units, check dimensions, dates and fuel economy", "slugs": ["engineering-unit-conversion-workbench", "dimensional-analysis-checker", "date-elapsed-time-calculator", "fuel-economy-consumption-converter"]},
+  {"id": "foundational-thermal", "label": "Calculate heat energy and conduction", "slugs": ["sensible-latent-heat-calculator", "thermal-resistance-conduction-calculator"]},
+  {"id": "foundational-fluid", "label": "Calculate pipe flow, pressure losses and pump power", "slugs": ["reynolds-number-flow-regime-calculator", "bernoulli-pressure-velocity-head-calculator", "pipe-pressure-loss-calculator", "pump-hydraulic-power-calculator"]},
+  {"id": "foundational-dc-circuits", "label": "Calculate resistance, capacitance and DC circuit quantities", "slugs": ["ohms-law-power-calculator", "series-parallel-resistance-calculator", "series-parallel-capacitance-calculator", "dc-ac-voltage-drop-calculator", "battery-series-parallel-calculator"]},
+  {"id": "foundational-ac-circuits", "label": "Calculate AC power, impedance, voltage drop and waveforms", "slugs": ["ac-single-three-phase-power-calculator", "power-factor-correction-calculator", "dc-ac-voltage-drop-calculator", "series-rlc-impedance-resonance-calculator", "transformer-turns-ratio-calculator", "rms-peak-peak-to-peak-calculator"]},
+  {"id": "foundational-mechanics", "label": "Calculate stress, stiffness, load and mechanical section properties", "slugs": ["stress-strain-youngs-modulus-calculator", "beam-deflection-bending-stress-calculator", "area-moment-of-inertia-calculator", "shaft-torsion-calculator", "static-kinetic-friction-calculator", "bolt-preload-torque-estimator", "bearing-l10-life-calculator", "euler-column-buckling-calculator"]},
+  {"id": "foundational-rotation", "label": "Calculate shaft power, rotational inertia and energy", "slugs": ["mechanical-power-torque-rpm-calculator", "mass-moment-of-inertia-calculator"]},
+  {"id": "foundational-math", "label": "Calculate ratios, geometry and foundational mathematics", "slugs": ["percentage-change-difference-calculator", "ratio-proportion-calculator", "weighted-average-calculator", "linear-bilinear-interpolation-calculator", "significant-figures-rounding-calculator", "triangle-geometry-calculator", "area-volume-surface-area-calculator", "linear-equation-system-solver"]},
+  {"id": "foundational-statistics", "label": "Analyze measurements, statistics and process capability", "slugs": ["descriptive-statistics-calculator", "process-capability-cp-cpk-calculator", "confidence-interval-calculator", "sample-size-margin-of-error-calculator", "linear-regression-correlation-calculator", "measurement-uncertainty-propagation-calculator"]},
 {
   "id": "saving-investing",
   "label": "Plan savings and compare cash choices",

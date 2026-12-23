@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "ohms-law-power-calculator",
+    "sources": [
+      {
+        "title": "Ohm’s law",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law"
+      },
+      {
+        "title": "Electrical energy and power",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power"
+      }
+    ],
+    "model": "V = IR; P = VI = I²R = V²/R. From P and R, I = √(P/R); from P and V, I = P/V; from P and I, V = P/I.",
+    "limits": "Positive finite linear resistance; nonnegative DC magnitudes. No open/short, nonlinear device, AC impedance, heat dissipation rating or safety approval."
+  },
+  {
+    "slug": "series-parallel-resistance-calculator",
+    "sources": [
+      {
+        "title": "Series and parallel resistors",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel"
+      },
+      {
+        "title": "Resistive power",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power"
+      }
+    ],
+    "model": "Rseries = ΣRi; Rparallel = 1 / Σ(1/Ri). Series: Ii = V/Rseries, Vi = Ii Ri. Parallel: Vi = V, Ii = V/Ri. Pi = Vi Ii.",
+    "limits": "One ideal DC source and one pure series or parallel group of 1–50 positive resistors. No mixed-network solver, zero resistance, open circuits, source limits or safe rating."
+  },
+  {
+    "slug": "series-parallel-capacitance-calculator",
+    "sources": [
+      {
+        "title": "Capacitors in series and parallel",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/8-2-capacitors-in-series-and-in-parallel"
+      },
+      {
+        "title": "Energy stored in a capacitor",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor"
+      }
+    ],
+    "model": "Cseries = 1 / Σ(1/Ci); Cparallel = ΣCi. Q = Ceq V; series Vi = Q/Ci; parallel Qi = Ci V. E = ½ Ceq V².",
+    "limits": "Initially uncharged ideal capacitors, DC equilibrium, pure series or parallel groups only. No transient, leakage, ESR, voltage balancing, discharge safety or component selection."
+  },
+  {
+    "slug": "ac-single-three-phase-power-calculator",
+    "sources": [
+      {
+        "title": "Definition of reactive power and balanced power relations",
+        "publisher": "Schneider Electric / Electrical Installation Guide",
+        "href": "https://www.electrical-installation.org/enwiki/Definition_of_reactive_power"
+      }
+    ],
+    "model": "S = k V I; k = 1 for single-phase or √3 for balanced three-phase. P = S PF; Q = ±S√(1 − PF²); I = P/(k V PF) for PF > 0.",
+    "limits": "Sinusoidal RMS passive load, balanced three-phase when selected, displacement power factor only. No harmonics, unbalance, shaft efficiency or electrical installation rating."
+  },
+  {
+    "slug": "power-factor-correction-calculator",
+    "sources": [
+      {
+        "title": "Theory of power factor improvement",
+        "publisher": "Schneider Electric / Electrical Installation Guide",
+        "href": "https://www.electrical-installation.org/enwiki/Theoretical_principles_to_improve_power_factor"
+      },
+      {
+        "title": "Definition of reactive power and balanced power relations",
+        "publisher": "Schneider Electric / Electrical Installation Guide",
+        "href": "https://www.electrical-installation.org/enwiki/Definition_of_reactive_power"
+      },
+      {
+        "title": "Capacitor and inductor AC reactance",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/15-2-simple-ac-circuits"
+      }
+    ],
+    "model": "Qc = P (tan φinitial − tan φtarget). Ideal Cbranch = |Qc|/(b × 2πf × Vbranch²), with Qc in var, b = 1 or 3. Three-phase Vbranch is VLL/√3 (wye) or VLL (delta).",
+    "limits": "Fixed sinusoidal lagging load; optional ideal branch capacitance only. Not a recommendation for bank size, connection, energization, protection, resonance or installation."
+  },
+  {
+    "slug": "dc-ac-voltage-drop-calculator",
+    "sources": [
+      {
+        "title": "Voltage drop in steady load conditions",
+        "publisher": "Schneider Electric / Electrical Installation Guide",
+        "href": "https://www.electrical-installation.org/enwiki/Calculation_of_voltage_drop_in_steady_load_conditions"
+      },
+      {
+        "title": "Resistive power loss",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power"
+      }
+    ],
+    "model": "DC ΔV = 2 L I R′. AC ΔV ≈ k L I (R′ cos φ + X′ sin φ); k = 2 or √3. sin φ is negative for leading. Resistive loss = b L I² R′; b = 2 or 3.",
+    "limits": "Known steady current, equal conductors, DC or balanced sinusoidal AC projection only. No ampacity, circuit protection, fault calculation, code approval or conductor selection."
+  },
+  {
+    "slug": "series-rlc-impedance-resonance-calculator",
+    "sources": [
+      {
+        "title": "Series RLC circuits",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac"
+      },
+      {
+        "title": "Resonance in an AC circuit",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/15-5-resonance-in-an-ac-circuit"
+      }
+    ],
+    "model": "XL = 2πfL; XC = 1/(2πfC); Z = √(R² + (XL − XC)²); φ = atan2(XL − XC,R); f₀ = 1/(2π√(LC)); Q = 2πf₀L/R.",
+    "limits": "Ideal linear series RLC, positive series resistance and positive frequency, steady sinusoidal source only. No saturation, parasitics, component voltage rating, mains or safe-frequency design."
+  },
+  {
+    "slug": "transformer-turns-ratio-calculator",
+    "sources": [
+      {
+        "title": "Ideal transformers and reflected resistance",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers"
+      }
+    ],
+    "model": "n = Np/Ns; Vs = Vp/n; Ip = Is/n; Vp Ip = Vs Is; |Zp| = n²|Zs|; |Zs| = Vs/Is for Is > 0.",
+    "limits": "Ideal AC transformer magnitude model; no DC operation, magnetizing current, losses, winding, insulation, safety isolation or equipment rating."
+  },
+  {
+    "slug": "battery-series-parallel-calculator",
+    "sources": [
+      {
+        "title": "Series and parallel battery configuration arithmetic",
+        "publisher": "Battery University",
+        "href": "https://www.batteryuniversity.com/article/bu-302-series-and-parallel-battery-configurations"
+      }
+    ],
+    "model": "Vpack = Ns Vcell; Ahpack = Np Ahcell; Whpack = Vpack Ahpack; ideal hours = Wh/W or Ah/A for the stated constant load.",
+    "limits": "Nominal identical-cell arithmetic only; no cell mixing, current rating, physical assembly, wiring, charging, BMS or pack safety design."
+  },
+  {
+    "slug": "rms-peak-peak-to-peak-calculator",
+    "sources": [
+      {
+        "title": "RMS, peak and peak-to-peak concepts",
+        "publisher": "All About Circuits",
+        "href": "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-1/measurements-ac-magnitude/"
+      },
+      {
+        "title": "RMS definition and waveform derivation",
+        "publisher": "James M. Fiore / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/AC_Electrical_Circuit_Analysis%253A_A_Practical_Approach_%28Fiore%29/01%253A_Fundamentals/1.2%253A_Sinusoidal_Waveforms"
+      }
+    ],
+    "model": "A = Vpp/2. AC RMS = A/k, k = √2 (sine), 1 (symmetric square), √3 (symmetric triangle). Total RMS = √(AC RMS² + DC²). Vmin/max = DC ∓ A.",
+    "limits": "Ideal symmetric sine, 50% duty bipolar square or symmetric triangle plus constant offset. No distorted signal conversion, arbitrary duty cycle, measurement bandwidth or instrument safety rating."
+  }
+]

@@ -1,0 +1,8 @@
+import {requireThat,zCritical} from './math.ts';
+// Lanczos log-gamma, regularized incomplete beta (continued fraction), then
+// monotone bisection of the Student t two-sided tail. Bounded integer df.
+const coefficients=[676.5203681218851,-1259.1392167224028,771.3234287776531,-176.6150291621406,12.507343278686905,-0.13857109526572012,9.984369578019572e-6,1.5056327351493116e-7];
+function logGamma(z:number):number {if(z<.5)return Math.log(Math.PI)-Math.log(Math.sin(Math.PI*z))-logGamma(1-z);z-=1;let x=.99999999999980993;for(let i=0;i<coefficients.length;i++)x+=coefficients[i]/(z+i+1);const t=z+7.5;return .5*Math.log(2*Math.PI)+(z+.5)*Math.log(t)-t+Math.log(x);}
+function fraction(a:number,b:number,x:number){const tiny=1e-300;const guard=(n:number)=>Math.abs(n)<tiny?(n<0?-tiny:tiny):n;let c=1,d=1/guard(1-(a+b)*x/(a+1)),h=d;for(let m=1;m<=400;m++){const m2=2*m;let aa=m*(b-m)*x/((a+m2-1)*(a+m2));d=1/guard(1+aa*d);c=guard(1+aa/c);h*=d*c;aa=-(a+m)*(a+b+m)*x/((a+m2)*(a+m2+1));d=1/guard(1+aa*d);c=guard(1+aa/c);const delta=d*c;h*=delta;if(Math.abs(delta-1)<3e-14)return h;}throw Error('Distribution evaluation did not converge.');}
+function beta(x:number,a:number,b:number):number{if(x<=0)return 0;if(x>=1)return 1;const f=Math.exp(logGamma(a+b)-logGamma(a)-logGamma(b)+a*Math.log(x)+b*Math.log1p(-x));return x<(a+1)/(a+b+2)?f*fraction(a,b,x)/a:1-f*fraction(b,a,1-x)/b;}
+export function tCritical(level:string,df:number):number {zCritical(level);requireThat(Number.isInteger(df)&&df>=1&&df<=100000,'Student t degrees of freedom must be 1 to 100,000.');const alpha=1-Number(level)/100;let lo=0,hi=128;for(let i=0;i<64;i++){const t=(lo+hi)/2;const tail=beta(df/(df+t*t),df/2,.5);if(tail>alpha)lo=t;else hi=t;}return (lo+hi)/2;}

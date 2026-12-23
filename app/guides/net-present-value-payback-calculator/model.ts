@@ -1,0 +1,8 @@
+import {num,text,m,define,list,fmt,sum,requireThat} from "../../../lib/foundations2/math.ts";
+export {formatMetric,visibleField,fmt,type Inputs,type Field,type Result} from "../../../lib/foundations2/math.ts";
+export const fields=[text('flows','Cash flows including period zero','-100, 60, 60','Signed amounts in USD at evenly spaced periods. First value is at time zero.'),num('rate','Discount rate per period',10,-99,1000,{unit:'%'})];
+export const {defaults,calculate}=define(fields,(n,i)=>{
+ const cf=list(i.flows,101);requireThat(cf.length>=2&&cf[0]<0,'Enter an initial negative outlay and at least one subsequent cash flow.');
+ const pv=cf.map((x,t)=>x*Math.exp(-t*Math.log1p(n.rate/100)));const cumulative=pv.map((_,t)=>{const terms=pv.slice(0,t+1),value=sum(terms);return Math.abs(value)<=8*Number.EPSILON*sum(terms.map(Math.abs))?0:value;});const npv=cumulative.at(-1)!;const crossing=cumulative.findIndex((v,t)=>t>0&&v>=0);const later=crossing>=0&&cumulative.slice(crossing+1).some(v=>v<0);
+ return {metrics:[m('Net present value',npv,'USD'),m('Undiscounted net cash flow',sum(cf),'USD'),m('First discounted payback period',crossing<0?'Not reached':crossing),m('Payback status',crossing<0?'Not reached':later?'Temporary crossing; later negative':'Nonnegative through entered horizon')],note:'Payback is the first whole period at or above zero. Floating-point cancellation within eight machine epsilons of the absolute discounted flows is treated as zero. A later negative balance is flagged. No interpolation, terminal value, IRR or investment recommendation.',table:{title:'Discounted cash-flow schedule',headers:['Period','Cash flow (USD)','Present value (USD)','Cumulative PV (USD)'],rows:cf.map((x,t)=>[String(t),fmt(x),fmt(pv[t]),fmt(cumulative[t])])}};
+});

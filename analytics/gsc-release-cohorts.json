@@ -373,6 +373,101 @@
         "/es/guides/transferencia-saldo-tarjeta-punto-equilibrio"
       ],
       "release": "CONTENT-9"
+    },
+    {
+      "id": "FOUNDATIONS-2B",
+      "label": "Mathematics and statistics",
+      "releaseDate": null,
+      "source": "Accepted FOUNDATIONS-2 plan and checkpoint B; production date pending verified deployment",
+      "routes": [
+        "/guides/percentage-change-difference-calculator",
+        "/guides/ratio-proportion-calculator",
+        "/guides/weighted-average-calculator",
+        "/guides/linear-bilinear-interpolation-calculator",
+        "/guides/significant-figures-rounding-calculator",
+        "/guides/triangle-geometry-calculator",
+        "/guides/area-volume-surface-area-calculator",
+        "/guides/linear-equation-system-solver",
+        "/guides/descriptive-statistics-calculator",
+        "/guides/process-capability-cp-cpk-calculator",
+        "/guides/confidence-interval-calculator",
+        "/guides/sample-size-margin-of-error-calculator",
+        "/guides/linear-regression-correlation-calculator",
+        "/guides/measurement-uncertainty-propagation-calculator"
+      ],
+      "release": "FOUNDATIONS-2"
+    },
+    {
+      "id": "FOUNDATIONS-2C",
+      "label": "Mechanical engineering",
+      "releaseDate": null,
+      "source": "Accepted FOUNDATIONS-2 plan and checkpoint C; production date pending verified deployment",
+      "routes": [
+        "/guides/stress-strain-youngs-modulus-calculator",
+        "/guides/beam-deflection-bending-stress-calculator",
+        "/guides/area-moment-of-inertia-calculator",
+        "/guides/shaft-torsion-calculator",
+        "/guides/static-kinetic-friction-calculator",
+        "/guides/bolt-preload-torque-estimator",
+        "/guides/bearing-l10-life-calculator",
+        "/guides/euler-column-buckling-calculator",
+        "/guides/mechanical-power-torque-rpm-calculator",
+        "/guides/mass-moment-of-inertia-calculator"
+      ],
+      "release": "FOUNDATIONS-2"
+    },
+    {
+      "id": "FOUNDATIONS-2D",
+      "label": "Electrical engineering",
+      "releaseDate": null,
+      "source": "Accepted FOUNDATIONS-2 plan and checkpoint D; production date pending verified deployment",
+      "routes": [
+        "/guides/ohms-law-power-calculator",
+        "/guides/series-parallel-resistance-calculator",
+        "/guides/series-parallel-capacitance-calculator",
+        "/guides/ac-single-three-phase-power-calculator",
+        "/guides/power-factor-correction-calculator",
+        "/guides/dc-ac-voltage-drop-calculator",
+        "/guides/series-rlc-impedance-resonance-calculator",
+        "/guides/transformer-turns-ratio-calculator",
+        "/guides/battery-series-parallel-calculator",
+        "/guides/rms-peak-peak-to-peak-calculator"
+      ],
+      "release": "FOUNDATIONS-2"
+    },
+    {
+      "id": "FOUNDATIONS-2E",
+      "label": "Thermal and fluid engineering",
+      "releaseDate": null,
+      "source": "Accepted FOUNDATIONS-2 plan and checkpoint E; production date pending verified deployment",
+      "routes": [
+        "/guides/sensible-latent-heat-calculator",
+        "/guides/thermal-resistance-conduction-calculator",
+        "/guides/reynolds-number-flow-regime-calculator",
+        "/guides/bernoulli-pressure-velocity-head-calculator",
+        "/guides/pipe-pressure-loss-calculator",
+        "/guides/pump-hydraulic-power-calculator"
+      ],
+      "release": "FOUNDATIONS-2"
+    },
+    {
+      "id": "FOUNDATIONS-2F",
+      "label": "Finance and general reference",
+      "releaseDate": null,
+      "source": "Accepted FOUNDATIONS-2 plan and checkpoint F; production date pending verified deployment",
+      "routes": [
+        "/guides/investment-fee-impact-calculator",
+        "/guides/annualized-investment-return-calculator",
+        "/guides/dividend-reinvestment-calculator",
+        "/guides/net-present-value-payback-calculator",
+        "/guides/portfolio-allocation-rebalance-calculator",
+        "/guides/fixed-rate-bond-price-yield-calculator",
+        "/guides/engineering-unit-conversion-workbench",
+        "/guides/dimensional-analysis-checker",
+        "/guides/date-elapsed-time-calculator",
+        "/guides/fuel-economy-consumption-converter"
+      ],
+      "release": "FOUNDATIONS-2"
     }
   ]
 }

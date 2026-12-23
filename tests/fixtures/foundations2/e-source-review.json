@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "sensible-latent-heat-calculator",
+    "sources": [
+      {
+        "title": "Heat transfer and specific heat",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry"
+      },
+      {
+        "title": "Phase changes and latent heat",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes"
+      }
+    ],
+    "model": "Q = m c ΔT (sensible); Q = ±m L (latent, L in J/kg). For net useful thermal power P > 0, t = |Q|/P. Convert kJ/kg to J/kg by ×1000; 1 kWh = 3.6 MJ.",
+    "limits": "One uniform material, one stage, entered constant properties and net thermal power. No automatic phase detection, heat loss, container thermal mass, temperature-dependent property integration or equipment sizing."
+  },
+  {
+    "slug": "thermal-resistance-conduction-calculator",
+    "sources": [
+      {
+        "title": "Conduction through a planar slab",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer"
+      }
+    ],
+    "model": "Rarea,i = Li/ki; Rtotal = ΣRarea,i / A; Ucond = 1/ΣRarea,i; q″ = (T1 − T2)/ΣRarea,i; heat rate = A q″; ΔTi = q″ Rarea,i.",
+    "limits": "Steady one-dimensional conduction through 1–20 planar layers with common area and constant positive properties; no surface convection, radiation, contact resistance, bridges, air leakage, moisture or code-compliant assembly rating."
+  },
+  {
+    "slug": "reynolds-number-flow-regime-calculator",
+    "sources": [
+      {
+        "title": "Viscous pipe flow, Reynolds ranges and losses",
+        "publisher": "University of Illinois / Mechanics Reference",
+        "href": "https://www.mechref.org/fluid/viscous_pipe_flow/?origin=sidebar"
+      },
+      {
+        "title": "Fluid dynamics and continuity",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"
+      },
+      {
+        "title": "Darcy-Weisbach friction factor",
+        "publisher": "Sape A. Miedema / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Slurry_Transport_%28Miedema%29/03%253A_Pressure_Losses_with_Homogeneous_Liquid_Flow/3.02%253A_The_Darcy-Weisbach_Friction_Factor"
+      }
+    ],
+    "model": "A = πD²/4; v = Q/A (Q in m³/s); ν = μ/ρ; Re = ρvD/μ = vD/ν. Divide L/min by 60,000 to obtain m³/s.",
+    "limits": "Steady Newtonian flow, circular internal passage, entered positive properties, mean speed magnitude. Regime ranges are descriptive; no non-Newtonian, compressible, external-flow or developing-flow certification."
+  },
+  {
+    "slug": "bernoulli-pressure-velocity-head-calculator",
+    "sources": [
+      {
+        "title": "Bernoulli’s equation",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+      },
+      {
+        "title": "Fluid dynamics and continuity",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"
+      }
+    ],
+    "model": "p1 + ρv1²/2 + ρgz1 = p2 + ρv2²/2 + ρgz2, with pressure in Pa and g = 9.80665 m/s². Head = p/(ρg) + v²/(2g) + z. Optional continuity: v2 = v1 (D1/D2)².",
+    "limits": "Steady incompressible frictionless same-streamline flow, fixed gravity, consistent references. No pump work, turbine work, losses, compressibility, pressure rating, vapor-pressure or cavitation approval."
+  },
+  {
+    "slug": "pipe-pressure-loss-calculator",
+    "sources": [
+      {
+        "title": "Viscous pipe flow, Reynolds ranges and losses",
+        "publisher": "University of Illinois / Mechanics Reference",
+        "href": "https://www.mechref.org/fluid/viscous_pipe_flow/?origin=sidebar"
+      },
+      {
+        "title": "Darcy-Weisbach friction factor",
+        "publisher": "Sape A. Miedema / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Slurry_Transport_%28Miedema%29/03%253A_Pressure_Losses_with_Homogeneous_Liquid_Flow/3.02%253A_The_Darcy-Weisbach_Friction_Factor"
+      },
+      {
+        "title": "Energy loss in pipe fittings",
+        "publisher": "Ahmari and Kabir / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Applied_Fluid_Mechanics_Lab_Manual_%28Ahmari_and_Kabir%29/01%3A_Lab_Manual/01.3%3A_Experiment_%233%3A_Energy_Loss_in_Pipe_Fittings"
+      }
+    ],
+    "model": "Δp_loss = (f_D L/D + ΣK) ρv²/2; h_loss = Δp_loss/(ρg); P_loss = Q Δp_loss. For fully developed laminar flow, f_D = 64/Re and the straight-pipe term simplifies to 32 μ L v/D².",
+    "limits": "One circular constant-area segment, steady Newtonian incompressible flow, entered Darcy and fitting coefficients or developed laminar relation only. No turbulent factor solver, network model, compressibility, transient flow or piping selection/rating."
+  },
+  {
+    "slug": "pump-hydraulic-power-calculator",
+    "sources": [
+      {
+        "title": "Flow, head and power fundamentals",
+        "publisher": "Grundfos",
+        "href": "https://www.grundfos.com/solutions/learn/ecademy/all-courses/the-extended-basic-hydraulic-principles-course-/an-introduction-to-basic-hydraulic-fundamentals"
+      },
+      {
+        "title": "Hydraulic power and efficiency",
+        "publisher": "Grundfos",
+        "href": "https://www.grundfos.com/solutions/learn/research-and-insights/power-factor"
+      },
+      {
+        "title": "Input, shaft and hydraulic power distinctions",
+        "publisher": "Grundfos",
+        "href": "https://www.grundfos.com/solutions/learn/research-and-insights/induced-power"
+      },
+      {
+        "title": "Bernoulli’s equation",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+      }
+    ],
+    "model": "P_h = ρgQH = Q Δp_equiv; P_shaft = P_h/η_pump; P_elec = P_shaft/η_motor (if separately entered). Convert efficiencies from percent to fractions; use g = 9.80665 m/s².",
+    "limits": "Positive steady duty point and entered pump/motor efficiencies, direct coupling, no separate drive loss. No pump-curve or shutoff prediction, NPSH, cavitation, pressure rating or motor sizing."
+  }
+]

@@ -1,0 +1,3015 @@
+{
+  "generator": "Decimal/ROUND_HALF_UP, rational hand checks, SciPy 1.17 stats/interpolation, NumPy solve/norm/quantile, Python statistics",
+  "cases": [
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "default positive change",
+      "overrides": {},
+      "expected": {
+        "Percent change": 25,
+        "Absolute change": 20
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "decrease",
+      "overrides": {
+        "old": "100",
+        "next": "80"
+      },
+      "expected": {
+        "Percent change": -20,
+        "Absolute change": -20
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "symmetric difference",
+      "overrides": {
+        "mode": "difference"
+      },
+      "expected": {
+        "Percent difference": 22.22222222222222
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "swapped symmetric difference",
+      "overrides": {
+        "mode": "difference",
+        "old": "100",
+        "next": "80"
+      },
+      "expected": {
+        "Percent difference": 22.22222222222222
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "opposite signed values",
+      "overrides": {
+        "mode": "difference",
+        "old": "-5",
+        "next": "10"
+      },
+      "expected": {
+        "Percent difference": 200
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "percentage points",
+      "overrides": {
+        "mode": "points",
+        "old": "20",
+        "next": "25"
+      },
+      "expected": {
+        "Percentage-point change": 5
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "reverse increase",
+      "overrides": {
+        "mode": "reverse"
+      },
+      "expected": {
+        "Starting value": 80
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "reverse decrease",
+      "overrides": {
+        "mode": "reverse",
+        "next": "80",
+        "rate": "-20"
+      },
+      "expected": {
+        "Starting value": 100
+      }
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "zero baseline",
+      "overrides": {
+        "old": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "negative baseline",
+      "overrides": {
+        "old": "-2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "both zero symmetric",
+      "overrides": {
+        "mode": "difference",
+        "old": "0",
+        "next": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "reverse total loss",
+      "overrides": {
+        "mode": "reverse",
+        "rate": "-100"
+      },
+      "expected": null
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "reverse zero ending",
+      "overrides": {
+        "mode": "reverse",
+        "next": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "percentage-change-difference-calculator",
+      "name": "empty",
+      "overrides": {
+        "old": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "default reduced ratio",
+      "overrides": {},
+      "expected": {
+        "Reduced ratio": "3:4",
+        "Decimal ratio": 0.75
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "zero numerator",
+      "overrides": {
+        "a": "0"
+      },
+      "expected": {
+        "Reduced ratio": "0:1",
+        "Decimal ratio": 0
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "coprime",
+      "overrides": {
+        "a": "17",
+        "b": "29"
+      },
+      "expected": {
+        "Reduced ratio": "17:29",
+        "Decimal ratio": 0.5862068965517241
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "solve a",
+      "overrides": {
+        "mode": "solve-a"
+      },
+      "expected": {
+        "Solved term": 3
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "solve b",
+      "overrides": {
+        "mode": "solve-b"
+      },
+      "expected": {
+        "Solved term": 4
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "solve c",
+      "overrides": {
+        "mode": "solve-c"
+      },
+      "expected": {
+        "Solved term": 30
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "solve d",
+      "overrides": {
+        "mode": "solve-d"
+      },
+      "expected": {
+        "Solved term": 40
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "allocate",
+      "overrides": {
+        "mode": "allocate"
+      },
+      "expected": {
+        "Allocated total": 70,
+        "First allocation": 30,
+        "Weight total": 7
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "noninteger allocation",
+      "overrides": {
+        "mode": "allocate",
+        "total": "1",
+        "weights": "1,1,1"
+      },
+      "expected": {
+        "First allocation": 0.3333333333333333
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "zero-weight part",
+      "overrides": {
+        "mode": "allocate",
+        "weights": "0,3"
+      },
+      "expected": {
+        "First allocation": 0
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "scale forward",
+      "overrides": {
+        "mode": "scale"
+      },
+      "expected": {
+        "Converted length": 100
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "scale inverse",
+      "overrides": {
+        "mode": "scale",
+        "direction": "draw",
+        "length": "100"
+      },
+      "expected": {
+        "Converted length": 2
+      }
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "noninteger",
+      "overrides": {
+        "a": "1.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "zero denominator",
+      "overrides": {
+        "b": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "nonunique denominator",
+      "overrides": {
+        "mode": "solve-d",
+        "sa": "0",
+        "sc": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "invalid denominator",
+      "overrides": {
+        "mode": "solve-a",
+        "sb": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "zero weights",
+      "overrides": {
+        "mode": "allocate",
+        "weights": "0,0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "negative weight",
+      "overrides": {
+        "mode": "allocate",
+        "weights": "1,-2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "name": "empty",
+      "overrides": {
+        "a": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Weighted average": 85,
+        "Total weight": 4
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "rescaled weights",
+      "overrides": {
+        "weights": "25,75"
+      },
+      "expected": {
+        "Weighted average": 85,
+        "Total weight": 100
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "zero weight",
+      "overrides": {
+        "weights": "0,1"
+      },
+      "expected": {
+        "Weighted average": 90
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "target",
+      "overrides": {
+        "mode": "target"
+      },
+      "expected": {
+        "Required remaining score": 85,
+        "Target feasibility": "Within 0–100"
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "impossible target",
+      "overrides": {
+        "mode": "target",
+        "target": "100"
+      },
+      "expected": {
+        "Required remaining score": 130,
+        "Target feasibility": "Above 100; target unreachable"
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "target already reached",
+      "overrides": {
+        "mode": "target",
+        "target": "40"
+      },
+      "expected": {
+        "Required remaining score": -50,
+        "Target feasibility": "Already attainable at zero"
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "signed observations",
+      "overrides": {
+        "values": "-2,4",
+        "weights": "3,1"
+      },
+      "expected": {
+        "Weighted average": -0.5
+      }
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "length mismatch",
+      "overrides": {
+        "weights": "1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "negative weight",
+      "overrides": {
+        "weights": "1,-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "zero total",
+      "overrides": {
+        "weights": "0,0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "invalid list",
+      "overrides": {
+        "values": "70,,90"
+      },
+      "expected": null
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "out of grade range",
+      "overrides": {
+        "mode": "target",
+        "values": "70,110"
+      },
+      "expected": null
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "name": "empty",
+      "overrides": {
+        "values": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "default linear",
+      "overrides": {},
+      "expected": {
+        "Interpolated value": 2.5,
+        "x fraction": 0.25,
+        "Domain status": "Inside interval"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "bilinear 0,0",
+      "overrides": {
+        "mode": "bilinear",
+        "x": "0",
+        "y": "0",
+        "outside": "allow"
+      },
+      "expected": {
+        "Interpolated value": 0.0,
+        "x fraction": 0,
+        "y fraction": 0,
+        "Domain status": "Inside interval"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "bilinear 1,1",
+      "overrides": {
+        "mode": "bilinear",
+        "x": "1",
+        "y": "1",
+        "outside": "allow"
+      },
+      "expected": {
+        "Interpolated value": 30.0,
+        "x fraction": 1,
+        "y fraction": 1,
+        "Domain status": "Inside interval"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "bilinear 0.25,0.5",
+      "overrides": {
+        "mode": "bilinear",
+        "x": "0.25",
+        "y": "0.5",
+        "outside": "allow"
+      },
+      "expected": {
+        "Interpolated value": 12.5,
+        "x fraction": 0.25,
+        "y fraction": 0.5,
+        "Domain status": "Inside interval"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "bilinear 0.3,0.7",
+      "overrides": {
+        "mode": "bilinear",
+        "x": "0.3",
+        "y": "0.7",
+        "outside": "allow"
+      },
+      "expected": {
+        "Interpolated value": 17.0,
+        "x fraction": 0.3,
+        "y fraction": 0.7,
+        "Domain status": "Inside interval"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "bilinear 1.5,0.25",
+      "overrides": {
+        "mode": "bilinear",
+        "x": "1.5",
+        "y": "0.25",
+        "outside": "allow"
+      },
+      "expected": {
+        "Interpolated value": 20.0,
+        "x fraction": 1.5,
+        "y fraction": 0.25,
+        "Domain status": "Extrapolation"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "bilinear -0.5,2",
+      "overrides": {
+        "mode": "bilinear",
+        "x": "-0.5",
+        "y": "2",
+        "outside": "allow"
+      },
+      "expected": {
+        "Interpolated value": 35.0,
+        "x fraction": -0.5,
+        "y fraction": 2,
+        "Domain status": "Extrapolation"
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "nonplanar bilinear",
+      "overrides": {
+        "mode": "bilinear",
+        "v00": "0",
+        "v10": "0",
+        "v01": "0",
+        "v11": "16"
+      },
+      "expected": {
+        "Interpolated value": 2
+      }
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "coincident x",
+      "overrides": {
+        "x1": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "coincident y",
+      "overrides": {
+        "mode": "bilinear",
+        "y1": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "outside rejected",
+      "overrides": {
+        "x": "2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "name": "empty",
+      "overrides": {
+        "x": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Stated significant figures": "4",
+        "Rounded decimal": "0.00456",
+        "Scientific notation": "4.56e-3"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "9.995 to 3",
+      "overrides": {
+        "value": "9.995",
+        "digits": "3"
+      },
+      "expected": {
+        "Rounded decimal": "10.0",
+        "Scientific notation": "1.00e1"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "-2.25 to 2",
+      "overrides": {
+        "value": "-2.25",
+        "digits": "2"
+      },
+      "expected": {
+        "Rounded decimal": "-2.3",
+        "Scientific notation": "-2.3e0"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "92.85 to 3",
+      "overrides": {
+        "value": "92.85",
+        "digits": "3"
+      },
+      "expected": {
+        "Rounded decimal": "92.9",
+        "Scientific notation": "9.29e1"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "0.00009995 to 3",
+      "overrides": {
+        "value": "0.00009995",
+        "digits": "3"
+      },
+      "expected": {
+        "Rounded decimal": "0.000100",
+        "Scientific notation": "1.00e-4"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "1.25e-50 to 2",
+      "overrides": {
+        "value": "1.25e-50",
+        "digits": "2"
+      },
+      "expected": {
+        "Rounded decimal": "0.000000000000000000000000000000000000000000000000013",
+        "Scientific notation": "1.3e-50"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "9.999e99 to 2",
+      "overrides": {
+        "value": "9.999e99",
+        "digits": "2"
+      },
+      "expected": {
+        "Rounded decimal": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "Scientific notation": "1.0e100"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "12345678901234567890123456789 to 15",
+      "overrides": {
+        "value": "12345678901234567890123456789",
+        "digits": "15"
+      },
+      "expected": {
+        "Rounded decimal": "12345678901234600000000000000",
+        "Scientific notation": "1.23456789012346e28"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "100.0 to 3",
+      "overrides": {
+        "value": "100.0",
+        "digits": "3"
+      },
+      "expected": {
+        "Rounded decimal": "100",
+        "Scientific notation": "1.00e2"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "1.00e2 to 3",
+      "overrides": {
+        "value": "1.00e2",
+        "digits": "3"
+      },
+      "expected": {
+        "Rounded decimal": "100",
+        "Scientific notation": "1.00e2"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "12.345 to 6",
+      "overrides": {
+        "value": "12.345",
+        "digits": "6"
+      },
+      "expected": {
+        "Rounded decimal": "12.3450",
+        "Scientific notation": "1.23450e1"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "0.001050 to 3",
+      "overrides": {
+        "value": "0.001050",
+        "digits": "3"
+      },
+      "expected": {
+        "Rounded decimal": "0.00105",
+        "Scientific notation": "1.05e-3"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "ambiguous bare integer",
+      "overrides": {
+        "value": "1200"
+      },
+      "expected": {
+        "Stated significant figures": "2–4 (ambiguous)"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "zero no inferred precision",
+      "overrides": {
+        "value": "0.00"
+      },
+      "expected": {
+        "Stated significant figures": "Zero: not inferred",
+        "Scientific notation": "0.00e0"
+      }
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "bad exponent",
+      "overrides": {
+        "value": "1e101"
+      },
+      "expected": null
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "bad syntax",
+      "overrides": {
+        "value": "1,000"
+      },
+      "expected": null
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "invalid precision",
+      "overrides": {
+        "digits": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "name": "empty",
+      "overrides": {
+        "value": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "default 3-4-5",
+      "overrides": {},
+      "expected": {
+        "Area": 6,
+        "Perimeter": 12,
+        "Angle C": 90,
+        "Angle A": 36.86989764584402,
+        "Angle B": 53.13010235415599
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "right mode",
+      "overrides": {
+        "mode": "right",
+        "a": "5",
+        "b": "12"
+      },
+      "expected": {
+        "Area": 30,
+        "Side c": 13,
+        "Angle C": 90
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "equilateral SAS",
+      "overrides": {
+        "mode": "sas",
+        "b": "2",
+        "c": "2",
+        "A": "60"
+      },
+      "expected": {
+        "Side a": 2,
+        "Area": 1.7320508075688772,
+        "Angle B": 60,
+        "Angle C": 60
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "ASA equilateral",
+      "overrides": {
+        "mode": "asa",
+        "c": "2",
+        "A": "60",
+        "B": "60"
+      },
+      "expected": {
+        "Side a": 2,
+        "Side b": 2,
+        "Area": 1.7320508075688772
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "AAS 30-60-90",
+      "overrides": {
+        "mode": "aas",
+        "a": "2",
+        "A": "30",
+        "B": "60"
+      },
+      "expected": {
+        "Side b": 3.4641016151377544,
+        "Side c": 4,
+        "Area": 3.4641016151377544,
+        "Angle C": 90
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "radians",
+      "overrides": {
+        "angleUnit": "rad"
+      },
+      "expected": {
+        "Angle C": 1.5707963267948966
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "right-angle SAS radians",
+      "overrides": {
+        "mode": "sas",
+        "angleUnit": "rad",
+        "b": "3",
+        "c": "4",
+        "A": "1.5707963267948966"
+      },
+      "expected": {
+        "Side a": 5,
+        "Area": 6
+      }
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "triangle inequality",
+      "overrides": {
+        "c": "8"
+      },
+      "expected": null
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "degenerate",
+      "overrides": {
+        "c": "7"
+      },
+      "expected": null
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "angles sum",
+      "overrides": {
+        "mode": "asa",
+        "A": "100",
+        "B": "80"
+      },
+      "expected": null
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "near degenerate",
+      "overrides": {
+        "a": "1",
+        "b": "1",
+        "c": "1e-09"
+      },
+      "expected": null
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "name": "empty",
+      "overrides": {
+        "a": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "default cylinder",
+      "overrides": {},
+      "expected": {
+        "Volume": 37.69911184307752,
+        "Surface area": 62.83185307179586
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "open cylinder",
+      "overrides": {
+        "surface": "one"
+      },
+      "expected": {
+        "Volume": 37.69911184307752,
+        "Surface area": 50.26548245743669
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "lateral cylinder",
+      "overrides": {
+        "surface": "none"
+      },
+      "expected": {
+        "Surface area": 37.69911184307752
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "rectangle",
+      "overrides": {
+        "shape": "rectangle"
+      },
+      "expected": {
+        "Area": 6,
+        "Perimeter": 10
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "circle",
+      "overrides": {
+        "shape": "circle"
+      },
+      "expected": {
+        "Area": 12.566370614359172,
+        "Circumference": 12.566370614359172
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "box",
+      "overrides": {
+        "shape": "box"
+      },
+      "expected": {
+        "Volume": 18,
+        "Surface area": 42
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "open box",
+      "overrides": {
+        "shape": "box",
+        "surface": "one"
+      },
+      "expected": {
+        "Surface area": 36
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "sphere",
+      "overrides": {
+        "shape": "sphere"
+      },
+      "expected": {
+        "Volume": 33.510321638291124,
+        "Surface area": 50.26548245743669
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "cone",
+      "overrides": {
+        "shape": "cone",
+        "r": "3",
+        "h": "4"
+      },
+      "expected": {
+        "Volume": 37.69911184307752,
+        "Surface area": 75.39822368615503,
+        "Slant height": 5
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "open cone",
+      "overrides": {
+        "shape": "cone",
+        "coneSurface": "open",
+        "r": "3",
+        "h": "4"
+      },
+      "expected": {
+        "Surface area": 47.12388980384689
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "unit-power conversion",
+      "overrides": {
+        "inputUnit": "ft",
+        "outputUnit": "in",
+        "shape": "box",
+        "l": "1",
+        "w": "1",
+        "h": "1"
+      },
+      "expected": {
+        "Volume": 1728,
+        "Surface area": 864
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "metric conversion",
+      "overrides": {
+        "inputUnit": "cm",
+        "outputUnit": "m",
+        "shape": "rectangle",
+        "l": "100",
+        "w": "100"
+      },
+      "expected": {
+        "Area": 1,
+        "Perimeter": 4
+      }
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "negative radius",
+      "overrides": {
+        "r": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "zero height",
+      "overrides": {
+        "h": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "name": "empty",
+      "overrides": {
+        "r": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "default two-variable",
+      "overrides": {},
+      "expected": {
+        "Solution status": "Unique numerical solution",
+        "x": 3,
+        "y": 1,
+        "Maximum relative residual": 0
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "three variable defaults",
+      "overrides": {
+        "size": "3"
+      },
+      "expected": {
+        "x": 3,
+        "y": 1,
+        "z": 4
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "independent system [[0, 1, 3], [2, 1, 7]]",
+      "overrides": {
+        "size": "2",
+        "row1": "0,1,3",
+        "row2": "2,1,7"
+      },
+      "expected": {
+        "Solution status": "Unique numerical solution",
+        "x": 2.0,
+        "y": 3.0
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "independent system [[1, 3, 2, 11], [2, 1, 1, 8], [3, -1, 4, 16]]",
+      "overrides": {
+        "size": "3",
+        "three1": "1,3,2,11",
+        "three2": "2,1,1,8",
+        "row3": "3,-1,4,16"
+      },
+      "expected": {
+        "Solution status": "Unique numerical solution",
+        "x": 2.0500000000000007,
+        "y": 1.1500000000000001,
+        "z": 2.7499999999999996
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "independent system [[1e-08, 2e-08, 5e-08], [3, 2, 7]]",
+      "overrides": {
+        "size": "2",
+        "row1": "1e-08,2e-08,5e-08",
+        "row2": "3,2,7"
+      },
+      "expected": {
+        "Solution status": "Unique numerical solution",
+        "x": 1.0000000000000002,
+        "y": 1.9999999999999998
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "nonunique",
+      "overrides": {
+        "row1": "1,1,2",
+        "row2": "2,2,4"
+      },
+      "expected": {
+        "Solution status": "Nonunique system (within numerical tolerance)",
+        "Coefficient rank": 1
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "inconsistent",
+      "overrides": {
+        "row1": "1,1,2",
+        "row2": "2,2,5"
+      },
+      "expected": {
+        "Solution status": "Inconsistent system"
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "ill-conditioned",
+      "overrides": {
+        "row1": "1,1,2",
+        "row2": "1,1.00000000001,2.00000000001"
+      },
+      "expected": {
+        "Solution status": "Ill-conditioned; no reliable unique solution"
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "zero coefficients nonzero rhs",
+      "overrides": {
+        "row1": "0,0,1",
+        "row2": "0,0,0"
+      },
+      "expected": {
+        "Solution status": "Inconsistent system"
+      }
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "bad length",
+      "overrides": {
+        "row1": "1,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "not expression parser",
+      "overrides": {
+        "row1": "x+y=2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "name": "empty",
+      "overrides": {
+        "row1": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[1, 2, 3, 4] sample",
+      "overrides": {
+        "data": "1,2,3,4",
+        "mode": "sample"
+      },
+      "expected": {
+        "Count": 4,
+        "Mean": 2.5,
+        "Median": 2.5,
+        "Variance": 1.6666666666666667,
+        "Standard deviation": 1.2909944487358056,
+        "First quartile": 1.75,
+        "Third quartile": 3.25
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[1, 2, 3, 4] population",
+      "overrides": {
+        "data": "1,2,3,4",
+        "mode": "population"
+      },
+      "expected": {
+        "Count": 4,
+        "Mean": 2.5,
+        "Median": 2.5,
+        "Variance": 1.25,
+        "Standard deviation": 1.118033988749895,
+        "First quartile": 1.75,
+        "Third quartile": 3.25
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[4, 1, -1, 7, 7] sample",
+      "overrides": {
+        "data": "4,1,-1,7,7",
+        "mode": "sample"
+      },
+      "expected": {
+        "Count": 5,
+        "Mean": 3.6,
+        "Median": 4,
+        "Variance": 12.8,
+        "Standard deviation": 3.5777087639996634,
+        "First quartile": 1.0,
+        "Third quartile": 7.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[4, 1, -1, 7, 7] population",
+      "overrides": {
+        "data": "4,1,-1,7,7",
+        "mode": "population"
+      },
+      "expected": {
+        "Count": 5,
+        "Mean": 3.6,
+        "Median": 4,
+        "Variance": 10.24,
+        "Standard deviation": 3.2,
+        "First quartile": 1.0,
+        "Third quartile": 7.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[100000000000, 100000000001, 100000000002] sample",
+      "overrides": {
+        "data": "100000000000,100000000001,100000000002",
+        "mode": "sample"
+      },
+      "expected": {
+        "Count": 3,
+        "Mean": 100000000001,
+        "Median": 100000000001,
+        "Variance": 1,
+        "Standard deviation": 1.0,
+        "First quartile": 100000000000.5,
+        "Third quartile": 100000000001.5
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[100000000000, 100000000001, 100000000002] population",
+      "overrides": {
+        "data": "100000000000,100000000001,100000000002",
+        "mode": "population"
+      },
+      "expected": {
+        "Count": 3,
+        "Mean": 100000000001,
+        "Median": 100000000001,
+        "Variance": 0.6666666666666666,
+        "Standard deviation": 0.816496580927726,
+        "First quartile": 100000000000.5,
+        "Third quartile": 100000000001.5
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[3, 3, 3] sample",
+      "overrides": {
+        "data": "3,3,3",
+        "mode": "sample"
+      },
+      "expected": {
+        "Count": 3,
+        "Mean": 3,
+        "Median": 3,
+        "Variance": 0,
+        "Standard deviation": 0.0,
+        "First quartile": 3.0,
+        "Third quartile": 3.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[3, 3, 3] population",
+      "overrides": {
+        "data": "3,3,3",
+        "mode": "population"
+      },
+      "expected": {
+        "Count": 3,
+        "Mean": 3,
+        "Median": 3,
+        "Variance": 0,
+        "Standard deviation": 0.0,
+        "First quartile": 3.0,
+        "Third quartile": 3.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[1000000000000.0, -1000000000000.0, 1e-09] sample",
+      "overrides": {
+        "data": "1000000000000.0,-1000000000000.0,1e-09",
+        "mode": "sample"
+      },
+      "expected": {
+        "Count": 3,
+        "Mean": 3.3333333333333337e-10,
+        "Median": 1e-09,
+        "Variance": 1e+24,
+        "Standard deviation": 1000000000000.0,
+        "First quartile": -500000000000.0,
+        "Third quartile": 500000000000.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[1000000000000.0, -1000000000000.0, 1e-09] population",
+      "overrides": {
+        "data": "1000000000000.0,-1000000000000.0,1e-09",
+        "mode": "population"
+      },
+      "expected": {
+        "Count": 3,
+        "Mean": 3.3333333333333337e-10,
+        "Median": 1e-09,
+        "Variance": 6.666666666666667e+23,
+        "Standard deviation": 816496580927.7261,
+        "First quartile": -500000000000.0,
+        "Third quartile": 500000000000.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[1] sample",
+      "overrides": {
+        "data": "1",
+        "mode": "sample"
+      },
+      "expected": {
+        "Count": 1,
+        "Mean": 1,
+        "Median": 1,
+        "Variance": "Undefined for one sample",
+        "Standard deviation": "Undefined for one sample",
+        "First quartile": 1.0,
+        "Third quartile": 1.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "[1] population",
+      "overrides": {
+        "data": "1",
+        "mode": "population"
+      },
+      "expected": {
+        "Count": 1,
+        "Mean": 1,
+        "Median": 1,
+        "Variance": 0,
+        "Standard deviation": 0.0,
+        "First quartile": 1.0,
+        "Third quartile": 1.0
+      }
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "empty",
+      "overrides": {
+        "data": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "invalid token",
+      "overrides": {
+        "data": "1,banana,3"
+      },
+      "expected": null
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "empty field",
+      "overrides": {
+        "data": "1,,3"
+      },
+      "expected": null
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "trailing delimiter",
+      "overrides": {
+        "data": "1,2,"
+      },
+      "expected": null
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "underflow",
+      "overrides": {
+        "data": "1e-999,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "name": "over count",
+      "overrides": {
+        "data": "1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "default",
+      "overrides": {},
+      "expected": {
+        "Cp": 1.6666666666666667,
+        "Cpk": 1.3333333333333333,
+        "Pp": 1.1111111111111112,
+        "Ppk": 0.8888888888888888
+      }
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "centered",
+      "overrides": {
+        "mean": "100"
+      },
+      "expected": {
+        "Cp": 1.6666666666666667,
+        "Cpk": 1.6666666666666667,
+        "Pp": 1.1111111111111112,
+        "Ppk": 1.1111111111111112
+      }
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "outside",
+      "overrides": {
+        "mean": "112"
+      },
+      "expected": {
+        "Cpk": -0.3333333333333333,
+        "Ppk": -0.2222222222222222,
+        "Mean status": "Outside specification limits"
+      }
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "at limit",
+      "overrides": {
+        "mean": "110"
+      },
+      "expected": {
+        "Cpk": 0,
+        "Ppk": 0
+      }
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "reversed limits",
+      "overrides": {
+        "usl": "80"
+      },
+      "expected": null
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "zero sigma",
+      "overrides": {
+        "within": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "negative overall sigma",
+      "overrides": {
+        "overall": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "process-capability-cp-cpk-calculator",
+      "name": "empty",
+      "overrides": {
+        "lsl": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=2, confidence=90",
+      "overrides": {
+        "n": "2",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 6.313751514675037,
+        "Lower confidence limit": 1.071006978492882,
+        "Upper confidence limit": 18.928993021507107,
+        "Margin of error": 8.928993021507107
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=3, confidence=90",
+      "overrides": {
+        "n": "3",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 2.9199855803537242,
+        "Lower confidence limit": 6.6282910783059,
+        "Upper confidence limit": 13.371708921694097,
+        "Margin of error": 3.371708921694097
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=5, confidence=90",
+      "overrides": {
+        "n": "5",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 2.1318467863266495,
+        "Lower confidence limit": 8.093218267263655,
+        "Upper confidence limit": 11.906781732736343,
+        "Margin of error": 1.9067817327363428
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=10, confidence=90",
+      "overrides": {
+        "n": "10",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.833112932656237,
+        "Lower confidence limit": 8.840637584899088,
+        "Upper confidence limit": 11.159362415100912,
+        "Margin of error": 1.159362415100912
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=25, confidence=90",
+      "overrides": {
+        "n": "25",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.710882079909428,
+        "Lower confidence limit": 9.315647168036229,
+        "Upper confidence limit": 10.684352831963771,
+        "Margin of error": 0.6843528319637712
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=31, confidence=90",
+      "overrides": {
+        "n": "31",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.697260886593957,
+        "Lower confidence limit": 9.390325891690122,
+        "Upper confidence limit": 10.609674108309878,
+        "Margin of error": 0.6096741083098788
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=101, confidence=90",
+      "overrides": {
+        "n": "101",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.6602343260853392,
+        "Lower confidence limit": 9.669601020216374,
+        "Upper confidence limit": 10.330398979783626,
+        "Margin of error": 0.33039897978362615
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=1001, confidence=90",
+      "overrides": {
+        "n": "1001",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.6463788172854643,
+        "Lower confidence limit": 9.895925884973224,
+        "Upper confidence limit": 10.104074115026776,
+        "Margin of error": 0.10407411502677566
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=10001, confidence=90",
+      "overrides": {
+        "n": "10001",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.645006018069243,
+        "Lower confidence limit": 9.967101524521269,
+        "Upper confidence limit": 10.032898475478731,
+        "Margin of error": 0.03289847547873196
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=100001, confidence=90",
+      "overrides": {
+        "n": "100001",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.6448688647849696,
+        "Lower confidence limit": 9.989596987884898,
+        "Upper confidence limit": 10.010403012115102,
+        "Margin of error": 0.010403012115101525
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=1, confidence=90",
+      "overrides": {
+        "mode": "z",
+        "n": "1",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.6448536269514722,
+        "Lower confidence limit": 6.710292746097054,
+        "Upper confidence limit": 13.289707253902945
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=25, confidence=90",
+      "overrides": {
+        "mode": "z",
+        "n": "25",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.6448536269514722,
+        "Lower confidence limit": 9.342058549219411,
+        "Upper confidence limit": 10.657941450780589
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=100001, confidence=90",
+      "overrides": {
+        "mode": "z",
+        "n": "100001",
+        "confidence": "90"
+      },
+      "expected": {
+        "Critical value": 1.6448536269514722,
+        "Lower confidence limit": 9.989597084256937,
+        "Upper confidence limit": 10.010402915743063
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 0/1 confidence=90",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1",
+        "success": "0",
+        "confidence": "90"
+      },
+      "expected": {
+        "Lower confidence limit": 0.0,
+        "Upper confidence limit": 0.7301340512159458,
+        "Observed proportion": 0.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 1/1 confidence=90",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1",
+        "success": "1",
+        "confidence": "90"
+      },
+      "expected": {
+        "Lower confidence limit": 0.2698659487840541,
+        "Upper confidence limit": 1.0,
+        "Observed proportion": 1.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 0/25 confidence=90",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "0",
+        "confidence": "90"
+      },
+      "expected": {
+        "Lower confidence limit": 0.0,
+        "Upper confidence limit": 0.09765350600605098,
+        "Observed proportion": 0.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 25/25 confidence=90",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "25",
+        "confidence": "90"
+      },
+      "expected": {
+        "Lower confidence limit": 0.902346493993949,
+        "Upper confidence limit": 1.0,
+        "Observed proportion": 1.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 10/25 confidence=90",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "10",
+        "confidence": "90"
+      },
+      "expected": {
+        "Lower confidence limit": 0.2563632531123211,
+        "Upper confidence limit": 0.5631674480888891,
+        "Observed proportion": 0.4
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 333/1000 confidence=90",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1000",
+        "success": "333",
+        "confidence": "90"
+      },
+      "expected": {
+        "Lower confidence limit": 0.3089656612350814,
+        "Upper confidence limit": 0.35793555200699856,
+        "Observed proportion": 0.333
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=2, confidence=95",
+      "overrides": {
+        "n": "2",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 12.706204736174694,
+        "Lower confidence limit": -7.969287064187505,
+        "Upper confidence limit": 27.969287064187505,
+        "Margin of error": 17.969287064187505
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=3, confidence=95",
+      "overrides": {
+        "n": "3",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 4.302652729749462,
+        "Lower confidence limit": 5.0317245764993395,
+        "Upper confidence limit": 14.96827542350066,
+        "Margin of error": 4.9682754235006605
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=5, confidence=95",
+      "overrides": {
+        "n": "5",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 2.7764451051977934,
+        "Lower confidence limit": 7.516672003592472,
+        "Upper confidence limit": 12.483327996407528,
+        "Margin of error": 2.483327996407528
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=10, confidence=95",
+      "overrides": {
+        "n": "10",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 2.262157162798205,
+        "Lower confidence limit": 8.56928618805867,
+        "Upper confidence limit": 11.43071381194133,
+        "Margin of error": 1.4307138119413294
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=25, confidence=95",
+      "overrides": {
+        "n": "25",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 2.0638985616280245,
+        "Lower confidence limit": 9.17444057534879,
+        "Upper confidence limit": 10.82555942465121,
+        "Margin of error": 0.8255594246512098
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=31, confidence=95",
+      "overrides": {
+        "n": "31",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 2.0422724563012378,
+        "Lower confidence limit": 9.266394077330105,
+        "Upper confidence limit": 10.733605922669895,
+        "Margin of error": 0.7336059226698946
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=101, confidence=95",
+      "overrides": {
+        "n": "101",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.9839715185235518,
+        "Lower confidence limit": 9.605174910950335,
+        "Upper confidence limit": 10.394825089049665,
+        "Margin of error": 0.39482508904966407
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=1001, confidence=95",
+      "overrides": {
+        "n": "1001",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.9623390808264083,
+        "Lower confidence limit": 9.875952787368709,
+        "Upper confidence limit": 10.124047212631291,
+        "Margin of error": 0.12404721263129187
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=10001, confidence=95",
+      "overrides": {
+        "n": "10001",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.960201239890626,
+        "Lower confidence limit": 9.960797935256425,
+        "Upper confidence limit": 10.039202064743575,
+        "Margin of error": 0.039202064743575474
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=100001, confidence=95",
+      "overrides": {
+        "n": "100001",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.9599877075346095,
+        "Lower confidence limit": 9.987604011296305,
+        "Upper confidence limit": 10.012395988703695,
+        "Margin of error": 0.012395988703694091
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=1, confidence=95",
+      "overrides": {
+        "mode": "z",
+        "n": "1",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.959963984540054,
+        "Lower confidence limit": 6.080072030919892,
+        "Upper confidence limit": 13.919927969080108
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=25, confidence=95",
+      "overrides": {
+        "mode": "z",
+        "n": "25",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.959963984540054,
+        "Lower confidence limit": 9.216014406183978,
+        "Upper confidence limit": 10.783985593816022
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=100001, confidence=95",
+      "overrides": {
+        "mode": "z",
+        "n": "100001",
+        "confidence": "95"
+      },
+      "expected": {
+        "Critical value": 1.959963984540054,
+        "Lower confidence limit": 9.987604161332948,
+        "Upper confidence limit": 10.012395838667052
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 0/1 confidence=95",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1",
+        "success": "0",
+        "confidence": "95"
+      },
+      "expected": {
+        "Lower confidence limit": 0.0,
+        "Upper confidence limit": 0.7934506856227626,
+        "Observed proportion": 0.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 1/1 confidence=95",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1",
+        "success": "1",
+        "confidence": "95"
+      },
+      "expected": {
+        "Lower confidence limit": 0.20654931437723745,
+        "Upper confidence limit": 1.0,
+        "Observed proportion": 1.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 0/25 confidence=95",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "0",
+        "confidence": "95"
+      },
+      "expected": {
+        "Lower confidence limit": 0.0,
+        "Upper confidence limit": 0.1331922509390485,
+        "Observed proportion": 0.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 25/25 confidence=95",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "25",
+        "confidence": "95"
+      },
+      "expected": {
+        "Lower confidence limit": 0.8668077490609516,
+        "Upper confidence limit": 1.0,
+        "Observed proportion": 1.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 10/25 confidence=95",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "10",
+        "confidence": "95"
+      },
+      "expected": {
+        "Lower confidence limit": 0.23403302377747967,
+        "Upper confidence limit": 0.59260542641033,
+        "Observed proportion": 0.4
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 333/1000 confidence=95",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1000",
+        "success": "333",
+        "confidence": "95"
+      },
+      "expected": {
+        "Lower confidence limit": 0.3044779033483562,
+        "Upper confidence limit": 0.3628002339858192,
+        "Observed proportion": 0.333
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=2, confidence=99",
+      "overrides": {
+        "n": "2",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 63.656741162871526,
+        "Lower confidence limit": -80.02422668900657,
+        "Upper confidence limit": 100.02422668900657,
+        "Margin of error": 90.02422668900657
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=3, confidence=99",
+      "overrides": {
+        "n": "3",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 9.924843200918287,
+        "Lower confidence limit": -1.4602217874300027,
+        "Upper confidence limit": 21.46022178743,
+        "Margin of error": 11.460221787430001
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=5, confidence=99",
+      "overrides": {
+        "n": "5",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 4.604094871349992,
+        "Lower confidence limit": 5.881972357121308,
+        "Upper confidence limit": 14.118027642878692,
+        "Margin of error": 4.118027642878692
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=10, confidence=99",
+      "overrides": {
+        "n": "10",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 3.249835541592126,
+        "Lower confidence limit": 7.944623533520403,
+        "Upper confidence limit": 12.055376466479597,
+        "Margin of error": 2.055376466479597
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=25, confidence=99",
+      "overrides": {
+        "n": "25",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.796939504774456,
+        "Lower confidence limit": 8.881224198090218,
+        "Upper confidence limit": 11.118775801909782,
+        "Margin of error": 1.1187758019097824
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=31, confidence=99",
+      "overrides": {
+        "n": "31",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.7499956535672254,
+        "Lower confidence limit": 9.01217240013748,
+        "Upper confidence limit": 10.98782759986252,
+        "Margin of error": 0.9878275998625196
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=101, confidence=99",
+      "overrides": {
+        "n": "101",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.6258905214380173,
+        "Lower confidence limit": 9.477428254749855,
+        "Upper confidence limit": 10.522571745250145,
+        "Margin of error": 0.5225717452501456
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=1001, confidence=99",
+      "overrides": {
+        "n": "1001",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.580754698065951,
+        "Lower confidence limit": 9.8368602909109,
+        "Upper confidence limit": 10.1631397090891,
+        "Margin of error": 0.16313970908910017
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=10001, confidence=99",
+      "overrides": {
+        "n": "10001",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.5763210466685282,
+        "Lower confidence limit": 9.948476155194468,
+        "Upper confidence limit": 10.051523844805532,
+        "Margin of error": 0.051523844805531877
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=100001, confidence=99",
+      "overrides": {
+        "n": "100001",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.575878469908375,
+        "Lower confidence limit": 9.983708795574419,
+        "Upper confidence limit": 10.016291204425581,
+        "Margin of error": 0.016291204425581435
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=1, confidence=99",
+      "overrides": {
+        "mode": "z",
+        "n": "1",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.5758293035489004,
+        "Lower confidence limit": 4.848341392902199,
+        "Upper confidence limit": 15.1516586070978
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=25, confidence=99",
+      "overrides": {
+        "mode": "z",
+        "n": "25",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.5758293035489004,
+        "Lower confidence limit": 8.96966827858044,
+        "Upper confidence limit": 11.03033172141956
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "z n=100001, confidence=99",
+      "overrides": {
+        "mode": "z",
+        "n": "100001",
+        "confidence": "99"
+      },
+      "expected": {
+        "Critical value": 2.5758293035489004,
+        "Lower confidence limit": 9.983709106528224,
+        "Upper confidence limit": 10.016290893471776
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 0/1 confidence=99",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1",
+        "success": "0",
+        "confidence": "99"
+      },
+      "expected": {
+        "Lower confidence limit": 0.0,
+        "Upper confidence limit": 0.8690224567198142,
+        "Observed proportion": 0.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 1/1 confidence=99",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1",
+        "success": "1",
+        "confidence": "99"
+      },
+      "expected": {
+        "Lower confidence limit": 0.13097754328018596,
+        "Upper confidence limit": 1.0,
+        "Observed proportion": 1.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 0/25 confidence=99",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "0",
+        "confidence": "99"
+      },
+      "expected": {
+        "Lower confidence limit": 0.0,
+        "Upper confidence limit": 0.20973346885562544,
+        "Observed proportion": 0.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 25/25 confidence=99",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "25",
+        "confidence": "99"
+      },
+      "expected": {
+        "Lower confidence limit": 0.7902665311443745,
+        "Upper confidence limit": 1.0,
+        "Observed proportion": 1.0
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 10/25 confidence=99",
+      "overrides": {
+        "mode": "wilson",
+        "n": "25",
+        "success": "10",
+        "confidence": "99"
+      },
+      "expected": {
+        "Lower confidence limit": 0.19563823243392578,
+        "Upper confidence limit": 0.6463084613371993,
+        "Observed proportion": 0.4
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "Wilson 333/1000 confidence=99",
+      "overrides": {
+        "mode": "wilson",
+        "n": "1000",
+        "success": "333",
+        "confidence": "99"
+      },
+      "expected": {
+        "Lower confidence limit": 0.2958230310037163,
+        "Upper confidence limit": 0.3723784180740215,
+        "Observed proportion": 0.333
+      }
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "t n=1",
+      "overrides": {
+        "n": "1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "too many successes",
+      "overrides": {
+        "mode": "wilson",
+        "success": "26"
+      },
+      "expected": null
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "fractional successes",
+      "overrides": {
+        "mode": "wilson",
+        "success": "1.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "zero sigma",
+      "overrides": {
+        "sd": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "confidence-interval-calculator",
+      "name": "empty",
+      "overrides": {
+        "n": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 90, 0.05, N=None",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "90",
+        "margin": "0.05",
+        "populationMode": "large",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 271,
+        "Achieved planning margin": 0.04995887103699373
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 90, 0.05, N=1000",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "90",
+        "margin": "0.05",
+        "populationMode": "finite",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 214,
+        "Achieved planning margin": 0.04986765007750063
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 90, 0.03, N=100",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "90",
+        "margin": "0.03",
+        "populationMode": "finite",
+        "N": "100",
+        "p": "0.1"
+      },
+      "expected": {
+        "Required sample size": 74,
+        "Achieved planning margin": 0.02939691308370855
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 90, 0.001, N=50",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "90",
+        "margin": "0.001",
+        "populationMode": "finite",
+        "N": "50",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 50,
+        "Achieved planning margin": 0.0
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "mean, 90, 0.5, N=None",
+      "overrides": {
+        "mode": "mean",
+        "confidence": "90",
+        "margin": "0.5",
+        "populationMode": "large",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 44,
+        "Achieved planning margin": 0.4959420286957496
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "mean, 90, 0.5, N=500",
+      "overrides": {
+        "mode": "mean",
+        "confidence": "90",
+        "margin": "0.5",
+        "populationMode": "finite",
+        "N": "500",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 40,
+        "Achieved planning margin": 0.499408465494522
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 95, 0.05, N=None",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "95",
+        "margin": "0.05",
+        "populationMode": "large",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 385,
+        "Achieved planning margin": 0.04994450700198681
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 95, 0.05, N=1000",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "95",
+        "margin": "0.05",
+        "populationMode": "finite",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 278,
+        "Achieved planning margin": 0.04996680173162097
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 95, 0.03, N=100",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "95",
+        "margin": "0.03",
+        "populationMode": "finite",
+        "N": "100",
+        "p": "0.1"
+      },
+      "expected": {
+        "Required sample size": 80,
+        "Achieved planning margin": 0.02954756881513314
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 95, 0.001, N=50",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "95",
+        "margin": "0.001",
+        "populationMode": "finite",
+        "N": "50",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 50,
+        "Achieved planning margin": 0.0
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "mean, 95, 0.5, N=None",
+      "overrides": {
+        "mode": "mean",
+        "confidence": "95",
+        "margin": "0.5",
+        "populationMode": "large",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 62,
+        "Achieved planning margin": 0.49783134990477257
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "mean, 95, 0.5, N=500",
+      "overrides": {
+        "mode": "mean",
+        "confidence": "95",
+        "margin": "0.5",
+        "populationMode": "finite",
+        "N": "500",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 55,
+        "Achieved planning margin": 0.49914471212760136
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 99, 0.05, N=None",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "99",
+        "margin": "0.05",
+        "populationMode": "large",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 664,
+        "Achieved planning margin": 0.04998078170198141
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 99, 0.05, N=1000",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "99",
+        "margin": "0.05",
+        "populationMode": "finite",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 400,
+        "Achieved planning margin": 0.049905679057449366
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 99, 0.03, N=100",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "99",
+        "margin": "0.03",
+        "populationMode": "finite",
+        "N": "100",
+        "p": "0.1"
+      },
+      "expected": {
+        "Required sample size": 88,
+        "Achieved planning margin": 0.028679397537288046
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "proportion, 99, 0.001, N=50",
+      "overrides": {
+        "mode": "proportion",
+        "confidence": "99",
+        "margin": "0.001",
+        "populationMode": "finite",
+        "N": "50",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 50,
+        "Achieved planning margin": 0.0
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "mean, 99, 0.5, N=None",
+      "overrides": {
+        "mode": "mean",
+        "confidence": "99",
+        "margin": "0.5",
+        "populationMode": "large",
+        "N": "1000",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 107,
+        "Achieved planning margin": 0.4980296354587601
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "mean, 99, 0.5, N=500",
+      "overrides": {
+        "mode": "mean",
+        "confidence": "99",
+        "margin": "0.5",
+        "populationMode": "finite",
+        "N": "500",
+        "p": "0.5"
+      },
+      "expected": {
+        "Required sample size": 88,
+        "Achieved planning margin": 0.4990040545145923
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "census margin",
+      "overrides": {
+        "direction": "margin",
+        "populationMode": "finite",
+        "N": "100",
+        "n": "100"
+      },
+      "expected": {
+        "Planning margin of error": 0
+      }
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "sample exceeds population",
+      "overrides": {
+        "direction": "margin",
+        "populationMode": "finite",
+        "N": "100",
+        "n": "101"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "zero margin",
+      "overrides": {
+        "margin": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "invalid proportion",
+      "overrides": {
+        "p": "1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "noninteger N",
+      "overrides": {
+        "populationMode": "finite",
+        "N": "2.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "sample-size-margin-of-error-calculator",
+      "name": "empty",
+      "overrides": {
+        "margin": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "OLS [1, 2, 3] [2, 4, 6]",
+      "overrides": {
+        "x": "1,2,3",
+        "y": "2,4,6",
+        "predict": "2"
+      },
+      "expected": {
+        "Slope": 2.0,
+        "Intercept": 0.0,
+        "Pearson r": 1.0,
+        "R squared": 1.0,
+        "Predicted y": 4.0
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "OLS [1, 2, 3, 4] [6, 5, 2, 1]",
+      "overrides": {
+        "x": "1,2,3,4",
+        "y": "6,5,2,1",
+        "predict": "2"
+      },
+      "expected": {
+        "Slope": -1.8,
+        "Intercept": 8.0,
+        "Pearson r": -0.9761870601839528,
+        "R squared": 0.9529411764705884,
+        "Predicted y": 4.4
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "OLS [-2, 0, 1, 5] [1, 4, 2, 9]",
+      "overrides": {
+        "x": "-2,0,1,5",
+        "y": "1,4,2,9",
+        "predict": "2"
+      },
+      "expected": {
+        "Slope": 1.1153846153846154,
+        "Intercept": 2.8846153846153846,
+        "Pearson r": 0.9226129063148777,
+        "R squared": 0.8512145748987853,
+        "Predicted y": 5.115384615384615
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "OLS [1000000001, 1000000002, 1000000003] [1, 2, 3]",
+      "overrides": {
+        "x": "1000000001,1000000002,1000000003",
+        "y": "1,2,3",
+        "predict": "2"
+      },
+      "expected": {
+        "Slope": 1.0,
+        "Intercept": -1000000000.0,
+        "Pearson r": 1.0,
+        "R squared": 1.0,
+        "Predicted y": -999999998.0
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "OLS [1, 1, 2] [1, 2, 4]",
+      "overrides": {
+        "x": "1,1,2",
+        "y": "1,2,4",
+        "predict": "2"
+      },
+      "expected": {
+        "Slope": 2.5000000000000004,
+        "Intercept": -1.0000000000000004,
+        "Pearson r": 0.944911182523068,
+        "R squared": 0.8928571428571428,
+        "Predicted y": 4.0
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "constant y",
+      "overrides": {
+        "y": "5,5,5"
+      },
+      "expected": {
+        "Slope": 0,
+        "Intercept": 5,
+        "Pearson r": "Undefined for constant y",
+        "R squared": "Undefined for constant y"
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "default extrapolation",
+      "overrides": {},
+      "expected": {
+        "Predicted y": 8,
+        "Prediction status": "Extrapolation"
+      }
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "constant x",
+      "overrides": {
+        "x": "1,1,1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "mismatch",
+      "overrides": {
+        "y": "1,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "one observation",
+      "overrides": {
+        "x": "1",
+        "y": "2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "name": "empty",
+      "overrides": {
+        "x": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "RSS [3, 4] [1, 1]",
+      "overrides": {
+        "uncertainties": "3,4",
+        "sensitivity": "1,1",
+        "coverage": "2"
+      },
+      "expected": {
+        "Combined standard uncertainty": 5.0,
+        "Expanded uncertainty": 10.0
+      }
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "RSS [1, 2, 3] [-2, 3, 0]",
+      "overrides": {
+        "uncertainties": "1,2,3",
+        "sensitivity": "-2,3,0",
+        "coverage": "1.96"
+      },
+      "expected": {
+        "Combined standard uncertainty": 6.324555320336759,
+        "Expanded uncertainty": 12.396128427860047
+      }
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "RSS [0, 0] [1, -1]",
+      "overrides": {
+        "uncertainties": "0,0",
+        "sensitivity": "1,-1",
+        "coverage": "2"
+      },
+      "expected": {
+        "Combined standard uncertainty": 0.0,
+        "Expanded uncertainty": 0.0
+      }
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "RSS [1e-09, 100000.0] [2, 0.0001]",
+      "overrides": {
+        "uncertainties": "1e-09,100000.0",
+        "sensitivity": "2,0.0001",
+        "coverage": "3"
+      },
+      "expected": {
+        "Combined standard uncertainty": 10.0,
+        "Expanded uncertainty": 30.0
+      }
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "negative uncertainty",
+      "overrides": {
+        "uncertainties": "-1,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "mismatch",
+      "overrides": {
+        "sensitivity": "1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "correlation unknown",
+      "overrides": {
+        "independent": "no"
+      },
+      "expected": null
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "zero factor",
+      "overrides": {
+        "coverage": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "name": "empty",
+      "overrides": {
+        "uncertainties": ""
+      },
+      "expected": null
+    }
+  ]
+}

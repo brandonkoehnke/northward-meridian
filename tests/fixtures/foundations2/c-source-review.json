@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "stress-strain-youngs-modulus-calculator",
+    "sources": [
+      {
+        "title": "Stress, strain and elastic modulus",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus"
+      }
+    ],
+    "model": "σ = F / A; ε = ΔL / L; σ = E ε. With N and mm², stress is in MPa; multiply GPa by 1,000 to obtain MPa.",
+    "limits": "Uniform axial, small-strain linear-elastic model. No proof of allowable load, yield margin, connection strength or buckling. Enter material-specific data."
+  },
+  {
+    "slug": "beam-deflection-bending-stress-calculator",
+    "sources": [
+      {
+        "title": "Beam displacements and four standard configurations",
+        "publisher": "David Roylance / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_of_Materials_%28Roylance%29/04%253A_Bending/4.03%253A_Beam_Displacements"
+      },
+      {
+        "title": "Beam bending, buckling and torsion derivations",
+        "publisher": "Cal Poly Humboldt / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      }
+    ],
+    "model": "Maximum δ: simple point PL³/(48 EI), simple uniform 5wL⁴/(384 EI), cantilever point PL³/(3 EI), cantilever uniform wL⁴/(8 EI). Maximum |M|: PL/4, wL²/8, PL, wL²/2 respectively. Maximum |σ| = |M| c / I.",
+    "limits": "Uniform prismatic Euler–Bernoulli beam, constant E and I, ideal supports, one static downward load pattern and small elastic deflection. Excludes shear deformation, self-weight unless included in the load, combined loading, support flexibility and structural code checks. No safe working load; 5% span warning is only an applicability prompt."
+  },
+  {
+    "slug": "area-moment-of-inertia-calculator",
+    "sources": [
+      {
+        "title": "Centroidal area moments for standard shapes",
+        "publisher": "Engineering Statics",
+        "href": "https://engineeringstatics.org/MOI-common-shapes.html"
+      },
+      {
+        "title": "Parallel-axis theorem for areas",
+        "publisher": "Engineering Statics",
+        "href": "https://engineeringstatics.org/parallel-axis-theorem-section.html"
+      },
+      {
+        "title": "Beam bending, buckling and torsion derivations",
+        "publisher": "Cal Poly Humboldt / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      }
+    ],
+    "model": "Rectangle: Ix = b h³/12, Iy = h b³/12. Circle: Ix = Iy = πD⁴/64. Subtract a concentric void; Sx = Ix/(h/2), Sy = Iy/(b/2) (circle: c = D/2). Parallel axis I′ = Ic + A d².",
+    "limits": "Symmetric solid or concentric hollow ideal sections; no corner radii, composite materials, plastic section modulus or section rating. Mass moments of inertia are a different quantity."
+  },
+  {
+    "slug": "shaft-torsion-calculator",
+    "sources": [
+      {
+        "title": "Beam bending, buckling and torsion derivations",
+        "publisher": "Cal Poly Humboldt / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      }
+    ],
+    "model": "J = π(Do⁴ − Di⁴)/32; τ = T (Do/2)/J; θ = T L/(G J). θ is in radians; convert to degrees with 180/π.",
+    "limits": "Uniform circular or concentric annular elastic section under pure torque. No yielding, combined bending, fatigue, keyway, notch, critical speed or shaft sizing approval."
+  },
+  {
+    "slug": "static-kinetic-friction-calculator",
+    "sources": [
+      {
+        "title": "Static and kinetic friction models",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction"
+      }
+    ],
+    "model": "Static bound = μs N. At rest, fs = −Fapplied only when |Fapplied| ≤ μs N. Sliding friction = −sign(velocity) μk N; net horizontal force = Fapplied + fk.",
+    "limits": "Ideal Coulomb horizontal contact with known normal force and user-entered coefficients. No material lookup, vehicle braking, load securement, grip rating, rolling resistance or motion prediction."
+  },
+  {
+    "slug": "bolt-preload-torque-estimator",
+    "sources": [
+      {
+        "title": "Fastener Design Manual, torque derivations and limitations",
+        "publisher": "NASA Reference Publication 1228",
+        "href": "https://ntrs.nasa.gov/citations/19900009424"
+      },
+      {
+        "title": "Appendix A.2, torque-controlled preload variation (Eq. 24)",
+        "publisher": "NASA-STD-5020B",
+        "href": "https://standards.nasa.gov/node/254"
+      }
+    ],
+    "model": "T = K F d; F = T / (K d). d is nominal diameter in m, T in N·m and F in N. At fixed torque, modeled preload is inversely proportional to K.",
+    "limits": "Illustrative model only. No target preload, tightening recommendation, fastener capacity, joint design, installation instruction or compliance assertion. Use the applicable manufacturer procedure and qualified engineering review."
+  },
+  {
+    "slug": "bearing-l10-life-calculator",
+    "sources": [
+      {
+        "title": "Basic rating life and equivalent dynamic load",
+        "publisher": "Schaeffler medias",
+        "href": "https://medias.schaeffler.co.uk/en/knowledge-center/rolling-bearings/load-carrying-capacity-and-life"
+      },
+      {
+        "title": "Standardized bearing fatigue life models",
+        "publisher": "SKF Evolution",
+        "href": "https://evolution.skf.com/us/the-skf-formula/"
+      }
+    ],
+    "model": "L10 = (C/P)ᵖ million revolutions, p = 3 (ball) or 10/3 (roller); L10h = 1,000,000 L10 / (60 n).",
+    "limits": "Basic unadjusted fatigue rating only. Positive constant load and speed; no reliability modification, static capacity, speed rating, lubrication model or guaranteed service life."
+  },
+  {
+    "slug": "euler-column-buckling-calculator",
+    "sources": [
+      {
+        "title": "Effective length, elastic critical load and stress",
+        "publisher": "Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Strength_of_Materials/15%3A_Columns"
+      },
+      {
+        "title": "Beam bending, buckling and torsion derivations",
+        "publisher": "Cal Poly Humboldt / Engineering LibreTexts",
+        "href": "https://eng.libretexts.org/Courses/California_State_Polytechnic_University_Humboldt/Mechanical_Behavior_of_Material/Chapter_8%3A_Beam_Bending%2C_Buckling%2C_and_Torsion"
+      }
+    ],
+    "model": "Le = K L; r = √(I/A); λ = Le/r; Pcr = π² E I / Le²; σcr = Pcr/A.",
+    "limits": "Ideal straight slender elastic column; assumed constant section and axial compression. Yield comparison is not a code curve or safety factor; no allowable working load or structural design approval."
+  },
+  {
+    "slug": "mechanical-power-torque-rpm-calculator",
+    "sources": [
+      {
+        "title": "Work and power for rotational motion",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/10-8-work-and-power-for-rotational-motion"
+      },
+      {
+        "title": "Mechanical horsepower conversion",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9"
+      }
+    ],
+    "model": "ω = 2π n/60; P = T ω; T = P/ω; n = 60 P/(2π T). Mechanical hp = P/(550 × 0.3048 × 4.4482216152605).",
+    "limits": "Ideal instantaneous mechanical shaft power, same-axis signs, no speed-dependent torque limit, motor rating, drivetrain efficiency or electrical consumption implied."
+  },
+  {
+    "slug": "mass-moment-of-inertia-calculator",
+    "sources": [
+      {
+        "title": "Moment of inertia and rotational kinetic energy",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy"
+      },
+      {
+        "title": "Moments of inertia and parallel-axis theorem",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia"
+      }
+    ],
+    "model": "Centroidal I: disk/cylinder mR²/2, thin ring mR², solid sphere 2mR²/5, slender rod mL²/12. I = Ic + m d²; energy = I ω²/2.",
+    "limits": "Ideal uniform mass and named axis. No arbitrary CAD geometry, balancing, vibration, stress, shaft capacity or rotational safety limit. Do not confuse kg·m² mass inertia with mm⁴ area inertia."
+  }
+]

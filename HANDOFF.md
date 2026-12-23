@@ -1,6 +1,22 @@
 # Northward Meridian — Chat Handoff
 
-## Current handoff — GSC-2F candidate (December 22, 2026)
+## Current release status — December 23, 2026
+
+FOUNDATIONS-2 A–F accepted and committed at `c332a0189e7f414717a86d0c90746219dd719c84` (tree `7106715bd40ac728bab98ebc90786e1f188ff454`). Candidate: 322 guides / 321 tools (300/299 EN, 22/22 ES), expected 336 sitemap URLs. Owner combined E+F QA: 959 browser passes, 322 intentional skips, 322/322 structural and 321/321 functional coverage; F focused 33/33; manual acceptance YES. All 50 additions implemented, 1,106 new model tests. G registers five cohorts with unknown release dates pending verified deployment. Production remains 272/271 until verified. Run final full `npm run qa` before PR per AGENTS, hosted checks, then verify production and record actual UTC release date before collecting baseline or submitting approved URLs. DISTRIBUTION-1 is next; January 10 review unchanged.
+
+Earlier dated status sections below are historical where superseded.
+
+## Current handoff - FOUNDATIONS-2F candidate (December 22, 2026)
+
+D owner accepted and committed `83880c0677e6a994313ec0a67f81871c76e7b59d` (tree `24c72863fa172e595b93e145a445bfa9eacc2037`). E owner reported focused qualification passed and authorized F at tree `59bd78e8205c4b694dccb6b0f9f6193fb1768a13`; E commit pending at package generation. Full ordinary QA was intentionally deferred between E and F. F adds six finance and four reference products: all 50 planned additions implemented, 322 guides/321 tools (300/299 EN, 22/22 ES), expected sitemap 336. F 191 numerical/invariant tests and 1,952 regular tests passed in reconstruction; application dependencies absent. Run combined `npm run qa:affected -- --base 83880c0677e6a994313ec0a67f81871c76e7b59d --links` after F installation, then focused F three-engine matrix against the freshly built application; manual visual/editorial/source/print acceptance. See `FOUNDATIONS2_CHECKPOINT_F.md`. G completes GSC cohort and historical regression integration, final full release QA, CI, owner-approved production verification and IndexNow. Production remains 272/271 until deployment. DISTRIBUTION-1 begins December 23 independently of G completion. Earlier checkpoint status is historical.
+
+## FOUNDATIONS-2A production baseline and plan (December 22, 2026)
+
+GSC-2 completed and merged PR #25 at `01ff550ca66b914d51eb70f9f23628ccd1e6687b`, tree `d3d0c9eb26671ede31e834f3cdbe06cf5e427ed2`; owner local main clean and synchronized, local/remote feature branches deleted, post-merge review passed. See final acceptance in `GSC2_CHECKPOINT_F.md`. Production inventory remains 272 guides/271 tools (250/249 EN, 22/22 ES), 286 sitemap URLs. Vercel status for GSC-2 not independently confirmed. CONTENT-9 release receipt unchanged. Owner elected bounded FOUNDATIONS-2 development today before starting DISTRIBUTION-1 tomorrow, December 23; distribution must not be delayed by completion of the entire initiative. January 10, 2027 review unchanged.
+
+A proposes 50 distinct English reference products, no runtime changes: B math/statistics 14, C mechanical 10, D electrical 10, E thermal/fluid 6, F finance/reference 10; G integrated qualification and publication. Read `FOUNDATIONS2_CHECKPOINT_A.md` and `tests/fixtures/foundations2/plan.json` for the source/duplicate audit, exact route contract, examples and limits. A acceptance does not qualify any calculation. Extend GSC release registry at G without rewriting historical cohorts; record actual UTC publication date after verified deployment. Use DEV-2 local checkpoint/one release gates, no new infrastructure or dependencies. Existing distribution pilot, five optimization candidates, owner-local analytics, current privacy and QA requirements remain intact.
+
+## Historical handoff — GSC-2F candidate (December 22, 2026)
 
 Production/main recovery reference `747e75a101806a3ae9e37935a287e19f0a342074` (tree `057708aa94b19416f36ffccdd27617b8275dc566`), 272 guides / 271 tools, 286 sitemap URLs. CONTENT-9 complete; receipt in `CONTENT9_CHECKPOINT_H.md`. Owner E commit `4b453d3b4c4ec1d51bb353436628329cd9dcf2e7`, tree `8515dc9e80ca50dc5fa6c5f418ae5914ffc1db2a`: 84 Windows tests passed, one expected non-Windows skip, native Chromium/Firefox/WebKit file render at four widths passed; actual dashboards reconcile, all eight raw files preserved, owner visual acceptance. Owner PDF exposed print overlap and missing names; F corrects print, adds offline review and consolidates documentation. Final F Windows tests, print acceptance, full QA, PR/CI and merge remain pending; see `GSC2_CHECKPOINT_F.md`. No public runtime changes, new URLs or IndexNow. Do not treat this candidate as merged.
 

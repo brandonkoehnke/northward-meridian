@@ -5,7 +5,7 @@ export const manifest=JSON.parse(readFileSync(new URL('../../analytics/gsc-relea
 export const privateQuery='PRIVATE dashboard query </script><script>globalThis.compromised=true</script>';
 export const maliciousTitle='Title </script><script>globalThis.compromised=true</script>';
 export function dashboardFixture() {
-  const inventory=manifest.groups.flatMap(g=>g.routes).map((route,i)=>({url:CANONICAL+route,slug:route.split('/').at(-1),title:i===0?maliciousTitle:'Synthetic '+route,locale:route.startsWith('/es/')?'es':'en',clusters:['fixture',...(i%2?['overlap']:[])],published:'2026-12-01',revised:'2026-12-21',dateConflict:false,toolType:'calculator'}));
+  const inventory=manifest.groups.filter(g=>g.release!=='FOUNDATIONS-2').flatMap(g=>g.routes).map((route,i)=>({url:CANONICAL+route,slug:route.split('/').at(-1),title:i===0?maliciousTitle:'Synthetic '+route,locale:route.startsWith('/es/')?'es':'en',clusters:['fixture',...(i%2?['overlap']:[])],published:'2026-12-01',revised:'2026-12-21',dateConflict:false,toolType:'calculator'}));
   const targets=manifest.groups.find(g=>g.id==='CONTENT-9G-ES').routes.map(r=>CANONICAL+r);
   const old=manifest.groups.find(g=>g.id==='PRE-FOUNDATIONS-1').routes.slice(0,3).map(r=>CANONICAL+r);
   const metric=(keys,clicks,impressions,position)=>({keys,clicks,impressions,ctr:impressions?clicks/impressions:null,position:impressions?position:null});

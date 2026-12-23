@@ -4,6 +4,126 @@
   "note": "Source-level eligibility inventory, not proof of event delivery. Review after real local and controlled-stream checks; keep current with registry. Use only verified comparable cohorts.",
   "tools": [
     {
+      "slug": "investment-fee-impact-calculator",
+      "href": "/guides/investment-fee-impact-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "href": "/guides/annualized-investment-return-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "href": "/guides/dividend-reinvestment-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "href": "/guides/net-present-value-payback-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "href": "/guides/portfolio-allocation-rebalance-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "href": "/guides/fixed-rate-bond-price-yield-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "href": "/guides/engineering-unit-conversion-workbench",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "href": "/guides/dimensional-analysis-checker",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "href": "/guides/date-elapsed-time-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "href": "/guides/fuel-economy-consumption-converter",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2F-qualification"
+    },
+    {
       "slug": "15-vs-30-year-mortgage-calculator",
       "href": "/guides/15-vs-30-year-mortgage-calculator",
       "locale": "en",
@@ -74,6 +194,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "href": "/guides/ac-single-three-phase-power-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
     },
     {
       "slug": "adc-resolution-range-calculator",
@@ -196,6 +328,30 @@
       "runtimeVerification": "pending-FOUNDATIONS-1B2-owner-qualification"
     },
     {
+      "slug": "area-moment-of-inertia-calculator",
+      "href": "/guides/area-moment-of-inertia-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "href": "/guides/area-volume-surface-area-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "audio-pcm-storage-calculator",
       "href": "/guides/audio-pcm-storage-calculator",
       "locale": "en",
@@ -292,6 +448,54 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "battery-series-parallel-calculator",
+      "href": "/guides/battery-series-parallel-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "href": "/guides/beam-deflection-bending-stress-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "href": "/guides/bearing-l10-life-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "href": "/guides/bernoulli-pressure-velocity-head-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
       "slug": "binary-hex-ieee754-inspector",
       "href": "/guides/binary-hex-ieee754-inspector",
       "locale": "en",
@@ -302,6 +506,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9C-qualification"
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "href": "/guides/bolt-preload-torque-estimator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "bulk-buying-spoilage-break-even",
@@ -628,6 +844,18 @@
       "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
+      "slug": "confidence-interval-calculator",
+      "href": "/guides/confidence-interval-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "costo-aire-acondicionado-ventana-vs-portatil",
       "href": "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
       "locale": "es",
@@ -748,6 +976,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "href": "/guides/dc-ac-voltage-drop-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
       "slug": "debt-consolidation-cost-calculator",
       "href": "/guides/debt-consolidation-cost-calculator",
       "locale": "en",
@@ -782,6 +1022,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "href": "/guides/descriptive-statistics-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "digital-logic-level-compatibility-checker",
@@ -1010,6 +1262,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "href": "/guides/euler-column-buckling-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "ev-charging-per-minute-vs-kwh",
@@ -1744,6 +2008,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "href": "/guides/linear-bilinear-interpolation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "href": "/guides/linear-equation-system-solver",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "href": "/guides/linear-regression-correlation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "loan-amortization-extra-payment-calculator",
       "href": "/guides/loan-amortization-extra-payment-calculator",
       "locale": "en",
@@ -1778,6 +2078,42 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "href": "/guides/mass-moment-of-inertia-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "href": "/guides/measurement-uncertainty-propagation-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "href": "/guides/mechanical-power-torque-rpm-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "mejorar-router-o-plan-internet",
@@ -1924,6 +2260,18 @@
       "runtimeVerification": "pending-CONTENT-9E-qualification"
     },
     {
+      "slug": "ohms-law-power-calculator",
+      "href": "/guides/ohms-law-power-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
       "slug": "opportunity-cost-calculator",
       "href": "/guides/opportunity-cost-calculator",
       "locale": "en",
@@ -1996,6 +2344,18 @@
       "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
+      "slug": "percentage-change-difference-calculator",
+      "href": "/guides/percentage-change-difference-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "phone-trade-in-vs-private-sale",
       "href": "/guides/phone-trade-in-vs-private-sale",
       "locale": "en",
@@ -2032,6 +2392,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "pipe-pressure-loss-calculator",
+      "href": "/guides/pipe-pressure-loss-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
       "slug": "portable-power-station-shuts-off-with-battery-left",
       "href": "/guides/portable-power-station-shuts-off-with-battery-left",
       "locale": "en",
@@ -2054,6 +2426,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "href": "/guides/power-factor-correction-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
     },
     {
       "slug": "precheck-global-entry-nexus-clear-comparacion",
@@ -2116,6 +2500,18 @@
       "runtimeVerification": "pending-CONTENT-9G-qualification"
     },
     {
+      "slug": "process-capability-cp-cpk-calculator",
+      "href": "/guides/process-capability-cp-cpk-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "production-line-bottleneck-calculator",
       "href": "/guides/production-line-bottleneck-calculator",
       "locale": "en",
@@ -2164,6 +2560,18 @@
       "runtimeVerification": "pending-CONTENT-9D-qualification"
     },
     {
+      "slug": "pump-hydraulic-power-calculator",
+      "href": "/guides/pump-hydraulic-power-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
       "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "locale": "es",
@@ -2186,6 +2594,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9B-qualification"
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "href": "/guides/ratio-proportion-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "rc-time-constant-settling-calculator",
@@ -2416,6 +2836,30 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "href": "/guides/reynolds-number-flow-regime-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "href": "/guides/rms-peak-peak-to-peak-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
       "slug": "roof-rack-gas-mileage-cost",
       "href": "/guides/roof-rack-gas-mileage-cost",
       "locale": "en",
@@ -2452,6 +2896,18 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "sample-size-margin-of-error-calculator",
+      "href": "/guides/sample-size-margin-of-error-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
+    },
+    {
       "slug": "sampling-aliasing-demonstrator",
       "href": "/guides/sampling-aliasing-demonstrator",
       "locale": "en",
@@ -2474,6 +2930,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-FOUNDATIONS-1B1-local-qualification"
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "href": "/guides/sensible-latent-heat-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
     },
     {
       "slug": "sensor-two-point-calibration-calculator",
@@ -2500,6 +2968,42 @@
       "runtimeVerification": "pending-GROWTH-2-qualification"
     },
     {
+      "slug": "series-parallel-capacitance-calculator",
+      "href": "/guides/series-parallel-capacitance-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "href": "/guides/series-parallel-resistance-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "href": "/guides/series-rlc-impedance-resonance-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
       "slug": "severance-runway-calculator",
       "href": "/guides/severance-runway-calculator",
       "locale": "en",
@@ -2510,6 +3014,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9F-qualification"
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "href": "/guides/shaft-torsion-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
     },
     {
       "slug": "shipping-box-fit-dim-optimizer",
@@ -2558,6 +3074,18 @@
       "resetEvidence": "not-identified",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "href": "/guides/significant-figures-rounding-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "size-on-disk-larger-than-file-size",
@@ -2644,6 +3172,30 @@
       "runtimeVerification": "pending-CONTENT-9B-qualification"
     },
     {
+      "slug": "static-kinetic-friction-calculator",
+      "href": "/guides/static-kinetic-friction-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "href": "/guides/stress-strain-youngs-modulus-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2C-qualification"
+    },
+    {
       "slug": "tengo-que-comprar-extras-concesionario",
       "href": "/es/guides/tengo-que-comprar-extras-concesionario",
       "locale": "es",
@@ -2690,6 +3242,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9D-qualification"
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "href": "/guides/thermal-resistance-conduction-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2E-qualification"
     },
     {
       "slug": "thermocouple-mv-temperature-calculator",
@@ -2798,6 +3362,30 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-CONTENT-9G-qualification"
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "href": "/guides/transformer-turns-ratio-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2D-qualification"
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "href": "/guides/triangle-geometry-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "uart-baud-rate-clock-tolerance-checker",
@@ -3098,6 +3686,18 @@
       "resetEvidence": "source-candidate",
       "pilot": false,
       "runtimeVerification": "pending-GROWTH-2-qualification"
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "href": "/guides/weighted-average-calculator",
+      "locale": "en",
+      "toolType": "calculator",
+      "startEligibility": "registered tool; trusted interaction",
+      "resultEvidence": "source-candidate",
+      "exportEvidence": "source-candidate",
+      "resetEvidence": "source-candidate",
+      "pilot": false,
+      "runtimeVerification": "pending-FOUNDATIONS-2B-qualification"
     },
     {
       "slug": "what-freelance-hourly-rate-equals-my-salary",

@@ -8,6 +8,86 @@
   },
   "guides": [
     {
+      "slug": "investment-fee-impact-calculator",
+      "href": "/guides/investment-fee-impact-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "href": "/guides/annualized-investment-return-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "href": "/guides/dividend-reinvestment-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "href": "/guides/net-present-value-payback-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "href": "/guides/portfolio-allocation-rebalance-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "href": "/guides/fixed-rate-bond-price-yield-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "href": "/guides/engineering-unit-conversion-workbench",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "href": "/guides/dimensional-analysis-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "href": "/guides/date-elapsed-time-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "href": "/guides/fuel-economy-consumption-converter",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
       "slug": "15-vs-30-year-mortgage-calculator",
       "href": "/guides/15-vs-30-year-mortgage-calculator",
       "locale": "en",
@@ -53,6 +133,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "ac-single-three-phase-power-calculator",
+      "href": "/guides/ac-single-three-phase-power-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {
@@ -136,6 +224,22 @@
       "reviews": []
     },
     {
+      "slug": "area-moment-of-inertia-calculator",
+      "href": "/guides/area-moment-of-inertia-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "area-volume-surface-area-calculator",
+      "href": "/guides/area-volume-surface-area-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "audio-pcm-storage-calculator",
       "href": "/guides/audio-pcm-storage-calculator",
       "locale": "en",
@@ -200,11 +304,51 @@
       "reviews": []
     },
     {
+      "slug": "battery-series-parallel-calculator",
+      "href": "/guides/battery-series-parallel-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "beam-deflection-bending-stress-calculator",
+      "href": "/guides/beam-deflection-bending-stress-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "bearing-l10-life-calculator",
+      "href": "/guides/bearing-l10-life-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "bernoulli-pressure-velocity-head-calculator",
+      "href": "/guides/bernoulli-pressure-velocity-head-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "binary-hex-ieee754-inspector",
       "href": "/guides/binary-hex-ieee754-inspector",
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review reference conventions, source revisions, entered limits and screening boundaries; no device, installation or calibration certification.",
+      "reviews": []
+    },
+    {
+      "slug": "bolt-preload-torque-estimator",
+      "href": "/guides/bolt-preload-torque-estimator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -424,6 +568,14 @@
       "reviews": []
     },
     {
+      "slug": "confidence-interval-calculator",
+      "href": "/guides/confidence-interval-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "costo-aire-acondicionado-ventana-vs-portatil",
       "href": "/es/guides/costo-aire-acondicionado-ventana-vs-portatil",
       "locale": "es",
@@ -504,6 +656,14 @@
       "reviews": []
     },
     {
+      "slug": "dc-ac-voltage-drop-calculator",
+      "href": "/guides/dc-ac-voltage-drop-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "debt-consolidation-cost-calculator",
       "href": "/guides/debt-consolidation-cost-calculator",
       "locale": "en",
@@ -525,6 +685,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "descriptive-statistics-calculator",
+      "href": "/guides/descriptive-statistics-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -685,6 +853,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Technology, product, workflow, economics or other variable assumptions; conservative default until claim review.",
+      "reviews": []
+    },
+    {
+      "slug": "euler-column-buckling-calculator",
+      "href": "/guides/euler-column-buckling-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -1176,6 +1352,30 @@
       "reviews": []
     },
     {
+      "slug": "linear-bilinear-interpolation-calculator",
+      "href": "/guides/linear-bilinear-interpolation-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
+      "slug": "linear-equation-system-solver",
+      "href": "/guides/linear-equation-system-solver",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
+      "slug": "linear-regression-correlation-calculator",
+      "href": "/guides/linear-regression-correlation-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "loan-amortization-extra-payment-calculator",
       "href": "/guides/loan-amortization-extra-payment-calculator",
       "locale": "en",
@@ -1197,6 +1397,30 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "mass-moment-of-inertia-calculator",
+      "href": "/guides/mass-moment-of-inertia-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "measurement-uncertainty-propagation-calculator",
+      "href": "/guides/measurement-uncertainty-propagation-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
+      "slug": "mechanical-power-torque-rpm-calculator",
+      "href": "/guides/mechanical-power-torque-rpm-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -1296,6 +1520,14 @@
       "reviews": []
     },
     {
+      "slug": "ohms-law-power-calculator",
+      "href": "/guides/ohms-law-power-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "opportunity-cost-calculator",
       "href": "/guides/opportunity-cost-calculator",
       "locale": "en",
@@ -1344,6 +1576,14 @@
       "reviews": []
     },
     {
+      "slug": "percentage-change-difference-calculator",
+      "href": "/guides/percentage-change-difference-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "phone-trade-in-vs-private-sale",
       "href": "/guides/phone-trade-in-vs-private-sale",
       "locale": "en",
@@ -1368,6 +1608,14 @@
       "reviews": []
     },
     {
+      "slug": "pipe-pressure-loss-calculator",
+      "href": "/guides/pipe-pressure-loss-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "portable-power-station-shuts-off-with-battery-left",
       "href": "/guides/portable-power-station-shuts-off-with-battery-left",
       "locale": "en",
@@ -1381,6 +1629,14 @@
       "locale": "en",
       "tier": "critical",
       "riskReason": "Volatile fee, government/travel rule, eligibility or institution-specific policy; verify applicable primary source.",
+      "reviews": []
+    },
+    {
+      "slug": "power-factor-correction-calculator",
+      "href": "/guides/power-factor-correction-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
       "reviews": []
     },
     {
@@ -1424,6 +1680,14 @@
       "reviews": []
     },
     {
+      "slug": "process-capability-cp-cpk-calculator",
+      "href": "/guides/process-capability-cp-cpk-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "production-line-bottleneck-calculator",
       "href": "/guides/production-line-bottleneck-calculator",
       "locale": "en",
@@ -1456,6 +1720,14 @@
       "reviews": []
     },
     {
+      "slug": "pump-hydraulic-power-calculator",
+      "href": "/guides/pump-hydraulic-power-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "href": "/es/guides/que-pasa-si-debo-mas-de-lo-que-vale-mi-carro",
       "locale": "es",
@@ -1469,6 +1741,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Review source versions, explicit user-entered assumptions and model boundaries; no hardware compatibility, capacity or service guarantee.",
+      "reviews": []
+    },
+    {
+      "slug": "ratio-proportion-calculator",
+      "href": "/guides/ratio-proportion-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -1624,6 +1904,22 @@
       "reviews": []
     },
     {
+      "slug": "reynolds-number-flow-regime-calculator",
+      "href": "/guides/reynolds-number-flow-regime-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "rms-peak-peak-to-peak-calculator",
+      "href": "/guides/rms-peak-peak-to-peak-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "roof-rack-gas-mileage-cost",
       "href": "/guides/roof-rack-gas-mileage-cost",
       "locale": "en",
@@ -1648,6 +1944,14 @@
       "reviews": []
     },
     {
+      "slug": "sample-size-margin-of-error-calculator",
+      "href": "/guides/sample-size-margin-of-error-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
+      "reviews": []
+    },
+    {
       "slug": "sampling-aliasing-demonstrator",
       "href": "/guides/sampling-aliasing-demonstrator",
       "locale": "en",
@@ -1661,6 +1965,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Assumption-based financial calculation: review rate conventions, timing, inverse bounds, source limitations and no-advice framing; no live rate or tax-law data.",
+      "reviews": []
+    },
+    {
+      "slug": "sensible-latent-heat-calculator",
+      "href": "/guides/sensible-latent-heat-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
       "reviews": []
     },
     {
@@ -1680,11 +1992,43 @@
       "reviews": []
     },
     {
+      "slug": "series-parallel-capacitance-calculator",
+      "href": "/guides/series-parallel-capacitance-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "href": "/guides/series-parallel-resistance-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "series-rlc-impedance-resonance-calculator",
+      "href": "/guides/series-rlc-impedance-resonance-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
       "slug": "severance-runway-calculator",
       "href": "/guides/severance-runway-calculator",
       "locale": "en",
       "tier": "high",
       "riskReason": "Review source support, quoted rates, benefits or tax assumptions, and decision limits; no eligibility, tax filing, financial recommendation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "shaft-torsion-calculator",
+      "href": "/guides/shaft-torsion-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
       "reviews": []
     },
     {
@@ -1717,6 +2061,14 @@
       "locale": "en",
       "tier": "high",
       "riskReason": "Consequential safety, legal, regulatory, financial, insurance, incentive or service-rule assumptions; review primary sources.",
+      "reviews": []
+    },
+    {
+      "slug": "significant-figures-rounding-calculator",
+      "href": "/guides/significant-figures-rounding-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -1776,6 +2128,22 @@
       "reviews": []
     },
     {
+      "slug": "static-kinetic-friction-calculator",
+      "href": "/guides/static-kinetic-friction-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
+      "slug": "stress-strain-youngs-modulus-calculator",
+      "href": "/guides/stress-strain-youngs-modulus-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review mechanical model applicability, engineering units, source support and safety boundaries; not design approval.",
+      "reviews": []
+    },
+    {
       "slug": "tengo-que-comprar-extras-concesionario",
       "href": "/es/guides/tengo-que-comprar-extras-concesionario",
       "locale": "es",
@@ -1805,6 +2173,14 @@
       "locale": "en",
       "tier": "moderate",
       "riskReason": "Review engineering assumptions, unit conventions, source revisions and screening limitations; no equipment sizing or safety certification.",
+      "reviews": []
+    },
+    {
+      "slug": "thermal-resistance-conduction-calculator",
+      "href": "/guides/thermal-resistance-conduction-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review thermal/fluid model applicability, material properties, units and safety boundaries; not design or equipment approval.",
       "reviews": []
     },
     {
@@ -1877,6 +2253,22 @@
       "locale": "es",
       "tier": "high",
       "riskReason": "Review source support, entered quote terms, model limits and localization; no financial, health, legal, safety or eligibility determination.",
+      "reviews": []
+    },
+    {
+      "slug": "transformer-turns-ratio-calculator",
+      "href": "/guides/transformer-turns-ratio-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review electrical model applicability, units, source support and safety boundaries; not installation or equipment approval.",
+      "reviews": []
+    },
+    {
+      "slug": "triangle-geometry-calculator",
+      "href": "/guides/triangle-geometry-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {
@@ -2077,6 +2469,14 @@
       "locale": "en",
       "tier": "evergreen",
       "riskReason": "Predominantly stable calculation or geometry; verify assumptions, model boundaries and safety caveats; escalate if claims change.",
+      "reviews": []
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "href": "/guides/weighted-average-calculator",
+      "locale": "en",
+      "tier": "evergreen",
+      "riskReason": "Review calculation conventions, model assumptions and source support; no safety, quality or statistical certification.",
       "reviews": []
     },
     {

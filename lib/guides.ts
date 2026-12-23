@@ -26,6 +26,1405 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "investment-fee-impact-calculator",
+    title: "Investment Fee Impact and Expense Ratio Calculator",
+    description: "Compare annual investment fees using identical gross returns, contributions and starting balances, including cumulative fees and ending balance drag.",
+    category: "Personal Finance",
+    href: "/guides/investment-fee-impact-calculator",
+    locale: "en",
+    tags: [
+      "investment fee impact calculator",
+      "investment fee impact and expense ratio calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "A $10,000 investment growing 10% for one year ends at $11,000 without fees and $10,890 with a 1% fee applied after growth. The fee is $110.",
+    tool: {
+      anchor: "nm-investment-fee-impact-calculator",
+      type: "calculator",
+      name: "Investment Fee Impact and Expense Ratio Calculator",
+      description: "Compare annual investment fees using identical gross returns, contributions and starting balances, including cumulative fees and ending balance drag."
+    }
+  },
+  {
+    slug: "annualized-investment-return-calculator",
+    title: "Annualized Return and CAGR Calculator",
+    description: "Calculate compound annualized return from endpoints, or solve ending value or elapsed years without external cash flows.",
+    category: "Personal Finance",
+    href: "/guides/annualized-investment-return-calculator",
+    locale: "en",
+    tags: [
+      "annualized investment return calculator",
+      "annualized return and cagr calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "Growth from $1,000 to $1,210 over two years equals a 21% total return and a 10% compound annualized return.",
+    tool: {
+      anchor: "nm-annualized-investment-return-calculator",
+      type: "calculator",
+      name: "Annualized Return and CAGR Calculator",
+      description: "Calculate compound annualized return from endpoints, or solve ending value or elapsed years without external cash flows."
+    }
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    title: "Dividend Reinvestment and Share Count Calculator",
+    description: "Compare a specified sequence of cash dividends and reinvestment prices with retaining distributions in cash.",
+    category: "Personal Finance",
+    href: "/guides/dividend-reinvestment-calculator",
+    locale: "en",
+    tags: [
+      "dividend reinvestment calculator",
+      "dividend reinvestment and share count calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "100 shares receiving $1 per share at a $20 reinvestment price acquire 5 shares. At a final price of $20, both paths are worth $2,100, with different share and cash balances.",
+    tool: {
+      anchor: "nm-dividend-reinvestment-calculator",
+      type: "calculator",
+      name: "Dividend Reinvestment and Share Count Calculator",
+      description: "Compare a specified sequence of cash dividends and reinvestment prices with retaining distributions in cash."
+    }
+  },
+  {
+    slug: "net-present-value-payback-calculator",
+    title: "Net Present Value and Discounted Payback Calculator",
+    description: "Discount uneven periodic cash flows to time zero and identify the first whole-period discounted payback, including later reversals.",
+    category: "Personal Finance",
+    href: "/guides/net-present-value-payback-calculator",
+    locale: "en",
+    tags: [
+      "net present value payback calculator",
+      "net present value and discounted payback calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "An initial outlay of $100 followed by $60 at the end of each of two periods, discounted at 10% per period, has NPV about $4.132231 and first discounted payback at period 2.",
+    tool: {
+      anchor: "nm-net-present-value-payback-calculator",
+      type: "calculator",
+      name: "Net Present Value and Discounted Payback Calculator",
+      description: "Discount uneven periodic cash flows to time zero and identify the first whole-period discounted payback, including later reversals."
+    }
+  },
+  {
+    slug: "portfolio-allocation-rebalance-calculator",
+    title: "Portfolio Allocation and Rebalancing Calculator",
+    description: "Compare current portfolio amounts with user-entered target weights and new cash, using conserved cent-level adjustments.",
+    category: "Personal Finance",
+    href: "/guides/portfolio-allocation-rebalance-calculator",
+    locale: "en",
+    tags: [
+      "portfolio allocation rebalance calculator",
+      "portfolio allocation and rebalancing calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "For $800 and $200 current amounts, a 60%/40% target and no additional cash give targets $600/$400 and signed adjustments -$200/+$200.",
+    tool: {
+      anchor: "nm-portfolio-allocation-rebalance-calculator",
+      type: "calculator",
+      name: "Portfolio Allocation and Rebalancing Calculator",
+      description: "Compare current portfolio amounts with user-entered target weights and new cash, using conserved cent-level adjustments."
+    }
+  },
+  {
+    slug: "fixed-rate-bond-price-yield-calculator",
+    title: "Fixed-Rate Bond Price and Yield to Maturity Calculator",
+    description: "Price regular fixed-rate bonds on a coupon date, or solve nominal annual yield to maturity from an entered price.",
+    category: "Personal Finance",
+    href: "/guides/fixed-rate-bond-price-yield-calculator",
+    locale: "en",
+    tags: [
+      "fixed rate bond price yield calculator",
+      "fixed-rate bond price and yield to maturity calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "A $1,000 face-value bond with a 5% annual coupon, three remaining annual payments and a 5% nominal annual yield has a price of $1,000.",
+    tool: {
+      anchor: "nm-fixed-rate-bond-price-yield-calculator",
+      type: "calculator",
+      name: "Fixed-Rate Bond Price and Yield to Maturity Calculator",
+      description: "Price regular fixed-rate bonds on a coupon date, or solve nominal annual yield to maturity from an entered price."
+    }
+  },
+  {
+    slug: "engineering-unit-conversion-workbench",
+    title: "Engineering Unit Conversion Workbench",
+    description: "Convert within curated engineering quantity groups using SI and US customary factors, with separate absolute temperature and difference modes.",
+    category: "Engineering",
+    href: "/guides/engineering-unit-conversion-workbench",
+    locale: "en",
+    tags: [
+      "engineering unit conversion workbench",
+      "engineering unit conversion workbench",
+      "measurement-reference"
+    ],
+    published: true,
+    clusters: [
+      "measurement-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "1 international inch = 25.4 mm; 1 square foot = 0.09290304 m^2; 32 deg F = 0 deg C, while a difference of 18 deg F = 10 K.",
+    tool: {
+      anchor: "nm-engineering-unit-conversion-workbench",
+      type: "calculator",
+      name: "Engineering Unit Conversion Workbench",
+      description: "Convert within curated engineering quantity groups using SI and US customary factors, with separate absolute temperature and difference modes."
+    }
+  },
+  {
+    slug: "dimensional-analysis-checker",
+    title: "Dimensional Analysis and Unit Consistency Checker",
+    description: "Check whether two structured products of SI unit factors have identical base dimension exponents.",
+    category: "Engineering",
+    href: "/guides/dimensional-analysis-checker",
+    locale: "en",
+    tags: [
+      "dimensional analysis checker",
+      "dimensional analysis and unit consistency checker",
+      "measurement-reference"
+    ],
+    published: true,
+    clusters: [
+      "measurement-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "kg m s^-2 has the same dimensions as N. kg m^2 s^-2 has the dimensions of energy and does not match N.",
+    tool: {
+      anchor: "nm-dimensional-analysis-checker",
+      type: "calculator",
+      name: "Dimensional Analysis and Unit Consistency Checker",
+      description: "Check whether two structured products of SI unit factors have identical base dimension exponents."
+    }
+  },
+  {
+    slug: "date-elapsed-time-calculator",
+    title: "Date Difference and Elapsed Days Calculator",
+    description: "Count signed elapsed civil days, inclusive dates or add and subtract whole calendar days using the proleptic Gregorian calendar.",
+    category: "Education",
+    href: "/guides/date-elapsed-time-calculator",
+    locale: "en",
+    tags: [
+      "date elapsed time calculator",
+      "date difference and elapsed days calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "February 28, 2024 to March 1, 2024 spans 2 elapsed civil days and includes 3 calendar dates because February 29 is a leap day.",
+    tool: {
+      anchor: "nm-date-elapsed-time-calculator",
+      type: "calculator",
+      name: "Date Difference and Elapsed Days Calculator",
+      description: "Count signed elapsed civil days, inclusive dates or add and subtract whole calendar days using the proleptic Gregorian calendar."
+    }
+  },
+  {
+    slug: "fuel-economy-consumption-converter",
+    title: "Fuel Economy and Consumption Converter",
+    description: "Convert US and Imperial mpg, km per liter and liters per 100 km, and estimate fuel for a specified distance.",
+    category: "Automotive",
+    href: "/guides/fuel-economy-consumption-converter",
+    locale: "en",
+    tags: [
+      "fuel economy consumption converter",
+      "fuel economy and consumption converter",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "25 US mpg is about 9.408583 L/100 km; a 100-mile trip at that economy uses 4 US liquid gallons.",
+    tool: {
+      anchor: "nm-fuel-economy-consumption-converter",
+      type: "calculator",
+      name: "Fuel Economy and Consumption Converter",
+      description: "Convert US and Imperial mpg, km per liter and liters per 100 km, and estimate fuel for a specified distance."
+    }
+  },
+  {
+    slug: "sensible-latent-heat-calculator",
+    title: "Sensible and Latent Heat Energy Calculator",
+    description: "Calculate sensible or latent heat, signed energy transfer and ideal time at a specified net heating or cooling power.",
+    category: "Engineering",
+    href: "/guides/sensible-latent-heat-calculator",
+    locale: "en",
+    tags: [
+      "sensible latent heat calculator",
+      "sensible and latent heat energy calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "For 2 kg with c = 4,180 J/(kg·K) and ΔT = 10 K, the energy is 83,600 J (83.6 kJ). At 1,000 W net thermal power, the ideal duration is 83.6 s.",
+    tool: {
+      anchor: "nm-sensible-latent-heat-calculator",
+      type: "calculator",
+      name: "Sensible and Latent Heat Energy Calculator",
+      description: "Calculate sensible or latent heat, signed energy transfer and ideal time at a specified net heating or cooling power."
+    }
+  },
+  {
+    slug: "thermal-resistance-conduction-calculator",
+    title: "Thermal Resistance and Steady Conduction Calculator",
+    description: "Estimate steady conduction through one or more equal-area planar layers, including interface temperatures and heat flux.",
+    category: "Engineering",
+    href: "/guides/thermal-resistance-conduction-calculator",
+    locale: "en",
+    tags: [
+      "thermal resistance conduction calculator",
+      "thermal resistance and steady conduction calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "A 0.1 m layer at k = 0.05 W/(m·K) has area-normalized resistance 2 m²·K/W. With area 2 m² and 20 K surface difference, Rtotal = 1 K/W and heat flow = 20 W.",
+    tool: {
+      anchor: "nm-thermal-resistance-conduction-calculator",
+      type: "calculator",
+      name: "Thermal Resistance and Steady Conduction Calculator",
+      description: "Estimate steady conduction through one or more equal-area planar layers, including interface temperatures and heat flux."
+    }
+  },
+  {
+    slug: "reynolds-number-flow-regime-calculator",
+    title: "Reynolds Number and Pipe Flow Regime Calculator",
+    description: "Calculate the dimensionless Reynolds number from mean velocity or flow and dynamic or kinematic viscosity, with indicative circular-pipe regimes.",
+    category: "Engineering",
+    href: "/guides/reynolds-number-flow-regime-calculator",
+    locale: "en",
+    tags: [
+      "reynolds number flow regime calculator",
+      "reynolds number and pipe flow regime calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "At density 1,000 kg/m³, mean speed 0.2 m/s, internal diameter 0.05 m and dynamic viscosity 0.001 Pa·s, Re = 10,000 (turbulent range).",
+    tool: {
+      anchor: "nm-reynolds-number-flow-regime-calculator",
+      type: "calculator",
+      name: "Reynolds Number and Pipe Flow Regime Calculator",
+      description: "Calculate the dimensionless Reynolds number from mean velocity or flow and dynamic or kinematic viscosity, with indicative circular-pipe regimes."
+    }
+  },
+  {
+    slug: "bernoulli-pressure-velocity-head-calculator",
+    title: "Bernoulli Pressure, Velocity and Elevation Calculator",
+    description: "Solve ideal point-2 pressure, speed or elevation from Bernoulli’s equation, with an optional circular-pipe continuity mode.",
+    category: "Engineering",
+    href: "/guides/bernoulli-pressure-velocity-head-calculator",
+    locale: "en",
+    tags: [
+      "bernoulli pressure velocity head calculator",
+      "bernoulli pressure, velocity and elevation calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "At equal elevations, density 1,000 kg/m³ and speeds 1 and 3 m/s, the ideal pressure change is −4 kPa. An initial 100 kPa gauge pressure becomes 96 kPa gauge.",
+    tool: {
+      anchor: "nm-bernoulli-pressure-velocity-head-calculator",
+      type: "calculator",
+      name: "Bernoulli Pressure, Velocity and Elevation Calculator",
+      description: "Solve ideal point-2 pressure, speed or elevation from Bernoulli’s equation, with an optional circular-pipe continuity mode."
+    }
+  },
+  {
+    slug: "pipe-pressure-loss-calculator",
+    title: "Pipe Pressure Loss and Head Loss Calculator",
+    description: "Estimate straight-pipe friction and fitting losses with an entered Darcy factor or the developed laminar circular-pipe relation.",
+    category: "Engineering",
+    href: "/guides/pipe-pressure-loss-calculator",
+    locale: "en",
+    tags: [
+      "pipe pressure loss calculator",
+      "pipe pressure loss and head loss calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "With Darcy f = 0.02, length 10 m, diameter 0.05 m, density 1,000 kg/m³, speed 2 m/s and ΣK = 1, major loss is 8,000 Pa, fitting loss is 2,000 Pa and total loss is 10,000 Pa.",
+    tool: {
+      anchor: "nm-pipe-pressure-loss-calculator",
+      type: "calculator",
+      name: "Pipe Pressure Loss and Head Loss Calculator",
+      description: "Estimate straight-pipe friction and fitting losses with an entered Darcy factor or the developed laminar circular-pipe relation."
+    }
+  },
+  {
+    slug: "pump-hydraulic-power-calculator",
+    title: "Pump Hydraulic Power, Head and Efficiency Calculator",
+    description: "Convert positive pump flow and total head or pressure-equivalent rise into hydraulic, shaft and optional motor electrical input power.",
+    category: "Engineering",
+    href: "/guides/pump-hydraulic-power-calculator",
+    locale: "en",
+    tags: [
+      "pump hydraulic power calculator",
+      "pump hydraulic power, head and efficiency calculator",
+      "thermal-fluid-reference"
+    ],
+    published: true,
+    clusters: [
+      "thermal-fluid-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking thermal and fluid mechanics scenarios.",
+    bottomLine: "With 0.01 m³/s flow and a 100 kPa total pressure-equivalent rise, hydraulic power is 1,000 W. At 80% pump efficiency, shaft power is 1,250 W. At 90% motor efficiency, electrical input is about 1,388.89 W.",
+    tool: {
+      anchor: "nm-pump-hydraulic-power-calculator",
+      type: "calculator",
+      name: "Pump Hydraulic Power, Head and Efficiency Calculator",
+      description: "Convert positive pump flow and total head or pressure-equivalent rise into hydraulic, shaft and optional motor electrical input power."
+    }
+  },
+  {
+    slug: "ohms-law-power-calculator",
+    title: "Ohm's Law and DC Power Calculator",
+    description: "Solve voltage, current, resistance and dissipated DC power from any of six supported known pairs for a positive ideal resistance.",
+    category: "Engineering",
+    href: "/guides/ohms-law-power-calculator",
+    locale: "en",
+    tags: [
+      "ohms law power calculator",
+      "ohm's law and dc power calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "12 V across a 6 Ω resistor produces 2 A and 24 W in the ideal model.",
+    tool: {
+      anchor: "nm-ohms-law-power-calculator",
+      type: "calculator",
+      name: "Ohm's Law and DC Power Calculator",
+      description: "Solve voltage, current, resistance and dissipated DC power from any of six supported known pairs for a positive ideal resistance."
+    }
+  },
+  {
+    slug: "series-parallel-resistance-calculator",
+    title: "Series and Parallel Resistor Calculator",
+    description: "Compare equivalent series and parallel resistance and inspect each resistor’s ideal voltage, current and power.",
+    category: "Engineering",
+    href: "/guides/series-parallel-resistance-calculator",
+    locale: "en",
+    tags: [
+      "series parallel resistance calculator",
+      "series and parallel resistor calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "100 Ω and 200 Ω yield 300 Ω in series or 66.666667 Ω in parallel. At 12 V the total currents are 0.04 A and 0.18 A respectively.",
+    tool: {
+      anchor: "nm-series-parallel-resistance-calculator",
+      type: "calculator",
+      name: "Series and Parallel Resistor Calculator",
+      description: "Compare equivalent series and parallel resistance and inspect each resistor’s ideal voltage, current and power."
+    }
+  },
+  {
+    slug: "series-parallel-capacitance-calculator",
+    title: "Series and Parallel Capacitance Calculator",
+    description: "Calculate equivalent capacitance in series and parallel, ideal equilibrium voltage, charge and stored energy.",
+    category: "Engineering",
+    href: "/guides/series-parallel-capacitance-calculator",
+    locale: "en",
+    tags: [
+      "series parallel capacitance calculator",
+      "series and parallel capacitance calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "10 µF and 20 µF give 6.666667 µF in series or 30 µF in parallel. At 12 V the series voltages are 8 V and 4 V.",
+    tool: {
+      anchor: "nm-series-parallel-capacitance-calculator",
+      type: "calculator",
+      name: "Series and Parallel Capacitance Calculator",
+      description: "Calculate equivalent capacitance in series and parallel, ideal equilibrium voltage, charge and stored energy."
+    }
+  },
+  {
+    slug: "ac-single-three-phase-power-calculator",
+    title: "Single- and Three-Phase AC Power Calculator",
+    description: "Calculate real, reactive and apparent AC power or infer line current for sinusoidal single-phase and balanced three-phase loads.",
+    category: "Engineering",
+    href: "/guides/ac-single-three-phase-power-calculator",
+    locale: "en",
+    tags: [
+      "ac single three phase power calculator",
+      "single- and three-phase ac power calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "400 V line-to-line, 10 A and 0.8 lagging power factor give 6,928.203 VA, 5,542.563 W and 4,156.922 var.",
+    tool: {
+      anchor: "nm-ac-single-three-phase-power-calculator",
+      type: "calculator",
+      name: "Single- and Three-Phase AC Power Calculator",
+      description: "Calculate real, reactive and apparent AC power or infer line current for sinusoidal single-phase and balanced three-phase loads."
+    }
+  },
+  {
+    slug: "power-factor-correction-calculator",
+    title: "Power Factor Correction and Reactive Power Calculator",
+    description: "Estimate theoretical reactive compensation to improve a lagging power factor, with optional ideal capacitance per branch.",
+    category: "Engineering",
+    href: "/guides/power-factor-correction-calculator",
+    locale: "en",
+    tags: [
+      "power factor correction calculator",
+      "power factor correction and reactive power calculator",
+      "industrial-energy"
+    ],
+    published: true,
+    clusters: [
+      "industrial-energy"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "10 kW at 0.8 lagging improved to unity needs a theoretical 7.5 kvar compensation magnitude.",
+    tool: {
+      anchor: "nm-power-factor-correction-calculator",
+      type: "calculator",
+      name: "Power Factor Correction and Reactive Power Calculator",
+      description: "Estimate theoretical reactive compensation to improve a lagging power factor, with optional ideal capacitance per branch."
+    }
+  },
+  {
+    slug: "dc-ac-voltage-drop-calculator",
+    title: "DC and AC Conductor Voltage Drop Estimator",
+    description: "Estimate signed DC or sinusoidal AC conductor voltage drop and resistive losses from one-way length and entered impedance.",
+    category: "Engineering",
+    href: "/guides/dc-ac-voltage-drop-calculator",
+    locale: "en",
+    tags: [
+      "dc ac voltage drop calculator",
+      "dc and ac conductor voltage drop estimator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "24 V DC, 10 m one way, 5 A and 0.02 Ω/m per conductor give a 2 V drop, 22 V receiving estimate and 10 W conductor loss.",
+    tool: {
+      anchor: "nm-dc-ac-voltage-drop-calculator",
+      type: "calculator",
+      name: "DC and AC Conductor Voltage Drop Estimator",
+      description: "Estimate signed DC or sinusoidal AC conductor voltage drop and resistive losses from one-way length and entered impedance."
+    }
+  },
+  {
+    slug: "series-rlc-impedance-resonance-calculator",
+    title: "Series RLC Impedance and Resonance Calculator",
+    description: "Evaluate ideal series RLC impedance, reactance, phase, current and resonance with an impedance sweep and chart.",
+    category: "Engineering",
+    href: "/guides/series-rlc-impedance-resonance-calculator",
+    locale: "en",
+    tags: [
+      "series rlc impedance resonance calculator",
+      "series rlc impedance and resonance calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "10 mH and 1 µF give ideal resonance at 1,591.549431 Hz. With 10 Ω series resistance the minimum ideal impedance is 10 Ω.",
+    tool: {
+      anchor: "nm-series-rlc-impedance-resonance-calculator",
+      type: "calculator",
+      name: "Series RLC Impedance and Resonance Calculator",
+      description: "Evaluate ideal series RLC impedance, reactance, phase, current and resonance with an impedance sweep and chart."
+    }
+  },
+  {
+    slug: "transformer-turns-ratio-calculator",
+    title: "Ideal Transformer Turns Ratio Calculator",
+    description: "Calculate ideal AC transformer voltage and current ratios, apparent power and reflected load impedance magnitude.",
+    category: "Engineering",
+    href: "/guides/transformer-turns-ratio-calculator",
+    locale: "en",
+    tags: [
+      "transformer turns ratio calculator",
+      "ideal transformer turns ratio calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "1,000 primary turns, 100 secondary turns, 120 V RMS primary and 2 A RMS secondary give 12 V secondary, 0.2 A primary and 24 VA.",
+    tool: {
+      anchor: "nm-transformer-turns-ratio-calculator",
+      type: "calculator",
+      name: "Ideal Transformer Turns Ratio Calculator",
+      description: "Calculate ideal AC transformer voltage and current ratios, apparent power and reflected load impedance magnitude."
+    }
+  },
+  {
+    slug: "battery-series-parallel-calculator",
+    title: "Battery Series and Parallel Configuration Calculator",
+    description: "Compare nominal voltage, amp-hour capacity, watt-hour energy and ideal runtime for identical hypothetical battery cells.",
+    category: "Engineering",
+    href: "/guides/battery-series-parallel-calculator",
+    locale: "en",
+    tags: [
+      "battery series parallel calculator",
+      "battery series and parallel configuration calculator",
+      "electronics-reference"
+    ],
+    published: true,
+    clusters: [
+      "electronics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "4S2P identical 3.6 V, 2.5 Ah hypothetical cells give 14.4 V nominal, 5 Ah and 72 Wh; 12 W would give 6 ideal hours.",
+    tool: {
+      anchor: "nm-battery-series-parallel-calculator",
+      type: "calculator",
+      name: "Battery Series and Parallel Configuration Calculator",
+      description: "Compare nominal voltage, amp-hour capacity, watt-hour energy and ideal runtime for identical hypothetical battery cells."
+    }
+  },
+  {
+    slug: "rms-peak-peak-to-peak-calculator",
+    title: "RMS, Peak and Peak-to-Peak Waveform Calculator",
+    description: "Convert ideal sine, symmetric square and triangular waveform amplitude, peak-to-peak, AC RMS and total RMS with DC offset.",
+    category: "Engineering",
+    href: "/guides/rms-peak-peak-to-peak-calculator",
+    locale: "en",
+    tags: [
+      "rms peak peak to peak calculator",
+      "rms, peak and peak-to-peak waveform calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal electrical calculation scenarios.",
+    bottomLine: "A 10 V sine amplitude gives 20 V peak-to-peak and 7.071068 V AC RMS; with a 5 V offset total RMS is 8.660254 V.",
+    tool: {
+      anchor: "nm-rms-peak-peak-to-peak-calculator",
+      type: "calculator",
+      name: "RMS, Peak and Peak-to-Peak Waveform Calculator",
+      description: "Convert ideal sine, symmetric square and triangular waveform amplitude, peak-to-peak, AC RMS and total RMS with DC offset."
+    }
+  },
+  {
+    slug: "stress-strain-youngs-modulus-calculator",
+    title: "Axial Stress, Strain and Young's Modulus Calculator",
+    description: "Calculate nominal axial stress, strain, length change, force or an inferred Young’s modulus for a uniform elastic member.",
+    category: "Engineering",
+    href: "/guides/stress-strain-youngs-modulus-calculator",
+    locale: "en",
+    tags: [
+      "stress strain youngs modulus calculator",
+      "axial stress, strain and young's modulus calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "1,000 N on 100 mm² at 200 GPa over 1,000 mm gives 10 MPa, 50 µε and 0.05 mm elongation.",
+    tool: {
+      anchor: "nm-stress-strain-youngs-modulus-calculator",
+      type: "calculator",
+      name: "Axial Stress, Strain and Young's Modulus Calculator",
+      description: "Calculate nominal axial stress, strain, length change, force or an inferred Young’s modulus for a uniform elastic member."
+    }
+  },
+  {
+    slug: "beam-deflection-bending-stress-calculator",
+    title: "Beam Deflection and Bending Stress Calculator",
+    description: "Estimate maximum elastic deflection, bending stress, reactions and the deflection curve for four standard ideal beam cases.",
+    category: "Engineering",
+    href: "/guides/beam-deflection-bending-stress-calculator",
+    locale: "en",
+    tags: [
+      "beam deflection bending stress calculator",
+      "beam deflection and bending stress calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "A 2 m simply supported beam with center load 1,000 N, E = 200 GPa, I = 1,000,000 mm⁴ and c = 50 mm gives 0.833333 mm and 25 MPa.",
+    tool: {
+      anchor: "nm-beam-deflection-bending-stress-calculator",
+      type: "calculator",
+      name: "Beam Deflection and Bending Stress Calculator",
+      description: "Estimate maximum elastic deflection, bending stress, reactions and the deflection curve for four standard ideal beam cases."
+    }
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    title: "Area Moment of Inertia and Section Modulus Calculator",
+    description: "Calculate centroidal area moments, elastic section moduli, area and parallel-axis moments for four symmetric cross sections.",
+    category: "Engineering",
+    href: "/guides/area-moment-of-inertia-calculator",
+    locale: "en",
+    tags: [
+      "area moment of inertia calculator",
+      "area moment of inertia and section modulus calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "A 20 mm wide by 40 mm high solid rectangle gives Ix = 106,666.6667 mm⁴ and Sx = 5,333.3333 mm³.",
+    tool: {
+      anchor: "nm-area-moment-of-inertia-calculator",
+      type: "calculator",
+      name: "Area Moment of Inertia and Section Modulus Calculator",
+      description: "Calculate centroidal area moments, elastic section moduli, area and parallel-axis moments for four symmetric cross sections."
+    }
+  },
+  {
+    slug: "shaft-torsion-calculator",
+    title: "Circular Shaft Torsion and Twist Calculator",
+    description: "Calculate outer-fiber torsional shear stress and signed elastic angular twist in a solid or hollow circular shaft.",
+    category: "Engineering",
+    href: "/guides/shaft-torsion-calculator",
+    locale: "en",
+    tags: [
+      "shaft torsion calculator",
+      "circular shaft torsion and twist calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "A solid 40 mm shaft, 100 N·m torque, 1 m length and G = 80 GPa gives outer shear magnitude 7.957747 MPa and twist 0.004974 rad.",
+    tool: {
+      anchor: "nm-shaft-torsion-calculator",
+      type: "calculator",
+      name: "Circular Shaft Torsion and Twist Calculator",
+      description: "Calculate outer-fiber torsional shear stress and signed elastic angular twist in a solid or hollow circular shaft."
+    }
+  },
+  {
+    slug: "static-kinetic-friction-calculator",
+    title: "Static and Kinetic Friction Calculator",
+    description: "Calculate static friction limits, equilibrium friction and kinetic friction for a specified horizontal motion state.",
+    category: "Engineering",
+    href: "/guides/static-kinetic-friction-calculator",
+    locale: "en",
+    tags: [
+      "static kinetic friction calculator",
+      "static and kinetic friction calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Normal force 100 N, μs = 0.4 and applied force +25 N: static friction −25 N, limit 40 N, net zero.",
+    tool: {
+      anchor: "nm-static-kinetic-friction-calculator",
+      type: "calculator",
+      name: "Static and Kinetic Friction Calculator",
+      description: "Calculate static friction limits, equilibrium friction and kinetic friction for a specified horizontal motion state."
+    }
+  },
+  {
+    slug: "bolt-preload-torque-estimator",
+    title: "Bolt Torque and Preload Sensitivity Estimator",
+    description: "Explore the simplified torque–preload relation and the sensitivity of separate fixed-torque and fixed-preload scenarios to an entered nut factor range.",
+    category: "Engineering",
+    href: "/guides/bolt-preload-torque-estimator",
+    locale: "en",
+    tags: [
+      "bolt preload torque estimator",
+      "bolt torque and preload sensitivity estimator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Synthetic K = 0.2, hypothetical preload 10,000 N and diameter 10 mm give 20 N·m in this model. At fixed 20 N·m, K = 0.15 gives 13,333.33 N and K = 0.25 gives 8,000 N.",
+    tool: {
+      anchor: "nm-bolt-preload-torque-estimator",
+      type: "calculator",
+      name: "Bolt Torque and Preload Sensitivity Estimator",
+      description: "Explore the simplified torque–preload relation and the sensitivity of separate fixed-torque and fixed-preload scenarios to an entered nut factor range."
+    }
+  },
+  {
+    slug: "bearing-l10-life-calculator",
+    title: "Bearing L10 Basic Rating Life Calculator",
+    description: "Estimate unadjusted rolling bearing basic rating fatigue life in million revolutions and hours at a constant speed.",
+    category: "Engineering",
+    href: "/guides/bearing-l10-life-calculator",
+    locale: "en",
+    tags: [
+      "bearing l10 life calculator",
+      "bearing l10 basic rating life calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Ball bearing C = 20 kN, P = 10 kN and speed 1,000 rpm: L10 = 8 million revolutions, L10h = 133.333333 h.",
+    tool: {
+      anchor: "nm-bearing-l10-life-calculator",
+      type: "calculator",
+      name: "Bearing L10 Basic Rating Life Calculator",
+      description: "Estimate unadjusted rolling bearing basic rating fatigue life in million revolutions and hours at a constant speed."
+    }
+  },
+  {
+    slug: "euler-column-buckling-calculator",
+    title: "Euler Column Buckling and Slenderness Calculator",
+    description: "Calculate an ideal elastic Euler buckling load and slenderness ratio using a justified effective length factor and weak-axis section properties.",
+    category: "Engineering",
+    href: "/guides/euler-column-buckling-calculator",
+    locale: "en",
+    tags: [
+      "euler column buckling calculator",
+      "euler column buckling and slenderness calculator",
+      "mechanical-reference"
+    ],
+    published: true,
+    clusters: [
+      "mechanical-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Pinned ideal column, L = 2 m, E = 200 GPa, I = 1,000,000 mm⁴: Pcr = 493,480.22 N. With A = 2,000 mm², σcr = 246.74 MPa.",
+    tool: {
+      anchor: "nm-euler-column-buckling-calculator",
+      type: "calculator",
+      name: "Euler Column Buckling and Slenderness Calculator",
+      description: "Calculate an ideal elastic Euler buckling load and slenderness ratio using a justified effective length factor and weak-axis section properties."
+    }
+  },
+  {
+    slug: "mechanical-power-torque-rpm-calculator",
+    title: "Mechanical Power, Torque and RPM Calculator",
+    description: "Convert signed mechanical shaft power, torque and speed in either direction, with watts, kilowatts and mechanical horsepower.",
+    category: "Engineering",
+    href: "/guides/mechanical-power-torque-rpm-calculator",
+    locale: "en",
+    tags: [
+      "mechanical power torque rpm calculator",
+      "mechanical power, torque and rpm calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Torque 10 N·m at 3,000 rpm produces 3,141.592654 W or approximately 4.212945 mechanical hp.",
+    tool: {
+      anchor: "nm-mechanical-power-torque-rpm-calculator",
+      type: "calculator",
+      name: "Mechanical Power, Torque and RPM Calculator",
+      description: "Convert signed mechanical shaft power, torque and speed in either direction, with watts, kilowatts and mechanical horsepower."
+    }
+  },
+  {
+    slug: "mass-moment-of-inertia-calculator",
+    title: "Mass Moment of Inertia and Rotational Energy Calculator",
+    description: "Calculate mass moment of inertia for a specified ideal body and axis, apply a parallel-axis shift, and estimate rotational kinetic energy.",
+    category: "Engineering",
+    href: "/guides/mass-moment-of-inertia-calculator",
+    locale: "en",
+    tags: [
+      "mass moment of inertia calculator",
+      "mass moment of inertia and rotational energy calculator",
+      "motion-and-drives"
+    ],
+    published: true,
+    clusters: [
+      "motion-and-drives"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Engineers, technicians and students checking ideal mechanical calculation scenarios.",
+    bottomLine: "Uniform disk m = 10 kg, R = 0.2 m, zero axis shift, ω = 10 rad/s: I = 0.2 kg·m² and energy = 10 J.",
+    tool: {
+      anchor: "nm-mass-moment-of-inertia-calculator",
+      type: "calculator",
+      name: "Mass Moment of Inertia and Rotational Energy Calculator",
+      description: "Calculate mass moment of inertia for a specified ideal body and axis, apply a parallel-axis shift, and estimate rotational kinetic energy."
+    }
+  },
+  {
+    slug: "percentage-change-difference-calculator",
+    title: "Percentage Change, Difference and Percentage Points",
+    description: "Calculate percent change from a positive baseline, symmetric percent difference, percentage-point change or the starting value before a specified increase or decrease.",
+    category: "Education",
+    href: "/guides/percentage-change-difference-calculator",
+    locale: "en",
+    tags: [
+      "percentage change difference calculator",
+      "percentage change, difference and percentage points",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "80 to 100: +25%; 80 vs 100: 22.222222%; 20% to 25%: +5 percentage points.",
+    tool: {
+      anchor: "nm-percentage-change-difference-calculator",
+      type: "calculator",
+      name: "Percentage Change, Difference and Percentage Points",
+      description: "Calculate percent change from a positive baseline, symmetric percent difference, percentage-point change or the starting value before a specified increase or decrease."
+    }
+  },
+  {
+    slug: "ratio-proportion-calculator",
+    title: "Ratio, Proportion and Scale Calculator",
+    description: "Reduce integer ratios, solve any one term in a proportion, split a total by relative weights or convert lengths using a drawing scale.",
+    category: "Education",
+    href: "/guides/ratio-proportion-calculator",
+    locale: "en",
+    tags: [
+      "ratio proportion calculator",
+      "ratio, proportion and scale calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Reduce 18:24 to 3:4; allocate 70 at 3:4 -> 30 and 40.",
+    tool: {
+      anchor: "nm-ratio-proportion-calculator",
+      type: "calculator",
+      name: "Ratio, Proportion and Scale Calculator",
+      description: "Reduce integer ratios, solve any one term in a proportion, split a total by relative weights or convert lengths using a drawing scale."
+    }
+  },
+  {
+    slug: "weighted-average-calculator",
+    title: "Weighted Average and Weighted Grade Calculator",
+    description: "Compute a weighted average from paired observations and weights, or estimate the remaining score needed to attain a target grade.",
+    category: "Education",
+    href: "/guides/weighted-average-calculator",
+    locale: "en",
+    tags: [
+      "weighted average calculator",
+      "weighted average and weighted grade calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Scores 70,90 with weights 1,3 -> 85.",
+    tool: {
+      anchor: "nm-weighted-average-calculator",
+      type: "calculator",
+      name: "Weighted Average and Weighted Grade Calculator",
+      description: "Compute a weighted average from paired observations and weights, or estimate the remaining score needed to attain a target grade."
+    }
+  },
+  {
+    slug: "linear-bilinear-interpolation-calculator",
+    title: "Linear and Bilinear Interpolation Calculator",
+    description: "Estimate intermediate values from two points or four rectangular-grid corners, with explicit extrapolation control.",
+    category: "Education",
+    href: "/guides/linear-bilinear-interpolation-calculator",
+    locale: "en",
+    tags: [
+      "linear bilinear interpolation calculator",
+      "linear and bilinear interpolation calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Corners 0,10,20,30 at (0.25,0.5) on unit square -> 12.5.",
+    tool: {
+      anchor: "nm-linear-bilinear-interpolation-calculator",
+      type: "calculator",
+      name: "Linear and Bilinear Interpolation Calculator",
+      description: "Estimate intermediate values from two points or four rectangular-grid corners, with explicit extrapolation control."
+    }
+  },
+  {
+    slug: "significant-figures-rounding-calculator",
+    title: "Significant Figures and Scientific Notation Calculator",
+    description: "Count significant digits in decimal text and round to a requested number of figures without binary floating-point tie errors.",
+    category: "Education",
+    href: "/guides/significant-figures-rounding-calculator",
+    locale: "en",
+    tags: [
+      "significant figures rounding calculator",
+      "significant figures and scientific notation calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "0.004560 has four significant figures; to three -> 0.00456; 9.995 to three -> 10.0.",
+    tool: {
+      anchor: "nm-significant-figures-rounding-calculator",
+      type: "calculator",
+      name: "Significant Figures and Scientific Notation Calculator",
+      description: "Count significant digits in decimal text and round to a requested number of figures without binary floating-point tie errors."
+    }
+  },
+  {
+    slug: "triangle-geometry-calculator",
+    title: "Triangle Geometry: Side, Angle and Area Calculator",
+    description: "Solve a triangle from three sides, two sides and included angle, two angles and a side, or two perpendicular legs.",
+    category: "Education",
+    href: "/guides/triangle-geometry-calculator",
+    locale: "en",
+    tags: [
+      "triangle geometry calculator",
+      "triangle geometry: side, angle and area calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "3,4,5 sides -> area 6, right angle opposite 5.",
+    tool: {
+      anchor: "nm-triangle-geometry-calculator",
+      type: "calculator",
+      name: "Triangle Geometry: Side, Angle and Area Calculator",
+      description: "Solve a triangle from three sides, two sides and included angle, two angles and a side, or two perpendicular legs."
+    }
+  },
+  {
+    slug: "area-volume-surface-area-calculator",
+    title: "Area, Volume and Surface Area Calculator",
+    description: "Calculate ideal areas, perimeters, volumes and surface areas for common shapes using metric or US customary units.",
+    category: "Education",
+    href: "/guides/area-volume-surface-area-calculator",
+    locale: "en",
+    tags: [
+      "area volume surface area calculator",
+      "area, volume and surface area calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Cylinder r=2,h=3 -> volume 12pi, closed surface 20pi.",
+    tool: {
+      anchor: "nm-area-volume-surface-area-calculator",
+      type: "calculator",
+      name: "Area, Volume and Surface Area Calculator",
+      description: "Calculate ideal areas, perimeters, volumes and surface areas for common shapes using metric or US customary units."
+    }
+  },
+  {
+    slug: "linear-equation-system-solver",
+    title: "Two- and Three-Variable Linear Equation Solver",
+    description: "Solve small two- or three-variable linear systems from coefficient rows, with numerical conditioning and residual checks.",
+    category: "Education",
+    href: "/guides/linear-equation-system-solver",
+    locale: "en",
+    tags: [
+      "linear equation system solver",
+      "two- and three-variable linear equation solver",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "2x+y=7 and x-y=2 -> x=3,y=1.",
+    tool: {
+      anchor: "nm-linear-equation-system-solver",
+      type: "calculator",
+      name: "Two- and Three-Variable Linear Equation Solver",
+      description: "Solve small two- or three-variable linear systems from coefficient rows, with numerical conditioning and residual checks."
+    }
+  },
+  {
+    slug: "descriptive-statistics-calculator",
+    title: "Descriptive Statistics, Variance and Standard Deviation",
+    description: "Summarize a bounded numeric data set with mean, median, quartiles, variance, standard deviation and range.",
+    category: "Education",
+    href: "/guides/descriptive-statistics-calculator",
+    locale: "en",
+    tags: [
+      "descriptive statistics calculator",
+      "descriptive statistics, variance and standard deviation",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "1,2,3,4 -> mean 2.5, population variance 1.25, sample variance 5/3.",
+    tool: {
+      anchor: "nm-descriptive-statistics-calculator",
+      type: "calculator",
+      name: "Descriptive Statistics, Variance and Standard Deviation",
+      description: "Summarize a bounded numeric data set with mean, median, quartiles, variance, standard deviation and range."
+    }
+  },
+  {
+    slug: "process-capability-cp-cpk-calculator",
+    title: "Process Capability: Cp, Cpk, Pp and Ppk Calculator",
+    description: "Compare two-sided specification width and centering against entered within-process and overall standard deviations.",
+    category: "Engineering",
+    href: "/guides/process-capability-cp-cpk-calculator",
+    locale: "en",
+    tags: [
+      "process capability cp cpk calculator",
+      "process capability: cp, cpk, pp and ppk calculator",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "LSL 90, USL 110, mean 102, sigma 2 -> Cp 1.666667, Cpk 1.333333.",
+    tool: {
+      anchor: "nm-process-capability-cp-cpk-calculator",
+      type: "calculator",
+      name: "Process Capability: Cp, Cpk, Pp and Ppk Calculator",
+      description: "Compare two-sided specification width and centering against entered within-process and overall standard deviations."
+    }
+  },
+  {
+    slug: "confidence-interval-calculator",
+    title: "Confidence Interval Calculator for Mean and Proportion",
+    description: "Calculate two-sided Student t or known-sigma z intervals for a mean and Wilson intervals for a binomial proportion.",
+    category: "Education",
+    href: "/guides/confidence-interval-calculator",
+    locale: "en",
+    tags: [
+      "confidence interval calculator",
+      "confidence interval calculator for mean and proportion",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Mean 10, s=2, n=25, 95% t interval approximately [9.17444,10.82556].",
+    tool: {
+      anchor: "nm-confidence-interval-calculator",
+      type: "calculator",
+      name: "Confidence Interval Calculator for Mean and Proportion",
+      description: "Calculate two-sided Student t or known-sigma z intervals for a mean and Wilson intervals for a binomial proportion."
+    }
+  },
+  {
+    slug: "sample-size-margin-of-error-calculator",
+    title: "Sample Size and Margin of Error Calculator",
+    description: "Plan sample size or estimate a normal-approximation margin of error for a mean or proportion, optionally for a finite population.",
+    category: "Education",
+    href: "/guides/sample-size-margin-of-error-calculator",
+    locale: "en",
+    tags: [
+      "sample size margin of error calculator",
+      "sample size and margin of error calculator",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "95%, p=.5, margin .05 -> 385 before finite population correction.",
+    tool: {
+      anchor: "nm-sample-size-margin-of-error-calculator",
+      type: "calculator",
+      name: "Sample Size and Margin of Error Calculator",
+      description: "Plan sample size or estimate a normal-approximation margin of error for a mean or proportion, optionally for a finite population."
+    }
+  },
+  {
+    slug: "linear-regression-correlation-calculator",
+    title: "Linear Regression and Correlation Calculator",
+    description: "Fit a least-squares line to matched numeric pairs, calculate Pearson correlation, and review residuals and extrapolation.",
+    category: "Education",
+    href: "/guides/linear-regression-correlation-calculator",
+    locale: "en",
+    tags: [
+      "linear regression correlation calculator",
+      "linear regression and correlation calculator",
+      "statistics-reference"
+    ],
+    published: true,
+    clusters: [
+      "statistics-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "(1,2),(2,4),(3,6) -> slope 2, intercept 0, r=1.",
+    tool: {
+      anchor: "nm-linear-regression-correlation-calculator",
+      type: "calculator",
+      name: "Linear Regression and Correlation Calculator",
+      description: "Fit a least-squares line to matched numeric pairs, calculate Pearson correlation, and review residuals and extrapolation."
+    }
+  },
+  {
+    slug: "measurement-uncertainty-propagation-calculator",
+    title: "Measurement Uncertainty Propagation Calculator",
+    description: "Combine independent standard uncertainty contributions using signed sensitivity coefficients and an explicitly entered coverage factor.",
+    category: "Engineering",
+    href: "/guides/measurement-uncertainty-propagation-calculator",
+    locale: "en",
+    tags: [
+      "measurement uncertainty propagation calculator",
+      "instrumentation-measurement"
+    ],
+    published: true,
+    clusters: [
+      "instrumentation-measurement"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Students, technicians and other users checking entered numerical scenarios.",
+    bottomLine: "Sensitivity-weighted components 3 and 4 units -> combined 5; k=2 -> expanded 10.",
+    tool: {
+      anchor: "nm-measurement-uncertainty-propagation-calculator",
+      type: "calculator",
+      name: "Measurement Uncertainty Propagation Calculator",
+      description: "Combine independent standard uncertainty contributions using signed sensitivity coefficients and an explicitly entered coverage factor."
+    }
+  },
+  {
     slug: "rental-car-prepaid-fuel-comparison",
     title: "Rental Car Prepaid Fuel vs. Refilling Calculator",
     description: "Compare prepaid rental fuel with refilling or paying a return fuel charge using expected fuel use and actual quoted terms.",

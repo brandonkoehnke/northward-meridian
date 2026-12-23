@@ -1,6 +1,16 @@
 # Northward Meridian — Automated QA
 
-## Current qualification — GSC-2F (December 22, 2026)
+## Current release status — December 23, 2026
+
+FOUNDATIONS-2 A–F accepted and committed at `c332a0189e7f414717a86d0c90746219dd719c84` (tree `7106715bd40ac728bab98ebc90786e1f188ff454`). Candidate: 322 guides / 321 tools (300/299 EN, 22/22 ES), expected 336 sitemap URLs. Owner combined E+F QA: 959 browser passes, 322 intentional skips, 322/322 structural and 321/321 functional coverage; F focused 33/33; manual acceptance YES. All 50 additions implemented, 1,106 new model tests. G registers five cohorts with unknown release dates pending verified deployment. Production remains 272/271 until verified. Run final full `npm run qa` before PR per AGENTS, hosted checks, then verify production and record actual UTC release date before collecting baseline or submitting approved URLs. DISTRIBUTION-1 is next; January 10 review unchanged.
+
+Earlier dated status sections below are historical where superseded.
+
+## Current qualification - FOUNDATIONS-2F (December 22, 2026)
+
+E owner reported successful focused qualification and authorized F; no full ordinary QA between E and F, by owner scheduling decision. F candidate 322/321, 191 new model tests and 1,952 regular tests in reconstruction. After installing F, run the full combined ordinary gate with `npm run qa:affected -- --base 83880c0677e6a994313ec0a67f81871c76e7b59d --links` (D base includes committed E and staged F), then `npx playwright test --config=playwright.foundations2.config.mjs regular-foundations2-f.spec.mjs --workers=4 --retries=0` against that fresh build, with `NM_POPULATED_SCREENSHOTS=1` and cleanup. Expected 959 full browser passes/322 intentional skips, 322/321 structural/functional coverage and 33 F-focused cases; actual owner results govern. Review source warnings manually, native print, populated screenshots and editorial accuracy. E focused matrix was already owner accepted; repeat it if an application change affects E behavior. This does not replace the mandatory G gate on the final integrated release candidate. Rebuild after application changes before focused tests serving `npm run start`. See `FOUNDATIONS2_CHECKPOINT_F.md`.
+
+## Historical qualification — GSC-2F (December 22, 2026)
 
 CONTENT-9 production release complete at `747e75a`; post-overflow-correction owner-local full QA 854 required Chromium passes / 272 optional skips, full 272/271 coverage; required hosted checks and targeted Firefox/WebKit correction regression passed. GSC-2E owner-local accepted: 84 applicable tests, one expected non-Windows DPAPI skip, Chromium/Firefox/WebKit synthetic file-navigation at 320/390/768/1440 px; actual dashboard and eight preserved raw files reconciled. F adds print regression and offline review CLI. Run `npm run test:gsc` (expected 85 applicable Windows passes, one expected skip), `npm run qa:gsc:dashboard` (all three engines, print-media geometry/labels/context and Chromium PDF generation), `npm run gsc:review -- --run ID` offline against saved data, owner visual print acceptance, and full `npm run qa` with analytics off before PR. Retain existing 854/272 application-browser expectation, verify actual collection and coverage; no weakened gate or production application changes. See `GSC2_CHECKPOINT_F.md` for pending gates and evidence. Historical QA sections below do not establish current qualification.
 

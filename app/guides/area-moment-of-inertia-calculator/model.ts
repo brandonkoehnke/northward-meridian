@@ -1,0 +1,11 @@
+import {num,select,when,m,define,requireThat} from "../../../lib/foundations2/math.ts";
+export {formatMetric,visibleField,fmt,type Inputs,type Field,type Result} from "../../../lib/foundations2/math.ts";
+export const fields=[select('shape','Cross section','rectangle',[['rectangle','Solid rectangle'],['circle','Solid circle'],['annulus','Concentric circular tube'],['tube','Concentric rectangular tube']]),
+ num('width','Outer width',20,1e-6,1e9,{unit:'mm',when:when('shape','rectangle','tube')}),num('height','Outer height',40,1e-6,1e9,{unit:'mm',when:when('shape','rectangle','tube')}),num('innerWidth','Inner width',16,1e-6,1e9,{unit:'mm',when:when('shape','tube')}),num('innerHeight','Inner height',36,1e-6,1e9,{unit:'mm',when:when('shape','tube')}),
+ num('diameter','Outer diameter',40,1e-6,1e9,{unit:'mm',when:when('shape','circle','annulus')}),num('innerDiameter','Inner diameter',30,1e-6,1e9,{unit:'mm',when:when('shape','annulus')}),num('dy','Offset of parallel x axis',0,-1e9,1e9,{unit:'mm'}),num('dx','Offset of parallel y axis',0,-1e9,1e9,{unit:'mm'})];
+export const {defaults,calculate}=define(fields,(n,i)=>{
+ let A:number,Ix:number,Iy:number,cx:number,cy:number;
+ if(i.shape==='circle'||i.shape==='annulus'){const D=n.diameter,d=i.shape==='annulus'?n.innerDiameter:0;requireThat(d<D,'Inner diameter must be smaller than outer diameter.');A=Math.PI*(D-d)*(D+d)/4;Ix=Iy=Math.PI*(D-d)*(D+d)*(D*D+d*d)/64;cx=cy=D/2;}
+ else {const b=n.width,h=n.height,bi=i.shape==='tube'?n.innerWidth:0,hi=i.shape==='tube'?n.innerHeight:0;requireThat(bi<b&&hi<h,'Both inner dimensions must be smaller than outer dimensions.');A=(b-bi)*h+bi*(h-hi);Ix=((b-bi)*h**3+bi*(h-hi)*(h*h+h*hi+hi*hi))/12;Iy=((h-hi)*b**3+hi*(b-bi)*(b*b+b*bi+bi*bi))/12;cx=b/2;cy=h/2;}
+ return {metrics:[m('Centroidal Ix',Ix,'mm⁴'),m('Centroidal Iy',Iy,'mm⁴'),m('Section area',A,'mm²'),m('Centroidal Sx',Ix/cy,'mm³'),m('Centroidal Sy',Iy/cx,'mm³'),m('Shifted Ix',Ix+A*n.dy**2,'mm⁴'),m('Shifted Iy',Iy+A*n.dx**2,'mm⁴'),m('Centroidal polar area moment',Ix+Iy,'mm⁴')],note:'x is horizontal, y vertical. Sx and Sy are elastic section moduli about centroidal axes only. Polar area moment is not the torsion constant of a noncircular section.'};
+});

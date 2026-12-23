@@ -1,0 +1,220 @@
+[
+  {
+    "slug": "percentage-change-difference-calculator",
+    "sources": [
+      {
+        "title": "Percent and proportion formulas",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"
+      }
+    ],
+    "model": "Percent change = 100(new−old)/old; difference = 200|new−old|/(|old|+|new|); points = new−old; starting value = ending/(1+rate/100).",
+    "limits": "Zero baseline undefined; negative baseline not interpreted as conventional growth; both zero difference reported undefined; reverse -100% nonunique/impossible. Reverse mode requires a positive ending value and rate greater than −100%."
+  },
+  {
+    "slug": "ratio-proportion-calculator",
+    "sources": [
+      {
+        "title": "Percent and proportion formulas",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"
+      }
+    ],
+    "model": "Reduced ratio = a/g : b/g, g=gcd(a,b). Proportion a×d=b×c; allocation i = total×wᵢ/Σw. Real length = drawing length×scale denominator.",
+    "limits": "Zero denominator and all-zero weights invalid; do not silently round noninteger allocations; distinct exact integer vs approximate decimal modes."
+  },
+  {
+    "slug": "weighted-average-calculator",
+    "sources": [
+      {
+        "title": "Measures of the center of data",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+      },
+      {
+        "title": "Percent and proportion formulas",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/prealgebra-2e/pages/6-key-concepts"
+      }
+    ],
+    "model": "Weighted mean = Σ(wᵢxᵢ)/Σwᵢ. Required remaining score = target + (target−current mean)×current weight/remaining weight.",
+    "limits": "Weights nonnegative, total positive; explicit zero weight; target feasibility vs range; no implicit equal weighting or grading policy."
+  },
+  {
+    "slug": "linear-bilinear-interpolation-calculator",
+    "sources": [
+      {
+        "title": "Mathematical Foundations, section 1.A.12: Interpolation",
+        "publisher": "Engineering LibreTexts (Michael Steer)",
+        "href": "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_II_-_Transmission_Lines_%28Steer%29/01%253A_Introduction_to_Distributed_Microwave_Circuits/1.A%253A_Appendix-_Mathematical_Foundations"
+      }
+    ],
+    "model": "Linear f=(1−t)f₀+t f₁, t=(x−x₀)/(x₁−x₀). Bilinear f=(1−u)[(1−t)f₀₀+t f₁₀]+u[(1−t)f₀₁+t f₁₁], u=(y−y₀)/(y₁−y₀).",
+    "limits": "Reject coincident coordinates; explicit extrapolation opt-in and warning; no irregular grids or claim of calibration accuracy."
+  },
+  {
+    "slug": "significant-figures-rounding-calculator",
+    "sources": [
+      {
+        "title": "Significant digit conventions and rounding alternatives",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision"
+      }
+    ],
+    "model": "Normalize the decimal digit string; retain n digits, increment the retained integer when the next digit is at least 5, and adjust the exponent on carry. Sign is applied after rounding the magnitude.",
+    "limits": "Bare trailing integer zeros ambiguous; use explicit decimal/scientific input; do not infer measurement uncertainty; no SI-prefix decoding duplication."
+  },
+  {
+    "slug": "triangle-geometry-calculator",
+    "sources": [
+      {
+        "title": "Law of cosines",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/precalculus/pages/8-2-non-right-triangles-law-of-cosines"
+      },
+      {
+        "title": "Law of sines",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines"
+      }
+    ],
+    "model": "a²=b²+c²−2bc cos A; a/sin A=b/sin B=c/sin C. For sorted x≥y≥z, area=¼√[(x+(y+z))(z−(x−y))(z+(x−y))(x+(y−z))].",
+    "limits": "Triangle inequality strict; reject degenerate and ill-conditioned triangles; SSA ambiguous case excluded initially. Lengths must be positive and between 1e−9 and 1e9 in the entered unit. Angle input is in selected degrees or radians."
+  },
+  {
+    "slug": "area-volume-surface-area-calculator",
+    "sources": [
+      {
+        "title": "Geometry formula reference",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/prealgebra-2e/pages/9-key-concepts"
+      },
+      {
+        "title": "Exact international foot conversion",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors"
+      },
+      {
+        "title": "Cone lateral area and volume formulas",
+        "publisher": "CalculatorSoup",
+        "href": "https://www.calculatorsoup.com/calculators/geometry-solids/cone.php"
+      }
+    ],
+    "model": "Rectangle A=lw; circle A=πr²; box V=lwh; cylinder V=πr²h; sphere V=4πr³/3 and S=4πr²; cone V=πr²h/3 and lateral S=πr√(r²+h²).",
+    "limits": "Positive finite geometry; no implicit waste, wall thickness, pressure capacity or irregular packing."
+  },
+  {
+    "slug": "linear-equation-system-solver",
+    "sources": [
+      {
+        "title": "Gaussian elimination and dependent systems",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/precalculus-2e/pages/9-2-systems-of-linear-equations-three-variables"
+      }
+    ],
+    "model": "Scale coefficients by largest absolute coefficient per row, use partial pivoting and row elimination. Reject nonzero scaled pivots below 1e−10 and relative residual above 1e−9; classify rank-deficient systems within numerical tolerance.",
+    "limits": "Detect inconsistent, nonunique and ill-conditioned cases; no fake solution on near singular matrix; no arbitrary expression evaluation."
+  },
+  {
+    "slug": "descriptive-statistics-calculator",
+    "sources": [
+      {
+        "title": "Measures of the center of data",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+      },
+      {
+        "title": "Measures of scale",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda356.htm"
+      },
+      {
+        "title": "Type-7 sample quantiles",
+        "publisher": "R documentation",
+        "href": "https://stat.ethz.ch/R-manual/R-patched/RHOME/library/stats/help/quantile.html"
+      }
+    ],
+    "model": "Mean=Σx/n; population variance=Σ(x−mean)²/n; sample variance=Σ(x−mean)²/(n−1); standard deviation=√variance. Type-7 quartile interpolates at rank (n−1)p.",
+    "limits": "Reject invalid tokens rather than skip; sample n<2 undefined; scaled/centered computation and stable summation; no inference of distribution. Commas separate values, not thousands groups. Maximum 1,000 observations."
+  },
+  {
+    "slug": "process-capability-cp-cpk-calculator",
+    "sources": [
+      {
+        "title": "Two-sided capability indices",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm"
+      },
+      {
+        "title": "Within and overall standard deviations",
+        "publisher": "Minitab",
+        "href": "https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/capability-analysis/how-to/capability-analysis/normal-capability-analysis/interpret-the-results/all-statistics-and-graphs/process-data/"
+      }
+    ],
+    "model": "Cp=(USL−LSL)/(6σwithin); Cpk=min(USL−mean,mean−LSL)/(3σwithin). Replace within by overall σ for Pp and Ppk.",
+    "limits": "Reject sigma<=0 and reversed limits; negative Cpk valid outside spec; require stable process and appropriate distribution before interpretation; no automatic acceptance or defect-rate prediction."
+  },
+  {
+    "slug": "confidence-interval-calculator",
+    "sources": [
+      {
+        "title": "Confidence limits for a mean",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+      },
+      {
+        "title": "Wilson proportion confidence limits",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm"
+      }
+    ],
+    "model": "Mean interval = mean ± critical×SD/√n. Wilson center = (p+z²/(2n))/(1+z²/n); half-width = z√(p(1−p)/n+z²/(4n²))/(1+z²/n).",
+    "limits": "Independent representative observations; small-n t assumptions; proportion count integer 0..n, Wilson not Wald; no interpretation as posterior probability. Sample size 1 to 100,001; Student t requires at least two. Standard deviation is positive."
+  },
+  {
+    "slug": "sample-size-margin-of-error-calculator",
+    "sources": [
+      {
+        "title": "Finite population correction and sample planning",
+        "publisher": "Penn State STAT 506",
+        "href": "https://online.stat.psu.edu/stat506/Lesson02"
+      },
+      {
+        "title": "Confidence limits for a mean",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm"
+      }
+    ],
+    "model": "Large-population n₀=z²v/E²; finite n=N/(1+(N−1)/n₀). Round up. E=z√[v/n×(N−n)/(N−1)] for finite sampling, or z√(v/n) otherwise.",
+    "limits": "Positive margin and sigma, integer population; design effect/nonresponse not automatic; no hypothesis-test power claims. For finite mean planning, entered sigma uses population denominator N. Proportion p strictly between zero and one."
+  },
+  {
+    "slug": "linear-regression-correlation-calculator",
+    "sources": [
+      {
+        "title": "Least squares criterion",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm"
+      },
+      {
+        "title": "Scatter plots and association",
+        "publisher": "NIST",
+        "href": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda33q.htm"
+      }
+    ],
+    "model": "Slope=Sxy/Sxx; intercept=mean(y)−slope×mean(x); r=Sxy/√(SxxSyy); R²=r². Residual=y−fitted y.",
+    "limits": "Require distinct x for slope; constant y correlation/R2 undefined; reject mismatched pairs; no causation or unsupported interval inference."
+  },
+  {
+    "slug": "measurement-uncertainty-propagation-calculator",
+    "sources": [
+      {
+        "title": "Law of propagation of uncertainty and covariance",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty"
+      }
+    ],
+    "model": "u_c=√Σ(cᵢuᵢ)²; U=k u_c. Component variance share=(cᵢuᵢ/u_c)² when u_c>0. No covariance terms are included.",
+    "limits": "No correlation silently assumed for correlated quantities; warn first-order model/local linearization; k is not automatic confidence; no certification."
+  }
+]
