@@ -46,6 +46,15 @@ test('release manifest: frozen baseline totals, explicit unique assignments and 
   assert.ok(baselinePresent.every(u=>map.has(u)));
   assert.equal(new Set(guides.filter(g=>g.published).map(g=>g.href)).size,paths.size);
 });
+test('FOUNDATIONS-2 exact current inventory and frozen historical membership',()=>{
+  const map=cohortMap(manifest);
+  const current=guides.filter(g=>g.published).map(g=>CANONICAL+g.href);
+  assert.equal(current.length,322);assert.equal(map.size,322);
+  assert.deepEqual(new Set(current),new Set(map.keys()));
+  const added=manifest.groups.filter(g=>g.release==='FOUNDATIONS-2');
+  assert.deepEqual(added.map(g=>g.routes.length),[14,10,10,6,10]);
+  assert.equal([...map.values()].filter(g=>g.release==='FOUNDATIONS-2').length,50);
+});
 test('manifest rejects duplicate identity, malformed route, date and reserved group',()=>{
   for(const mutate of [m=>m.groups[1].routes.push(m.groups[0].routes[0]),m=>m.groups[1].id=m.groups[0].id,m=>m.groups[0].routes[0]='https://example.com/x',m=>m.groups[0].releaseDate='2026-02-30',m=>m.groups[0].id='UNASSIGNED']) {
     const copy=structuredClone(manifest);mutate(copy);assert.throws(()=>cohortMap(copy));

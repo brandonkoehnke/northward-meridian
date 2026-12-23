@@ -1,5 +1,11 @@
 # Northward Meridian — Chat Handoff
 
+## Current release status — December 23, 2026
+
+FOUNDATIONS-2 A–F accepted and committed at `c332a0189e7f414717a86d0c90746219dd719c84` (tree `7106715bd40ac728bab98ebc90786e1f188ff454`). Candidate: 322 guides / 321 tools (300/299 EN, 22/22 ES), expected 336 sitemap URLs. Owner combined E+F QA: 959 browser passes, 322 intentional skips, 322/322 structural and 321/321 functional coverage; F focused 33/33; manual acceptance YES. All 50 additions implemented, 1,106 new model tests. G registers five cohorts with unknown release dates pending verified deployment. Production remains 272/271 until verified. Run final full `npm run qa` before PR per AGENTS, hosted checks, then verify production and record actual UTC release date before collecting baseline or submitting approved URLs. DISTRIBUTION-1 is next; January 10 review unchanged.
+
+Earlier dated status sections below are historical where superseded.
+
 ## Current handoff - FOUNDATIONS-2F candidate (December 22, 2026)
 
 D owner accepted and committed `83880c0677e6a994313ec0a67f81871c76e7b59d` (tree `24c72863fa172e595b93e145a445bfa9eacc2037`). E owner reported focused qualification passed and authorized F at tree `59bd78e8205c4b694dccb6b0f9f6193fb1768a13`; E commit pending at package generation. Full ordinary QA was intentionally deferred between E and F. F adds six finance and four reference products: all 50 planned additions implemented, 322 guides/321 tools (300/299 EN, 22/22 ES), expected sitemap 336. F 191 numerical/invariant tests and 1,952 regular tests passed in reconstruction; application dependencies absent. Run combined `npm run qa:affected -- --base 83880c0677e6a994313ec0a67f81871c76e7b59d --links` after F installation, then focused F three-engine matrix against the freshly built application; manual visual/editorial/source/print acceptance. See `FOUNDATIONS2_CHECKPOINT_F.md`. G completes GSC cohort and historical regression integration, final full release QA, CI, owner-approved production verification and IndexNow. Production remains 272/271 until deployment. DISTRIBUTION-1 begins December 23 independently of G completion. Earlier checkpoint status is historical.

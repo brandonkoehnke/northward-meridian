@@ -105,7 +105,7 @@ test('output is formula-safe, excludes private referrers, non-guide canonical UR
   assert.ok(files['guide-lifecycle.csv'].includes("'=formula|<x>"));assert.ok(files['guide-observations.csv'].includes("'=formula|<x>"));assert.ok(files['publication-age.csv'].includes('"future"'));assert.ok(files['lifecycle.md'].includes('mixed observation dates'));
 });
 test('real manifest portfolio: 272 full plus 12 targeted retains all 272 observed, 120 release denominator',()=>{
-  const allRoutes=manifest.groups.flatMap(g=>g.routes),esRoutes=routes('CONTENT-9G-ES');
+  const allRoutes=manifest.groups.filter(g=>g.release!=='FOUNDATIONS-2').flatMap(g=>g.routes),esRoutes=routes('CONTENT-9G-ES');
   const full=snap('full',dt(22),allRoutes),target=snap('target',dt(22,14),allRoutes,[],esRoutes);
   const prior=ix(full,allRoutes.map((r,i)=>i%2?row(r,dt(22,13)):no(r,dt(22,13))));
   const current=ix(target,esRoutes.map(r=>row(r,dt(22,15))));

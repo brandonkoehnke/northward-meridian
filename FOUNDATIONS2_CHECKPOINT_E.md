@@ -31,3 +31,8 @@ F adds six finance and four general reference tools (322/321 expected) and runs 
 ## Owner acceptance (December 22, 2026)
 
 Owner supplied the successful focused qualification marker and authorized proceeding to F. This accepts the focused E checkpoint at tree `59bd78e8205c4b694dccb6b0f9f6193fb1768a13`; detailed console results and native rendered evidence were not supplied with that message. The full ordinary gate remains explicitly deferred. Commit E locally before applying F; record the actual E commit in G once available.
+
+
+## December 23 acceptance reconciliation
+
+FOUNDATIONS-2 A–F accepted and committed at `c332a0189e7f414717a86d0c90746219dd719c84` (tree `7106715bd40ac728bab98ebc90786e1f188ff454`). Candidate: 322 guides / 321 tools (300/299 EN, 22/22 ES), expected 336 sitemap URLs. Owner combined E+F QA: 959 browser passes, 322 intentional skips, 322/322 structural and 321/321 functional coverage; F focused 33/33; manual acceptance YES. All 50 additions implemented, 1,106 new model tests. G registers five cohorts with unknown release dates pending verified deployment. Production remains 272/271 until verified. Run final full `npm run qa` before PR per AGENTS, hosted checks, then verify production and record actual UTC release date before collecting baseline or submitting approved URLs. DISTRIBUTION-1 is next; January 10 review unchanged.
