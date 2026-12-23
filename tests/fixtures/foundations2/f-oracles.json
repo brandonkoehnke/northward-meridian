@@ -1,0 +1,2367 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "10000/0/10/0/1/1",
+      "overrides": {
+        "initial": "10000",
+        "deposit": "0",
+        "growth": "10",
+        "feeA": "0",
+        "feeB": "1",
+        "years": "1"
+      },
+      "expected": {
+        "Ending balance scenario A": 11000.0,
+        "Ending balance scenario B": 10890.0,
+        "Ending balance without fees": 11000.0,
+        "Fees paid A": 0.0,
+        "Fees paid B": 110.0,
+        "Balance drag A": 0.0,
+        "Balance drag B": 110.0,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": 0.0
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "10000/1000/7/0.25/1/30",
+      "overrides": {
+        "initial": "10000",
+        "deposit": "1000",
+        "growth": "7",
+        "feeA": "0.25",
+        "feeB": "1",
+        "years": "30"
+      },
+      "expected": {
+        "Ending balance scenario A": 160649.83349970967,
+        "Ending balance scenario B": 134398.73727710944,
+        "Ending balance without fees": 170583.33675036355,
+        "Fees paid A": 4793.7364220085165,
+        "Fees paid B": 17033.161700928686,
+        "Balance drag A": 9933.503250653897,
+        "Balance drag B": 36184.59947325412,
+        "Foregone growth A": 5139.766828645381,
+        "Foregone growth B": 19151.437772325433
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "1000/50/-20/0/2/4",
+      "overrides": {
+        "initial": "1000",
+        "deposit": "50",
+        "growth": "-20",
+        "feeA": "0",
+        "feeB": "2",
+        "years": "4"
+      },
+      "expected": {
+        "Ending balance scenario A": 557.2,
+        "Ending balance scenario B": 521.829313536,
+        "Ending balance without fees": 557.2,
+        "Fees paid A": 0.0,
+        "Fees paid B": 50.234865664,
+        "Balance drag A": 0.0,
+        "Balance drag B": 35.370686464,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": -14.8641792
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "0/100/0/5/2/3",
+      "overrides": {
+        "initial": "0",
+        "deposit": "100",
+        "growth": "0",
+        "feeA": "5",
+        "feeB": "2",
+        "years": "3"
+      },
+      "expected": {
+        "Ending balance scenario A": 285.25,
+        "Ending balance scenario B": 294.04,
+        "Ending balance without fees": 300.0,
+        "Fees paid A": 14.75,
+        "Fees paid B": 5.96,
+        "Balance drag A": 14.75,
+        "Balance drag B": 5.96,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": 0.0
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "100/0/-100/1/2/2",
+      "overrides": {
+        "initial": "100",
+        "deposit": "0",
+        "growth": "-100",
+        "feeA": "1",
+        "feeB": "2",
+        "years": "2"
+      },
+      "expected": {
+        "Ending balance scenario A": 0.0,
+        "Ending balance scenario B": 0.0,
+        "Ending balance without fees": 0.0,
+        "Fees paid A": 0.0,
+        "Fees paid B": 0.0,
+        "Balance drag A": 0.0,
+        "Balance drag B": 0.0,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": 0.0
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "100/20/10/100/100/4",
+      "overrides": {
+        "initial": "100",
+        "deposit": "20",
+        "growth": "10",
+        "feeA": "100",
+        "feeB": "100",
+        "years": "4"
+      },
+      "expected": {
+        "Ending balance scenario A": 20.0,
+        "Ending balance scenario B": 20.0,
+        "Ending balance without fees": 239.23,
+        "Fees paid A": 176.0,
+        "Fees paid B": 176.0,
+        "Balance drag A": 219.23,
+        "Balance drag B": 219.23,
+        "Foregone growth A": 43.23,
+        "Foregone growth B": 43.23
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "12345.67/321.45/4/0.1/0.8/20",
+      "overrides": {
+        "initial": "12345.67",
+        "deposit": "321.45",
+        "growth": "4",
+        "feeA": "0.1",
+        "feeB": "0.8",
+        "years": "20"
+      },
+      "expected": {
+        "Ending balance scenario A": 35984.50298912069,
+        "Ending balance scenario B": 31823.029262338932,
+        "Ending balance without fees": 36623.04661145571,
+        "Fees paid A": 459.4000592578417,
+        "Fees paid B": 3426.841826472851,
+        "Balance drag A": 638.5436223350256,
+        "Balance drag B": 4800.017349116777,
+        "Foregone growth A": 179.14356307718387,
+        "Foregone growth B": 1373.175522643926
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "100/0/0/0/0/100",
+      "overrides": {
+        "initial": "100",
+        "deposit": "0",
+        "growth": "0",
+        "feeA": "0",
+        "feeB": "0",
+        "years": "100"
+      },
+      "expected": {
+        "Ending balance scenario A": 100.0,
+        "Ending balance scenario B": 100.0,
+        "Ending balance without fees": 100.0,
+        "Fees paid A": 0.0,
+        "Fees paid B": 0.0,
+        "Balance drag A": 0.0,
+        "Balance drag B": 0.0,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": 0.0
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "100/0/0/10/0/1",
+      "overrides": {
+        "initial": "100",
+        "deposit": "0",
+        "growth": "0",
+        "feeA": "10",
+        "feeB": "0",
+        "years": "1"
+      },
+      "expected": {
+        "Ending balance scenario A": 90.0,
+        "Ending balance scenario B": 100.0,
+        "Ending balance without fees": 100.0,
+        "Fees paid A": 10.0,
+        "Fees paid B": 0.0,
+        "Balance drag A": 10.0,
+        "Balance drag B": 0.0,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": 0.0
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "100/20/100/0/10/10",
+      "overrides": {
+        "initial": "100",
+        "deposit": "20",
+        "growth": "100",
+        "feeA": "0",
+        "feeB": "10",
+        "years": "10"
+      },
+      "expected": {
+        "Ending balance scenario A": 122860.0,
+        "Ending balance scenario B": 44605.8403328,
+        "Ending balance without fees": 122860.0,
+        "Fees paid A": 0.0,
+        "Fees paid B": 11076.4600832,
+        "Balance drag A": 0.0,
+        "Balance drag B": 78254.1596672,
+        "Foregone growth A": 0.0,
+        "Foregone growth B": 67177.699584
+      }
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "negative balance",
+      "overrides": {
+        "initial": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "negative fee",
+      "overrides": {
+        "feeB": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "fractional year",
+      "overrides": {
+        "years": "1.2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "excess loss",
+      "overrides": {
+        "growth": "-101"
+      },
+      "expected": null
+    },
+    {
+      "slug": "investment-fee-impact-calculator",
+      "name": "empty",
+      "overrides": {
+        "initial": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/1210/2",
+      "overrides": {
+        "start": "1000",
+        "end": "1210",
+        "years": "2"
+      },
+      "expected": {
+        "Annualized return": 10.0,
+        "Total return": 21.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/0/1",
+      "overrides": {
+        "start": "1000",
+        "end": "0",
+        "years": "1"
+      },
+      "expected": {
+        "Annualized return": -100,
+        "Total return": -100.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/1000/10",
+      "overrides": {
+        "start": "1000",
+        "end": "1000",
+        "years": "10"
+      },
+      "expected": {
+        "Annualized return": 0.0,
+        "Total return": 0.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/500/4",
+      "overrides": {
+        "start": "1000",
+        "end": "500",
+        "years": "4"
+      },
+      "expected": {
+        "Annualized return": -15.910358474628545,
+        "Total return": -50.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/5000/10",
+      "overrides": {
+        "start": "1000",
+        "end": "5000",
+        "years": "10"
+      },
+      "expected": {
+        "Annualized return": 17.461894308801902,
+        "Total return": 400.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/1010/0.5",
+      "overrides": {
+        "start": "1000",
+        "end": "1010",
+        "years": "0.5"
+      },
+      "expected": {
+        "Annualized return": 2.01,
+        "Total return": 1.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1000/1000.0001/1",
+      "overrides": {
+        "start": "1000",
+        "end": "1000.0001",
+        "years": "1"
+      },
+      "expected": {
+        "Annualized return": 1e-05,
+        "Total return": 1e-05
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "1/1000/200",
+      "overrides": {
+        "start": "1",
+        "end": "1000",
+        "years": "200"
+      },
+      "expected": {
+        "Annualized return": 3.514216667934382,
+        "Total return": 99900.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "ending 10/2",
+      "overrides": {
+        "mode": "end",
+        "rate": "10",
+        "years": "2"
+      },
+      "expected": {
+        "Ending value": 1210.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "inverse 10/2",
+      "overrides": {
+        "mode": "years",
+        "rate": "10",
+        "end": "1210.00"
+      },
+      "expected": {
+        "Elapsed years": 2
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "ending -10/3",
+      "overrides": {
+        "mode": "end",
+        "rate": "-10",
+        "years": "3"
+      },
+      "expected": {
+        "Ending value": 729.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "inverse -10/3",
+      "overrides": {
+        "mode": "years",
+        "rate": "-10",
+        "end": "729.000"
+      },
+      "expected": {
+        "Elapsed years": 3
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "ending 0/4",
+      "overrides": {
+        "mode": "end",
+        "rate": "0",
+        "years": "4"
+      },
+      "expected": {
+        "Ending value": 1000.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "ending -100/2",
+      "overrides": {
+        "mode": "end",
+        "rate": "-100",
+        "years": "2"
+      },
+      "expected": {
+        "Ending value": 0.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "ending 100/5",
+      "overrides": {
+        "mode": "end",
+        "rate": "100",
+        "years": "5"
+      },
+      "expected": {
+        "Ending value": 32000.0
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "inverse 100/5",
+      "overrides": {
+        "mode": "years",
+        "rate": "100",
+        "end": "32000"
+      },
+      "expected": {
+        "Elapsed years": 5
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "ending 0.001/50",
+      "overrides": {
+        "mode": "end",
+        "rate": "0.001",
+        "years": "50"
+      },
+      "expected": {
+        "Ending value": 1000.5001225196023
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "inverse 0.001/50",
+      "overrides": {
+        "mode": "years",
+        "rate": "0.001",
+        "end": "1000.50012251960230321189189169889769037053642651719528319980"
+      },
+      "expected": {
+        "Elapsed years": 50
+      }
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "zero initial",
+      "overrides": {
+        "start": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "zero time",
+      "overrides": {
+        "years": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "nonunique time",
+      "overrides": {
+        "mode": "years",
+        "rate": "0",
+        "end": "1000"
+      },
+      "expected": null
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "impossible time",
+      "overrides": {
+        "mode": "years",
+        "rate": "10",
+        "end": "500"
+      },
+      "expected": null
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "total loss inverse",
+      "overrides": {
+        "mode": "years",
+        "rate": "-100",
+        "end": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "name": "empty",
+      "overrides": {
+        "start": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "100/[1]/[20]/fractional",
+      "overrides": {
+        "shares": "100",
+        "dividends": "1",
+        "prices": "20",
+        "mode": "fractional",
+        "finalPrice": "20"
+      },
+      "expected": {
+        "Reinvested share count": 105.0,
+        "Cash retained with reinvestment": 0.0,
+        "Cash-only distributions": 100.0,
+        "Reinvested ending value": 2100.0,
+        "Cash-only ending value": 2100.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "100/[1, 1]/[20, 25]/fractional",
+      "overrides": {
+        "shares": "100",
+        "dividends": "1,1",
+        "prices": "20,25",
+        "mode": "fractional",
+        "finalPrice": "25"
+      },
+      "expected": {
+        "Reinvested share count": 109.2,
+        "Cash retained with reinvestment": 0.0,
+        "Cash-only distributions": 200.0,
+        "Reinvested ending value": 2730.0,
+        "Cash-only ending value": 2700.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "100/[0.29]/[1]/whole",
+      "overrides": {
+        "shares": "100",
+        "dividends": "0.29",
+        "prices": "1",
+        "mode": "whole",
+        "finalPrice": "1"
+      },
+      "expected": {
+        "Reinvested share count": 129.0,
+        "Cash retained with reinvestment": 0.0,
+        "Cash-only distributions": 29.0,
+        "Reinvested ending value": 129.0,
+        "Cash-only ending value": 129.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "5/[1, 2]/[3, 4]/whole",
+      "overrides": {
+        "shares": "5",
+        "dividends": "1,2",
+        "prices": "3,4",
+        "mode": "whole",
+        "finalPrice": "4"
+      },
+      "expected": {
+        "Reinvested share count": 9.0,
+        "Cash retained with reinvestment": 2.0,
+        "Cash-only distributions": 15.0,
+        "Reinvested ending value": 38.0,
+        "Cash-only ending value": 35.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "10/[0, 1]/[20, 30]/whole",
+      "overrides": {
+        "shares": "10",
+        "dividends": "0,1",
+        "prices": "20,30",
+        "mode": "whole",
+        "finalPrice": "30"
+      },
+      "expected": {
+        "Reinvested share count": 10.0,
+        "Cash retained with reinvestment": 10.0,
+        "Cash-only distributions": 10.0,
+        "Reinvested ending value": 310.0,
+        "Cash-only ending value": 310.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "100/[1, 1]/[20, 20]/whole",
+      "overrides": {
+        "shares": "100",
+        "dividends": "1,1",
+        "prices": "20,20",
+        "mode": "whole",
+        "finalPrice": "30"
+      },
+      "expected": {
+        "Reinvested share count": 110.0,
+        "Cash retained with reinvestment": 5.0,
+        "Cash-only distributions": 200.0,
+        "Reinvested ending value": 3305.0,
+        "Cash-only ending value": 3200.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "1/[1]/[3]/fractional",
+      "overrides": {
+        "shares": "1",
+        "dividends": "1",
+        "prices": "3",
+        "mode": "fractional",
+        "finalPrice": "0"
+      },
+      "expected": {
+        "Reinvested share count": 1.3333333333333333,
+        "Cash retained with reinvestment": 0.0,
+        "Cash-only distributions": 1.0,
+        "Reinvested ending value": 0.0,
+        "Cash-only ending value": 1.0
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "3/[0.01, 0.02]/[0.03, 0.04]/whole",
+      "overrides": {
+        "shares": "3",
+        "dividends": "0.01,0.02",
+        "prices": "0.03,0.04",
+        "mode": "whole",
+        "finalPrice": "0.05"
+      },
+      "expected": {
+        "Reinvested share count": 6.0,
+        "Cash retained with reinvestment": 0.0,
+        "Cash-only distributions": 0.09,
+        "Reinvested ending value": 0.3,
+        "Cash-only ending value": 0.24
+      }
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "mismatch",
+      "overrides": {
+        "dividends": "1,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "zero price",
+      "overrides": {
+        "prices": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "negative dividend",
+      "overrides": {
+        "dividends": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "fractional initial whole",
+      "overrides": {
+        "shares": "1.5",
+        "mode": "whole"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "whole price precision",
+      "overrides": {
+        "mode": "whole",
+        "prices": ".0000001"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "name": "empty",
+      "overrides": {
+        "shares": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 60, 60]/10",
+      "overrides": {
+        "flows": "-100,60,60",
+        "rate": "10"
+      },
+      "expected": {
+        "Net present value": 4.132231404958677,
+        "First discounted payback period": 2,
+        "Payback status": "Nonnegative through entered horizon"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 110]/10",
+      "overrides": {
+        "flows": "-100,110",
+        "rate": "10"
+      },
+      "expected": {
+        "Net present value": 0.0,
+        "First discounted payback period": 1,
+        "Payback status": "Nonnegative through entered horizon"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 100]/0",
+      "overrides": {
+        "flows": "-100,100",
+        "rate": "0"
+      },
+      "expected": {
+        "Net present value": 0.0,
+        "First discounted payback period": 1,
+        "Payback status": "Nonnegative through entered horizon"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 100, -10]/0",
+      "overrides": {
+        "flows": "-100,100,-10",
+        "rate": "0"
+      },
+      "expected": {
+        "Net present value": -10.0,
+        "First discounted payback period": 1,
+        "Payback status": "Temporary crossing; later negative"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 99]/0",
+      "overrides": {
+        "flows": "-100,99",
+        "rate": "0"
+      },
+      "expected": {
+        "Net present value": -1.0,
+        "First discounted payback period": "Not reached",
+        "Payback status": "Not reached"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 50, 0, 100]/-5",
+      "overrides": {
+        "flows": "-100,50,0,100",
+        "rate": "-5"
+      },
+      "expected": {
+        "Net present value": 69.26665694707684,
+        "First discounted payback period": 3,
+        "Payback status": "Nonnegative through entered horizon"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 0, 0]/100",
+      "overrides": {
+        "flows": "-100,0,0",
+        "rate": "100"
+      },
+      "expected": {
+        "Net present value": -100.0,
+        "First discounted payback period": "Not reached",
+        "Payback status": "Not reached"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-100, 200, -100, 20]/5",
+      "overrides": {
+        "flows": "-100,200,-100,20",
+        "rate": "5"
+      },
+      "expected": {
+        "Net present value": 17.04999460101501,
+        "First discounted payback period": 1,
+        "Payback status": "Temporary crossing; later negative"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-1, 1]/-50",
+      "overrides": {
+        "flows": "-1,1",
+        "rate": "-50"
+      },
+      "expected": {
+        "Net present value": 1.0,
+        "First discounted payback period": 1,
+        "Payback status": "Nonnegative through entered horizon"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "[-1000, 100, 200, 300, 400]/2.5",
+      "overrides": {
+        "flows": "-1000,100,200,300,400",
+        "rate": "2.5"
+      },
+      "expected": {
+        "Net present value": -71.11606395586888,
+        "First discounted payback period": "Not reached",
+        "Payback status": "Not reached"
+      }
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "initial not negative",
+      "overrides": {
+        "flows": "0,100"
+      },
+      "expected": null
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "single flow",
+      "overrides": {
+        "flows": "-100"
+      },
+      "expected": null
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "invalid rate",
+      "overrides": {
+        "rate": "-100"
+      },
+      "expected": null
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "bad token",
+      "overrides": {
+        "flows": "-100,,100"
+      },
+      "expected": null
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "name": "empty",
+      "overrides": {
+        "flows": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[800, 200]/[60, 40]/0",
+      "overrides": {
+        "amounts": "800,200",
+        "weights": "60,40",
+        "cash": "0"
+      },
+      "expected": {
+        "Portfolio including added cash": 1000.0,
+        "Total increases": 200.0,
+        "Total decreases": 200.0,
+        "Net increase": 0.0,
+        "Assets requiring decreases": 1
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[800, 200]/[60, 40]/100",
+      "overrides": {
+        "amounts": "800,200",
+        "weights": "60,40",
+        "cash": "100"
+      },
+      "expected": {
+        "Portfolio including added cash": 1100.0,
+        "Total increases": 240.0,
+        "Total decreases": 140.0,
+        "Net increase": 100.0,
+        "Assets requiring decreases": 1
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[0, 0, 0]/[33.33, 33.33, 33.34]/0.01",
+      "overrides": {
+        "amounts": "0,0,0",
+        "weights": "33.33,33.33,33.34",
+        "cash": "0.01"
+      },
+      "expected": {
+        "Portfolio including added cash": 0.01,
+        "Total increases": 0.01,
+        "Total decreases": 0.0,
+        "Net increase": 0.01,
+        "Assets requiring decreases": 0
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[0.01, 0.01]/[50, 50]/0.01",
+      "overrides": {
+        "amounts": "0.01,0.01",
+        "weights": "50,50",
+        "cash": "0.01"
+      },
+      "expected": {
+        "Portfolio including added cash": 0.03,
+        "Total increases": 0.01,
+        "Total decreases": 0.0,
+        "Net increase": 0.01,
+        "Assets requiring decreases": 0
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[0, 100]/[0, 100]/0",
+      "overrides": {
+        "amounts": "0,100",
+        "weights": "0,100",
+        "cash": "0"
+      },
+      "expected": {
+        "Portfolio including added cash": 100.0,
+        "Total increases": 0.0,
+        "Total decreases": 0.0,
+        "Net increase": 0.0,
+        "Assets requiring decreases": 0
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[0, 0]/[50, 50]/100",
+      "overrides": {
+        "amounts": "0,0",
+        "weights": "50,50",
+        "cash": "100"
+      },
+      "expected": {
+        "Portfolio including added cash": 100.0,
+        "Total increases": 100.0,
+        "Total decreases": 0.0,
+        "Net increase": 100.0,
+        "Assets requiring decreases": 0
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[100, 0]/[0, 100]/0",
+      "overrides": {
+        "amounts": "100,0",
+        "weights": "0,100",
+        "cash": "0"
+      },
+      "expected": {
+        "Portfolio including added cash": 100.0,
+        "Total increases": 100.0,
+        "Total decreases": 100.0,
+        "Net increase": 0.0,
+        "Assets requiring decreases": 1
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "[999999999.99, 999999999.99]/[33.33, 66.67]/0.01",
+      "overrides": {
+        "amounts": "999999999.99,999999999.99",
+        "weights": "33.33,66.67",
+        "cash": "0.01"
+      },
+      "expected": {
+        "Portfolio including added cash": 1999999999.99,
+        "Total increases": 333400000.0,
+        "Total decreases": 333399999.99,
+        "Net increase": 0.01,
+        "Assets requiring decreases": 1
+      }
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "weight total",
+      "overrides": {
+        "weights": "60,39.99"
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "weight precision",
+      "overrides": {
+        "weights": "60.001,39.999"
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "amount precision",
+      "overrides": {
+        "amounts": "1.001,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "negative",
+      "overrides": {
+        "amounts": "-1,2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "no assets",
+      "overrides": {
+        "amounts": "0,0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "mismatch",
+      "overrides": {
+        "weights": "100"
+      },
+      "expected": null
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "name": "empty",
+      "overrides": {
+        "amounts": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 5/1/3/5",
+      "overrides": {
+        "coupon": "5",
+        "freq": "1",
+        "periods": "3",
+        "yield": "5"
+      },
+      "expected": {
+        "Bond price": 1000.0,
+        "Coupon per payment": 50.0,
+        "Nominal annual yield": 5,
+        "Effective annual yield": 5.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 5/1/3/5",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "5",
+        "freq": "1",
+        "periods": "3",
+        "price": "1000.00000000000000000000000000000000000000000000000000000000"
+      },
+      "expected": {
+        "Nominal annual yield": 5,
+        "Bond price": 1000.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 5/2/10/7",
+      "overrides": {
+        "coupon": "5",
+        "freq": "2",
+        "periods": "10",
+        "yield": "7"
+      },
+      "expected": {
+        "Bond price": 916.8339467742204,
+        "Coupon per payment": 25.0,
+        "Nominal annual yield": 7,
+        "Effective annual yield": 7.1225
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 5/2/10/7",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "5",
+        "freq": "2",
+        "periods": "10",
+        "price": "916.833946774220453165096031337879696862745873595771087493652"
+      },
+      "expected": {
+        "Nominal annual yield": 7,
+        "Bond price": 916.8339467742204
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 5/2/10/3",
+      "overrides": {
+        "coupon": "5",
+        "freq": "2",
+        "periods": "10",
+        "yield": "3"
+      },
+      "expected": {
+        "Bond price": 1092.2218455185443,
+        "Coupon per payment": 25.0,
+        "Nominal annual yield": 3,
+        "Effective annual yield": 3.0225
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 5/2/10/3",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "5",
+        "freq": "2",
+        "periods": "10",
+        "price": "1092.22184551854434390047333457363455819956500894931508796614"
+      },
+      "expected": {
+        "Nominal annual yield": 3,
+        "Bond price": 1092.2218455185443
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 0/1/10/5",
+      "overrides": {
+        "coupon": "0",
+        "freq": "1",
+        "periods": "10",
+        "yield": "5"
+      },
+      "expected": {
+        "Bond price": 613.9132535407593,
+        "Coupon per payment": 0.0,
+        "Nominal annual yield": 5,
+        "Effective annual yield": 5.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 0/1/10/5",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "0",
+        "freq": "1",
+        "periods": "10",
+        "price": "613.913253540759374358546898604490274401794802473993963094257"
+      },
+      "expected": {
+        "Nominal annual yield": 5,
+        "Bond price": 613.9132535407593
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 0/1/2/-10",
+      "overrides": {
+        "coupon": "0",
+        "freq": "1",
+        "periods": "2",
+        "yield": "-10"
+      },
+      "expected": {
+        "Bond price": 1234.567901234568,
+        "Coupon per payment": 0.0,
+        "Nominal annual yield": -10,
+        "Effective annual yield": -10.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 0/1/2/-10",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "0",
+        "freq": "1",
+        "periods": "2",
+        "price": "1234.56790123456790123456790123456790123456790123456790123457"
+      },
+      "expected": {
+        "Nominal annual yield": -10,
+        "Bond price": 1234.567901234568
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 5/4/12/0",
+      "overrides": {
+        "coupon": "5",
+        "freq": "4",
+        "periods": "12",
+        "yield": "0"
+      },
+      "expected": {
+        "Bond price": 1150.0,
+        "Coupon per payment": 12.5,
+        "Nominal annual yield": 0,
+        "Effective annual yield": 0.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 5/4/12/0",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "5",
+        "freq": "4",
+        "periods": "12",
+        "price": "1150.0"
+      },
+      "expected": {
+        "Nominal annual yield": 0,
+        "Bond price": 1150.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 5/1/100/0.01",
+      "overrides": {
+        "coupon": "5",
+        "freq": "1",
+        "periods": "100",
+        "yield": "0.01"
+      },
+      "expected": {
+        "Bond price": 5964.885958136469,
+        "Coupon per payment": 50.0,
+        "Nominal annual yield": 0.01,
+        "Effective annual yield": 0.01
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 5/1/100/0.01",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "5",
+        "freq": "1",
+        "periods": "100",
+        "price": "5964.88595813646862653594409366646511515563927211058609289794"
+      },
+      "expected": {
+        "Nominal annual yield": 0.01,
+        "Bond price": 5964.885958136469
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 10/2/50/20",
+      "overrides": {
+        "coupon": "10",
+        "freq": "2",
+        "periods": "50",
+        "yield": "20"
+      },
+      "expected": {
+        "Bond price": 504.25927563975034,
+        "Coupon per payment": 50.0,
+        "Nominal annual yield": 20,
+        "Effective annual yield": 21.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "yield 10/2/50/20",
+      "overrides": {
+        "mode": "yield",
+        "coupon": "10",
+        "freq": "2",
+        "periods": "50",
+        "price": "504.259275639750320306055088120616638943806970288584415968999"
+      },
+      "expected": {
+        "Nominal annual yield": 20,
+        "Bond price": 504.25927563975034
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 0/1/400/-50",
+      "overrides": {
+        "coupon": "0",
+        "freq": "1",
+        "periods": "400",
+        "yield": "-50"
+      },
+      "expected": {
+        "Bond price": 2.5822498780869086e+123,
+        "Coupon per payment": 0.0,
+        "Nominal annual yield": -50,
+        "Effective annual yield": -50.0
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "price 5/4/1/1000",
+      "overrides": {
+        "coupon": "5",
+        "freq": "4",
+        "periods": "1",
+        "yield": "1000"
+      },
+      "expected": {
+        "Bond price": 289.2857142857143,
+        "Coupon per payment": 12.5,
+        "Nominal annual yield": 1000,
+        "Effective annual yield": 14906.25
+      }
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "invalid frequency",
+      "overrides": {
+        "freq": "12"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "zero periods",
+      "overrides": {
+        "periods": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "negative coupon",
+      "overrides": {
+        "coupon": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "zero price",
+      "overrides": {
+        "mode": "yield",
+        "price": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "unbracketed price",
+      "overrides": {
+        "mode": "yield",
+        "price": "1000000000000.0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "empty",
+      "overrides": {
+        "face": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "name": "underflow",
+      "overrides": {
+        "coupon": "0",
+        "periods": "400",
+        "yield": "1000"
+      },
+      "expected": null
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 in to mm",
+      "overrides": {
+        "group": "length",
+        "lengthFrom": "in",
+        "lengthTo": "mm",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 25.4
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 mi to km",
+      "overrides": {
+        "group": "length",
+        "lengthFrom": "mi",
+        "lengthTo": "km",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 1.609344
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 ft2 to m2",
+      "overrides": {
+        "group": "area",
+        "areaFrom": "ft2",
+        "areaTo": "m2",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 0.09290304
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 usgal to L",
+      "overrides": {
+        "group": "volume",
+        "volumeFrom": "usgal",
+        "volumeTo": "L",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 3.785411784
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 impgal to L",
+      "overrides": {
+        "group": "volume",
+        "volumeFrom": "impgal",
+        "volumeTo": "L",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 4.54609
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 lb to kg",
+      "overrides": {
+        "group": "mass",
+        "massFrom": "lb",
+        "massTo": "kg",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 0.45359237
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 lbf to N",
+      "overrides": {
+        "group": "force",
+        "forceFrom": "lbf",
+        "forceTo": "N",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 4.4482216152605
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 psi to Pa",
+      "overrides": {
+        "group": "pressure",
+        "pressureFrom": "psi",
+        "pressureTo": "Pa",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 6894.757293168362
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 kWh to J",
+      "overrides": {
+        "group": "energy",
+        "energyFrom": "kWh",
+        "energyTo": "J",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 3600000
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 hp to W",
+      "overrides": {
+        "group": "power",
+        "powerFrom": "hp",
+        "powerTo": "W",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 745.6998715822702
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 lbfft to Nm",
+      "overrides": {
+        "group": "torque",
+        "torqueFrom": "lbfft",
+        "torqueTo": "Nm",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 1.3558179483314003
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "1 usgpm to Lmin",
+      "overrides": {
+        "group": "flow",
+        "flowFrom": "usgpm",
+        "flowTo": "Lmin",
+        "value": "1"
+      },
+      "expected": {
+        "Converted value": 3.785411784
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "60 mph to kmh",
+      "overrides": {
+        "group": "speed",
+        "speedFrom": "mph",
+        "speedTo": "kmh",
+        "value": "60"
+      },
+      "expected": {
+        "Converted value": 96.56064
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "32 F to C",
+      "overrides": {
+        "group": "absolute",
+        "absoluteFrom": "F",
+        "absoluteTo": "C",
+        "value": "32"
+      },
+      "expected": {
+        "Converted value": 0
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "-273.15 C to K",
+      "overrides": {
+        "group": "absolute",
+        "absoluteFrom": "C",
+        "absoluteTo": "K",
+        "value": "-273.15"
+      },
+      "expected": {
+        "Converted value": 0
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "100 C to F",
+      "overrides": {
+        "group": "absolute",
+        "absoluteFrom": "C",
+        "absoluteTo": "F",
+        "value": "100"
+      },
+      "expected": {
+        "Converted value": 212
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "18 dF to dK",
+      "overrides": {
+        "group": "difference",
+        "differenceFrom": "dF",
+        "differenceTo": "dK",
+        "value": "18"
+      },
+      "expected": {
+        "Converted value": 10
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "-10 dC to dF",
+      "overrides": {
+        "group": "difference",
+        "differenceFrom": "dC",
+        "differenceTo": "dF",
+        "value": "-10"
+      },
+      "expected": {
+        "Converted value": -18
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "-1 m to m",
+      "overrides": {
+        "group": "length",
+        "lengthFrom": "m",
+        "lengthTo": "m",
+        "value": "-1"
+      },
+      "expected": {
+        "Converted value": -1
+      }
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "invalid group",
+      "overrides": {
+        "group": "money"
+      },
+      "expected": null
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "wrong quantity",
+      "overrides": {
+        "lengthTo": "kg"
+      },
+      "expected": null
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "below absolute zero",
+      "overrides": {
+        "group": "absolute",
+        "absoluteFrom": "C",
+        "value": "-274"
+      },
+      "expected": null
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "name": "empty",
+      "overrides": {
+        "value": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "kg m s^-2 vs N",
+      "overrides": {
+        "left": "kg m s^-2",
+        "right": "N"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "kg m^2 s^-2 vs N",
+      "overrides": {
+        "left": "kg m^2 s^-2",
+        "right": "N"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions differ"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "Pa m^2 vs N",
+      "overrides": {
+        "left": "Pa m^2",
+        "right": "N"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "V A vs W",
+      "overrides": {
+        "left": "V A",
+        "right": "W"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "V A^-1 vs ohm",
+      "overrides": {
+        "left": "V A^-1",
+        "right": "ohm"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "F V vs C",
+      "overrides": {
+        "left": "F V",
+        "right": "C"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "H A s^-1 vs V",
+      "overrides": {
+        "left": "H A s^-1",
+        "right": "V"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "J s^-1 vs W",
+      "overrides": {
+        "left": "J s^-1",
+        "right": "W"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "kg kg^-1 vs one",
+      "overrides": {
+        "left": "kg kg^-1",
+        "right": "one"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "rad vs one",
+      "overrides": {
+        "left": "rad",
+        "right": "one"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "mol m^-3 vs kg m^-3",
+      "overrides": {
+        "left": "mol m^-3",
+        "right": "kg m^-3"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions differ"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "T m^2 vs V s",
+      "overrides": {
+        "left": "T m^2",
+        "right": "V s"
+      },
+      "expected": {
+        "Dimension comparison": "Dimensions match"
+      }
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "invalid symbol",
+      "overrides": {
+        "left": "xyz"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "operator",
+      "overrides": {
+        "left": "kg*m/s^2"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "exponent too large",
+      "overrides": {
+        "left": "m^13"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "fractional exponent",
+      "overrides": {
+        "left": "m^0.5"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "affine",
+      "overrides": {
+        "left": "degC"
+      },
+      "expected": null
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "name": "empty",
+      "overrides": {
+        "left": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "2024-02-28/2024-03-01",
+      "overrides": {
+        "start": "2024-02-28",
+        "end": "2024-03-01"
+      },
+      "expected": {
+        "Signed elapsed days": 2,
+        "Absolute elapsed days": 2,
+        "Inclusive calendar dates": 3,
+        "End date": "2024-03-01"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "1900-02-28/1900-03-01",
+      "overrides": {
+        "start": "1900-02-28",
+        "end": "1900-03-01"
+      },
+      "expected": {
+        "Signed elapsed days": 1,
+        "Absolute elapsed days": 1,
+        "Inclusive calendar dates": 2,
+        "End date": "1900-03-01"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "2000-02-28/2000-03-01",
+      "overrides": {
+        "start": "2000-02-28",
+        "end": "2000-03-01"
+      },
+      "expected": {
+        "Signed elapsed days": 2,
+        "Absolute elapsed days": 2,
+        "Inclusive calendar dates": 3,
+        "End date": "2000-03-01"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "2026-11-01/2026-11-02",
+      "overrides": {
+        "start": "2026-11-01",
+        "end": "2026-11-02"
+      },
+      "expected": {
+        "Signed elapsed days": 1,
+        "Absolute elapsed days": 1,
+        "Inclusive calendar dates": 2,
+        "End date": "2026-11-02"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "2026-03-08/2026-03-09",
+      "overrides": {
+        "start": "2026-03-08",
+        "end": "2026-03-09"
+      },
+      "expected": {
+        "Signed elapsed days": 1,
+        "Absolute elapsed days": 1,
+        "Inclusive calendar dates": 2,
+        "End date": "2026-03-09"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "2026-12-22/2026-12-22",
+      "overrides": {
+        "start": "2026-12-22",
+        "end": "2026-12-22"
+      },
+      "expected": {
+        "Signed elapsed days": 0,
+        "Absolute elapsed days": 0,
+        "Inclusive calendar dates": 1,
+        "End date": "2026-12-22"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "2024-03-01/2024-02-28",
+      "overrides": {
+        "start": "2024-03-01",
+        "end": "2024-02-28"
+      },
+      "expected": {
+        "Signed elapsed days": -2,
+        "Absolute elapsed days": 2,
+        "Inclusive calendar dates": 3,
+        "End date": "2024-02-28"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "0001-01-01/9999-12-31",
+      "overrides": {
+        "start": "0001-01-01",
+        "end": "9999-12-31"
+      },
+      "expected": {
+        "Signed elapsed days": 3652058,
+        "Absolute elapsed days": 3652058,
+        "Inclusive calendar dates": 3652059,
+        "End date": "9999-12-31"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "0099-12-31/0100-01-01",
+      "overrides": {
+        "start": "0099-12-31",
+        "end": "0100-01-01"
+      },
+      "expected": {
+        "Signed elapsed days": 1,
+        "Absolute elapsed days": 1,
+        "Inclusive calendar dates": 2,
+        "End date": "0100-01-01"
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "add 2024-02-28/1",
+      "overrides": {
+        "mode": "add",
+        "start": "2024-02-28",
+        "days": "1"
+      },
+      "expected": {
+        "End date": "2024-02-29",
+        "Signed elapsed days": 1
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "add 2024-03-01/-1",
+      "overrides": {
+        "mode": "add",
+        "start": "2024-03-01",
+        "days": "-1"
+      },
+      "expected": {
+        "End date": "2024-02-29",
+        "Signed elapsed days": -1
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "add 2026-12-31/1",
+      "overrides": {
+        "mode": "add",
+        "start": "2026-12-31",
+        "days": "1"
+      },
+      "expected": {
+        "End date": "2027-01-01",
+        "Signed elapsed days": 1
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "add 2000-02-28/2",
+      "overrides": {
+        "mode": "add",
+        "start": "2000-02-28",
+        "days": "2"
+      },
+      "expected": {
+        "End date": "2000-03-01",
+        "Signed elapsed days": 2
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "add 0001-01-02/-1",
+      "overrides": {
+        "mode": "add",
+        "start": "0001-01-02",
+        "days": "-1"
+      },
+      "expected": {
+        "End date": "0001-01-01",
+        "Signed elapsed days": -1
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "add 9999-12-30/1",
+      "overrides": {
+        "mode": "add",
+        "start": "9999-12-30",
+        "days": "1"
+      },
+      "expected": {
+        "End date": "9999-12-31",
+        "Signed elapsed days": 1
+      }
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "invalid leap",
+      "overrides": {
+        "start": "1900-02-29"
+      },
+      "expected": null
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "invalid day",
+      "overrides": {
+        "end": "2026-02-30"
+      },
+      "expected": null
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "year zero",
+      "overrides": {
+        "start": "0000-01-01"
+      },
+      "expected": null
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "bad format",
+      "overrides": {
+        "start": "2026-1-01"
+      },
+      "expected": null
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "beyond range",
+      "overrides": {
+        "mode": "add",
+        "start": "9999-12-31",
+        "days": "1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "name": "empty",
+      "overrides": {
+        "start": ""
+      },
+      "expected": null
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "usmpg/25/100/mi",
+      "overrides": {
+        "unit": "usmpg",
+        "economy": "25",
+        "distance": "100",
+        "distanceUnit": "mi"
+      },
+      "expected": {
+        "US fuel economy": 25.0,
+        "Imperial fuel economy": 30.02374813762137,
+        "Fuel economy": 10.6285926857568,
+        "Fuel consumption": 9.408583333333333,
+        "Trip fuel": 15.141647136,
+        "Trip fuel in US gallons": 4.0,
+        "Trip fuel in Imperial gallons": 3.3306967385159556
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "impmpg/25/100/mi",
+      "overrides": {
+        "unit": "impmpg",
+        "economy": "25",
+        "distance": "100",
+        "distanceUnit": "mi"
+      },
+      "expected": {
+        "US fuel economy": 20.816854615724722,
+        "Imperial fuel economy": 25.0,
+        "Fuel economy": 8.850154748366178,
+        "Fuel consumption": 11.299237453272886,
+        "Trip fuel": 18.18436,
+        "Trip fuel in US gallons": 4.80379970201942,
+        "Trip fuel in Imperial gallons": 4.0
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "l100/8/200/km",
+      "overrides": {
+        "unit": "l100",
+        "economy": "8",
+        "distance": "200",
+        "distanceUnit": "km"
+      },
+      "expected": {
+        "US fuel economy": 29.401822916666667,
+        "Imperial fuel economy": 35.31011704147777,
+        "Fuel economy": 12.5,
+        "Fuel consumption": 8.0,
+        "Trip fuel": 16.0,
+        "Trip fuel in US gallons": 4.226752837730374,
+        "Trip fuel in Imperial gallons": 3.5195079727854046
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "kml/10/200/km",
+      "overrides": {
+        "unit": "kml",
+        "economy": "10",
+        "distance": "200",
+        "distanceUnit": "km"
+      },
+      "expected": {
+        "US fuel economy": 23.52145833333333,
+        "Imperial fuel economy": 28.248093633182215,
+        "Fuel economy": 10.0,
+        "Fuel consumption": 10.0,
+        "Trip fuel": 20.0,
+        "Trip fuel in US gallons": 5.2834410471629685,
+        "Trip fuel in Imperial gallons": 4.399384965981755
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "usmpg/50/0/mi",
+      "overrides": {
+        "unit": "usmpg",
+        "economy": "50",
+        "distance": "0",
+        "distanceUnit": "mi"
+      },
+      "expected": {
+        "US fuel economy": 50.0,
+        "Imperial fuel economy": 60.04749627524274,
+        "Fuel economy": 21.2571853715136,
+        "Fuel consumption": 4.704291666666666,
+        "Trip fuel": 0.0,
+        "Trip fuel in US gallons": 0.0,
+        "Trip fuel in Imperial gallons": 0.0
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "usmpg/5/1000/mi",
+      "overrides": {
+        "unit": "usmpg",
+        "economy": "5",
+        "distance": "1000",
+        "distanceUnit": "mi"
+      },
+      "expected": {
+        "US fuel economy": 5.0,
+        "Imperial fuel economy": 6.004749627524275,
+        "Fuel economy": 2.12571853715136,
+        "Fuel consumption": 47.04291666666666,
+        "Trip fuel": 757.0823568,
+        "Trip fuel in US gallons": 200.0,
+        "Trip fuel in Imperial gallons": 166.53483692579778
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "impmpg/50/500/km",
+      "overrides": {
+        "unit": "impmpg",
+        "economy": "50",
+        "distance": "500",
+        "distanceUnit": "km"
+      },
+      "expected": {
+        "US fuel economy": 41.633709231449444,
+        "Imperial fuel economy": 50.0,
+        "Fuel economy": 17.700309496732356,
+        "Fuel consumption": 5.649618726636443,
+        "Trip fuel": 28.248093633182215,
+        "Trip fuel in US gallons": 7.462356870282891,
+        "Trip fuel in Imperial gallons": 6.2137119223733395
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "kml/0.001/1/km",
+      "overrides": {
+        "unit": "kml",
+        "economy": "0.001",
+        "distance": "1",
+        "distanceUnit": "km"
+      },
+      "expected": {
+        "US fuel economy": 0.0023521458333333333,
+        "Imperial fuel economy": 0.0028248093633182216,
+        "Fuel economy": 0.001,
+        "Fuel consumption": 100000.0,
+        "Trip fuel": 1000.0,
+        "Trip fuel in US gallons": 264.1720523581484,
+        "Trip fuel in Imperial gallons": 219.96924829908778
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "l100/0.01/100/mi",
+      "overrides": {
+        "unit": "l100",
+        "economy": "0.01",
+        "distance": "100",
+        "distanceUnit": "mi"
+      },
+      "expected": {
+        "US fuel economy": 23521.458333333332,
+        "Imperial fuel economy": 28248.093633182216,
+        "Fuel economy": 10000.0,
+        "Fuel consumption": 0.01,
+        "Trip fuel": 0.01609344,
+        "Trip fuel in US gallons": 0.00425143707430272,
+        "Trip fuel in Imperial gallons": 0.003540061899346471
+      }
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "zero economy",
+      "overrides": {
+        "economy": "0"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "negative economy",
+      "overrides": {
+        "economy": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "negative distance",
+      "overrides": {
+        "distance": "-1"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "unknown gallon",
+      "overrides": {
+        "unit": "mpg"
+      },
+      "expected": null
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "name": "empty",
+      "overrides": {
+        "economy": ""
+      },
+      "expected": null
+    }
+  ]
+}

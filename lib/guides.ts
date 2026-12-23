@@ -26,6 +26,286 @@ export type GuideSummary = {
 };
 export const guides: GuideSummary[] = [
   {
+    slug: "investment-fee-impact-calculator",
+    title: "Investment Fee Impact and Expense Ratio Calculator",
+    description: "Compare annual investment fees using identical gross returns, contributions and starting balances, including cumulative fees and ending balance drag.",
+    category: "Personal Finance",
+    href: "/guides/investment-fee-impact-calculator",
+    locale: "en",
+    tags: [
+      "investment fee impact calculator",
+      "investment fee impact and expense ratio calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "A $10,000 investment growing 10% for one year ends at $11,000 without fees and $10,890 with a 1% fee applied after growth. The fee is $110.",
+    tool: {
+      anchor: "nm-investment-fee-impact-calculator",
+      type: "calculator",
+      name: "Investment Fee Impact and Expense Ratio Calculator",
+      description: "Compare annual investment fees using identical gross returns, contributions and starting balances, including cumulative fees and ending balance drag."
+    }
+  },
+  {
+    slug: "annualized-investment-return-calculator",
+    title: "Annualized Return and CAGR Calculator",
+    description: "Calculate compound annualized return from endpoints, or solve ending value or elapsed years without external cash flows.",
+    category: "Personal Finance",
+    href: "/guides/annualized-investment-return-calculator",
+    locale: "en",
+    tags: [
+      "annualized investment return calculator",
+      "annualized return and cagr calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "Growth from $1,000 to $1,210 over two years equals a 21% total return and a 10% compound annualized return.",
+    tool: {
+      anchor: "nm-annualized-investment-return-calculator",
+      type: "calculator",
+      name: "Annualized Return and CAGR Calculator",
+      description: "Calculate compound annualized return from endpoints, or solve ending value or elapsed years without external cash flows."
+    }
+  },
+  {
+    slug: "dividend-reinvestment-calculator",
+    title: "Dividend Reinvestment and Share Count Calculator",
+    description: "Compare a specified sequence of cash dividends and reinvestment prices with retaining distributions in cash.",
+    category: "Personal Finance",
+    href: "/guides/dividend-reinvestment-calculator",
+    locale: "en",
+    tags: [
+      "dividend reinvestment calculator",
+      "dividend reinvestment and share count calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "100 shares receiving $1 per share at a $20 reinvestment price acquire 5 shares. At a final price of $20, both paths are worth $2,100, with different share and cash balances.",
+    tool: {
+      anchor: "nm-dividend-reinvestment-calculator",
+      type: "calculator",
+      name: "Dividend Reinvestment and Share Count Calculator",
+      description: "Compare a specified sequence of cash dividends and reinvestment prices with retaining distributions in cash."
+    }
+  },
+  {
+    slug: "net-present-value-payback-calculator",
+    title: "Net Present Value and Discounted Payback Calculator",
+    description: "Discount uneven periodic cash flows to time zero and identify the first whole-period discounted payback, including later reversals.",
+    category: "Personal Finance",
+    href: "/guides/net-present-value-payback-calculator",
+    locale: "en",
+    tags: [
+      "net present value payback calculator",
+      "net present value and discounted payback calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "An initial outlay of $100 followed by $60 at the end of each of two periods, discounted at 10% per period, has NPV about $4.132231 and first discounted payback at period 2.",
+    tool: {
+      anchor: "nm-net-present-value-payback-calculator",
+      type: "calculator",
+      name: "Net Present Value and Discounted Payback Calculator",
+      description: "Discount uneven periodic cash flows to time zero and identify the first whole-period discounted payback, including later reversals."
+    }
+  },
+  {
+    slug: "portfolio-allocation-rebalance-calculator",
+    title: "Portfolio Allocation and Rebalancing Calculator",
+    description: "Compare current portfolio amounts with user-entered target weights and new cash, using conserved cent-level adjustments.",
+    category: "Personal Finance",
+    href: "/guides/portfolio-allocation-rebalance-calculator",
+    locale: "en",
+    tags: [
+      "portfolio allocation rebalance calculator",
+      "portfolio allocation and rebalancing calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "For $800 and $200 current amounts, a 60%/40% target and no additional cash give targets $600/$400 and signed adjustments -$200/+$200.",
+    tool: {
+      anchor: "nm-portfolio-allocation-rebalance-calculator",
+      type: "calculator",
+      name: "Portfolio Allocation and Rebalancing Calculator",
+      description: "Compare current portfolio amounts with user-entered target weights and new cash, using conserved cent-level adjustments."
+    }
+  },
+  {
+    slug: "fixed-rate-bond-price-yield-calculator",
+    title: "Fixed-Rate Bond Price and Yield to Maturity Calculator",
+    description: "Price regular fixed-rate bonds on a coupon date, or solve nominal annual yield to maturity from an entered price.",
+    category: "Personal Finance",
+    href: "/guides/fixed-rate-bond-price-yield-calculator",
+    locale: "en",
+    tags: [
+      "fixed rate bond price yield calculator",
+      "fixed-rate bond price and yield to maturity calculator",
+      "financial-planning"
+    ],
+    published: true,
+    clusters: [
+      "financial-planning"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "People comparing stated financial scenarios and learning calculation conventions.",
+    bottomLine: "A $1,000 face-value bond with a 5% annual coupon, three remaining annual payments and a 5% nominal annual yield has a price of $1,000.",
+    tool: {
+      anchor: "nm-fixed-rate-bond-price-yield-calculator",
+      type: "calculator",
+      name: "Fixed-Rate Bond Price and Yield to Maturity Calculator",
+      description: "Price regular fixed-rate bonds on a coupon date, or solve nominal annual yield to maturity from an entered price."
+    }
+  },
+  {
+    slug: "engineering-unit-conversion-workbench",
+    title: "Engineering Unit Conversion Workbench",
+    description: "Convert within curated engineering quantity groups using SI and US customary factors, with separate absolute temperature and difference modes.",
+    category: "Engineering",
+    href: "/guides/engineering-unit-conversion-workbench",
+    locale: "en",
+    tags: [
+      "engineering unit conversion workbench",
+      "engineering unit conversion workbench",
+      "measurement-reference"
+    ],
+    published: true,
+    clusters: [
+      "measurement-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "1 international inch = 25.4 mm; 1 square foot = 0.09290304 m^2; 32 deg F = 0 deg C, while a difference of 18 deg F = 10 K.",
+    tool: {
+      anchor: "nm-engineering-unit-conversion-workbench",
+      type: "calculator",
+      name: "Engineering Unit Conversion Workbench",
+      description: "Convert within curated engineering quantity groups using SI and US customary factors, with separate absolute temperature and difference modes."
+    }
+  },
+  {
+    slug: "dimensional-analysis-checker",
+    title: "Dimensional Analysis and Unit Consistency Checker",
+    description: "Check whether two structured products of SI unit factors have identical base dimension exponents.",
+    category: "Engineering",
+    href: "/guides/dimensional-analysis-checker",
+    locale: "en",
+    tags: [
+      "dimensional analysis checker",
+      "dimensional analysis and unit consistency checker",
+      "measurement-reference"
+    ],
+    published: true,
+    clusters: [
+      "measurement-reference"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "kg m s^-2 has the same dimensions as N. kg m^2 s^-2 has the dimensions of energy and does not match N.",
+    tool: {
+      anchor: "nm-dimensional-analysis-checker",
+      type: "calculator",
+      name: "Dimensional Analysis and Unit Consistency Checker",
+      description: "Check whether two structured products of SI unit factors have identical base dimension exponents."
+    }
+  },
+  {
+    slug: "date-elapsed-time-calculator",
+    title: "Date Difference and Elapsed Days Calculator",
+    description: "Count signed elapsed civil days, inclusive dates or add and subtract whole calendar days using the proleptic Gregorian calendar.",
+    category: "Education",
+    href: "/guides/date-elapsed-time-calculator",
+    locale: "en",
+    tags: [
+      "date elapsed time calculator",
+      "date difference and elapsed days calculator",
+      "foundational-math"
+    ],
+    published: true,
+    clusters: [
+      "foundational-math"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "February 28, 2024 to March 1, 2024 spans 2 elapsed civil days and includes 3 calendar dates because February 29 is a leap day.",
+    tool: {
+      anchor: "nm-date-elapsed-time-calculator",
+      type: "calculator",
+      name: "Date Difference and Elapsed Days Calculator",
+      description: "Count signed elapsed civil days, inclusive dates or add and subtract whole calendar days using the proleptic Gregorian calendar."
+    }
+  },
+  {
+    slug: "fuel-economy-consumption-converter",
+    title: "Fuel Economy and Consumption Converter",
+    description: "Convert US and Imperial mpg, km per liter and liters per 100 km, and estimate fuel for a specified distance.",
+    category: "Automotive",
+    href: "/guides/fuel-economy-consumption-converter",
+    locale: "en",
+    tags: [
+      "fuel economy consumption converter",
+      "fuel economy and consumption converter",
+      "automotive-efficiency"
+    ],
+    published: true,
+    clusters: [
+      "automotive-efficiency"
+    ],
+    updated: "December 2026",
+    lastModified: "2026-12-22",
+    readingTime: "5 min",
+    recommendedFor: "Readers, students and technicians checking reference calculations and conventions.",
+    bottomLine: "25 US mpg is about 9.408583 L/100 km; a 100-mile trip at that economy uses 4 US liquid gallons.",
+    tool: {
+      anchor: "nm-fuel-economy-consumption-converter",
+      type: "calculator",
+      name: "Fuel Economy and Consumption Converter",
+      description: "Convert US and Imperial mpg, km per liter and liters per 100 km, and estimate fuel for a specified distance."
+    }
+  },
+  {
     slug: "sensible-latent-heat-calculator",
     title: "Sensible and Latent Heat Energy Calculator",
     description: "Calculate sensible or latent heat, signed energy transfer and ideal time at a specified net heating or cooling power.",

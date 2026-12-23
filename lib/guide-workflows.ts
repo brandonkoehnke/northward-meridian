@@ -1,5 +1,15 @@
 /** Ordered, bounded workflows; deliberately do not fill these with generic cluster entries. */
 export const curatedRelated: Readonly<Record<string, readonly string[]>> = {
+  "investment-fee-impact-calculator": ["annualized-investment-return-calculator", "dividend-reinvestment-calculator", "savings-goal-calculator", "retirement-contribution-gap-calculator"],
+  "annualized-investment-return-calculator": ["investment-fee-impact-calculator", "dividend-reinvestment-calculator", "net-present-value-payback-calculator", "real-return-purchasing-power-calculator", "time-value-of-money-calculator"],
+  "dividend-reinvestment-calculator": ["investment-fee-impact-calculator", "annualized-investment-return-calculator", "savings-goal-calculator", "retirement-contribution-gap-calculator"],
+  "net-present-value-payback-calculator": ["annualized-investment-return-calculator", "fixed-rate-bond-price-yield-calculator", "time-value-of-money-calculator", "opportunity-cost-calculator"],
+  "portfolio-allocation-rebalance-calculator": ["investment-fee-impact-calculator", "net-present-value-payback-calculator", "retirement-contribution-gap-calculator", "opportunity-cost-calculator"],
+  "fixed-rate-bond-price-yield-calculator": ["annualized-investment-return-calculator", "net-present-value-payback-calculator", "time-value-of-money-calculator", "apy-apr-effective-rate-converter"],
+  "engineering-unit-conversion-workbench": ["dimensional-analysis-checker", "fuel-economy-consumption-converter", "engineering-notation-prefix-parser", "thread-pitch-tpi-converter"],
+  "dimensional-analysis-checker": ["engineering-unit-conversion-workbench", "engineering-notation-prefix-parser", "analog-signal-scaling-calculator"],
+  "date-elapsed-time-calculator": ["engineering-unit-conversion-workbench", "dimensional-analysis-checker", "passport-arrival-before-trip-planner", "airline-24-hour-cancellation-rule-checker"],
+  "fuel-economy-consumption-converter": ["engineering-unit-conversion-workbench", "annualized-investment-return-calculator", "hybrid-vs-gas-break-even-calculator", "highway-speed-fuel-cost-time-savings"],
   "sensible-latent-heat-calculator": ["thermal-resistance-conduction-calculator", "gas-vs-electric-water-heater-cost", "heat-pump-vs-gas-furnace-cost"],
   "thermal-resistance-conduction-calculator": ["sensible-latent-heat-calculator", "reynolds-number-flow-regime-calculator", "air-sealing-insulation-payback", "window-replacement-energy-payback", "area-volume-surface-area-calculator"],
   "reynolds-number-flow-regime-calculator": ["pipe-pressure-loss-calculator", "bernoulli-pressure-velocity-head-calculator", "pump-hydraulic-power-calculator", "compressed-air-volume-cost-calculator", "water-meter-leak-cost-calculator", "area-volume-surface-area-calculator"],

@@ -8,6 +8,86 @@
   },
   "guides": [
     {
+      "slug": "investment-fee-impact-calculator",
+      "href": "/guides/investment-fee-impact-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "annualized-investment-return-calculator",
+      "href": "/guides/annualized-investment-return-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "dividend-reinvestment-calculator",
+      "href": "/guides/dividend-reinvestment-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "net-present-value-payback-calculator",
+      "href": "/guides/net-present-value-payback-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "portfolio-allocation-rebalance-calculator",
+      "href": "/guides/portfolio-allocation-rebalance-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "fixed-rate-bond-price-yield-calculator",
+      "href": "/guides/fixed-rate-bond-price-yield-calculator",
+      "locale": "en",
+      "tier": "high",
+      "riskReason": "Review financial model timing, disclosed assumptions and numerical boundaries; not financial advice.",
+      "reviews": []
+    },
+    {
+      "slug": "engineering-unit-conversion-workbench",
+      "href": "/guides/engineering-unit-conversion-workbench",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
+      "slug": "dimensional-analysis-checker",
+      "href": "/guides/dimensional-analysis-checker",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
+      "slug": "date-elapsed-time-calculator",
+      "href": "/guides/date-elapsed-time-calculator",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
+      "slug": "fuel-economy-consumption-converter",
+      "href": "/guides/fuel-economy-consumption-converter",
+      "locale": "en",
+      "tier": "moderate",
+      "riskReason": "Review unit definitions, model conventions, calendar and numerical limits.",
+      "reviews": []
+    },
+    {
       "slug": "15-vs-30-year-mortgage-calculator",
       "href": "/guides/15-vs-30-year-mortgage-calculator",
       "locale": "en",

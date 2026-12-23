@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "investment-fee-impact-calculator",
+    "sources": [
+      {
+        "title": "How fees and expenses affect your investment portfolio",
+        "publisher": "SEC Investor.gov",
+        "href": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated"
+      },
+      {
+        "title": "Time value of money basics",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics"
+      }
+    ],
+    "model": "B_t = B_(t-1)(1+r)(1-f) + D; fee_t = B_(t-1)(1+r)f. Balance drag = no-fee ending balance minus scenario ending balance. Foregone growth = drag minus fees paid.",
+    "limits": "Constant entered annual returns and annual fees, contributions at year end after fees, no taxes, transaction costs, forecasts or product advice. Values are unrounded internally and shown to six decimal places, not statement-level cents."
+  },
+  {
+    "slug": "annualized-investment-return-calculator",
+    "sources": [
+      {
+        "title": "Time value of money basics",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics"
+      },
+      {
+        "title": "Methods for solving time value of money problems",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance-2e/pages/7-3-methods-for-solving-time-value-of-money-problems"
+      }
+    ],
+    "model": "CAGR = expm1[ln(end/start)/years]; total return = end/start - 1. End = start*(1+r)^years; years = ln(end/start)/ln(1+r) when uniquely positive.",
+    "limits": "Positive start, nonnegative end, positive time. Total loss is handled separately; inverse duration rejects zero return, equal endpoints and incompatible signs. No external cash flows, volatility, future prediction or investment recommendation."
+  },
+  {
+    "slug": "dividend-reinvestment-calculator",
+    "sources": [
+      {
+        "title": "Dividend reinvestment plans and direct investing",
+        "publisher": "SEC Investor.gov",
+        "href": "https://www.investor.gov/introduction-investing/getting-started/investing-your-own/direct-investing"
+      },
+      {
+        "title": "Time value of money basics",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics"
+      }
+    ],
+    "model": "For event j, distribution = prior shares * per-share dividend. Fractional added shares = distribution / event price; whole mode rounds down and retains that event's unused cash. Final value = shares * final price + retained cash.",
+    "limits": "Same event prices and per-share distributions for both paths. Whole mode uses integer millionths of USD for floor calculations; retained cash earns no interest and is not reused. No taxes, brokerage rules, dividend guarantees or double-counted total returns."
+  },
+  {
+    "slug": "net-present-value-payback-calculator",
+    "sources": [
+      {
+        "title": "Net present value method",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance-2e/pages/16-2-net-present-value-npv-method"
+      },
+      {
+        "title": "Discounted payback and alternative methods",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance-2e/pages/16-4-alternative-methods"
+      }
+    ],
+    "model": "NPV = sum(CF_t/(1+r)^t), including CF_0. Payback is the first subsequent period with cumulative discounted flows >= 0; no within-period interpolation.",
+    "limits": "Initial outlay must be negative. Rate per period > -100% within stated bounds; equally spaced periods, no invented terminal value, no IRR, no investment approval. Near-zero cancellation within eight machine epsilons of absolute discounted flows is treated as zero."
+  },
+  {
+    "slug": "portfolio-allocation-rebalance-calculator",
+    "sources": [
+      {
+        "title": "Asset allocation, diversification and rebalancing",
+        "publisher": "SEC Investor.gov",
+        "href": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset"
+      }
+    ],
+    "model": "Total = current assets + new cash; target cents = total cents * weight basis points / 10,000, apportioned by largest fractional remainder. Adjustment = target cents - current cents.",
+    "limits": "Nonnegative amounts to cents, target weights to 0.01 percentage point summing exactly to 100%, deterministic cent remainder by input order. No recommended allocation, asset selection, tax lots, transaction costs or trade execution."
+  },
+  {
+    "slug": "fixed-rate-bond-price-yield-calculator",
+    "sources": [
+      {
+        "title": "Bond valuation and yield to maturity",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance/pages/10-2-bond-valuation"
+      },
+      {
+        "title": "Time value of money basics",
+        "publisher": "OpenStax",
+        "href": "https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics"
+      }
+    ],
+    "model": "Coupon = face * annual coupon rate / frequency. Price = sum((coupon + principal_if_final)/(1+y/f)^period). Inverse yield solves monotonic price with bisection over nominal -50% to 1000%.",
+    "limits": "Plain fixed-rate noncallable bond, coupon date immediately after prior payment, integer remaining periods, no accrual, default, fees, tax, call provisions or reinvestment guarantee. Nominal yield bounded -50% to 1000%."
+  },
+  {
+    "slug": "engineering-unit-conversion-workbench",
+    "sources": [
+      {
+        "title": "SI conversion factors, Appendix B",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+      },
+      {
+        "title": "SI base and derived units",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      }
+    ],
+    "model": "For linear quantities, output = input * source canonical factor / destination factor. Absolute K = deg C + 273.15 or (deg F - 32)*5/9 + 273.15. Temperature differences use only scale factors.",
+    "limits": "Curated unit groups only, international foot and mile, US liquid gallon versus Imperial gallon, mechanical horsepower. No cross-quantity conversion, mass-force mixing, energy-torque mixing, custom parser or absolute temperature below zero kelvin."
+  },
+  {
+    "slug": "dimensional-analysis-checker",
+    "sources": [
+      {
+        "title": "SI base and derived units",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      },
+      {
+        "title": "SI base and derived units expressed algebraically",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes"
+      }
+    ],
+    "model": "Expand each unit into its seven SI base exponents; multiply each exponent by the signed integer power and sum by base dimension. Compare the two vectors exactly.",
+    "limits": "Whitespace-delimited listed symbols, optional signed integer powers -12 through 12, at most 24 factors per side. No arbitrary formula evaluation, unit scales, affine temperatures, semantic equivalence or proof of equation validity."
+  },
+  {
+    "slug": "date-elapsed-time-calculator",
+    "sources": [
+      {
+        "title": "Gregorian leap-year rule",
+        "publisher": "US Naval Observatory",
+        "href": "https://aa.usno.navy.mil/faq/leap_years"
+      }
+    ],
+    "model": "Convert valid YYYY-MM-DD dates to UTC-midnight day ordinals; subtract ordinals for elapsed days, or add an integer offset. Inclusive dates = absolute elapsed days + 1.",
+    "limits": "Years 0001-9999, proleptic Gregorian dates, no time-of-day, DST, local timezone, business holidays, historical calendar adoption or legal deadline advice."
+  },
+  {
+    "slug": "fuel-economy-consumption-converter",
+    "sources": [
+      {
+        "title": "SI conversion factors, Appendix B",
+        "publisher": "NIST",
+        "href": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors"
+      }
+    ],
+    "model": "km/L = mpg * 1.609344 / gallons-in-liters, or 100/(L/100 km). Trip liters = distance_km/(km/L). US gallon = 3.785411784 L; Imperial gallon = 4.54609 L.",
+    "limits": "Positive finite economy only; no zero/infinite reciprocal case, fuel prices, EV equivalence or assumed driving conditions. Distance may be zero. Combine trips using total fuel and distance, not arithmetic mean mpg."
+  }
+]

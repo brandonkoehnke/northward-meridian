@@ -8,6 +8,9 @@ export const homepageToolSlugs: readonly string[] = [
   "photo-date-checker"
 ];
 export const taskFilters: readonly {id:string;label:string;slugs:readonly string[]}[] = [
+  {"id": "foundational-investment", "label": "Compare investment fees, returns and distributions", "slugs": ["investment-fee-impact-calculator", "annualized-investment-return-calculator", "dividend-reinvestment-calculator"]},
+  {"id": "foundational-capital-allocation", "label": "Calculate discounted cash flows, allocations and bond values", "slugs": ["net-present-value-payback-calculator", "portfolio-allocation-rebalance-calculator", "fixed-rate-bond-price-yield-calculator"]},
+  {"id": "foundational-reference", "label": "Convert units, check dimensions, dates and fuel economy", "slugs": ["engineering-unit-conversion-workbench", "dimensional-analysis-checker", "date-elapsed-time-calculator", "fuel-economy-consumption-converter"]},
   {"id": "foundational-thermal", "label": "Calculate heat energy and conduction", "slugs": ["sensible-latent-heat-calculator", "thermal-resistance-conduction-calculator"]},
   {"id": "foundational-fluid", "label": "Calculate pipe flow, pressure losses and pump power", "slugs": ["reynolds-number-flow-regime-calculator", "bernoulli-pressure-velocity-head-calculator", "pipe-pressure-loss-calculator", "pump-hydraulic-power-calculator"]},
   {"id": "foundational-dc-circuits", "label": "Calculate resistance, capacitance and DC circuit quantities", "slugs": ["ohms-law-power-calculator", "series-parallel-resistance-calculator", "series-parallel-capacitance-calculator", "dc-ac-voltage-drop-calculator", "battery-series-parallel-calculator"]},

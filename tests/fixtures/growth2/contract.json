@@ -204,6 +204,34 @@
   ],
   "taskFilters": [
     {
+      "id": "foundational-investment",
+      "label": "Compare investment fees, returns and distributions",
+      "slugs": [
+        "investment-fee-impact-calculator",
+        "annualized-investment-return-calculator",
+        "dividend-reinvestment-calculator"
+      ]
+    },
+    {
+      "id": "foundational-capital-allocation",
+      "label": "Calculate discounted cash flows, allocations and bond values",
+      "slugs": [
+        "net-present-value-payback-calculator",
+        "portfolio-allocation-rebalance-calculator",
+        "fixed-rate-bond-price-yield-calculator"
+      ]
+    },
+    {
+      "id": "foundational-reference",
+      "label": "Convert units, check dimensions, dates and fuel economy",
+      "slugs": [
+        "engineering-unit-conversion-workbench",
+        "dimensional-analysis-checker",
+        "date-elapsed-time-calculator",
+        "fuel-economy-consumption-converter"
+      ]
+    },
+    {
       "id": "foundational-thermal",
       "label": "Calculate heat energy and conduction",
       "slugs": [
@@ -690,6 +718,66 @@
     }
   ],
   "curatedRelated": {
+    "investment-fee-impact-calculator": [
+      "annualized-investment-return-calculator",
+      "dividend-reinvestment-calculator",
+      "savings-goal-calculator",
+      "retirement-contribution-gap-calculator"
+    ],
+    "annualized-investment-return-calculator": [
+      "investment-fee-impact-calculator",
+      "dividend-reinvestment-calculator",
+      "net-present-value-payback-calculator",
+      "real-return-purchasing-power-calculator",
+      "time-value-of-money-calculator"
+    ],
+    "dividend-reinvestment-calculator": [
+      "investment-fee-impact-calculator",
+      "annualized-investment-return-calculator",
+      "savings-goal-calculator",
+      "retirement-contribution-gap-calculator"
+    ],
+    "net-present-value-payback-calculator": [
+      "annualized-investment-return-calculator",
+      "fixed-rate-bond-price-yield-calculator",
+      "time-value-of-money-calculator",
+      "opportunity-cost-calculator"
+    ],
+    "portfolio-allocation-rebalance-calculator": [
+      "investment-fee-impact-calculator",
+      "net-present-value-payback-calculator",
+      "retirement-contribution-gap-calculator",
+      "opportunity-cost-calculator"
+    ],
+    "fixed-rate-bond-price-yield-calculator": [
+      "annualized-investment-return-calculator",
+      "net-present-value-payback-calculator",
+      "time-value-of-money-calculator",
+      "apy-apr-effective-rate-converter"
+    ],
+    "engineering-unit-conversion-workbench": [
+      "dimensional-analysis-checker",
+      "fuel-economy-consumption-converter",
+      "engineering-notation-prefix-parser",
+      "thread-pitch-tpi-converter"
+    ],
+    "dimensional-analysis-checker": [
+      "engineering-unit-conversion-workbench",
+      "engineering-notation-prefix-parser",
+      "analog-signal-scaling-calculator"
+    ],
+    "date-elapsed-time-calculator": [
+      "engineering-unit-conversion-workbench",
+      "dimensional-analysis-checker",
+      "passport-arrival-before-trip-planner",
+      "airline-24-hour-cancellation-rule-checker"
+    ],
+    "fuel-economy-consumption-converter": [
+      "engineering-unit-conversion-workbench",
+      "annualized-investment-return-calculator",
+      "hybrid-vs-gas-break-even-calculator",
+      "highway-speed-fuel-cost-time-savings"
+    ],
     "sensible-latent-heat-calculator": [
       "thermal-resistance-conduction-calculator",
       "gas-vs-electric-water-heater-cost",

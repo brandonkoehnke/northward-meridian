@@ -119,3 +119,5 @@ A committed by owner at `0e8b6fe`; B accepted at tree `691ada401acccd7dcb70bca6a
 C owner accepted and committed `a20cd6c`; B commit `e03ca41`. D candidate adds ten electrical reference tools; see `FOUNDATIONS2_CHECKPOINT_D.md`.
 
 D owner accepted and committed `83880c0`, 306/305 candidate. E adds six thermal/fluid tools, 312/311 candidate; see `FOUNDATIONS2_CHECKPOINT_E.md`. Owner explicitly deferred the full ordinary QA run between E and F: qualify E with focused model/registry/analytics checks, source review, lint/build and focused cross-engine cases, then run the full E+F integrated gate once after F. Full final G release qualification remains mandatory; no weakening or substitution of the release gate.
+
+E owner reported focused qualification passed and authorized F. Accepted E tree `59bd78e8205c4b694dccb6b0f9f6193fb1768a13`; E commit pending at F packaging. F implements the final ten planned routes, 322 guides / 321 tools, full E+F QA pending. See `FOUNDATIONS2_CHECKPOINT_F.md`.
